@@ -1,0 +1,52 @@
+{
+ "name": "fire_spear",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   184,
+   53
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    170,
+    75
+   ],
+   "offset": [
+    5,
+    83
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    98
+   ],
+   "rect": [
+    174,
+    2,
+    163,
+    110
+   ],
+   "offset": [
+    37,
+    20
+   ]
+  }
+ ]
+}

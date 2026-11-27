@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Mammoth Guardian – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="160 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="88" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="122 138" data-parent="body">
+      <!-- bone maul raised behind -->
+      <path d="M98 140 L64 36" fill="none" stroke-width="14"/>
+      <path d="M98 140 L64 36" fill="none" stroke="#A06C3E" stroke-width="8"/>
+      <path d="M40 30 Q36 14 52 14 Q60 6 70 14 Q86 12 84 28 Q90 44 74 46 Q66 54 56 46 Q40 46 40 30 Z" fill="#F2E7CF"/>
+      <path d="M44 38 Q56 46 74 44 Q86 40 86 32 Q78 38 62 38 Q50 38 44 38 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M64 56 L76 52" fill="none" stroke="#96683A" stroke-width="5"/>
+      <!-- back arm -->
+      <path d="M122 138 Q100 152 94 128" fill="none" stroke-width="26"/>
+      <path d="M122 138 Q100 152 94 128" fill="none" stroke="#C47F55" stroke-width="18"/>
+      <circle cx="94" cy="124" r="12" fill="#C47F55"/>
+    </g>
+    <g data-part="cape" data-pivot="104 128" data-parent="body">
+      <!-- mammoth fur cloak -->
+      <path d="M100 124 Q76 196 86 280 L100 270 L110 290 L124 272 L136 288 L150 150 Z" fill="#7E4A32"/>
+    </g>
+    <!-- legs -->
+    <g data-part="legBack" data-pivot="124 236">
+      <path d="M124 236 L116 286" fill="none" stroke-width="38"/>
+      <path d="M124 236 L116 286" fill="none" stroke="#C47F55" stroke-width="30"/>
+      <path d="M90 302 Q88 280 104 278 L130 280 Q142 292 136 302 Z" fill="#96683A"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 236">
+      <path d="M176 236 L188 286" fill="none" stroke-width="38"/>
+      <path d="M176 236 L188 286" fill="none" stroke="#E7A374" stroke-width="30"/>
+      <path d="M170 302 Q168 280 186 278 L208 280 Q222 290 216 302 Z" fill="#C8955C"/>
+    </g>
+    <g data-part="body" data-pivot="160 236">
+      <!-- torso -->
+      <path d="M106 138 Q104 118 126 114 L190 114 Q214 118 212 142 L206 238 Q160 252 112 238 Z" fill="#E7A374"/>
+      <path d="M110 200 Q160 214 208 200 L206 238 Q160 252 112 238 Z" fill="#C47F55" stroke="none"/>
+      <path d="M106 138 Q104 118 126 114 L190 114 Q214 118 212 142 L206 238 Q160 252 112 238 Z" fill="none"/>
+      <!-- fur kilt + team belt -->
+      <path d="M108 232 L210 232 L212 256 L198 270 L186 258 L172 274 L158 260 L144 274 L130 260 L118 272 L106 262 Z" fill="#9A5E40"/>
+      <rect x="104" y="222" width="110" height="16" rx="6" class="pe-team-d"/>
+      <circle cx="160" cy="230" r="8" fill="#F2E7CF"/>
+      <!-- fur mantle -->
+      <path d="M98 128 Q156 98 218 128 Q214 152 200 150 L188 164 L174 148 L160 166 L146 148 L132 164 L118 148 Q102 150 98 128 Z" fill="#7E4A32"/>
+      <path d="M118 124 Q156 108 200 122" fill="none" stroke="#5E3423" stroke-width="4"/>
+    </g>
+    <g data-part="head" data-pivot="158 128" data-parent="body">
+      <!-- face + beard -->
+      <path d="M128 96 Q126 70 156 68 Q186 70 188 98 Q188 124 158 128 Q130 126 128 96 Z" fill="#E7A374"/>
+      <path d="M130 104 Q132 140 158 146 Q184 140 186 104 Q172 118 158 116 Q144 118 130 104 Z" fill="#3A2418"/>
+      <path d="M152 112 Q162 116 172 112" fill="none" stroke="#E7A374" stroke-width="3"/>
+      <path d="M160 86 Q172 80 184 88" fill="none" stroke="#3A2418" stroke-width="7"/>
+      <ellipse cx="174" cy="94" rx="4.5" ry="5" fill="#FFFFFF" stroke-width="2.5"/>
+      <circle cx="176" cy="95" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M184 92 Q196 100 186 108" fill="#E7A374"/>
+      <path d="M160 101 L174 103" class="pe-team-s" fill="none" stroke-width="5"/>
+      <!-- mammoth-skull helmet with tusk -->
+      <path d="M120 94 Q114 46 158 40 Q202 42 198 90 Q192 78 180 74 L138 74 Q126 80 120 94 Z" fill="#F2E7CF"/>
+      <path d="M120 94 Q118 70 130 58 Q130 76 138 74 Q126 80 120 94 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M120 94 Q114 46 158 40 Q202 42 198 90 Q192 78 180 74 L138 74 Q126 80 120 94 Z" fill="none"/>
+      <path d="M136 50 Q158 42 184 50" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M150 60 L156 66 L152 72" fill="none" stroke-width="2.5"/>
+      <path d="M190 82 Q216 90 224 120 Q228 136 216 138 Q212 110 190 98 Z" fill="#F2E7CF"/>
+    </g>
+    <g data-part="armFront" data-pivot="196 150" data-parent="body">
+      <!-- great shield -->
+      <path d="M168 154 Q166 122 208 120 Q256 122 258 192 Q260 262 212 268 Q170 268 168 232 Z" fill="#F2E7CF"/>
+      <path d="M180 158 Q180 134 210 134 Q244 136 246 192 Q248 250 212 254 Q182 254 180 228 Z" fill="#C8955C"/>
+      <path d="M192 160 Q214 200 236 244" fill="none" stroke-width="12"/>
+      <path d="M192 160 Q214 200 236 244" fill="none" stroke="#F2E7CF" stroke-width="7"/>
+      <path d="M236 150 Q210 196 192 244" fill="none" stroke-width="12"/>
+      <path d="M236 150 Q210 196 192 244" fill="none" stroke="#F2E7CF" stroke-width="7"/>
+      <circle cx="214" cy="196" r="18" class="pe-team"/>
+      <path d="M206 196 A8 8 0 1 1 214 204" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+      <circle cx="172" cy="198" r="12" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

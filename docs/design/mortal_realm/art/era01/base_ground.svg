@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Stonefire Camp (Trại Lửa Đá) – base, ground level – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peCampFireGlow">
+      <stop offset="0" stop-color="#FFE38A" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#FFB23E" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FF6A2B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150: next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Gate under the ledge. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- log lodge wall -->
+    <rect x="22" y="166" width="306" height="210" fill="#A06C3E"/>
+    <path d="M24.5 168.5 L325.5 168.5 L325.5 222 L24.5 222 Z" fill="#74492A" stroke="none"/>
+    <path d="M47 170 L47 374 M73 170 L73 374 M98 170 L98 374 M124 170 L124 374 M149 170 L149 374 M175 170 L175 374 M200 170 L200 374 M226 170 L226 374 M251 170 L251 374 M277 170 L277 374 M302 170 L302 374" fill="none" stroke-width="3.5"/>
+    <path d="M84 244 Q88 240 92 244 Q88 250 84 244 M258 240 Q262 236 266 240 Q262 246 258 240" fill="none" stroke-width="3"/>
+    <!-- hide valance hanging from the roof beam -->
+    <path d="M22 172 L328 172 L328 198 Q315 214 302 198 Q289.5 214 277 198 Q264 214 251 198 Q238.5 214 226 198 Q213 214 200 198 Q187.5 214 175 198 Q162 214 149 198 Q136.5 214 124 198 Q111 214 98 198 Q85.5 214 73 198 Q60 214 47 198 Q34.5 214 22 198 Z" fill="#C8955C"/>
+    <path d="M30 187 L322 187" fill="none" stroke="#96683A" stroke-width="3" stroke-dasharray="7 8"/>
+    <path d="M60 204 L60 212" fill="none" stroke-width="2.5"/>
+    <path d="M55 211 L65 211 L60 224 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M92 204 L92 212" fill="none" stroke-width="2.5"/>
+    <path d="M87 211 L97 211 L92 224 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M236 204 L236 212" fill="none" stroke-width="2.5"/>
+    <path d="M231 211 L241 211 L236 224 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M268 204 L268 212" fill="none" stroke-width="2.5"/>
+    <path d="M263 211 L273 211 L268 224 Z" fill="#F2E7CF" stroke-width="3"/>
+    <!-- roof beam: flat deck, top y=150 -->
+    <rect x="10" y="150" width="170" height="28" rx="13" fill="#A06C3E"/>
+    <path d="M24 168 L166 168" fill="none" stroke="#74492A" stroke-width="9" stroke-linecap="round"/>
+    <rect x="170" y="150" width="170" height="28" rx="13" fill="#A06C3E"/>
+    <path d="M184 168 L326 168" fill="none" stroke="#74492A" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30 158 L60 158 M196 158 L236 158 M100 159 L120 159 M270 158 L300 158" fill="none" stroke="#C08A57" stroke-width="4"/>
+    <rect x="164" y="146" width="22" height="36" rx="6" fill="#C8955C"/>
+    <path d="M164 158 L186 158 M164 170 L186 170" fill="none" stroke-width="3"/>
+    <!-- hide tent -->
+    <path d="M140 214 Q108 296 46 404 L234 404 Q172 296 140 214 Z" fill="#C8955C"/>
+    <path d="M143 226 Q169 300 227 401.5 L198 401.5 Q162 318 143 226 Z" fill="#96683A" stroke="none"/>
+    <path d="M140 214 Q108 296 46 404 L234 404 Q172 296 140 214 Z" fill="none"/>
+    <path d="M108 286 L119 294 L130 286 L140 292 L150 286 L161 294 L172 286 L178 300 L168 306 L158 299 L148 306 L140 301 L132 306 L122 299 L112 306 L102 300 Z" class="pe-team" stroke-width="4"/>
+    <path d="M122 265 L134 263 L136 277 L124 279 Z" fill="#96683A" stroke-width="3.5"/>
+    <path d="M125 268 L128 267 M127 275 L130 274" fill="none" stroke-width="2.5"/>
+    <path d="M140 262 Q127 330 118 404 L164 404 Q154 330 140 262 Z" fill="#3A2418"/>
+    <path d="M124 232 L156 186 M156 232 L124 186" fill="none" stroke-width="12"/>
+    <path d="M124 232 L156 186 M156 232 L124 186" fill="none" stroke="#A06C3E" stroke-width="5"/>
+    <rect x="131" y="200" width="18" height="14" rx="5" fill="#C8955C" stroke-width="3.5"/>
+    <!-- ladder up to the roof -->
+    <path d="M254.9 380 L280.9 380 M258.9 352 L284.9 352 M262.9 324 L288.9 324 M267 296 L293 296 M271 268 L297 268 M275 240 L301 240 M279.1 212 L305.1 212 M283.1 184 L309.1 184 M287 157 L313 157" fill="none" stroke-width="10"/>
+    <path d="M254.9 380 L280.9 380 M258.9 352 L284.9 352 M262.9 324 L288.9 324 M267 296 L293 296 M271 268 L297 268 M275 240 L301 240 M279.1 212 L305.1 212 M283.1 184 L309.1 184 M287 157 L313 157" fill="none" stroke="#A06C3E" stroke-width="3"/>
+    <path d="M252 404 L290 134 M278 404 L316 134" fill="none" stroke-width="12"/>
+    <path d="M252 404 L290 134 M278 404 L316 134" fill="none" stroke="#A06C3E" stroke-width="5"/>
+    <!-- palisade of sharpened stakes -->
+    <path d="M10 404 L10 305 L20 290 L30 305 L30 404 Z" fill="#A06C3E"/>
+    <path d="M20.5 295 L27.5 306 L27.5 404 L21.5 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M30 404 L30 295 L40 280 L50 295 L50 404 Z" fill="#A06C3E"/>
+    <path d="M40.5 285 L47.5 296 L47.5 404 L41.5 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M50 404 L50 309 L60 294 L70 309 L70 404 Z" fill="#A06C3E"/>
+    <path d="M60.5 299 L67.5 310 L67.5 404 L61.5 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M70 404 L70 299 L80 284 L90 299 L90 404 Z" fill="#A06C3E"/>
+    <path d="M80.5 289 L87.5 300 L87.5 404 L81.5 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M90 404 L90 311 L100 296 L110 311 L110 404 Z" fill="#A06C3E"/>
+    <path d="M100.5 301 L107.5 312 L107.5 404 L101.5 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M234 404 L234 307 L243.5 292 L253 307 L253 404 Z" fill="#A06C3E"/>
+    <path d="M244 297 L250.5 308 L250.5 404 L245 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M253 404 L253 297 L262.5 282 L272 297 L272 404 Z" fill="#A06C3E"/>
+    <path d="M263 287 L269.5 298 L269.5 404 L264 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M272 404 L272 311 L281.5 296 L291 311 L291 404 Z" fill="#A06C3E"/>
+    <path d="M282 301 L288.5 312 L288.5 404 L283 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M291 404 L291 301 L300.5 286 L310 301 L310 404 Z" fill="#A06C3E"/>
+    <path d="M301 291 L307.5 302 L307.5 404 L302 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M310 404 L310 313 L319.5 298 L329 313 L329 404 Z" fill="#A06C3E"/>
+    <path d="M320 303 L326.5 314 L326.5 404 L321 404 Z" fill="#74492A" stroke="none"/>
+    <path d="M8 326 L112 326 M8 362 L112 362" fill="none" stroke-width="10"/>
+    <path d="M8 326 L112 326 M8 362 L112 362" fill="none" stroke="#C8955C" stroke-width="5"/>
+    <path d="M232 328 L331 328 M232 364 L331 364" fill="none" stroke-width="10"/>
+    <path d="M232 328 L331 328 M232 364 L331 364" fill="none" stroke="#C8955C" stroke-width="5"/>
+    <path d="M69 278 Q69 264 80 264 Q91 264 91 278 Q91 286 86 288 L86 293 L74 293 L74 288 Q69 286 69 278 Z" fill="#F2E7CF" stroke-width="4"/>
+    <ellipse cx="75" cy="279" rx="3.6" ry="4.2" fill="#2A1B12" stroke="none"/>
+    <ellipse cx="85" cy="279" rx="3.6" ry="4.2" fill="#2A1B12" stroke="none"/>
+    <path d="M78 289 L78 293 M82 289 L82 293" fill="none" stroke-width="2"/>
+    <path d="M251.5 276 Q251.5 262 262.5 262 Q273.5 262 273.5 276 Q273.5 284 268.5 286 L268.5 291 L256.5 291 L256.5 286 Q251.5 284 251.5 276 Z" fill="#F2E7CF" stroke-width="4"/>
+    <ellipse cx="257.5" cy="277" rx="3.6" ry="4.2" fill="#2A1B12" stroke="none"/>
+    <ellipse cx="267.5" cy="277" rx="3.6" ry="4.2" fill="#2A1B12" stroke="none"/>
+    <path d="M260.5 287 L260.5 291 M264.5 287 L264.5 291" fill="none" stroke-width="2"/>
+    <!-- bonfire -->
+    <circle cx="198" cy="352" r="84" fill="url(#peCampFireGlow)" stroke="none"/>
+    <path d="M172.2 394.6 L216.9 367 M220.4 394.6 L175.6 367" fill="none" stroke-width="13"/>
+    <path d="M172.2 394.6 L216.9 367 M220.4 394.6 L175.6 367" fill="none" stroke="#74492A" stroke-width="6"/>
+    <path d="M175.6 384.2 Q163.6 358.4 179.1 337.8 Q180.8 351.6 189.4 353.3 Q184.2 330.9 199.7 308.6 Q201.4 329.2 211.8 334.4 Q208.3 322.3 216.9 315.4 Q227.2 337.8 220.4 358.4 Q230.7 353.3 230.7 343 Q239.3 365.3 220.4 384.2 Q199.7 394.6 175.6 384.2 Z" fill="#FF6A2B"/>
+    <path d="M184.2 382.5 Q175.6 363.6 187.7 349.8 Q191.1 360.2 196.3 361.9 Q194.6 344.7 204.9 332.6 Q208.3 348.1 215.2 353.3 Q222.1 368.8 211.8 382.5 Q198 389.4 184.2 382.5 Z" fill="#FFB23E" stroke="none"/>
+    <path d="M191.1 382.5 Q186 370.5 194.6 361.9 Q198 368.8 201.4 367 Q203.2 358.4 206.6 355 Q213.5 368.8 206.6 382.5 Q198 386 191.1 382.5 Z" fill="#FFE38A" stroke="none"/>
+    <ellipse cx="172.2" cy="393.7" rx="10.32" ry="6.88" fill="#A3A8AD" stroke-width="4"/>
+    <ellipse cx="189.4" cy="396.3" rx="9.46" ry="6.02" fill="#A3A8AD" stroke-width="4"/>
+    <ellipse cx="206.6" cy="396.3" rx="9.46" ry="6.02" fill="#A3A8AD" stroke-width="4"/>
+    <ellipse cx="222.1" cy="393.7" rx="10.32" ry="6.88" fill="#A3A8AD" stroke-width="4"/>
+    <circle cx="186" cy="292" r="3" fill="#FFE38A" stroke="none"/>
+    <circle cx="214" cy="280" r="2.5" fill="#FFE38A" stroke="none"/>
+    <circle cx="200" cy="264" r="2" fill="#FFE38A" stroke="none"/>
+    <!-- totem pole with team cloth -->
+    <rect x="26" y="140" width="30" height="264" rx="4" fill="#A06C3E"/>
+    <path d="M44 143 L53.5 143 L53.5 402 L44 402 Z" fill="#74492A" stroke="none"/>
+    <path d="M26 206 L56 206 M26 262 L56 262 M26 272 L56 272" fill="none" stroke-width="4"/>
+    <circle cx="35" cy="218" r="4" fill="#2A1B12" stroke="none"/>
+    <circle cx="48" cy="218" r="4" fill="#2A1B12" stroke="none"/>
+    <path d="M32 238 Q41 246 50 238" fill="none" stroke-width="4"/>
+    <path d="M30 300 L41 290 L52 300 L41 312 Z" fill="#FFB23E" stroke-width="3.5"/>
+    <path d="M22 108 Q4 94 8 70 Q16 90 30 100 Z" fill="#F2E7CF"/>
+    <path d="M60 108 Q78 94 74 70 Q66 90 52 100 Z" fill="#F2E7CF"/>
+    <path d="M18 146 L18 116 Q18 100 34 100 L48 100 Q64 100 64 116 L64 146 Z" fill="#A06C3E"/>
+    <path d="M51 103 Q61 105 61.5 117 L61.5 143.5 L51 143.5 Z" fill="#74492A" stroke="none"/>
+    <path d="M18 146 L18 116 Q18 100 34 100 L48 100 Q64 100 64 116 L64 146 Z" fill="none"/>
+    <path d="M22 112 Q31 106 38 112 M44 112 Q51 106 60 112" fill="none" stroke-width="4"/>
+    <circle cx="31" cy="121" r="5.5" fill="#FFB23E" stroke-width="3"/>
+    <circle cx="51" cy="121" r="5.5" fill="#FFB23E" stroke-width="3"/>
+    <path d="M28 132 L54 132 L50 141 L32 141 Z" fill="#2A1B12" stroke-width="3"/>
+    <path d="M34 132 L37 138 L40 132 Z M42 132 L45 138 L48 132 Z" fill="#F2E7CF" stroke="none"/>
+    <path d="M24 156 Q8 164 2 188 L12 184 L10 202 Q20 180 28 164 Z" class="pe-team"/>
+    <path d="M28 160 Q18 178 20 204 L26 196 L32 208 Q32 184 36 164 Z" class="pe-team-d"/>
+    <rect x="21" y="148" width="40" height="14" rx="4" class="pe-team"/>
+    <circle cx="41" cy="155" r="4" fill="#F2E7CF" stroke-width="2.5"/>
+    <!-- gate bastion under the front ledge -->
+    <rect x="346" y="286" width="102" height="120" fill="#74492A"/>
+    <path d="M372 290 L372 404 M397 290 L397 404 M422 290 L422 404" fill="none" stroke-width="3.5"/>
+    <path d="M358 406 L358 334 Q358 306 397 306 Q436 306 436 334 L436 406 Z" fill="#3A2418"/>
+    <rect x="352" y="298" width="90" height="18" rx="9" fill="#C8955C"/>
+    <path d="M358 307 L436 307" fill="none" class="pe-team-s" stroke-width="5"/>
+    <path d="M372 295 L372 319 M422 295 L422 319" fill="none" stroke-width="8"/>
+    <path d="M372 295 L372 319 M422 295 L422 319" fill="none" stroke="#96683A" stroke-width="3"/>
+    <rect x="320" y="280" width="30" height="126" rx="6" fill="#A06C3E"/>
+    <path d="M341 290 L341 404" fill="none" stroke="#74492A" stroke-width="9" stroke-linecap="butt"/>
+    <rect x="444" y="280" width="30" height="126" rx="6" fill="#A06C3E"/>
+    <path d="M465 290 L465 404" fill="none" stroke="#74492A" stroke-width="9" stroke-linecap="butt"/>
+    <rect x="444" y="296" width="30" height="13" class="pe-team"/>
+    <path d="M330 406 Q326 344 352 304 Q362 290 374 292 Q352 330 354 406 Z" fill="#F2E7CF"/>
+    <path d="M349 402 Q346 352 360 312" fill="none" stroke="#CDBB96" stroke-width="5"/>
+    <path d="M464 406 Q468 344 442 304 Q432 290 420 292 Q442 330 440 406 Z" fill="#F2E7CF"/>
+    <path d="M459 402 Q462 352 446 312" fill="none" stroke="#CDBB96" stroke-width="5"/>
+    <path d="M329 360 L354 362 M465 360 L440 362" fill="none" stroke-width="13"/>
+    <path d="M329 360 L354 362 M465 360 L440 362" fill="none" stroke="#FFB23E" stroke-width="6"/>
+    <!-- front ledge deck, top y=266 -->
+    <rect x="308" y="266" width="172" height="26" rx="11" fill="#A06C3E"/>
+    <path d="M322 283 L466 283" fill="none" stroke="#74492A" stroke-width="8"/>
+    <path d="M330 274 L370 274 M410 274 L450 274" fill="none" stroke="#C08A57" stroke-width="4"/>
+    <rect x="326" y="262" width="18" height="34" rx="5" fill="#C8955C"/>
+    <path d="M326 274 L344 274 M326 284 L344 284" fill="none" stroke-width="3"/>
+    <rect x="450" y="262" width="18" height="34" rx="5" fill="#C8955C"/>
+    <path d="M450 274 L468 274 M450 284 L468 284" fill="none" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="194 71">
+  <title>Bronze Scorpion (Nỏ Đồng) – turret – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (limestone pedestal + post + yoke) + arm (bow and stock with the loaded bolt; recoils / aims around the yoke pin).
+       Muzzle = bolt tip (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- post + struts -->
+      <path d="M100 132 L100 96" fill="none" stroke-width="17"/>
+      <path d="M100 132 L100 96" fill="none" stroke="#A06C3E" stroke-width="10"/>
+      <path d="M96 116 L74 132 M104 116 L126 132" fill="none" stroke-width="11"/>
+      <path d="M96 116 L74 132 M104 116 L126 132" fill="none" stroke="#74492A" stroke-width="5"/>
+      <!-- bronze yoke -->
+      <path d="M88 80 L88 96 Q88 104 100 104 Q112 104 112 96 L112 80" fill="none" stroke-width="11"/>
+      <path d="M88 80 L88 96 Q88 104 100 104 Q112 104 112 96 L112 80" fill="none" stroke="#D19A4A" stroke-width="5"/>
+      <!-- team cloth on the post -->
+      <path d="M92 112 Q80 116 72 128 L81 127 L78 138 Q86 124 94 118 Z" class="pe-team-d"/>
+      <rect x="90" y="106" width="20" height="12" rx="3" class="pe-team"/>
+      <!-- limestone pedestal with bronze rim -->
+      <path d="M64 156 L70 132 L130 132 L136 156 Z" fill="#EFE4CC"/>
+      <path d="M67 147 L133 147 L134.5 153.5 L65.5 153.5 Z" fill="#CDBF9F" stroke="none"/>
+      <path d="M64 156 L70 132 L130 132 L136 156 Z" fill="none"/>
+      <rect x="66" y="128" width="68" height="8" rx="2" fill="#D19A4A"/>
+      <circle cx="76" cy="132" r="2" fill="#9A6526" stroke="none"/>
+      <circle cx="100" cy="132" r="2" fill="#9A6526" stroke="none"/>
+      <circle cx="124" cy="132" r="2" fill="#9A6526" stroke="none"/>
+      <path d="M84 138 L84 156 M116 138 L116 156" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 91" data-parent="mount">
+      <!-- bow arms (leather-wrapped, bronze tips) -->
+      <path d="M150 80 Q160 54 134 38 M150 92 Q160 118 134 134" fill="none" stroke-width="13"/>
+      <path d="M150 80 Q160 54 134 38 M150 92 Q160 118 134 134" fill="none" stroke="#8E5B34" stroke-width="7"/>
+      <path d="M156 66 L148 62 M156 106 L148 110" fill="none" stroke="#6A4124" stroke-width="3"/>
+      <!-- bowstring -->
+      <path d="M134 38 L72 85 M134 134 L72 89" fill="none" stroke-width="5.5"/>
+      <path d="M134 38 L72 85 M134 134 L72 89" fill="none" stroke="#EFE4CC" stroke-width="2"/>
+      <circle cx="134" cy="38" r="5" fill="#D19A4A" stroke-width="3"/>
+      <circle cx="134" cy="134" r="5" fill="#D19A4A" stroke-width="3"/>
+      <!-- stock -->
+      <path d="M29.3 91 L167.3 77 L168.7 91 L30.7 105 Z" fill="#A06C3E"/>
+      <path d="M34 101 L164 88" fill="none" stroke="#74492A" stroke-width="4"/>
+      <!-- winch -->
+      <circle cx="46" cy="106" r="10" fill="#D19A4A"/>
+      <path d="M46 98 L46 114 M38 106 L54 106" fill="none" stroke="#9A6526" stroke-width="3"/>
+      <path d="M46 106 L34 118" fill="none" stroke-width="7"/>
+      <path d="M46 106 L34 118" fill="none" stroke="#A06C3E" stroke-width="3"/>
+      <circle cx="46" cy="106" r="3.5" fill="#F2CB82" stroke-width="2.5"/>
+      <!-- bronze cladding -->
+      <path d="M29.3 91 L44.3 89.5 L45.7 103.5 L30.7 105 Z" fill="#D19A4A"/>
+      <path d="M138.3 80 L167.3 77 L168.7 91 L139.7 94 Z" fill="#D19A4A"/>
+      <path d="M142 82 L164 79.8" fill="none" stroke="#F2CB82" stroke-width="3"/>
+      <circle cx="146" cy="88" r="2" fill="#9A6526" stroke="none"/>
+      <circle cx="160" cy="86.5" r="2" fill="#9A6526" stroke="none"/>
+      <!-- skein box -->
+      <rect x="143" y="70" width="14" height="30" rx="3" transform="rotate(-6 150 85)" fill="#9A6526"/>
+      <path d="M146 76 L154 75 M146 82 L154 81 M147 88 L155 87 M147 94 L155 93" fill="none" stroke="#CDBF9F" stroke-width="2.5"/>
+      <!-- loaded bolt -->
+      <path d="M64 84.5 L178 72.9" fill="none" stroke-width="7.5"/>
+      <path d="M64 84.5 L178 72.9" fill="none" stroke="#A06C3E" stroke-width="3"/>
+      <path d="M66 84 L82 82.6 L74 74 Z" class="pe-team" stroke-width="3"/>
+      <path d="M66 85 L82 83.4 L76 93 Z" class="pe-team-d" stroke-width="3"/>
+      <path d="M177.4 66.9 L194 71.3 L178.6 78.9 Z" fill="#D19A4A" stroke-width="3.5"/>
+      <path d="M180 70 L188 71" fill="none" stroke="#F2CB82" stroke-width="2.5"/>
+      <!-- trigger claw + yoke pin -->
+      <path d="M68 92 Q64 84 72 82" fill="none" stroke-width="7"/>
+      <path d="M68 92 Q64 84 72 82" fill="none" stroke="#D19A4A" stroke-width="3"/>
+      <circle cx="100" cy="91" r="5.5" fill="#F2CB82" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Mammoth King (super unit) – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="252" ry="14" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="280 300" data-parent="body">
+      <!-- banner poles + banners -->
+      <path d="M210 168 L206 48" fill="none" stroke-width="12"/>
+      <path d="M210 168 L206 48" fill="none" stroke="#A06C3E" stroke-width="6"/>
+      <path d="M316 170 L320 70" fill="none" stroke-width="12"/>
+      <path d="M316 170 L320 70" fill="none" stroke="#A06C3E" stroke-width="6"/>
+      <path d="M206 52 L150 62 L166 84 L150 106 L206 100 Z" class="pe-team"/>
+      <circle cx="186" cy="80" r="6" fill="#F2E7CF"/>
+      <path d="M320 74 L374 82 L358 100 L374 120 L320 116 Z" class="pe-team"/>
+      <circle cx="342" cy="96" r="6" fill="#F2E7CF"/>
+      <!-- totem pole -->
+      <path d="M236 62 Q210 50 200 64 Q218 66 236 76 Z" class="pe-team-d"/>
+      <path d="M296 62 Q322 50 332 64 Q314 66 296 76 Z" class="pe-team-d"/>
+      <path d="M236 176 L236 70 Q236 56 250 56 L282 56 Q296 56 296 70 L296 176 Z" fill="#A06C3E"/>
+      <path d="M296 62 L318 70 L296 80 Z" fill="#FFB23E"/>
+      <path d="M246 84 L258 84 M274 84 L286 84 M254 100 L278 100" fill="none" stroke-width="4"/>
+      <rect x="236" y="112" width="60" height="9" class="pe-team" stroke-width="3"/>
+      <path d="M246 134 L258 134 M274 134 L286 134 M252 150 Q266 158 280 150" fill="none" stroke-width="4"/>
+    </g>
+    <!-- far legs -->
+    <g data-part="legFarRear" data-pivot="178 372" data-parent="body">
+      <path d="M154 370 L152 484 Q176 492 202 484 L204 370 Z" fill="#5E3423"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="420 362" data-parent="body">
+      <path d="M396 360 L396 484 Q420 492 446 484 L446 360 Z" fill="#5E3423"/>
+    </g>
+    <g data-part="tail" data-pivot="104 300" data-parent="body">
+      <!-- tail -->
+      <path d="M104 300 Q70 312 68 348" fill="none" stroke-width="18"/>
+      <path d="M104 300 Q70 312 68 348" fill="none" stroke="#7E4A32" stroke-width="10"/>
+      <path d="M58 342 Q60 372 72 368 Q84 360 78 342 Z" fill="#5E3423"/>
+    </g>
+    <g data-part="body" data-pivot="280 300">
+      <!-- body -->
+      <path d="M100 300 Q86 210 160 180 Q240 146 330 150 Q410 154 446 206 L460 320 Q450 384 384 396 L170 398 Q108 388 100 300 Z" fill="#7E4A32"/>
+      <path d="M150 196 Q240 152 340 158 Q300 178 220 194 Q180 204 150 196 Z" fill="#9A5E40" stroke="none"/>
+      <path d="M100 300 Q86 210 160 180 Q240 146 330 150 Q410 154 446 206 L460 320 Q450 384 384 396 L170 398 Q108 388 100 300 Z" fill="none"/>
+      <path d="M150 240 Q160 262 152 284 M196 222 Q208 246 198 270 M370 214 Q384 238 376 262 M410 250 Q420 272 412 296 M126 320 Q138 338 130 356" fill="none" stroke="#5E3423" stroke-width="5"/>
+      <!-- harness straps -->
+      <path d="M230 172 Q222 262 214 362" fill="none" stroke-width="16"/>
+      <path d="M230 172 Q222 262 214 362" fill="none" stroke="#96683A" stroke-width="9"/>
+      <path d="M320 168 Q326 262 330 356" fill="none" stroke-width="16"/>
+      <path d="M320 168 Q326 262 330 356" fill="none" stroke="#96683A" stroke-width="9"/>
+      <!-- howdah platform -->
+      <path d="M196 178 L342 178 L332 150 L206 150 Z" fill="#74492A"/>
+      <path d="M210 164 L330 164" fill="none" stroke="#A06C3E" stroke-width="4"/>
+    </g>
+    <!-- near legs -->
+    <g data-part="legNearRear" data-pivot="208 354" data-parent="body">
+      <path d="M180 352 L178 488 Q206 498 238 488 L238 352 Z" fill="#7E4A32"/>
+      <ellipse cx="192" cy="487" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <ellipse cx="208" cy="489" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <ellipse cx="224" cy="487" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="452 346" data-parent="body">
+      <path d="M424 344 L424 488 Q452 498 482 488 L480 344 Z" fill="#7E4A32"/>
+      <ellipse cx="438" cy="487" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <ellipse cx="454" cy="489" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <ellipse cx="470" cy="487" rx="6" ry="4" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="bellyFur" data-pivot="280 300" data-parent="body">
+      <!-- belly fur fringe -->
+      <path d="M120 360 L140 404 L160 372 L182 414 L204 378 L226 418 L248 382 L270 420 L292 384 L314 420 L336 384 L358 416 L380 378 L400 404 L412 360 Q300 392 120 360 Z" fill="#5E3423"/>
+    </g>
+    <g data-part="tuskFar" data-pivot="440 200" data-parent="head">
+      <!-- far tusk -->
+      <path d="M520 290 Q556 362 606 346 Q628 336 626 304 Q612 326 588 330 Q552 330 538 284 Z" fill="#CDBB96"/>
+    </g>
+    <g data-part="head" data-pivot="440 200" data-parent="body">
+      <!-- head -->
+      <path d="M420 176 Q428 112 490 102 Q558 96 584 152 Q602 204 580 254 Q564 290 532 296 L476 296 Q432 276 420 232 Z" fill="#8A5238"/>
+      <path d="M444 186 Q420 206 432 244 Q454 250 464 220 Z" fill="#5E3423"/>
+    </g>
+    <g data-part="trunk" data-pivot="566 276" data-parent="head">
+      <!-- trunk -->
+      <path d="M566 276 Q594 336 580 404 Q574 444 600 452 Q622 452 616 428" fill="none" stroke-width="52"/>
+      <path d="M566 276 Q594 336 580 404 Q574 444 600 452 Q622 452 616 428" fill="none" stroke="#8A5238" stroke-width="42"/>
+      <path d="M570 320 L596 316 M576 352 L600 352 M574 384 L598 388" fill="none" stroke="#5E3423" stroke-width="4"/>
+    </g>
+    <g data-part="tuskNear" data-pivot="440 200" data-parent="head">
+      <!-- near tusk with amber bands -->
+      <path d="M500 280 Q520 388 604 378 Q640 370 636 316 Q624 350 596 354 Q542 356 530 276 Z" fill="#F2E7CF"/>
+      <path d="M552 338 L548 366" fill="none" stroke-width="14"/>
+      <path d="M552 338 L548 366" fill="none" stroke="#FFB23E" stroke-width="8"/>
+      <path d="M588 355 L586 377" fill="none" stroke-width="14"/>
+      <path d="M588 355 L586 377" fill="none" stroke="#FFB23E" stroke-width="8"/>
+    </g>
+    <g data-part="headTop" data-pivot="440 200" data-parent="head">
+      <!-- glowing lava cracks (phase 2 tell) -->
+      <path d="M496 214 L514 234 L506 256 M560 218 L548 240 L566 258 M470 150 L486 166 L480 184" fill="none" stroke="#FFE38A" stroke-width="11" opacity="0.5"/>
+      <path d="M496 214 L514 234 L506 256 M560 218 L548 240 L566 258 M470 150 L486 166 L480 184" fill="none" stroke="#FF6A2B" stroke-width="5"/>
+      <!-- eye -->
+      <path d="M514 176 Q536 162 556 178" fill="none" stroke-width="9"/>
+      <ellipse cx="536" cy="190" rx="10" ry="8" fill="#FFCF4A" stroke-width="3"/>
+      <circle cx="539" cy="190" r="4" fill="#2A1B12" stroke="none"/>
+      <path d="M520 272 Q536 286 556 280" fill="none" stroke-width="4"/>
+      <!-- bone crown -->
+      <path d="M478 118 L466 62 L496 110 Z" fill="#F2E7CF"/>
+      <path d="M504 108 L502 46 L526 104 Z" fill="#F2E7CF"/>
+      <path d="M534 104 L546 48 L556 108 Z" fill="#F2E7CF"/>
+      <path d="M562 114 L590 70 L578 124 Z" fill="#F2E7CF"/>
+      <path d="M468 122 Q520 98 576 124" fill="none" stroke-width="18"/>
+      <path d="M468 122 Q520 98 576 124" fill="none" stroke="#F2E7CF" stroke-width="12"/>
+      <circle cx="520" cy="108" r="11" fill="#FFB23E" stroke-width="3"/>
+      <path d="M515 104 L519 100" fill="none" stroke="#FFE38A" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "regularUnitsPerEra": 5,
+  "startingGold": 175,
+  "passiveGoldPerSecond": 3,
+  "killGoldRatio": 0.6,
+  "defenseScaling": 50,
+  "minimumDamage": 1,
+  "maxUnitsPerSide": 30,
+  "killXpRatio": 2.0,
+  "baseDamageXpRatio": 0.5,
+  "turretSlotCosts": [0, 200, 500],
+  "turretSellRefundRatio": 0.5,
+  "eraAbilityUnlockSeconds": 30,
+  "realmGoldScoreDivisor": 10
+}

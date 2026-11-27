@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Steel Swordsman – concept (Project Evolution, Mortal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="60" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- mail chausses + leather boots -->
+    <g data-part="legBack" data-pivot="112 176">
+      <path d="M112 176 L106 228" fill="none" stroke-width="22"/>
+      <path d="M112 176 L106 228" fill="none" stroke="#6E7782" stroke-width="14"/>
+      <path d="M100 200 L114 200 M100 210 L113 210" fill="none" stroke="#565E68" stroke-width="2.5"/>
+      <path d="M92 238 Q92 226 104 226 L116 228 Q120 236 118 238 Z" fill="#6A4124"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 176">
+      <path d="M136 176 L146 228" fill="none" stroke-width="22"/>
+      <path d="M136 176 L146 228" fill="none" stroke="#A9B2BC" stroke-width="14"/>
+      <path d="M137 200 L150 198 M139 210 L152 208" fill="none" stroke="#6E7782" stroke-width="2.5"/>
+      <circle cx="141" cy="194" r="7" fill="#D6DCE2" stroke-width="3"/>
+      <path d="M136 238 Q136 226 150 226 L162 228 Q168 236 164 238 Z" fill="#8E5B34"/>
+    </g>
+    <g data-part="body" data-pivot="124 172">
+      <!-- mail skirt under the tabard -->
+      <path d="M98 154 L150 154 L156 194 L92 194 Z" fill="#8F98A3"/>
+      <path d="M96 166 L152 166 M95 178 L154 178 M94 188 L155 188" fill="none" stroke="#6E7782" stroke-width="2.5"/>
+      <!-- mail hauberk shoulders -->
+      <path d="M96 108 Q96 94 112 94 L140 94 Q152 96 152 110 L150 156 L98 156 Z" fill="#A9B2BC"/>
+      <path d="M100 104 Q124 98 148 104 M99 116 Q124 110 150 116" fill="none" stroke="#6E7782" stroke-width="2.5"/>
+      <!-- team tabard with the silver falcon -->
+      <path d="M104 104 Q124 98 146 104 L150 190 L126 182 L102 190 Z" class="pe-team"/>
+      <path d="M136 103 L146 104 L150 190 L139 186 Z" class="pe-team-d" stroke="none"/>
+      <path d="M104 104 Q124 98 146 104 L150 190 L126 182 L102 190 Z" fill="none"/>
+      <path d="M126 118 L116 112 L104 112 L112 120 L102 124 L114 128 L108 136 L120 134 L126 146 L132 134 L144 136 L138 128 L150 124 L140 120 L148 112 L136 112 Z" fill="#F4F1EA" stroke-width="2.5"/>
+      <circle cx="126" cy="116" r="4.5" fill="#F4F1EA" stroke-width="2.5"/>
+      <!-- belt -->
+      <rect x="98" y="150" width="54" height="10" rx="3" fill="#8E5B34"/>
+      <rect x="120" y="148" width="12" height="14" rx="2" fill="#E2B24A" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- mail coif around the face -->
+      <path d="M104 64 Q102 98 116 104 L146 104 Q160 98 160 70 Q144 58 128 58 Q112 58 104 64 Z" fill="#8F98A3"/>
+      <path d="M106 80 Q110 96 120 100 M152 84 Q150 96 142 100" fill="none" stroke="#6E7782" stroke-width="2.5"/>
+      <!-- face -->
+      <path d="M116 70 Q116 56 132 54 Q150 54 154 66 Q158 80 150 90 Q142 96 132 94 Q118 90 116 70 Z" fill="#E7A374"/>
+      <path d="M130 86 Q134 96 144 94 Q152 90 152 82 Q146 88 138 86 Z" fill="#7A4A2A"/>
+      <path d="M140 72 L152 71" fill="none" stroke-width="3.5"/>
+      <ellipse cx="146" cy="76" rx="3.6" ry="4" fill="#FFFFFF" stroke-width="2.5"/>
+      <circle cx="148" cy="77" r="2" fill="#2A1B12" stroke="none"/>
+      <path d="M155 74 Q162 79 155 85" fill="#E7A374"/>
+      <!-- team plume -->
+      <path d="M128 30 Q116 6 96 10 Q108 18 112 34 Z" class="pe-team"/>
+      <path d="M124 26 Q114 14 102 13" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- conical steel helmet with nasal bar -->
+      <path d="M104 66 Q104 30 132 26 Q160 30 160 64 Q146 58 132 58 Q116 60 104 66 Z" fill="#A9B2BC"/>
+      <path d="M112 54 Q118 36 132 32" fill="none" stroke="#D6DCE2" stroke-width="4"/>
+      <path d="M104 60 Q132 50 160 58 L160 66 Q132 58 104 68 Z" fill="#6E7782"/>
+      <path d="M144 58 L152 58 L150 82 L146 82 Z" fill="#A9B2BC" stroke-width="3"/>
+      <circle cx="132" cy="28" r="4" fill="#E2B24A" stroke-width="2.5"/>
+    </g>
+    <g data-part="armBack" data-pivot="150 112" data-parent="body">
+      <!-- kite shield on the far arm: gold rim, team field, silver falcon -->
+      <path d="M150 112 Q172 104 196 112 Q199 150 173 198 Q147 150 150 112 Z" fill="#E2B24A"/>
+      <path d="M156 118 Q172 111 190 118 Q192 148 173 186 Q154 148 156 118 Z" class="pe-team" stroke-width="3"/>
+      <path d="M173 116 L173 184" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M173 138 L166 134 L159 135 L163 140 L158 143 L165 145 L163 150 L169 148 L173 156 L177 148 L183 150 L181 145 L188 143 L183 140 L187 135 L180 134 Z" fill="#F4F1EA" stroke-width="2"/>
+      <circle cx="173" cy="134" r="3.2" fill="#F4F1EA" stroke-width="2"/>
+    </g>
+    <g data-part="weapon" data-pivot="130 147" data-parent="armFront">
+      <!-- arming sword: pommel, grip, crossguard, blade -->
+      <path d="M126 152 L134 140" fill="none" stroke-width="9"/>
+      <path d="M126 152 L134 140" fill="none" stroke="#6A4124" stroke-width="5"/>
+      <circle cx="124" cy="155" r="6" fill="#E2B24A" stroke-width="3"/>
+      <path d="M130 136 L139 141 L184 64 L183 52 L175 59 Z" fill="#D6DCE2"/>
+      <path d="M135 138 L180 61" fill="none" stroke="#8F98A3" stroke-width="3"/>
+      <path d="M122 130 L148 146" fill="none" stroke-width="10"/>
+      <path d="M122 130 L148 146" fill="none" stroke="#E2B24A" stroke-width="5"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 108" data-parent="body">
+      <!-- near arm in mail with a leather glove -->
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke-width="20"/>
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke="#A9B2BC" stroke-width="13"/>
+      <path d="M111 124 L122 122 M115 134 L125 130" fill="none" stroke="#6E7782" stroke-width="2.5"/>
+      <circle cx="130" cy="147" r="9" fill="#8E5B34"/>
+    </g>
+  </g>
+</svg>

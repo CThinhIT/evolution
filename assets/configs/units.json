@@ -1,0 +1,148 @@
+{
+  "units": [
+    {
+      "id": "stone_warrior", "eraId": "mortal_era01", "name": "Stone Warrior", "localName": "Chiến Binh Đá",
+      "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 50, "summonCooldown": 1.5,
+      "stats": { "hp": 150, "damage": 18, "defense": 8, "moveSpeed": 48, "attackSpeed": 1.0, "attackRange": 28 },
+      "skillIds": ["rock_smash"]
+    },
+    {
+      "id": "tribal_hunter", "eraId": "mortal_era01", "name": "Tribal Hunter", "localName": "Thợ Săn Bộ Lạc",
+      "animationSet": "biped_throw", "attackWindup": 0.3, "projectile": "javelin",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 70, "summonCooldown": 2.0,
+      "stats": { "hp": 85, "damage": 14, "defense": 3, "moveSpeed": 52, "attackSpeed": 0.8, "attackRange": 170 },
+      "skillIds": ["piercing_javelin"]
+    },
+    {
+      "id": "wild_beast", "eraId": "mortal_era01", "name": "Wild Beast", "localName": "Thú Hoang Nanh Kiếm",
+      "animationSet": "quadruped", "attackWindup": 0.2, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 90, "summonCooldown": 2.5,
+      "stats": { "hp": 120, "damage": 26, "defense": 5, "moveSpeed": 92, "attackSpeed": 1.4, "attackRange": 26 },
+      "skillIds": ["pounce"]
+    },
+    {
+      "id": "tribal_shaman", "eraId": "mortal_era01", "name": "Tribal Shaman", "localName": "Pháp Sư Bộ Lạc",
+      "animationSet": "biped_cast", "attackWindup": 0.3, "projectile": "ember",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 110, "summonCooldown": 3.0,
+      "stats": { "hp": 95, "damage": 10, "defense": 4, "moveSpeed": 42, "attackSpeed": 0.7, "attackRange": 140 },
+      "skillIds": ["ancestral_blessing"]
+    },
+    {
+      "id": "mammoth_guardian", "eraId": "mortal_era01", "name": "Mammoth Guardian", "localName": "Hộ Vệ Ma Mút",
+      "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 180, "summonCooldown": 4.0,
+      "stats": { "hp": 520, "damage": 22, "defense": 22, "moveSpeed": 32, "attackSpeed": 0.6, "attackRange": 34 },
+      "skillIds": ["tusk_wall"]
+    },
+    {
+      "id": "mammoth_king", "eraId": "mortal_era01", "name": "Mammoth King", "localName": "Vua Ma Mút",
+      "animationSet": "mammoth", "attackWindup": 0.45, "projectile": null,
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 800, "summonCooldown": 45.0, "maxOnField": 1,
+      "stats": { "hp": 1400, "damage": 60, "defense": 20, "moveSpeed": 22, "attackSpeed": 0.4, "attackRange": 60 },
+      "skillIds": ["earthshaker_stomp", "ancient_roar"]
+    },
+    {
+      "id": "bronze_spearman", "eraId": "mortal_era02", "name": "Bronze Spearman", "localName": "Lính Giáo Đồng",
+      "animationSet": "biped_thrust", "attackWindup": 0.2, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 120, "summonCooldown": 1.5,
+      "stats": { "hp": 260, "damage": 30, "defense": 14, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 40 },
+      "skillIds": ["shield_wall"]
+    },
+    {
+      "id": "bronze_archer", "eraId": "mortal_era02", "name": "Bronze Archer", "localName": "Cung Thủ Đồng",
+      "animationSet": "biped_bow", "attackWindup": 0.35, "projectile": "arrow",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 160, "summonCooldown": 2.0,
+      "stats": { "hp": 150, "damage": 24, "defense": 5, "moveSpeed": 50, "attackSpeed": 0.9, "attackRange": 190 },
+      "skillIds": ["fire_arrow"]
+    },
+    {
+      "id": "war_chariot", "eraId": "mortal_era02", "name": "War Chariot", "localName": "Chiến Xa",
+      "animationSet": "chariot", "attackWindup": 0.2, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 220, "summonCooldown": 2.5,
+      "stats": { "hp": 300, "damage": 38, "defense": 12, "moveSpeed": 105, "attackSpeed": 1.0, "attackRange": 30 },
+      "skillIds": ["charge"]
+    },
+    {
+      "id": "sun_priest", "eraId": "mortal_era02", "name": "Sun Priest", "localName": "Thầy Tế Mặt Trời",
+      "animationSet": "biped_cast", "attackWindup": 0.3, "projectile": "sunBolt",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 240, "summonCooldown": 3.0,
+      "stats": { "hp": 170, "damage": 16, "defense": 6, "moveSpeed": 42, "attackSpeed": 0.7, "attackRange": 150 },
+      "skillIds": ["sunward_ward"]
+    },
+    {
+      "id": "bastion_guard", "eraId": "mortal_era02", "name": "Bastion Guard", "localName": "Vệ Binh Thành Lũy",
+      "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 380, "summonCooldown": 4.0,
+      "stats": { "hp": 900, "damage": 34, "defense": 36, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 40 },
+      "skillIds": ["bronze_wall"]
+    },
+    {
+      "id": "bronze_colossus", "eraId": "mortal_era02", "name": "Bronze Colossus", "localName": "Khổng Tượng Đồng",
+      "animationSet": "colossus", "attackWindup": 0.4, "projectile": null,
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 1600, "summonCooldown": 50.0, "maxOnField": 1,
+      "stats": { "hp": 2600, "damage": 95, "defense": 34, "moveSpeed": 18, "attackSpeed": 0.35, "attackRange": 70 },
+      "skillIds": ["solar_beam", "bronze_body"]
+    },
+    {
+      "id": "steel_swordsman", "eraId": "mortal_era03", "name": "Steel Swordsman", "localName": "Kiếm Sĩ Thép",
+      "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 200, "summonCooldown": 1.5,
+      "stats": { "hp": 440, "damage": 50, "defense": 24, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 34 },
+      "skillIds": ["armor_breaker"]
+    },
+    {
+      "id": "longbowman", "eraId": "mortal_era03", "name": "Longbowman", "localName": "Cung Thủ Trường Cung",
+      "animationSet": "biped_bow", "attackWindup": 0.38, "projectile": "arrow",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 260, "summonCooldown": 2.0,
+      "stats": { "hp": 230, "damage": 38, "defense": 8, "moveSpeed": 50, "attackSpeed": 0.8, "attackRange": 240 },
+      "skillIds": ["arcing_volley"]
+    },
+    {
+      "id": "lance_knight", "eraId": "mortal_era03", "name": "Lance Knight", "localName": "Kỵ Sĩ Thương",
+      "animationSet": "cavalry", "attackWindup": 0.25, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 360, "summonCooldown": 2.5,
+      "stats": { "hp": 520, "damage": 60, "defense": 22, "moveSpeed": 100, "attackSpeed": 0.9, "attackRange": 44 },
+      "skillIds": ["lance_charge"]
+    },
+    {
+      "id": "bell_monk", "eraId": "mortal_era03", "name": "Bell Monk", "localName": "Tu Sĩ Chuông",
+      "animationSet": "biped_cast", "attackWindup": 0.3, "projectile": "chime",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 300, "summonCooldown": 3.0,
+      "stats": { "hp": 260, "damage": 22, "defense": 10, "moveSpeed": 42, "attackSpeed": 0.7, "attackRange": 150 },
+      "skillIds": ["cleansing_bell"]
+    },
+    {
+      "id": "bulwark_knight", "eraId": "mortal_era03", "name": "Bulwark Knight", "localName": "Hiệp Sĩ Giáp Gai",
+      "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 560, "summonCooldown": 4.0,
+      "stats": { "hp": 1500, "damage": 52, "defense": 50, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 44 },
+      "skillIds": ["thorn_plate"]
+    },
+    {
+      "id": "siege_tower", "eraId": "mortal_era03", "name": "Siege Tower", "localName": "Tháp Công Thành",
+      "animationSet": "siege", "attackWindup": 0.5, "projectile": null,
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 2600, "summonCooldown": 55.0, "maxOnField": 1,
+      "stats": { "hp": 4200, "damage": 150, "defense": 46, "moveSpeed": 16, "attackSpeed": 0.3, "attackRange": 70 },
+      "skillIds": ["battering_ram", "tower_archers"]
+    }
+  ]
+}

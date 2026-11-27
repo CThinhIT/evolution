@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="184 53">
+  <title>Fire Spear Nest (Ụ Lao Lửa) – turret – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peFireSpearGlow">
+      <stop offset="0" stop-color="#FFE38A" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#FFB23E" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF6A2B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (stone mound + crossed-stick rest) + arm (tilted launch rack with the fire spear). Muzzle = spear tip (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- team pennant stuck in the mound -->
+      <path d="M42 134 L34 96" fill="none" stroke-width="9"/>
+      <path d="M42 134 L34 96" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M35 99 L10 96 L19 107 L8 118 L37 114 Z" class="pe-team"/>
+      <path d="M34 104 L22 103 L25 108 L21 112 L35 110 Z" class="pe-team-d" stroke="none"/>
+      <!-- crossed-stick rest -->
+      <path d="M80 122 L112 90 M120 122 L88 90" fill="none" stroke-width="13"/>
+      <path d="M80 122 L112 90 M120 122 L88 90" fill="none" stroke="#A06C3E" stroke-width="6"/>
+      <!-- stone mound -->
+      <path d="M28 156 Q24 134 42 126 Q46 108 66 108 Q78 98 92 104 Q102 112 112 104 Q124 96 136 106 Q156 106 160 124 Q176 134 172 156 Z" fill="#A3A8AD"/>
+      <path d="M30.5 153.5 Q30 146 36 141 Q100 156 165 139 Q170 146 169.5 153.5 Z" fill="#71777E" stroke="none"/>
+      <path d="M28 156 Q24 134 42 126 Q46 108 66 108 Q78 98 92 104 Q102 112 112 104 Q124 96 136 106 Q156 106 160 124 Q176 134 172 156 Z" fill="none"/>
+      <path d="M42 126 Q58 130 64 112 M98 108 Q94 122 104 128 M136 106 Q128 122 150 126 M64 136 Q78 146 72 156 M116 134 Q124 146 120 156 M44 142 L52 154 M148 140 L154 154" fill="none" stroke-width="3.5"/>
+      <path d="M50 116 Q56 112 62 113 M112 112 Q118 108 124 108" fill="none" stroke="#CDD2D6" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 98" data-parent="mount">
+      <!-- launch rack -->
+      <path d="M39.4 114.5 L161.4 65.5 L166.6 78.5 L44.6 127.5 Z" fill="#A06C3E"/>
+      <path d="M45 124.5 L163 77" fill="none" stroke="#74492A" stroke-width="4"/>
+      <!-- rope lashings on the rack -->
+      <path d="M69 101 L75.5 117.5 M124 79 L130.5 95.5" fill="none" stroke-width="10"/>
+      <path d="M69 101 L75.5 117.5 M124 79 L130.5 95.5" fill="none" stroke="#C8955C" stroke-width="5"/>
+      <!-- fire glow -->
+      <circle cx="176" cy="46" r="24" fill="url(#peFireSpearGlow)" stroke="none"/>
+      <!-- spear shaft + fletching -->
+      <path d="M44 108.3 L162 61" fill="none" stroke-width="10"/>
+      <path d="M44 108.3 L162 61" fill="none" stroke="#A06C3E" stroke-width="5"/>
+      <path d="M50 106.5 L66 100 L44 94 Z" fill="#F2E7CF" stroke-width="3.5"/>
+      <path d="M50 106.5 L66 100 L50 118 Z" fill="#CDBB96" stroke-width="3.5"/>
+      <!-- flame -->
+      <path d="M158 60 Q150 46 160 36 Q162 46 168 46 Q166 32 176 22 Q178 36 184 40 Q184 30 190 28 Q198 46 190 58 Q176 68 158 60 Z" fill="#FF6A2B"/>
+      <path d="M164 58 Q158 48 166 42 Q168 50 172 50 Q172 40 178 34 Q182 46 188 48 Q190 56 184 60 Q174 64 164 58 Z" fill="#FFB23E" stroke="none"/>
+      <path d="M170 58 Q168 52 172 48 Q174 54 178 52 Q180 46 182 44 Q186 54 182 58 Q176 62 170 58 Z" fill="#FFE38A" stroke="none"/>
+      <!-- flint head + hide binding -->
+      <path d="M158 56.5 Q172 51 185 53 Q175 62 161 68 Z" fill="#A3A8AD"/>
+      <path d="M161 65 Q172 59 182 55" fill="none" stroke="#71777E" stroke-width="3"/>
+      <rect x="150" y="57" width="12" height="13" rx="4" transform="rotate(-22 156 63.5)" fill="#96683A" stroke-width="3"/>
+      <!-- pivot peg -->
+      <circle cx="100" cy="98" r="5" fill="#C8955C" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

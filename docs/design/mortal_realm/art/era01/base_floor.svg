@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Stonefire Camp (Trại Lửa Đá) – base floor module, log watch platform – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200 sits on the level below. Faces right.
+       Roof deck y=20: next floor's bottom goes here, its left edge (x=0) at x=-50 (each storey steps back).
+       Front ledge deck y=176, turret bottom-centre anchor (240,176). -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- knee brace under the deck overhang -->
+    <path d="M62 104 L20 38" fill="none" stroke-width="15"/>
+    <path d="M62 104 L20 38" fill="none" stroke="#A06C3E" stroke-width="8"/>
+    <!-- open scaffold bracing -->
+    <path d="M70 124 L120 180 M120 124 L70 180 M132 124 L182 180 M182 124 L132 180" fill="none" stroke-width="12"/>
+    <path d="M70 124 L120 180 M120 124 L70 180 M132 124 L182 180 M182 124 L132 180" fill="none" stroke="#A06C3E" stroke-width="5"/>
+    <path d="M62 124 L190 124" fill="none" stroke-width="12"/>
+    <path d="M62 124 L190 124" fill="none" stroke="#A06C3E" stroke-width="5"/>
+    <!-- hide canopy -->
+    <path d="M60 38 L190 38 L190 108 Q177 124 164 108 Q151 124 138 108 Q125 124 112 108 Q99 124 86 108 Q73 124 60 108 Z" fill="#C8955C"/>
+    <path d="M62.5 92 L187.5 92 L187.5 106 Q177 119 164 106 Q151 119 138 106 Q125 119 112 106 Q99 119 86 106 Q73 119 62.5 106 Z" fill="#96683A" stroke="none"/>
+    <path d="M60 38 L190 38 L190 108 Q177 124 164 108 Q151 124 138 108 Q125 124 112 108 Q99 124 86 108 Q73 124 60 108 Z" fill="none"/>
+    <path d="M64 58 L77 67 L90 58 L103 67 L116 58 L129 67 L142 58 L155 67 L168 58 L181 67 L188 60 L188 74 L181 81 L168 72 L155 81 L142 72 L129 81 L116 72 L103 81 L90 72 L77 81 L64 72 Z" class="pe-team" stroke-width="4"/>
+    <path d="M66 48 L186 48" fill="none" stroke="#96683A" stroke-width="3" stroke-dasharray="6 7"/>
+    <!-- posts -->
+    <rect x="54" y="28" width="16" height="176" rx="5" fill="#A06C3E"/>
+    <path d="M65 40 L65 196" fill="none" stroke="#74492A" stroke-width="4" stroke-linecap="butt"/>
+    <rect x="119" y="28" width="14" height="176" rx="5" fill="#A06C3E"/>
+    <path d="M128 40 L128 196" fill="none" stroke="#74492A" stroke-width="4" stroke-linecap="butt"/>
+    <rect x="180" y="28" width="16" height="176" rx="5" fill="#A06C3E"/>
+    <path d="M191 40 L191 196" fill="none" stroke="#74492A" stroke-width="4" stroke-linecap="butt"/>
+    <!-- bottom sill -->
+    <rect x="46" y="182" width="154" height="20" rx="8" fill="#A06C3E"/>
+    <path d="M58 195 L188 195" fill="none" stroke="#74492A" stroke-width="6"/>
+    <!-- front ledge: plank on joists, deck y=176 -->
+    <circle cx="210" cy="193" r="8" fill="#C8955C" stroke-width="4"/>
+    <circle cx="210" cy="193" r="2.5" fill="#74492A" stroke="none"/>
+    <circle cx="244" cy="193" r="8" fill="#C8955C" stroke-width="4"/>
+    <circle cx="244" cy="193" r="2.5" fill="#74492A" stroke="none"/>
+    <circle cx="278" cy="193" r="8" fill="#C8955C" stroke-width="4"/>
+    <circle cx="278" cy="193" r="2.5" fill="#74492A" stroke="none"/>
+    <rect x="178" y="176" width="118" height="13" rx="5" fill="#A06C3E"/>
+    <path d="M188 184 L286 184" fill="none" stroke="#74492A" stroke-width="4"/>
+    <!-- roof deck beam, top y=20 -->
+    <rect x="6" y="20" width="198" height="22" rx="10" fill="#A06C3E"/>
+    <path d="M18 35 L192 35" fill="none" stroke="#74492A" stroke-width="7"/>
+    <path d="M30 27 L62 27 M100 27 L140 27" fill="none" stroke="#C08A57" stroke-width="4"/>
+    <!-- rope lashings -->
+    <rect x="52" y="16" width="20" height="30" rx="5" fill="#C8955C"/>
+    <path d="M52 26 L72 26 M52 36 L72 36" fill="none" stroke-width="3"/>
+    <rect x="117" y="16" width="18" height="30" rx="5" fill="#C8955C"/>
+    <path d="M117 26 L135 26 M117 36 L135 36" fill="none" stroke-width="3"/>
+    <rect x="178" y="16" width="20" height="30" rx="5" fill="#C8955C"/>
+    <path d="M178 26 L198 26 M178 36 L198 36" fill="none" stroke-width="3"/>
+    <rect x="174" y="172" width="26" height="22" rx="5" fill="#C8955C"/>
+    <path d="M174 180 L200 180 M174 187 L200 187" fill="none" stroke-width="3"/>
+    <!-- rope rail on top (hidden when another storey is stacked) -->
+    <path d="M14 21 L14 4 M196 21 L196 4" fill="none" stroke-width="10"/>
+    <path d="M14 21 L14 4 M196 21 L196 4" fill="none" stroke="#A06C3E" stroke-width="3"/>
+    <path d="M14 8 Q105 22 196 8" fill="none" stroke-width="7"/>
+    <path d="M14 8 Q105 22 196 8" fill="none" stroke="#C8955C" stroke-width="3"/>
+    <!-- hanging team pennant -->
+    <path d="M10 40 L42 40 Q44 62 40 90 L28 78 L14 92 Q7 64 10 40 Z" class="pe-team"/>
+    <path d="M12 52 L41 52 L41.5 62 L11.5 62 Z" class="pe-team-d" stroke-width="3.5"/>
+    <path d="M21 70 L31 70 L26 84 Z" fill="#F2E7CF" stroke-width="3"/>
+    <!-- rope coil hung on the back post -->
+    <path d="M54 136 L44 134" fill="none" stroke-width="8"/>
+    <path d="M54 136 L44 134" fill="none" stroke="#A06C3E" stroke-width="1"/>
+    <ellipse cx="44" cy="152" rx="10" ry="16" fill="none" stroke-width="9"/>
+    <ellipse cx="44" cy="152" rx="10" ry="16" fill="none" stroke="#C8955C" stroke-width="4"/>
+    <ellipse cx="46" cy="154" rx="7" ry="13" fill="none" stroke-width="8"/>
+    <ellipse cx="46" cy="154" rx="7" ry="13" fill="none" stroke="#C8955C" stroke-width="3.5"/>
+  </g>
+</svg>

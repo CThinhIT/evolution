@@ -1,0 +1,52 @@
+{
+ "name": "arbalest",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   196,
+   76
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    76,
+    82
+   ],
+   "offset": [
+    62,
+    76
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    90
+   ],
+   "rect": [
+    80,
+    2,
+    172,
+    104
+   ],
+   "offset": [
+    26,
+    38
+   ]
+  }
+ ]
+}

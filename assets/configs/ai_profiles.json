@@ -1,0 +1,21 @@
+{
+  "_doc": "Enemy play styles, chosen per stage (stages.json aiProfile). Every decision (difficulty aiDecisionInterval) the AI: evolves when it can, uses its era ability when at least abilityMinThreats player units are inside threatRange of its base, summons its super unit with probability superChance when affordable, invests in its base with probability buildChance, and otherwise summons a regular unit picked by roleWeights among those it can afford.",
+  "profiles": [
+    {
+      "id": "defensive", "buildChance": 0.45, "superChance": 0.15, "abilityMinThreats": 2, "threatRange": 900,
+      "roleWeights": { "melee": 1.0, "ranged": 1.3, "striker": 0.5, "support": 1.0, "tank": 1.4 }
+    },
+    {
+      "id": "balanced", "buildChance": 0.25, "superChance": 0.3, "abilityMinThreats": 3, "threatRange": 900,
+      "roleWeights": { "melee": 1.0, "ranged": 1.0, "striker": 1.0, "support": 0.8, "tank": 0.9 }
+    },
+    {
+      "id": "aggressive", "buildChance": 0.12, "superChance": 0.45, "abilityMinThreats": 3, "threatRange": 1100,
+      "roleWeights": { "melee": 1.2, "ranged": 0.8, "striker": 1.5, "support": 0.5, "tank": 0.8 }
+    },
+    {
+      "id": "rusher", "buildChance": 0.05, "superChance": 0.2, "abilityMinThreats": 4, "threatRange": 1100,
+      "roleWeights": { "melee": 1.6, "ranged": 0.6, "striker": 1.4, "support": 0.3, "tank": 0.5 }
+    }
+  ]
+}

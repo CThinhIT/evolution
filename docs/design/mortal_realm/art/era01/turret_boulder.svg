@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="34 116">
+  <title>Boulder Lever (Cần Bật Đá) – turret – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (log sled + A-frame) + arm (lever: netted boulder at the back, counterweight sack at the front;
+       fires by swinging clockwise over the A-frame). Muzzle = boulder centre (rest pose, moves with the arm). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- A-frame -->
+      <path d="M70 146 L100 88 M130 146 L100 88" fill="none" stroke-width="18"/>
+      <path d="M70 146 L100 88 M130 146 L100 88" fill="none" stroke="#A06C3E" stroke-width="11"/>
+      <path d="M82 124 L118 124" fill="none" stroke-width="13"/>
+      <path d="M82 124 L118 124" fill="none" stroke="#74492A" stroke-width="7"/>
+      <!-- log sled -->
+      <rect x="52" y="136" width="112" height="20" rx="9" fill="#A06C3E"/>
+      <path d="M62 149 L154 149" fill="none" stroke="#74492A" stroke-width="6"/>
+      <path d="M150 140 Q156 146 150 152" fill="none" stroke-width="3"/>
+      <!-- weight stones -->
+      <path d="M140 138 Q138 124 152 122 Q166 122 166 136 Q164 142 152 142 Q142 142 140 138 Z" fill="#A3A8AD"/>
+      <path d="M144 139 Q154 142 164 136" fill="none" stroke="#71777E" stroke-width="3"/>
+      <path d="M54 138 Q54 128 64 127 Q74 128 74 137 Q72 142 64 142 Q56 142 54 138 Z" fill="#71777E"/>
+      <!-- rope lashing at the apex -->
+      <rect x="89" y="94" width="22" height="16" rx="5" fill="#C8955C"/>
+      <path d="M89 102 L111 102" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 88" data-parent="mount">
+      <!-- lever log -->
+      <path d="M40 124 L150 58" fill="none" stroke-width="21"/>
+      <path d="M40 124 L150 58" fill="none" stroke="#A06C3E" stroke-width="13"/>
+      <path d="M50 122 L146 64" fill="none" stroke="#74492A" stroke-width="4"/>
+      <path d="M62 104 L82 92" fill="none" stroke="#C08A57" stroke-width="3"/>
+      <!-- counterweight sack -->
+      <path d="M150 60 L150 72" fill="none" stroke-width="7"/>
+      <path d="M150 60 L150 72" fill="none" stroke="#C8955C" stroke-width="3"/>
+      <path d="M142 74 Q132 80 134 94 Q138 106 150 106 Q164 106 167 94 Q169 80 158 74 Z" fill="#C8955C"/>
+      <path d="M137 94 Q146 104 165 96 Q164 104 150 104.5 Q140 104 137 94 Z" fill="#96683A" stroke="none"/>
+      <path d="M142 74 Q132 80 134 94 Q138 106 150 106 Q164 106 167 94 Q169 80 158 74 Z" fill="none"/>
+      <path d="M142 86 Q146 82 150 86 M152 92 Q157 88 161 92" fill="none" stroke="#96683A" stroke-width="3"/>
+      <rect x="139" y="70" width="22" height="9" rx="3" class="pe-team"/>
+      <path d="M140 77 L132 86 L140 86 Z" class="pe-team-d" stroke-width="3"/>
+      <!-- lever end cap -->
+      <ellipse cx="150" cy="58" rx="7" ry="10" transform="rotate(-31 150 58)" fill="#C8955C"/>
+      <path d="M148 56 L152 60" fill="none" stroke="#96683A" stroke-width="2.5"/>
+      <!-- boulder in rope net -->
+      <circle cx="34" cy="116" r="23" fill="#A3A8AD"/>
+      <path d="M16 126 Q28 140 48 134 Q56 128 56 118 Q50 132 34 134 Q22 134 16 126 Z" fill="#71777E" stroke="none"/>
+      <circle cx="34" cy="116" r="23" fill="none"/>
+      <path d="M20 104 Q28 96 38 96" fill="none" stroke="#CDD2D6" stroke-width="4"/>
+      <path d="M13 110 Q34 120 55 108 M12 124 Q34 132 56 122 M22 97 Q32 116 24 137 M40 94 Q48 116 40 139 M44 112 L54 116" fill="none" stroke-width="6"/>
+      <path d="M13 110 Q34 120 55 108 M12 124 Q34 132 56 122 M22 97 Q32 116 24 137 M40 94 Q48 116 40 139 M44 112 L54 116" fill="none" stroke="#C8955C" stroke-width="2.5"/>
+      <!-- pivot peg -->
+      <circle cx="100" cy="88" r="6" fill="#C8955C" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

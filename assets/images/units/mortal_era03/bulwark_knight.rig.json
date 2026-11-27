@@ -1,0 +1,161 @@
+{
+ "name": "bulwark_knight",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    166,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    188,
+    18
+   ],
+   "offset": [
+    72,
+    295
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    124,
+    140
+   ],
+   "rect": [
+    192,
+    2,
+    63,
+    134
+   ],
+   "offset": [
+    74,
+    22
+   ]
+  },
+  {
+   "name": "cape",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    128
+   ],
+   "rect": [
+    257,
+    2,
+    70,
+    160
+   ],
+   "offset": [
+    84,
+    122
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    124,
+    236
+   ],
+   "rect": [
+    329,
+    2,
+    58,
+    88
+   ],
+   "offset": [
+    85,
+    217
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    176,
+    236
+   ],
+   "rect": [
+    389,
+    2,
+    67,
+    88
+   ],
+   "offset": [
+    157,
+    217
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    236
+   ],
+   "rect": [
+    458,
+    2,
+    114,
+    172
+   ],
+   "offset": [
+    102,
+    98
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    158,
+    130
+   ],
+   "rect": [
+    574,
+    2,
+    99,
+    122
+   ],
+   "offset": [
+    101,
+    12
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    196,
+    150
+   ],
+   "rect": [
+    675,
+    2,
+    114,
+    176
+   ],
+   "offset": [
+    158,
+    114
+   ]
+  }
+ ]
+}

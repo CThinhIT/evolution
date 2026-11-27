@@ -1,0 +1,50 @@
+{
+  "_doc": "Turrets mounted on base levels. range is world units in front of the turret. mode: single = one target; splash = every enemy within splashRadius of the impact; pierce = the target plus the next pierceCount-1 enemies behind it; beam = continuous damage per second (damage) ticking every fireInterval, rising by rampPerSecond while it stays on one target, up to rampMax. windup is the delay from trigger to release; it lines up with the attack clip's impact.",
+  "turrets": [
+    {
+      "id": "sling", "eraId": "mortal_era01", "name": "Rock Sling", "localName": "Ná Đá",
+      "cost": 100, "damage": 12, "fireInterval": 0.8, "range": 420, "windup": 0.25,
+      "mode": "single", "projectile": "rock", "animationSet": "turret_swing"
+    },
+    {
+      "id": "fire_spear", "eraId": "mortal_era01", "name": "Fire Spear Nest", "localName": "Ụ Lao Lửa",
+      "cost": 180, "damage": 34, "fireInterval": 2.2, "range": 480, "windup": 0.08,
+      "mode": "splash", "splashRadius": 50, "projectile": "fireSpear", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "boulder", "eraId": "mortal_era01", "name": "Boulder Lever", "localName": "Cần Bật Đá",
+      "cost": 300, "damage": 60, "fireInterval": 3.5, "range": 560, "windup": 0.4,
+      "mode": "splash", "splashRadius": 80, "projectile": "boulder", "animationSet": "turret_swing"
+    },
+    {
+      "id": "scorpion", "eraId": "mortal_era02", "name": "Bronze Scorpion", "localName": "Nỏ Đồng",
+      "cost": 260, "damage": 55, "fireInterval": 2.0, "range": 560, "windup": 0.08,
+      "mode": "pierce", "pierceCount": 2, "projectile": "bolt", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "mirror", "eraId": "mortal_era02", "name": "Burning Mirror", "localName": "Gương Thiêu",
+      "cost": 380, "damage": 30, "fireInterval": 0.2, "range": 440, "windup": 0.06,
+      "mode": "beam", "rampPerSecond": 0.15, "rampMax": 0.6, "projectile": "beam", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "onager", "eraId": "mortal_era02", "name": "Onager", "localName": "Máy Bắn Đá",
+      "cost": 520, "damage": 90, "fireInterval": 4.0, "range": 620, "windup": 0.4,
+      "mode": "splash", "splashRadius": 90, "projectile": "firePot", "animationSet": "turret_swing"
+    },
+    {
+      "id": "arbalest", "eraId": "mortal_era03", "name": "Repeating Arbalest", "localName": "Nỏ Liên Hoàn",
+      "cost": 420, "damage": 34, "fireInterval": 0.7, "range": 520, "windup": 0.06,
+      "mode": "single", "projectile": "bolt", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "ballista", "eraId": "mortal_era03", "name": "Great Ballista", "localName": "Nỏ Thương Lớn",
+      "cost": 620, "damage": 110, "fireInterval": 2.6, "range": 640, "windup": 0.08,
+      "mode": "pierce", "pierceCount": 3, "projectile": "heavyBolt", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "trebuchet", "eraId": "mortal_era03", "name": "Counterweight Trebuchet", "localName": "Máy Bắn Đối Trọng",
+      "cost": 820, "damage": 160, "fireInterval": 5.0, "range": 760, "windup": 0.45,
+      "mode": "splash", "splashRadius": 110, "projectile": "boulder", "animationSet": "turret_swing"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "name": "steel_swordsman",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    120,
+    16
+   ],
+   "offset": [
+    68,
+    232
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    112,
+    176
+   ],
+   "rect": [
+    124,
+    2,
+    33,
+    75
+   ],
+   "offset": [
+    90,
+    165
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    136,
+    176
+   ],
+   "rect": [
+    159,
+    2,
+    44,
+    75
+   ],
+   "offset": [
+    124,
+    165
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    124,
+    172
+   ],
+   "rect": [
+    205,
+    2,
+    68,
+    104
+   ],
+   "offset": [
+    90,
+    92
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    96
+   ],
+   "rect": [
+    275,
+    2,
+    68,
+    99
+   ],
+   "offset": [
+    94,
+    7
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    150,
+    112
+   ],
+   "rect": [
+    345,
+    2,
+    52,
+    94
+   ],
+   "offset": [
+    147,
+    106
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    130,
+    147
+   ],
+   "rect": [
+    399,
+    2,
+    70,
+    113
+   ],
+   "offset": [
+    116,
+    50
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    116,
+    108
+   ],
+   "rect": [
+    471,
+    2,
+    37,
+    60
+   ],
+   "offset": [
+    104,
+    98
+   ]
+  }
+ ]
+}

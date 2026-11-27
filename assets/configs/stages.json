@@ -1,0 +1,37 @@
+{
+  "stages": [
+    {
+      "id": "mortal_stage01",
+      "realmId": "mortal_realm",
+      "order": 1,
+      "name": "Thung Lũng Khói",
+      "description": "Trận mở màn ở Thời Nguyên Thủy.",
+      "aiProfile": "balanced",
+      "playerStartEra": 1,
+      "enemyStartEra": 1,
+      "battlefieldWidth": 2400
+    },
+    {
+      "id": "mortal_stage_era02_trial",
+      "realmId": "mortal_realm",
+      "order": 2,
+      "name": "Đồng Bằng Mặt Trời",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Cổ Đại, để xem quân và công trình Thời 02 khi chưa có tiến hóa.",
+      "aiProfile": "balanced",
+      "playerStartEra": 2,
+      "enemyStartEra": 2,
+      "battlefieldWidth": 2600
+    },
+    {
+      "id": "mortal_stage_era03_trial",
+      "realmId": "mortal_realm",
+      "order": 3,
+      "name": "Đèo Pháo Đài",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Trung Cổ, để xem quân và công trình Thời 03 khi chưa phải đánh qua hai thời đầu.",
+      "aiProfile": "balanced",
+      "playerStartEra": 3,
+      "enemyStartEra": 3,
+      "battlefieldWidth": 2800
+    }
+  ]
+}

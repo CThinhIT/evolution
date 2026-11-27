@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Wild Beast (Fangback) – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="168 240" data-parent="none">
+    <ellipse cx="168" cy="240" rx="112" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="tail" data-pivot="82 140" data-parent="body">
+      <!-- tail -->
+      <path d="M80 150 Q46 142 40 110 Q38 92 54 96 Q56 124 84 134" fill="#D08A45"/>
+      <path d="M42 112 Q40 96 53 97 Q50 106 47 118 Z" fill="#A2652C" stroke="none"/>
+    </g>
+    <!-- far legs -->
+    <g data-part="legFarRear" data-pivot="104 186" data-parent="body">
+      <path d="M104 186 L98 232" fill="none" stroke-width="30"/>
+      <path d="M104 186 L98 232" fill="none" stroke="#A2652C" stroke-width="22"/>
+      <ellipse cx="98" cy="236" rx="15" ry="7" fill="#A2652C"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="206 186" data-parent="body">
+      <path d="M206 186 L208 232" fill="none" stroke-width="30"/>
+      <path d="M206 186 L208 232" fill="none" stroke="#A2652C" stroke-width="22"/>
+      <ellipse cx="210" cy="236" rx="15" ry="7" fill="#A2652C"/>
+    </g>
+    <g data-part="body" data-pivot="160 160">
+      <!-- body -->
+      <path d="M74 160 Q70 116 120 112 Q170 104 214 114 Q246 122 244 158 Q240 196 196 200 L112 200 Q76 196 74 160 Z" fill="#D08A45"/>
+      <path d="M88 176 Q120 200 196 198 Q230 194 238 172 Q210 188 160 188 Q114 188 88 176 Z" fill="#EDC38B" stroke="none"/>
+      <path d="M74 160 Q70 116 120 112 Q170 104 214 114 Q246 122 244 158 Q240 196 196 200 L112 200 Q76 196 74 160 Z" fill="none"/>
+      <path d="M100 124 Q106 140 98 154" fill="none" stroke="#A2652C" stroke-width="7"/>
+      <path d="M122 116 Q130 134 120 150" fill="none" stroke="#A2652C" stroke-width="7"/>
+      <path d="M140 112 Q146 128 140 140" fill="none" stroke="#A2652C" stroke-width="7"/>
+      <!-- team saddle cloth -->
+      <path d="M150 108 Q176 102 202 112 L198 156 Q176 166 154 158 Z" class="pe-team"/>
+      <path d="M154 158 L160 170 L166 160 L174 172 L180 160 L188 170 L198 156" class="pe-team-d"/>
+      <circle cx="176" cy="132" r="6" fill="#F2E7CF"/>
+      <!-- mane spikes -->
+      <path d="M204 118 L212 98 L222 112 L232 94 L238 114 L248 102 L246 128 Z" fill="#A2652C"/>
+    </g>
+    <!-- near legs -->
+    <g data-part="legNearRear" data-pivot="128 186" data-parent="body">
+      <path d="M128 186 Q118 212 120 232" fill="none" stroke-width="30"/>
+      <path d="M128 186 Q118 212 120 232" fill="none" stroke="#D08A45" stroke-width="22"/>
+      <ellipse cx="124" cy="236" rx="16" ry="7" fill="#D08A45"/>
+      <path d="M138 231 L146 235 L138 239 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="226 184" data-parent="body">
+      <path d="M226 184 L232 232" fill="none" stroke-width="30"/>
+      <path d="M226 184 L232 232" fill="none" stroke="#D08A45" stroke-width="22"/>
+      <ellipse cx="236" cy="236" rx="16" ry="7" fill="#D08A45"/>
+      <path d="M250 231 L258 235 L250 239 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="head" data-pivot="226 140" data-parent="body">
+      <!-- head -->
+      <path d="M226 112 L224 88 L244 104 Z" fill="#D08A45"/>
+      <path d="M229 106 L228 96 L237 104 Z" fill="#A2652C" stroke="none"/>
+      <path d="M222 112 Q240 96 266 104 Q290 112 296 134 Q298 156 282 164 L238 166 Q216 156 216 136 Q216 122 222 112 Z" fill="#D08A45"/>
+      <path d="M262 128 Q284 122 296 134 Q298 150 284 156 Q268 156 262 146 Z" fill="#EDC38B"/>
+      <path d="M290 126 Q300 128 298 136 Q292 138 288 132 Z" fill="#2A1B12"/>
+      <path d="M248 112 L268 118" fill="none" stroke-width="5"/>
+      <path d="M252 120 Q258 116 266 120 Q262 126 254 125 Z" fill="#FFCF4A" stroke-width="2.5"/>
+      <path d="M259 118 L259 125" fill="none" stroke-width="2.5"/>
+      <path d="M234 128 L248 140" class="pe-team-s" fill="none" stroke-width="5"/>
+      <path d="M230 138 L242 148" class="pe-team-s" fill="none" stroke-width="5"/>
+      <!-- jaw + sabre fangs -->
+      <path d="M240 158 Q262 178 286 160 Z" fill="#D08A45"/>
+      <path d="M268 160 Q272 182 278 198 Q282 182 280 160 Z" fill="#F2E7CF"/>
+      <path d="M252 162 Q254 178 258 190 Q262 178 262 162 Z" fill="#F2E7CF"/>
+      <path d="M262 150 Q274 156 286 152" fill="none" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Sun Priest – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peSunPriestGlow">
+      <stop offset="0" stop-color="#FFE38A" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F7C548" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="134 240" data-parent="none">
+    <ellipse cx="134" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g data-part="glow" data-pivot="184 52" data-parent="armFront">
+    <circle cx="184" cy="50" r="40" fill="url(#peSunPriestGlow)"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- sandals -->
+    <g data-part="legBack" data-pivot="116 230">
+      <ellipse cx="116" cy="236" rx="13" ry="5" fill="#6A4124"/>
+    </g>
+    <g data-part="legFront" data-pivot="150 230">
+      <ellipse cx="150" cy="236" rx="14" ry="5" fill="#8E5B34"/>
+    </g>
+    <g data-part="body" data-pivot="130 210">
+      <!-- long linen robe -->
+      <path d="M104 100 Q130 90 156 100 L170 232 Q130 240 92 232 Z" fill="#EFE4CC"/>
+      <path d="M118 120 L112 226 M142 120 L150 228" fill="none" stroke="#CDBF9F" stroke-width="4"/>
+      <path d="M104 100 Q130 90 156 100 L170 232 Q130 240 92 232 Z" fill="none"/>
+      <path d="M108 106 L120 100 L162 204 L150 210 Z" class="pe-team"/>
+      <path d="M93 222 Q130 230 169 222 L170 232 Q130 240 92 232 Z" class="pe-team-d"/>
+      <!-- gold collar -->
+      <path d="M106 102 Q130 124 156 102 Q150 90 130 90 Q112 90 106 102 Z" fill="#F7C548"/>
+      <path d="M112 104 Q130 116 150 104" fill="none" stroke="#C99A2E" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="134 94" data-parent="body">
+      <!-- head -->
+      <path d="M114 66 Q114 44 134 42 Q154 42 156 62 Q160 76 154 84 Q146 94 134 94 Q116 90 114 66 Z" fill="#E7A374"/>
+      <path d="M120 70 Q114 68 114 76 Q116 82 122 80" fill="#C47F55"/>
+      <path d="M140 64 Q148 60 156 63" fill="none" stroke-width="3"/>
+      <circle cx="149" cy="66" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M154 66 L160 66" fill="none" stroke-width="2"/>
+      <path d="M156 64 Q164 70 156 76" fill="#E7A374"/>
+      <path d="M144 82 Q150 85 155 81" fill="none" stroke-width="2.5"/>
+      <!-- tall headdress with sun disc -->
+      <path d="M112 62 L118 22 L150 22 L158 58 Q136 50 112 62 Z" fill="#EFE4CC"/>
+      <path d="M114 50 Q136 42 156 48 L157 56 Q136 48 113 58 Z" fill="#F7C548"/>
+      <circle cx="134" cy="28" r="12" fill="#F7C548"/>
+      <circle cx="134" cy="28" r="5" class="pe-team" stroke-width="2.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="152 112" data-parent="body">
+      <!-- staff with sun disc -->
+      <path d="M186 236 L182 72" fill="none" stroke-width="12"/>
+      <path d="M186 236 L182 72" fill="none" stroke="#F7C548" stroke-width="6"/>
+      <path d="M184 22 L188 32 L198 26 L196 38 L208 38 L200 46 L210 52 L200 58 L208 66 L196 66 L198 78 L188 72 L184 82 L180 72 L170 78 L172 66 L160 66 L168 58 L158 52 L168 46 L160 38 L172 38 L170 26 L180 32 Z" fill="#F7C548" stroke-width="3"/>
+      <circle cx="184" cy="52" r="13" fill="#FFE38A" stroke-width="3"/>
+      <circle cx="184" cy="52" r="5" class="pe-team" stroke-width="2"/>
+      <!-- near arm (sleeve) -->
+      <path d="M152 112 Q170 126 180 140" fill="none" stroke-width="20"/>
+      <path d="M152 112 Q170 126 180 140" fill="none" stroke="#EFE4CC" stroke-width="13"/>
+      <path d="M172 134 L182 126" fill="none" stroke="#F7C548" stroke-width="5"/>
+      <circle cx="184" cy="142" r="8" fill="#E7A374"/>
+      <!-- light motes -->
+      <circle cx="214" cy="88" r="3" fill="#FFE38A" stroke="none"/>
+      <circle cx="156" cy="24" r="2.5" fill="#FFE38A" stroke="none"/>
+      <circle cx="222" cy="30" r="2" fill="#FFE38A" stroke="none"/>
+    </g>
+  </g>
+</svg>

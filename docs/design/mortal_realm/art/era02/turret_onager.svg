@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="24 88">
+  <title>Onager (Máy Bắn Đá) – turret – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peOnagerFire">
+      <stop offset="0" stop-color="#FFE38A" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#FFB23E" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FF6A2B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (wheeled timber frame, torsion skein, team-padded stop beam) + arm (throwing arm with the fire pot;
+       fires by swinging clockwise up against the padded stop). Muzzle = fire pot centre (rest pose, moves with the arm). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- front uprights -->
+      <path d="M122 120 L138 64 M164 120 L138 64" fill="none" stroke-width="16"/>
+      <path d="M122 120 L138 64 M164 120 L138 64" fill="none" stroke="#A06C3E" stroke-width="9"/>
+      <path d="M130 100 L156 100" fill="none" stroke-width="11"/>
+      <path d="M130 100 L156 100" fill="none" stroke="#74492A" stroke-width="5"/>
+      <!-- padded stop beam (team) -->
+      <rect x="122" y="50" width="32" height="22" rx="8" class="pe-team"/>
+      <path d="M127 61 L149 61" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M132 53 L132 69 M144 53 L144 69" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+      <!-- base beam -->
+      <rect x="16" y="116" width="168" height="18" rx="6" fill="#A06C3E"/>
+      <path d="M26 128 L174 128" fill="none" stroke="#74492A" stroke-width="5"/>
+      <path d="M16 116 L30 116 L30 134 L16 134 Z M170 116 L184 116 L184 134 L170 134 Z" fill="#D19A4A"/>
+      <circle cx="23" cy="125" r="2" fill="#9A6526" stroke="none"/>
+      <circle cx="177" cy="125" r="2" fill="#9A6526" stroke="none"/>
+      <!-- torsion skein housing -->
+      <rect x="68" y="100" width="32" height="34" rx="4" fill="#9A6526"/>
+      <circle cx="84" cy="118" r="12" fill="#CDBF9F"/>
+      <path d="M84 118 m-7 0 a7 7 0 1 1 7 7 M84 118 m-3 0 a3 3 0 1 1 3 3" fill="none" stroke="#8E5B34" stroke-width="2.5"/>
+      <circle cx="72.5" cy="104.5" r="2" fill="#F2CB82" stroke="none"/>
+      <circle cx="95.5" cy="104.5" r="2" fill="#F2CB82" stroke="none"/>
+      <!-- wheels -->
+      <circle cx="44" cy="142" r="14" fill="#9A6526"/>
+      <circle cx="44" cy="142" r="8.5" fill="#A06C3E" stroke-width="3"/>
+      <circle cx="44" cy="142" r="3.5" fill="#F2CB82" stroke-width="2.5"/>
+      <circle cx="156" cy="142" r="14" fill="#9A6526"/>
+      <circle cx="156" cy="142" r="8.5" fill="#A06C3E" stroke-width="3"/>
+      <circle cx="156" cy="142" r="3.5" fill="#F2CB82" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="84 118" data-parent="mount">
+      <!-- throwing arm -->
+      <path d="M92 122 L34 96" fill="none" stroke-width="19"/>
+      <path d="M92 122 L34 96" fill="none" stroke="#A06C3E" stroke-width="12"/>
+      <path d="M88 116 L40 94.5" fill="none" stroke="#C08A57" stroke-width="3"/>
+      <path d="M68 111 L61 107.9 M52 104 L45 100.9" fill="none" stroke-width="15" stroke-linecap="butt"/>
+      <path d="M68 111 L61 107.9 M52 104 L45 100.9" fill="none" stroke="#D19A4A" stroke-width="9" stroke-linecap="butt"/>
+      <path d="M58 106.5 L50 103" fill="none" stroke-width="16" stroke-linecap="butt"/>
+      <path d="M58 106.5 L50 103" fill="none" class="pe-team-s" stroke-width="10" stroke-linecap="butt"/>
+      <!-- fire glow -->
+      <circle cx="24" cy="78" r="26" fill="url(#peOnagerFire)" stroke="none"/>
+      <!-- flames -->
+      <path d="M14 80 Q8 70 14 62 Q16 68 20 68 Q18 58 26 50 Q28 60 32 62 Q36 56 36 52 Q44 66 36 80 Q26 86 14 80 Z" fill="#FF6A2B"/>
+      <path d="M18 80 Q14 72 19 67 Q21 72 24 72 Q24 64 28 60 Q31 68 34 70 Q36 76 32 80 Q25 84 18 80 Z" fill="#FFB23E" stroke="none"/>
+      <path d="M22 80 Q21 75 24 73 Q26 76 28 74 Q31 78 29 81 Q25 83 22 80 Z" fill="#FFE38A" stroke="none"/>
+      <!-- terracotta fire pot -->
+      <path d="M16 78 L32 78 L31 82 Q40 88 38 96 Q34 104 24 104 Q14 104 10 96 Q8 88 17 82 Z" fill="#C46A44"/>
+      <path d="M11 96 Q16 102 24 102 Q33 102 37 95 Q37 101 30 103 Q24 104.5 18 103 Q12 101 11 96 Z" fill="#94482C" stroke="none"/>
+      <path d="M16 78 L32 78 L31 82 Q40 88 38 96 Q34 104 24 104 Q14 104 10 96 Q8 88 17 82 Z" fill="none"/>
+      <path d="M14 90 Q24 94 34 90" fill="none" stroke="#F7C548" stroke-width="3"/>
+      <!-- bronze cup -->
+      <path d="M8 96 Q12 110 26 110 Q40 108 42 94 L36 96 Q34 104 24 104 Q14 104 10 96 Z" fill="#D19A4A"/>
+      <!-- axle cap -->
+      <circle cx="84" cy="118" r="6" fill="#F2CB82" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

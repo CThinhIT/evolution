@@ -1,0 +1,275 @@
+{
+ "name": "mammoth_king",
+ "width": 640,
+ "height": 512,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    330,
+    496
+   ],
+   "rect": [
+    2,
+    2,
+    504,
+    28
+   ],
+   "offset": [
+    78,
+    482
+   ]
+  },
+  {
+   "name": "bodyBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    280,
+    300
+   ],
+   "rect": [
+    508,
+    2,
+    230,
+    137
+   ],
+   "offset": [
+    147,
+    42
+   ]
+  },
+  {
+   "name": "legFarRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    178,
+    372
+   ],
+   "rect": [
+    740,
+    2,
+    58,
+    124
+   ],
+   "offset": [
+    149,
+    367
+   ]
+  },
+  {
+   "name": "legFarFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    420,
+    362
+   ],
+   "rect": [
+    800,
+    2,
+    56,
+    134
+   ],
+   "offset": [
+    393,
+    357
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    300
+   ],
+   "rect": [
+    858,
+    2,
+    58,
+    80
+   ],
+   "offset": [
+    55,
+    291
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    280,
+    300
+   ],
+   "rect": [
+    2,
+    141,
+    368,
+    254
+   ],
+   "offset": [
+    95,
+    147
+   ]
+  },
+  {
+   "name": "legNearRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    208,
+    354
+   ],
+   "rect": [
+    372,
+    141,
+    66,
+    147
+   ],
+   "offset": [
+    175,
+    349
+   ]
+  },
+  {
+   "name": "legNearFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    452,
+    346
+   ],
+   "rect": [
+    440,
+    141,
+    64,
+    155
+   ],
+   "offset": [
+    421,
+    341
+   ]
+  },
+  {
+   "name": "bellyFur",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    280,
+    300
+   ],
+   "rect": [
+    506,
+    141,
+    298,
+    66
+   ],
+   "offset": [
+    117,
+    357
+   ]
+  },
+  {
+   "name": "tuskFar",
+   "parent": "head",
+   "detached": false,
+   "pivot": [
+    440,
+    200
+   ],
+   "rect": [
+    806,
+    141,
+    112,
+    71
+   ],
+   "offset": [
+    517,
+    281
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    440,
+    200
+   ],
+   "rect": [
+    2,
+    397,
+    178,
+    200
+   ],
+   "offset": [
+    417,
+    99
+   ]
+  },
+  {
+   "name": "trunk",
+   "parent": "head",
+   "detached": false,
+   "pivot": [
+    566,
+    276
+   ],
+   "rect": [
+    182,
+    397,
+    100,
+    228
+   ],
+   "offset": [
+    540,
+    250
+   ]
+  },
+  {
+   "name": "tuskNear",
+   "parent": "head",
+   "detached": false,
+   "pivot": [
+    440,
+    200
+   ],
+   "rect": [
+    284,
+    397,
+    142,
+    111
+   ],
+   "offset": [
+    497,
+    273
+   ]
+  },
+  {
+   "name": "headTop",
+   "parent": "head",
+   "detached": false,
+   "pivot": [
+    440,
+    200
+   ],
+   "rect": [
+    428,
+    397,
+    134,
+    241
+   ],
+   "offset": [
+    459,
+    43
+   ]
+  }
+ ]
+}

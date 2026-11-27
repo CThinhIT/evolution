@@ -1,0 +1,666 @@
+<meta charset="utf-8">
+<title>Nhân Vật Hạ Giới</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a field-guide sheet per era. Era tabs on top, then a true-scale lineup stage, style rules, one plate per character, the era kit and the sprite spec. */
+:root {
+  --bg: #ECEFE6;
+  --surface: #F8F9F4;
+  --ink: #1D221D;
+  --muted: #586259;
+  --line: #D3D9CC;
+  --accent: #B8561A;
+  --accent-soft: #F4DFCB;
+  --team: #2FB5A8;
+  --team-dark: #1D7F77;
+  --sky-top: #BBD9E1;
+  --sky-bottom: #ECE4C8;
+  --ground: #8A6842;
+  --ground-top: #6E8E3D;
+  --ground-ink: #F7EEDD;
+  --bar-track: #E1E5DA;
+  --font-display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131713; --surface: #1B211C; --ink: #E8ECE4; --muted: #A0AB9E; --line: #2C352D;
+    --accent: #EF9442; --accent-soft: #3B2A1B; --sky-top: #2A4450; --sky-bottom: #4B4535;
+    --ground: #5C4630; --ground-top: #4A6A2B; --ground-ink: #F1E6D2; --bar-track: #2A322B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131713; --surface: #1B211C; --ink: #E8ECE4; --muted: #A0AB9E; --line: #2C352D;
+  --accent: #EF9442; --accent-soft: #3B2A1B; --sky-top: #2A4450; --sky-bottom: #4B4535;
+  --ground: #5C4630; --ground-top: #4A6A2B; --ground-ink: #F1E6D2; --bar-track: #2A322B;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 36px 72px;
+  display: grid; gap: 56px;
+}
+h1, h2, h3, .name { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(44px, 7vw, 76px); line-height: 0.95; font-weight: 800; letter-spacing: -0.01em; }
+h2 { font-size: 30px; font-weight: 700; line-height: 1.1; }
+h3 { font-size: 20px; font-weight: 700; line-height: 1.2; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* header */
+header { display: grid; gap: 18px; }
+.lead { max-width: 64ch; font-size: 17px; color: var(--muted); }
+.era-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.era-tab {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  display: grid; gap: 2px; padding: 10px 12px; min-height: 56px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+}
+.era-tab .n { font: 800 13px var(--font-display); letter-spacing: 0.06em; color: var(--muted); }
+.era-tab .t { font-weight: 600; font-size: 14px; line-height: 1.25; }
+.era-tab .soon { font-size: 11px; color: var(--muted); }
+.era-tab[aria-current="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.era-tab[aria-current="true"] .n { color: var(--bg); opacity: 0.7; }
+.era-tab:disabled { cursor: default; opacity: 0.55; }
+.era-tab:focus-visible, .seg button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.seg { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); gap: 4px; }
+.seg button {
+  font: 600 14px var(--font-body); color: var(--ink); background: transparent; border: 0; border-radius: 999px;
+  padding: 8px 16px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; min-height: 40px;
+}
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; border: 2px solid rgba(0,0,0,0.25); }
+.controls .hint { font-size: 13px; color: var(--muted); }
+
+/* era intro */
+.era-intro { display: grid; gap: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+.era-intro h2 { font-size: clamp(34px, 5vw, 52px); font-weight: 800; line-height: 1; }
+.era-intro h2 small { font-size: 0.5em; font-weight: 700; color: var(--muted); margin-left: 10px; }
+
+/* lineup */
+.section-head { display: grid; gap: 6px; margin-bottom: 18px; }
+.stage { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: linear-gradient(var(--sky-top), var(--sky-bottom)); }
+.stage-scroll { overflow-x: auto; }
+.stage svg.lineup { display: block; width: 100%; min-width: 880px; height: auto; }
+.stage figcaption { padding: 12px 16px; font-size: 13px; color: var(--muted); background: var(--surface); border-top: 1px solid var(--line); }
+.ruler-line { stroke: var(--ink); stroke-opacity: 0.28; stroke-dasharray: 10 10; stroke-width: 2; }
+.ruler-label { fill: var(--ink); fill-opacity: 0.6; font: 600 22px var(--font-body); }
+.lineup-name { fill: var(--ground-ink); font: 700 24px var(--font-display); }
+
+/* rules */
+.rules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.rule { display: grid; gap: 8px; align-content: start; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.rule p { font-size: 14px; color: var(--muted); }
+.palette { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.swatch { display: grid; gap: 6px; font-size: 13px; }
+.chip { height: 44px; border-radius: 10px; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--line); }
+.swatch code { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* era kit */
+.kit { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.kit-art { height: 150px; display: flex; align-items: flex-end; justify-content: center; border-radius: 10px; background: linear-gradient(var(--sky-top), var(--sky-bottom)); padding: 8px; }
+.kit-art img { max-height: 100%; max-width: 100%; display: block; }
+.side-enemy .kit-art img { transform: scaleX(-1); }
+
+/* plates */
+.plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.plate { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; min-width: 0; }
+.plate.super { grid-column: 1 / -1; }
+.art-box {
+  height: 250px; display: flex; align-items: flex-end; justify-content: center; padding-top: 12px;
+  background: linear-gradient(var(--sky-top), var(--sky-bottom));
+  border-bottom: 1px solid var(--line);
+}
+.plate.super .art-box { height: 360px; }
+.art-box > img, .art-box > svg { height: 100%; width: auto; max-width: 100%; display: block; transition: transform 0.35s ease; }
+.side-enemy .art-box > img, .side-enemy .art-box > svg { transform: scaleX(-1); }
+.plate-body { display: grid; gap: 18px; padding: 20px; align-content: start; }
+.plate.super .plate-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 32px; }
+.col { display: grid; gap: 14px; align-content: start; }
+.title-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; }
+.name { font-size: 30px; font-weight: 800; line-height: 1; }
+.vi { font-size: 14px; color: var(--muted); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.tag.cost { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.stats { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px 12px; align-items: center; margin: 0; font-size: 13px; }
+.stats dt { color: var(--muted); }
+.stats dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stats dd.bar-cell { text-align: left; }
+.bar { height: 8px; border-radius: 999px; background: var(--bar-track); overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; background: var(--accent); }
+.bar.over span { background: repeating-linear-gradient(90deg, var(--accent) 0 10px, var(--ink) 10px 13px); }
+.skill { display: grid; gap: 4px; padding: 14px 16px; border-radius: 12px; background: var(--bg); }
+.skill .k { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.skill strong { font-size: 15px; }
+.skill p { font-size: 14px; color: var(--muted); }
+.notes { display: grid; gap: 10px; }
+.notes div { display: grid; gap: 2px; }
+.notes b { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.notes p { font-size: 14px; }
+
+/* spec */
+.spec { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; }
+.table-box { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 460px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.super-row td { color: var(--muted); }
+footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; gap: 6px; }
+
+@media (max-width: 960px) {
+  .era-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .spec { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .plates { grid-template-columns: minmax(0, 1fr); }
+  .plate.super .plate-body { grid-template-columns: minmax(0, 1fr); }
+  .plate.super .art-box { height: 260px; }
+}
+@media (max-width: 520px) {
+  .era-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rules { grid-template-columns: minmax(0, 1fr); }
+  .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .art-box { height: 210px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art-box > img, .art-box > svg { transition: none; }
+}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Project Evolution · Realm 01</span>
+    <h1>Hạ Giới</h1>
+    <p class="lead">Bảy thời trong một trận, mỗi thời có năm binh chủng và một siêu lính. Trang này chốt hình khối, bảng màu, tỷ lệ và chỉ số khởi điểm của từng thời trước khi vẽ sprite sheet.</p>
+    <nav class="era-tabs" id="era-tabs" aria-label="Chọn thời"></nav>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Màu phe">
+        <button type="button" id="side-player" aria-pressed="true"><span class="dot" style="background:#2FB5A8"></span>Phe người chơi</button>
+        <button type="button" id="side-enemy" aria-pressed="false"><span class="dot" style="background:#D9483B"></span>Phe đối phương</button>
+      </div>
+      <span class="hint">Đổi phe sẽ tô lại lớp màu phe và lật nhân vật quay sang trái.</span>
+    </div>
+  </header>
+
+  <section class="era-intro" aria-live="polite">
+    <span class="eyebrow" id="era-eyebrow"></span>
+    <h2 id="era-title"></h2>
+    <p class="lead" id="era-lead"></p>
+  </section>
+
+  <section aria-labelledby="lineup-h">
+    <div class="section-head">
+      <span class="eyebrow">Đúng tỷ lệ trong game</span>
+      <h2 id="lineup-h">Đội hình</h2>
+    </div>
+    <figure class="stage">
+      <div class="stage-scroll">
+        <svg class="lineup" id="lineup" viewBox="0 0 2260 600" role="img" aria-label="Sáu nhân vật của thời đang chọn, đứng cạnh nhau theo đúng tỷ lệ"></svg>
+      </div>
+      <figcaption>Vạch kẻ là chiều cao tính bằng pixel thế giới game (chiến trường cao 720 px). Bản concept vẽ ở tỷ lệ 2×, nên một khung 128×128 trong game là 256×256 ở đây.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="rules-h">
+    <div class="section-head">
+      <span class="eyebrow">Quy tắc phong cách chung của Hạ Giới</span>
+      <h2 id="rules-h">Cartoon fantasy qua các thời</h2>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>Hình khối</h3><p>Thân tròn, tay chân mập, đầu chiếm khoảng 1/2,6 chiều cao. Góc nhọn chỉ dành cho vũ khí, nanh và lông vũ, tức là những điểm báo hiệu nguy hiểm.</p></div>
+      <div class="rule"><h3>Nét và đổ bóng</h3><p>Viền nâu đen dày 4 px ở bản concept (2 px trong game). Bóng một tầng màu tối hơn, không dùng gradient trên thân. Chỉ phép thuật, lửa và ánh sáng mới phát sáng.</p></div>
+      <div class="rule"><h3>Lớp màu phe</h3><p>Khăn, đai, mào mũ, áo choàng, khiên và cờ nằm trên một lớp mask riêng, được tô lại khi chạy game: xanh ngọc cho người chơi, đỏ son cho đối phương.</p></div>
+      <div class="rule"><h3>Đọc được ở 64 px</h3><p id="era-silhouette"></p></div>
+    </div>
+    <div class="palette" id="palette"></div>
+  </section>
+
+  <section aria-labelledby="plates-h">
+    <div class="section-head">
+      <span class="eyebrow">Hồ sơ nhân vật</span>
+      <h2 id="plates-h">Năm binh chủng và siêu lính</h2>
+      <p class="muted">Chỉ số là giá trị khởi điểm để cân bằng, đơn vị khoảng cách là pixel thế giới. Thanh chỉ số đo theo thang của từng thời; thanh sọc nghĩa là vượt thang của lính thường.</p>
+    </div>
+    <div class="plates" id="plates"></div>
+  </section>
+
+  <section aria-labelledby="kit-h">
+    <div class="section-head">
+      <span class="eyebrow">Nhà nhiều tầng · 3 súng/pháo mỗi thời</span>
+      <h2 id="kit-h">Nhà, súng/pháo và kỹ năng thời đại</h2>
+    </div>
+    <div class="kit" id="kit"></div>
+  </section>
+
+  <section aria-labelledby="spec-h">
+    <div class="section-head">
+      <span class="eyebrow">Đặc tả sprite sheet</span>
+      <h2 id="spec-h">Animation và khung hình</h2>
+    </div>
+    <div class="spec">
+      <div class="table-box">
+        <table>
+          <thead><tr><th>Trạng thái</th><th>Frame</th><th>FPS</th><th>Lặp</th><th>Ghi chú</th></tr></thead>
+          <tbody id="anim-rows"></tbody>
+        </table>
+      </div>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>Lớp</th><th>Khung</th><th>Đơn vị</th></tr></thead>
+          <tbody id="frame-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Điểm neo đặt ở giữa đáy khung, chân cách đáy 8 px. Mọi nhân vật được vẽ quay mặt sang phải; phe đối phương lật ngang khi chạy game.</p>
+    <p>Đây là concept vector để chốt hình khối, màu và tỷ lệ, chưa phải sprite cuối cùng. Chỉ số sẽ được cân bằng qua thử nghiệm và chuyển vào assets/configs/.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var SIDES = {
+    player: { team: '#2FB5A8', dark: '#1D7F77' },
+    enemy: { team: '#D9483B', dark: '#9C2B22' }
+  };
+  var TEAM_SWATCHES = [['Phe người chơi', '#2FB5A8', '#1D7F77'], ['Phe đối phương', '#D9483B', '#9C2B22']];
+  var BASE_ANIMS = [
+    ['Idle', 4, 8, 'Có', 'Thở, nhún vai nhẹ, vải và lông lay theo.'],
+    ['Walk', 8, 12, 'Có', null],
+    ['Attack', 6, 12, 'Không', 'Frame 4 là frame trúng đòn, sự kiện gây sát thương phát ra đúng frame này.'],
+    ['Hurt', 2, 12, 'Không', 'Chớp trắng 1 frame, lùi 2 px.'],
+    ['Death', 6, 10, 'Không', 'Giữ frame cuối 0,5 giây rồi mờ dần trong 0,4 giây.']
+  ];
+
+  var ERAS = [
+    {
+      id: 'era01', num: '01', name: 'Nguyên Thủy', en: 'Primitive Land', ready: true, art: 'art/era01/',
+      lead: 'Đá, gỗ, da thú và lửa. Các bộ lạc dựa vào sức mạnh cơ bắp, thú hoang và linh hồn tổ tiên.',
+      silhouette: 'Mỗi binh chủng có một hình dạng nhận ra ngay khi thu nhỏ: chùy đá, ngọn lao chéo, thân bốn chân, quạt lông vũ, khiên tròn, lưng gù mang totem.',
+      max: { hp: 600, dmg: 30, def: 25, spd: 100, aps: 1.5, rng: 200 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Đá', '#A3A8AD', '#71777E'], ['Gỗ', '#A06C3E', '#74492A'],
+        ['Da thú', '#C8955C', '#96683A'], ['Xương, ngà', '#F2E7CF', '#CDBB96'], ['Lông thú hoang', '#D08A45', '#A2652C'],
+        ['Lông ma mút', '#7E4A32', '#5E3423'], ['Hổ phách, dung nham', '#FFB23E', '#FF6A2B']
+      ],
+      units: [
+        { id: 'stone_warrior', w: 256, h: 256, name: 'Stone Warrior', vi: 'Chiến Binh Đá', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 50,
+          s: { hp: 150, dmg: 18, def: 8, spd: 48, aps: 1.0, rng: 28 },
+          skills: [{ n: 'Đập Đá · Rock Smash', t: 'Mỗi đòn thứ 4 làm choáng mục tiêu 0,6 giây.' }],
+          persona: 'Gan lì, ồn ào, luôn xông lên đầu tiên. Rẻ và bền, là xương sống của mọi đợt tấn công.',
+          read: 'Thân lùn vuông, chùy đá to hơn cả đầu giơ phía trước, giáp vai bằng xương.' },
+        { id: 'tribal_hunter', w: 256, h: 256, name: 'Tribal Hunter', vi: 'Thợ Săn Bộ Lạc', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 70,
+          s: { hp: 85, dmg: 14, def: 3, spd: 52, aps: 0.8, rng: 170 },
+          skills: [{ n: 'Lao Xuyên · Piercing Javelin', t: 'Mỗi lần ném thứ 3 xuyên qua tối đa 2 mục tiêu.' }],
+          persona: 'Lặng lẽ, mắt tinh, luôn giữ khoảng cách. Rất dễ gục nếu bị áp sát.',
+          read: 'Dáng cao gầy, lông vũ trên băng đô, ngọn lao chĩa chéo về phía trước, bó lao sau lưng.' },
+        { id: 'wild_beast', w: 320, h: 256, name: 'Wild Beast', vi: 'Thú Hoang Nanh Kiếm', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 90,
+          s: { hp: 120, dmg: 26, def: 5, spd: 92, aps: 1.4, rng: 26 },
+          skills: [{ n: 'Vồ Mồi · Pounce', t: 'Đòn đầu tiên lao vồ, +80% sát thương. Hạ gục mục tiêu thì +20% tốc chạy trong 3 giây.' }],
+          persona: 'Hung hãn, khó kiểm soát, lao thẳng vào hàng sau của địch. Bộ lạc gọi nó là Fangback.',
+          read: 'Thân ngang bốn chân, cặp nanh kiếm trắng dài, yên vải màu phe trên lưng.' },
+        { id: 'tribal_shaman', w: 256, h: 256, name: 'Tribal Shaman', vi: 'Pháp Sư Bộ Lạc', role: 'Hỗ trợ · phép tầm trung', size: 'Nhỏ · 128×128', cost: 110,
+          s: { hp: 95, dmg: 10, def: 4, spd: 42, aps: 0.7, rng: 140 },
+          skills: [{ n: 'Phúc Lành Tổ Tiên · Ancestral Blessing', t: 'Mỗi 4 giây hồi 12 HP cho đồng minh trong bán kính 120 px.' }],
+          persona: 'Già và bí ẩn, nói chuyện với linh hồn tổ tiên qua viên hổ phách trên gậy.',
+          read: 'Áo choàng hình chuông, mặt nạ gỗ mắt phát sáng, quạt lông vũ, gậy có tinh thể hổ phách.' },
+        { id: 'mammoth_guardian', w: 320, h: 320, name: 'Mammoth Guardian', vi: 'Hộ Vệ Ma Mút', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 180,
+          s: { hp: 520, dmg: 22, def: 22, spd: 32, aps: 0.6, rng: 34 },
+          skills: [{ n: 'Tường Ngà · Tusk Wall', t: 'Khi HP dưới 50%, giơ khiên giảm 40% sát thương nhận vào trong 4 giây. Hồi chiêu 12 giây.' }],
+          persona: 'Điềm tĩnh, chậm chạp và không bao giờ lùi bước. Đứng ở đâu, hàng thủ ở đó.',
+          read: 'Mũ sọ ma mút có ngà, khiên tròn lớn che thân, chùy xương giơ sau lưng.' },
+        { id: 'mammoth_king', w: 640, h: 512, super: true, name: 'Mammoth King', vi: 'Vua Ma Mút', role: 'Siêu lính Thời 01', size: 'Siêu lính · 320×256', cost: 800, note: 'Hồi 45 giây · tối đa 1 trên sân',
+          s: { hp: 1400, dmg: 60, def: 20, spd: 22, aps: 0.4, rng: 60 },
+          skills: [
+            { n: 'Dậm Đất · Earthshaker Stomp', t: 'Mỗi đòn thứ 3 là một cú dậm: sát thương diện rộng 120 px phía trước và hất lùi lính địch cỡ nhỏ.' },
+            { n: 'Tiếng Gầm Cổ Đại · Ancient Roar', t: 'Khi xuất hiện và sau mỗi 20 giây, quân mình trong bán kính 200 px được +20% sát thương trong 6 giây. Vết nứt dung nham trên đầu sáng rực khi gầm.' }
+          ],
+          persona: 'Vị vua cổ xưa của thung lũng núi lửa, cõng cả bộ lạc trên lưng. Mỗi bước chân làm rung chuyển chiến trường.',
+          read: 'Khối lưng gù khổng lồ, ngà cong quấn vòng hổ phách, vương miện xương, cột totem và cờ trên lưng.' }
+      ],
+      kit: [
+        ['Trại Lửa Đá', 'Nhà. Hàng rào cọc nhọn, lều da thú, đống lửa, totem màu phe. Máu 1.000. Xây thêm 2 tầng giàn gỗ (200 và 500 vàng), mỗi tầng một ban công lắp súng/pháo.', 'base_ground'],
+        ['Ná Đá', '100 vàng. 12 sát thương, 0,8 giây một phát, tầm 420. Bắn nhanh một mục tiêu.', 'turret_sling'],
+        ['Ụ Lao Lửa', '180 vàng. 34 sát thương, 2,2 giây một phát, tầm 480, nổ lan 50.', 'turret_fire_spear'],
+        ['Cần Bật Đá', '300 vàng. 60 sát thương, 3,5 giây một phát, tầm 560, nổ lan 80. Chậm nhất, mạnh nhất.', 'turret_boulder'],
+        ['Mưa Đá Núi Lửa', 'Kỹ năng thời đại. 12 tảng đá lửa rơi rải trên nửa sân địch trong 3 giây, mỗi tảng 40 sát thương. Hồi 75 giây.', null]
+      ],
+      walkNote: 'Đơn vị lớn bước nặng. Wild Beast dùng nhịp phi 6 frame.',
+      superAnims: [
+        ['Stomp (siêu lính)', 8, 10, 'Không', 'Frame 6 gây sát thương diện rộng và rung màn hình.'],
+        ['Roar (siêu lính)', 8, 10, 'Không', 'Hiệu ứng buff kích hoạt ở frame 5.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Stone Warrior, Tribal Hunter, Tribal Shaman'],
+        ['Vừa', '160×128', 'Wild Beast'],
+        ['Lớn', '160×160', 'Mammoth Guardian'],
+        ['Siêu lính', '320×256', 'Mammoth King']
+      ]
+    },
+    {
+      id: 'era02', num: '02', name: 'Cổ Đại', en: 'Bronze Age', ready: true, art: 'art/era02/',
+      lead: 'Đồng thau, vải lanh và mặt trời. Quân đội bắt đầu có kỷ luật và đội hình, lần đầu xuất hiện chiến xa, thầy tế và thành đất nung.',
+      silhouette: 'Mũ có mào, khiên tròn với giáo dài, cung cong, bánh xe chiến xa, khiên tháp cao, tượng khổng lồ có vầng mặt trời sau đầu.',
+      max: { hp: 1000, dmg: 50, def: 40, spd: 110, aps: 1.5, rng: 200 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Đồng thau', '#D19A4A', '#9A6526'], ['Vải lanh', '#EFE4CC', '#CDBF9F'],
+        ['Da thuộc', '#8E5B34', '#6A4124'], ['Ngựa', '#9A6440', '#714528'], ['Gỗ', '#A06C3E', '#74492A'],
+        ['Vàng mặt trời', '#F7C548', '#FFE38A'], ['Lò lửa', '#FFB23E', '#FF6A2B']
+      ],
+      units: [
+        { id: 'bronze_spearman', w: 256, h: 256, name: 'Bronze Spearman', vi: 'Lính Giáo Đồng', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 120,
+          s: { hp: 260, dmg: 30, def: 14, spd: 46, aps: 1.0, rng: 40 },
+          skills: [{ n: 'Đội Hình Khiên · Shield Wall', t: 'Mỗi Lính Giáo Đồng khác đứng trong 60 px cho +6 phòng thủ, tối đa +12.' }],
+          persona: 'Kỷ luật, đi thành hàng, bước theo nhịp trống. Đông thì mạnh, đứng lẻ thì yếu.',
+          read: 'Mũ đồng có mào màu phe, khiên tròn biểu tượng mặt trời, giáo dài chĩa ngang qua khiên.' },
+        { id: 'bronze_archer', w: 256, h: 256, name: 'Bronze Archer', vi: 'Cung Thủ Đồng', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 160,
+          s: { hp: 150, dmg: 24, def: 5, spd: 50, aps: 0.9, rng: 190 },
+          skills: [{ n: 'Tên Lửa · Fire Arrow', t: 'Mỗi phát thứ 4 là tên lửa, đốt 6 sát thương mỗi giây trong 3 giây.' }],
+          persona: 'Bình tĩnh, nhắm lâu, bắn chắc. Luôn đứng sau hàng giáo.',
+          read: 'Khăn lanh quấn đầu có đuôi, cung cong kéo căng, ống tên sau lưng.' },
+        { id: 'war_chariot', w: 320, h: 256, name: 'War Chariot', vi: 'Chiến Xa', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 220,
+          s: { hp: 300, dmg: 38, def: 12, spd: 105, aps: 1.0, rng: 30 },
+          skills: [{ n: 'Xung Phong · Charge', t: 'Lần va chạm đầu tiên gây gấp đôi sát thương và hất lùi lính cỡ nhỏ.' }],
+          persona: 'Người đánh xe liều lĩnh, thích lao xuyên đội hình địch hơn là đứng lại đánh.',
+          read: 'Bánh xe lớn có lưỡi hái ở trục, ngựa khoác vải màu phe, người lái giơ kiếm cong.' },
+        { id: 'sun_priest', w: 256, h: 256, name: 'Sun Priest', vi: 'Thầy Tế Mặt Trời', role: 'Hỗ trợ · phép tầm trung', size: 'Nhỏ · 128×128', cost: 240,
+          s: { hp: 170, dmg: 16, def: 6, spd: 42, aps: 0.7, rng: 150 },
+          skills: [{ n: 'Khiên Ánh Dương · Sunward Ward', t: 'Mỗi 6 giây tạo một lớp khiên chặn 60 sát thương cho đồng minh máu thấp nhất trong 160 px.' }],
+          persona: 'Điềm đạm, nói ít, tin rằng mặt trời luôn chọn phe chiến thắng.',
+          read: 'Áo lanh dài, cổ áo vàng rộng, mũ cao có đĩa mặt trời, gậy vàng đầu hình mặt trời.' },
+        { id: 'bastion_guard', w: 320, h: 320, name: 'Bastion Guard', vi: 'Vệ Binh Thành Lũy', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 380,
+          s: { hp: 900, dmg: 34, def: 36, spd: 30, aps: 0.6, rng: 40 },
+          skills: [{ n: 'Tường Đồng · Bronze Wall', t: 'Chặn hoàn toàn 1 đòn đánh xa mỗi 3 giây.' }],
+          persona: 'Im lặng sau mặt nạ đồng. Chưa ai từng thấy mặt anh ta.',
+          read: 'Khiên tháp cao gần bằng người, mũ che kín mặt có mào lớn, giáp vảy đồng.' },
+        { id: 'bronze_colossus', w: 640, h: 512, super: true, name: 'Bronze Colossus', vi: 'Khổng Tượng Đồng', role: 'Siêu lính Thời 02', size: 'Siêu lính · 320×256', cost: 1600, note: 'Hồi 50 giây · tối đa 1 trên sân',
+          s: { hp: 2600, dmg: 95, def: 34, spd: 18, aps: 0.35, rng: 70 },
+          skills: [
+            { n: 'Tia Mặt Trời · Solar Beam', t: 'Mỗi 10 giây bắn một tia thẳng dài 320 px, gây 120 sát thương cho mọi địch trên đường.' },
+            { n: 'Thân Đồng · Bronze Body', t: 'Miễn choáng và hất lùi, nhận ít hơn 30% sát thương từ đòn đánh xa.' }
+          ],
+          persona: 'Bức tượng thần mặt trời được các thầy tế thổi hồn bằng lò lửa trong ngực. Chậm, nặng và gần như không thể cản.',
+          read: 'Vầng mặt trời sau đầu, lò lửa sáng giữa ngực, giáo khổng lồ buộc cờ màu phe.' }
+      ],
+      kit: [
+        ['Thành Đất Nung', 'Nhà. Tường gạch đất nung, cổng bọc đồng có mặt trời, cờ màu phe. Máu 1.600. Xây thêm 2 tầng gạch có ban công viền đồng.', 'base_ground'],
+        ['Nỏ Đồng', '260 vàng. 55 sát thương, 2 giây một phát, tầm 560, xuyên 2 mục tiêu.', 'turret_scorpion'],
+        ['Gương Thiêu', '380 vàng. Tia nắng 30 sát thương mỗi giây, nóng thêm 15% mỗi giây trên cùng mục tiêu (tối đa +60%), tầm 440.', 'turret_mirror'],
+        ['Máy Bắn Đá', '520 vàng. 90 sát thương, 4 giây một phát, tầm 620, hũ lửa nổ lan 90.', 'turret_onager'],
+        ['Đoàn Chiến Xa', 'Kỹ năng thời đại. 3 chiến xa ánh vàng lao ngang sân, 90 sát thương và hất lùi. Hồi 80 giây.', null]
+      ],
+      walkNote: 'Đơn vị lớn bước nặng. War Chariot dùng nhịp phi 6 frame, bánh xe xoay theo tốc độ.',
+      superAnims: [
+        ['Solar Beam (siêu lính)', 10, 12, 'Không', 'Tia gây sát thương từ frame 5 đến frame 8.'],
+        ['Walk (siêu lính)', 8, 8, 'Có', 'Mỗi bước rung nhẹ màn hình, lò lửa trong ngực sáng theo nhịp.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Bronze Spearman, Bronze Archer, Sun Priest'],
+        ['Vừa', '160×128', 'War Chariot'],
+        ['Lớn', '160×160', 'Bastion Guard'],
+        ['Siêu lính', '320×256', 'Bronze Colossus']
+      ]
+    },
+    {
+      id: 'era03', num: '03', name: 'Trung Cổ', en: 'Age of Steel', ready: true, art: 'art/era03/',
+      lead: 'Thép rèn, đá xám và hội hiệp sĩ. Giáp kim loại, ngựa chiến và công trình công thành; chiến tranh xoay quanh pháo đài. Biểu tượng của thời này là chim ưng bạc trên áo giáp, khiên và cờ.',
+      silhouette: 'Mũ chóp có thanh che mũi, cung dài cao hơn người, kỵ sĩ cầm thương trên ngựa xám, chuông đồng trên gậy, khiên tháp có gai, tháp gỗ công thành trên bánh xe.',
+      max: { hp: 1600, dmg: 70, def: 60, spd: 110, aps: 1.5, rng: 260 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Thép', '#A9B2BC', '#6E7782'], ['Đá pháo đài', '#B9B2A4', '#8C8577'],
+        ['Vải len, áo độn', '#D9C7A3', '#B39F78'], ['Da thuộc', '#8E5B34', '#6A4124'], ['Ngựa xám đốm', '#C9C4BC', '#9A948A'],
+        ['Gỗ', '#A06C3E', '#74492A'], ['Vàng huy hiệu', '#E2B24A', '#F2D27A'], ['Bạc chim ưng', '#F4F1EA', '#D6DCE2']
+      ],
+      units: [
+        { id: 'steel_swordsman', w: 256, h: 256, name: 'Steel Swordsman', vi: 'Kiếm Sĩ Thép', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 200,
+          s: { hp: 440, dmg: 50, def: 24, spd: 46, aps: 1.0, rng: 34 },
+          skills: [{ n: 'Nhát Xẻ Giáp · Armor Breaker', t: 'Mỗi đòn thứ 3 chém xuyên giáp, bỏ qua toàn bộ phòng thủ của mục tiêu.' }],
+          persona: 'Lính chuyên nghiệp ăn lương, gọn gàng, chém dứt khoát. Không nói nhiều, chỉ hỏi "đánh ai".',
+          read: 'Mũ chóp có thanh che mũi và chùm lông màu phe, giáp lưới, áo khoác giáp có chim ưng, khiên diều, kiếm thẳng.' },
+        { id: 'longbowman', w: 256, h: 256, name: 'Longbowman', vi: 'Cung Thủ Trường Cung', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 260,
+          s: { hp: 230, dmg: 38, def: 8, spd: 50, aps: 0.8, rng: 240 },
+          skills: [{ n: 'Loạt Tên Cao · Arcing Volley', t: 'Mỗi phát thứ 3 bắn vồng lên rồi rơi xuống, đánh lan bán kính 50 quanh mục tiêu.' }],
+          persona: 'Thợ săn làng quê được gọi nhập ngũ, kiên nhẫn, bắn xa hơn bất kỳ ai.',
+          read: 'Mũ trùm có đuôi dài màu phe, cây cung cao hơn cả người, áo độn, bao tên bên hông.' },
+        { id: 'lance_knight', w: 320, h: 256, name: 'Lance Knight', vi: 'Kỵ Sĩ Thương', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 360,
+          s: { hp: 520, dmg: 60, def: 22, spd: 100, aps: 0.9, rng: 44 },
+          skills: [{ n: 'Cú Đâm Thương · Lance Charge', t: 'Đòn đầu tiên mỗi khi lao vào trận gây 220% sát thương và choáng 1 giây; nạp lại sau 3 giây không đánh.' }],
+          persona: 'Hiệp sĩ trẻ háo danh, chỉ thích lao vào chỗ đông địch nhất.',
+          read: 'Ngựa xám đốm khoác vải màu phe, mũ kín có chùm lông, thương dài có cờ đuôi nheo, khiên chim ưng.' },
+        { id: 'bell_monk', w: 256, h: 256, name: 'Bell Monk', vi: 'Tu Sĩ Chuông', role: 'Hỗ trợ · phép tầm trung', size: 'Nhỏ · 128×128', cost: 300,
+          s: { hp: 260, dmg: 22, def: 10, spd: 42, aps: 0.7, rng: 150 },
+          skills: [{ n: 'Chuông Thanh Tẩy · Cleansing Bell', t: 'Mỗi 5 giây gióng chuông: đồng minh trong bán kính 150 hồi 18 HP và được gỡ choáng, cháy.' }],
+          persona: 'Tu sĩ hiền lành đi cùng đoàn quân, tin rằng tiếng chuông xua được sợ hãi.',
+          read: 'Áo chùng nâu, đầu cạo đỉnh, dải khăn màu phe trên vai, gậy treo chuông đồng lớn.' },
+        { id: 'bulwark_knight', w: 320, h: 320, name: 'Bulwark Knight', vi: 'Hiệp Sĩ Giáp Gai', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 560,
+          s: { hp: 1500, dmg: 52, def: 50, spd: 30, aps: 0.6, rng: 44 },
+          skills: [{ n: 'Giáp Gai · Thorn Plate', t: 'Phản 30% sát thương cận chiến nhận vào lên kẻ đánh, bỏ qua phòng thủ.' }],
+          persona: 'Lão hiệp sĩ canh cổng thành, đứng yên như tường, ai đánh vào cũng tự chuốc đau.',
+          read: 'Giáp tấm có gai, mũ kín hình xô với mào gai, khiên tháp có gai và chim ưng, chùy gai, áo choàng màu phe.' },
+        { id: 'siege_tower', w: 640, h: 512, super: true, name: 'Siege Tower', vi: 'Tháp Công Thành', role: 'Siêu lính Thời 03', size: 'Siêu lính · 320×256', cost: 2600, note: 'Hồi 55 giây · tối đa 1 trên sân',
+          s: { hp: 4200, dmg: 150, def: 46, spd: 16, aps: 0.3, rng: 70 },
+          skills: [
+            { n: 'Búa Phá Thành · Battering Ram', t: 'Đòn đánh vào căn cứ gây gấp đôi sát thương.' },
+            { n: 'Cung Thủ Trên Tháp · Tower Archers', t: 'Mỗi 3 giây bắn 3 mũi tên vào tối đa 3 lính địch trong 340 px phía trước, mỗi mũi 36 sát thương.' }
+          ],
+          persona: 'Tòa tháp gỗ bọc thép do cả đội thợ đẩy, búa phá thành phía trước, tổ cung thủ trên nóc. Chậm nhất trận nhưng là nỗi sợ của mọi bức tường.',
+          read: 'Tháp gỗ ba tầng trên bánh lớn, tấm thép tán đinh, búa phá thành treo xích, chòi cung thủ, cờ chim ưng trên nóc.' }
+      ],
+      kit: [
+        ['Pháo Đài Đá', 'Nhà. Tháp canh đá xám, tường răng cưa, cổng song sắt, lỗ châu mai hình chữ thập, cờ chim ưng màu phe. Máu 2.560. Xây thêm 2 tầng đá có ban công gỗ viền thép.', 'base_ground'],
+        ['Nỏ Liên Hoàn', '420 vàng. 34 sát thương, 0,7 giây một phát, tầm 520, một mục tiêu.', 'turret_arbalest'],
+        ['Nỏ Thương Lớn', '620 vàng. 110 sát thương, 2,6 giây một phát, tầm 640, xuyên 3 mục tiêu.', 'turret_ballista'],
+        ['Máy Bắn Đối Trọng', '820 vàng. 160 sát thương, 5 giây một phát, tầm 760, đá nổ lan 110.', 'turret_trebuchet'],
+        ['Đàn Ưng Thép', 'Kỹ năng thời đại. 6 chim ưng thép lao xuống các lính địch đứng đầu hàng, mỗi cú 110 sát thương và choáng 1 giây. Hồi 85 giây.', null]
+      ],
+      walkNote: 'Kỵ Sĩ Thương dùng nhịp phi như chiến xa. Tháp Công Thành lăn bánh, bánh xe xoay theo tốc độ, cờ trên nóc phấp phới.',
+      superAnims: [
+        ['Ram (siêu lính)', 10, 12, 'Không', 'Búa giật lùi rồi nện tới, trúng ở frame 6.'],
+        ['Walk (siêu lính)', 8, 6, 'Có', 'Bánh xe lăn, thân tháp lắc nhẹ, cung thủ trên nóc nhấp nhô.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Steel Swordsman, Longbowman, Bell Monk'],
+        ['Vừa', '160×128', 'Lance Knight'],
+        ['Lớn', '160×160', 'Bulwark Knight'],
+        ['Siêu lính', '320×256', 'Siege Tower']
+      ]
+    },
+    { id: 'era04', num: '04', name: 'Thuốc Súng', ready: false },
+    { id: 'era05', num: '05', name: 'Công Nghiệp', ready: false },
+    { id: 'era06', num: '06', name: 'Hiện Đại', ready: false },
+    { id: 'era07', num: '07', name: 'Tương Lai', ready: false }
+  ];
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var GROUND = 544, LEFT = 90, GAP = 20;
+  var side = 'player';
+  var slots = [];
+  var cache = {};
+  var renderToken = 0;
+  var nf = function (v) { return v.toLocaleString('vi-VN'); };
+  var LABELS = [
+    ['hp', 'Máu', function (v) { return nf(v); }],
+    ['dmg', 'Sát thương', function (v) { return nf(v); }],
+    ['def', 'Phòng thủ', function (v) { return nf(v); }],
+    ['spd', 'Tốc chạy', function (v) { return nf(v) + ' px/s'; }],
+    ['aps', 'Tốc đánh', function (v) { return nf(v) + ' đòn/s'; }],
+    ['rng', 'Tầm đánh', function (v) { return nf(v) + ' px'; }]
+  ];
+  function $(id) { return document.getElementById(id); }
+  function mk(tag, attrs, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text) e.textContent = text;
+    return e;
+  }
+  function getSvg(path) {
+    if (!cache[path]) {
+      cache[path] = fetch(path).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      }).then(function (t) {
+        var root = new DOMParser().parseFromString(t, 'image/svg+xml').documentElement;
+        if (!root || root.nodeName.toLowerCase() !== 'svg') throw new Error('Not an SVG');
+        return root;
+      });
+    }
+    return cache[path];
+  }
+
+  function renderTabs(current) {
+    var nav = $('era-tabs');
+    nav.innerHTML = '';
+    ERAS.forEach(function (e) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'era-tab';
+      b.innerHTML = '<span class="n">THỜI ' + e.num + '</span><span class="t">' + e.name + '</span>' + (e.ready ? '' : '<span class="soon">Chưa thiết kế</span>');
+      if (!e.ready) b.disabled = true;
+      b.setAttribute('aria-current', String(e.id === current.id));
+      b.addEventListener('click', function () { location.hash = e.id; });
+      nav.appendChild(b);
+    });
+  }
+
+  function renderLineup(era, token) {
+    var svg = $('lineup');
+    var width = LEFT + era.units.reduce(function (a, u) { return a + u.w + GAP; }, 0);
+    svg.setAttribute('viewBox', '0 0 ' + width + ' 600');
+    svg.innerHTML = '';
+    svg.appendChild(mk('rect', { x: 0, y: GROUND, width: width, height: 56, fill: 'var(--ground)' }));
+    svg.appendChild(mk('rect', { x: 0, y: GROUND, width: width, height: 8, fill: 'var(--ground-top)' }));
+    [64, 128, 192, 256].forEach(function (h) {
+      var y = GROUND - h * 2;
+      svg.appendChild(mk('line', { x1: 70, x2: width, y1: y, y2: y, 'class': 'ruler-line' }));
+      svg.appendChild(mk('text', { x: 8, y: y + 8, 'class': 'ruler-label' }, h + ' px'));
+    });
+    slots = [];
+    var x = LEFT;
+    era.units.forEach(function (u) {
+      var y = 560 - u.h;
+      var g = mk('g', { transform: 'translate(' + x + ',' + y + ')' });
+      var img = mk('image', { width: u.w, height: u.h, href: era.art + u.id + '.svg' });
+      g.appendChild(img);
+      svg.appendChild(g);
+      svg.appendChild(mk('text', { x: x + u.w / 2, y: 584, 'text-anchor': 'middle', 'class': 'lineup-name' }, u.name));
+      var slot = { u: u, g: g, x: x, y: y };
+      slots.push(slot);
+      getSvg(era.art + u.id + '.svg').then(function (root) {
+        if (token !== renderToken) return;
+        var inner = document.importNode(root, true);
+        inner.setAttribute('width', u.w); inner.setAttribute('height', u.h);
+        g.replaceChild(inner, img);
+      }).catch(function () {});
+      x += u.w + GAP;
+    });
+  }
+
+  function renderPlates(era, token) {
+    var plates = $('plates');
+    plates.innerHTML = '';
+    era.units.forEach(function (u) {
+      var el = document.createElement('article');
+      el.className = 'plate' + (u.super ? ' super' : '');
+      var stats = LABELS.map(function (l) {
+        var v = u.s[l[0]], cap = era.max[l[0]], pct = Math.min(v / cap, 1) * 100, over = v > cap;
+        return '<dt>' + l[1] + '</dt><dd class="bar-cell"><div class="bar' + (over ? ' over' : '') + '"><span style="width:' + pct + '%"></span></div></dd><dd>' + l[2](v) + '</dd>';
+      }).join('');
+      var skills = u.skills.map(function (s) {
+        return '<div class="skill"><span class="k">' + (u.super ? 'Kỹ năng siêu lính' : 'Kỹ năng đặc trưng') + '</span><strong>' + s.n + '</strong><p>' + s.t + '</p></div>';
+      }).join('');
+      el.innerHTML =
+        '<div class="art-box"><img src="' + era.art + u.id + '.svg" alt="Concept ' + u.name + '"></div>' +
+        '<div class="plate-body"><div class="col">' +
+          '<div class="title-row"><span class="name">' + u.name + '</span><span class="vi">' + u.vi + '</span></div>' +
+          '<div class="tags"><span class="tag">' + u.role + '</span><span class="tag">' + u.size + '</span>' +
+            '<span class="tag cost">' + nf(u.cost) + ' Battle Gold</span>' + (u.note ? '<span class="tag">' + u.note + '</span>' : '') + '</div>' +
+          '<dl class="stats">' + stats + '</dl></div>' +
+          '<div class="col">' + skills +
+          '<div class="notes"><div><b>Tính cách</b><p>' + u.persona + '</p></div><div><b>Nhận diện silhouette</b><p>' + u.read + '</p></div></div></div>' +
+        '</div>';
+      plates.appendChild(el);
+      var box = el.querySelector('.art-box');
+      getSvg(era.art + u.id + '.svg').then(function (root) {
+        if (token !== renderToken) return;
+        var card = document.importNode(root, true);
+        card.removeAttribute('width'); card.removeAttribute('height');
+        card.setAttribute('role', 'img'); card.setAttribute('aria-label', 'Concept ' + u.name);
+        box.replaceChild(card, box.firstElementChild);
+      }).catch(function () {});
+    });
+  }
+
+  function renderEra(era) {
+    renderToken += 1;
+    var token = renderToken;
+    renderTabs(era);
+    $('era-eyebrow').textContent = 'Thời ' + era.num + ' / 07';
+    $('era-title').innerHTML = era.name + '<small>' + era.en + '</small>';
+    $('era-lead').textContent = era.lead;
+    $('era-silhouette').textContent = era.silhouette;
+    $('palette').innerHTML = era.palette.concat(TEAM_SWATCHES).map(function (p) {
+      return '<div class="swatch"><div class="chip"><span style="background:' + p[1] + '"></span><span style="background:' + p[2] + '"></span></div>' +
+        '<span>' + p[0] + '</span><code>' + p[1] + ' · ' + p[2] + '</code></div>';
+    }).join('');
+    $('kit').innerHTML = era.kit.map(function (k) {
+      var art = k[2] ? '<div class="kit-art"><img src="' + era.art + k[2] + '.svg" alt="Concept ' + k[0] + '"></div>' : '';
+      return '<div class="rule kit-card">' + art + '<h3>' + k[0] + '</h3><p>' + k[1] + '</p></div>';
+    }).join('');
+    var rows = BASE_ANIMS.map(function (a) { return a[4] ? a : [a[0], a[1], a[2], a[3], era.walkNote]; });
+    $('anim-rows').innerHTML = rows.map(function (a) {
+      return '<tr><td>' + a[0] + '</td><td class="num">' + a[1] + '</td><td class="num">' + a[2] + '</td><td>' + a[3] + '</td><td>' + a[4] + '</td></tr>';
+    }).join('') + era.superAnims.map(function (a) {
+      return '<tr class="super-row"><td>' + a[0] + '</td><td class="num">' + a[1] + '</td><td class="num">' + a[2] + '</td><td>' + a[3] + '</td><td>' + a[4] + '</td></tr>';
+    }).join('');
+    $('frame-rows').innerHTML = era.frames.map(function (f) {
+      return '<tr><td>' + f[0] + '</td><td class="num">' + f[1] + '</td><td>' + f[2] + '</td></tr>';
+    }).join('');
+    renderLineup(era, token);
+    renderPlates(era, token);
+    applySide();
+  }
+
+  function applySide() {
+    var c = SIDES[side];
+    document.documentElement.style.setProperty('--team', c.team);
+    document.documentElement.style.setProperty('--team-dark', c.dark);
+    document.body.classList.toggle('side-enemy', side === 'enemy');
+    $('side-player').setAttribute('aria-pressed', String(side === 'player'));
+    $('side-enemy').setAttribute('aria-pressed', String(side === 'enemy'));
+    slots.forEach(function (s) {
+      s.g.setAttribute('transform', side === 'enemy'
+        ? 'translate(' + (s.x + s.u.w) + ',' + s.y + ') scale(-1,1)'
+        : 'translate(' + s.x + ',' + s.y + ')');
+    });
+  }
+
+  function eraFromHash() {
+    var id = (location.hash || '').replace('#', '');
+    var found = ERAS.filter(function (e) { return e.id === id && e.ready; })[0];
+    return found || ERAS[0];
+  }
+
+  $('side-player').addEventListener('click', function () { side = 'player'; applySide(); });
+  $('side-enemy').addEventListener('click', function () { side = 'enemy'; applySide(); });
+  window.addEventListener('hashchange', function () { renderEra(eraFromHash()); });
+  renderEra(eraFromHash());
+})();
+</script>

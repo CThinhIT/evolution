@@ -1,0 +1,33 @@
+{
+  "realms": [
+    {
+      "id": "mortal_realm",
+      "name": "Hạ Giới",
+      "order": 1,
+      "playable": true,
+      "eraIds": [
+        "mortal_era01",
+        "mortal_era02",
+        "mortal_era03",
+        "mortal_era04",
+        "mortal_era05",
+        "mortal_era06",
+        "mortal_era07"
+      ]
+    },
+    {
+      "id": "celestial_realm",
+      "name": "Thiên Giới",
+      "order": 2,
+      "playable": false,
+      "eraIds": []
+    },
+    {
+      "id": "infernal_realm",
+      "name": "Địa Ngục",
+      "order": 3,
+      "playable": false,
+      "eraIds": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Bronze Colossus (super unit) – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peColossusFurnace">
+      <stop offset="0" stop-color="#FFE38A"/>
+      <stop offset="0.55" stop-color="#FFB23E"/>
+      <stop offset="1" stop-color="#FF6A2B"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="340 496" data-parent="none">
+    <ellipse cx="340" cy="496" rx="150" ry="13" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="halo" data-pivot="326 96" data-parent="head">
+      <!-- sun halo -->
+      <path d="M404 96 L382 111 L393.5 135 L367 137 L365 163.5 L341 152 L326 174 L311 152 L287 163.5 L285 137 L258.5 135 L270 111 L248 96 L270 81 L258.5 57 L285 55 L287 28.5 L311 40 L326 18 L341 40 L365 28.5 L367 55 L393.5 57 L382 81 Z" fill="#F7C548"/>
+      <circle cx="326" cy="96" r="44" fill="#FFE38A" stroke-width="4"/>
+    </g>
+    <g data-part="armBack" data-pivot="272 160" data-parent="body">
+      <!-- far arm -->
+      <path d="M272 160 Q236 222 238 286" fill="none" stroke-width="46"/>
+      <path d="M272 160 Q236 222 238 286" fill="none" stroke="#9A6526" stroke-width="36"/>
+      <circle cx="238" cy="292" r="26" fill="#9A6526"/>
+    </g>
+    <g data-part="legBack" data-pivot="306 320">
+      <!-- far leg -->
+      <path d="M282 320 L330 320 L310 410 L292 478 L246 478 L258 410 Z" fill="#9A6526"/>
+      <path d="M232 496 Q232 474 254 470 L298 472 Q314 484 308 496 Z" fill="#9A6526"/>
+    </g>
+    <g data-part="legFront" data-pivot="334 320">
+      <!-- near leg -->
+      <path d="M310 322 L360 318 L400 404 L414 476 L366 478 L352 410 Z" fill="#D19A4A"/>
+      <path d="M356 496 Q356 474 380 470 L426 472 Q444 484 436 496 Z" fill="#D19A4A"/>
+      <circle cx="376" cy="408" r="16" fill="#F2CB82"/>
+      <path d="M364 440 L404 436 M370 456 L410 452" fill="none" stroke="#9A6526" stroke-width="4"/>
+    </g>
+    <g data-part="body" data-pivot="330 300">
+      <!-- torso -->
+      <path d="M262 170 Q260 140 296 132 L360 132 Q398 140 396 176 L384 296 Q330 312 276 296 Z" fill="#D19A4A"/>
+      <path d="M278 270 Q330 284 386 270 L384 296 Q330 312 276 296 Z" fill="#9A6526" stroke="none"/>
+      <path d="M262 170 Q260 140 296 132 L360 132 Q398 140 396 176 L384 296 Q330 312 276 296 Z" fill="none"/>
+      <path d="M290 150 L350 146" fill="none" stroke="#F2CB82" stroke-width="6"/>
+      <circle cx="282" cy="180" r="4" fill="#9A6526" stroke="none"/>
+      <circle cx="378" cy="180" r="4" fill="#9A6526" stroke="none"/>
+      <circle cx="286" cy="256" r="4" fill="#9A6526" stroke="none"/>
+      <circle cx="374" cy="256" r="4" fill="#9A6526" stroke="none"/>
+      <!-- furnace chest -->
+      <circle cx="330" cy="214" r="38" fill="#2A1B12"/>
+      <circle cx="330" cy="214" r="30" fill="url(#peColossusFurnace)" stroke="none"/>
+      <path d="M314 188 L314 240 M330 184 L330 244 M346 188 L346 240" fill="none" stroke="#9A6526" stroke-width="6"/>
+      <circle cx="330" cy="214" r="38" fill="none" stroke="#D19A4A" stroke-width="5"/>
+      <!-- belt + team loincloth -->
+      <path d="M280 300 L372 300 L380 362 L352 354 L330 372 L306 354 L278 364 Z" class="pe-team"/>
+      <path d="M330 306 L330 368" fill="none" class="pe-team-ds" stroke-width="4"/>
+      <rect x="272" y="286" width="108" height="24" rx="6" fill="#D19A4A"/>
+      <circle cx="326" cy="298" r="9" fill="#F7C548" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="330 154" data-parent="body">
+      <!-- head -->
+      <path d="M296 128 Q292 82 330 78 Q368 80 366 122 Q366 150 332 154 Q298 152 296 128 Z" fill="#D19A4A"/>
+      <path d="M306 132 Q312 168 334 170 Q358 166 364 134 Q350 146 334 146 Q318 146 306 132 Z" fill="#9A6526"/>
+      <circle cx="318" cy="152" r="5" fill="none" stroke-width="3"/>
+      <circle cx="334" cy="160" r="5" fill="none" stroke-width="3"/>
+      <circle cx="350" cy="152" r="5" fill="none" stroke-width="3"/>
+      <path d="M332 108 L356 106" fill="none" stroke-width="10"/>
+      <path d="M332 108 L356 106" fill="none" stroke="#FFB23E" stroke-width="5"/>
+      <path d="M326 96 Q342 88 362 94" fill="none" stroke-width="5"/>
+      <path d="M362 112 Q372 118 364 126" fill="#D19A4A"/>
+      <path d="M304 98 Q312 86 324 84" fill="none" stroke="#F2CB82" stroke-width="5"/>
+    </g>
+    <g data-part="weapon" data-pivot="472 242" data-parent="armFront">
+      <!-- great spear + team pennant -->
+      <path d="M492 470 L452 64" fill="none" stroke-width="20"/>
+      <path d="M492 470 L452 64" fill="none" stroke="#A06C3E" stroke-width="12"/>
+      <path d="M488 420 L470 422 M462 140 L452 141" fill="none" stroke="#D19A4A" stroke-width="10"/>
+      <path d="M452 66 Q428 40 446 8 Q468 40 452 66 Z" fill="#D19A4A"/>
+      <path d="M448 82 L398 94 L412 106 L396 120 L446 114 Z" class="pe-team"/>
+    </g>
+    <g data-part="armFront" data-pivot="398 178" data-parent="body">
+      <!-- near arm + fist -->
+      <path d="M398 178 Q440 210 468 238" fill="none" stroke-width="48"/>
+      <path d="M398 178 Q440 210 468 238" fill="none" stroke="#D19A4A" stroke-width="38"/>
+      <circle cx="472" cy="242" r="27" fill="#D19A4A"/>
+      <path d="M460 230 L484 230 M458 244 L486 244" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="shoulderPlate" data-pivot="398 178" data-parent="body">
+      <!-- shoulder plate -->
+      <path d="M372 152 Q410 136 432 166 Q430 194 406 198 Q380 186 372 152 Z" fill="#F2CB82"/>
+      <path d="M384 164 Q406 156 420 170" fill="none" stroke="#9A6526" stroke-width="4"/>
+    </g>
+    <g data-part="embers" data-pivot="330 214" data-parent="body">
+      <!-- embers -->
+      <circle cx="384" cy="232" r="4" fill="#FFE38A" stroke="none"/>
+      <circle cx="300" cy="244" r="3" fill="#FFE38A" stroke="none"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Bronze Spearman – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="130 240" data-parent="none">
+    <ellipse cx="130" cy="240" rx="62" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs, greaves, sandals -->
+    <g data-part="legBack" data-pivot="112 176">
+      <path d="M112 176 L106 228" fill="none" stroke-width="22"/>
+      <path d="M112 176 L106 228" fill="none" stroke="#C47F55" stroke-width="14"/>
+      <path d="M97 196 L117 196 L115 224 L99 224 Z" fill="#9A6526"/>
+      <path d="M92 238 Q92 228 104 228 L116 230 Q120 236 118 238 Z" fill="#6A4124"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 176">
+      <path d="M136 176 L146 228" fill="none" stroke-width="22"/>
+      <path d="M136 176 L146 228" fill="none" stroke="#E7A374" stroke-width="14"/>
+      <path d="M137 196 L156 194 L158 222 L142 224 Z" fill="#D19A4A"/>
+      <path d="M138 238 Q138 228 150 228 L162 230 Q168 236 164 238 Z" fill="#8E5B34"/>
+    </g>
+    <g data-part="body" data-pivot="124 172">
+      <!-- team skirt + belt -->
+      <path d="M96 158 L150 158 L156 190 L144 186 L134 192 L122 186 L110 192 L98 186 L92 190 Z" class="pe-team"/>
+      <path d="M110 162 L110 186 M122 162 L122 184 M134 162 L134 188 M144 162 L145 184" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <rect x="94" y="152" width="58" height="10" rx="3" fill="#8E5B34"/>
+      <!-- bronze cuirass -->
+      <path d="M98 110 Q98 98 112 98 L138 98 Q150 100 150 112 L148 158 Q124 164 98 158 Z" fill="#D19A4A"/>
+      <path d="M100 140 Q124 148 149 140 L148 158 Q124 164 98 158 Z" fill="#9A6526" stroke="none"/>
+      <path d="M98 110 Q98 98 112 98 L138 98 Q150 100 150 112 L148 158 Q124 164 98 158 Z" fill="none"/>
+      <path d="M106 122 Q114 128 122 122 Q130 128 140 122" fill="none" stroke="#9A6526" stroke-width="3"/>
+      <path d="M106 108 L120 106" fill="none" stroke="#F2CB82" stroke-width="4"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- head -->
+      <path d="M110 70 Q110 46 132 44 Q152 44 156 64 Q160 80 152 88 Q142 96 130 94 Q112 90 110 70 Z" fill="#E7A374"/>
+      <path d="M126 84 Q130 102 144 100 Q156 94 156 80 Q148 90 136 88 Z" fill="#3A2418"/>
+      <path d="M140 74 L152 73" fill="none" stroke="#3A2418" stroke-width="4"/>
+      <ellipse cx="146" cy="78" rx="4" ry="4.5" fill="#FFFFFF" stroke-width="2.5"/>
+      <circle cx="148" cy="79" r="2.2" fill="#2A1B12" stroke="none"/>
+      <path d="M156 76 Q164 82 156 88" fill="#E7A374"/>
+      <!-- crested bronze helmet -->
+      <path d="M100 52 Q104 12 134 10 Q164 12 162 42 Q150 28 134 28 Q116 30 108 54 Z" class="pe-team"/>
+      <path d="M114 36 Q124 22 140 20 M120 44 Q130 32 146 30" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M106 70 Q104 38 132 36 Q160 36 160 64 Q146 60 132 60 Q116 62 106 70 Z" fill="#D19A4A"/>
+      <path d="M106 66 L104 86 L117 84 L117 66 Z" fill="#9A6526"/>
+      <path d="M146 62 L155 62 L153 82 L145 80 Z" fill="#D19A4A"/>
+      <path d="M116 46 Q130 40 146 44" fill="none" stroke="#F2CB82" stroke-width="4"/>
+    </g>
+    <g data-part="armBack" data-pivot="150 112" data-parent="body">
+      <!-- round shield (far arm) with sun emblem -->
+      <circle cx="160" cy="138" r="40" fill="#D19A4A"/>
+      <circle cx="160" cy="138" r="31" class="pe-team" stroke-width="3"/>
+      <path d="M160 116 L160 122 M160 154 L160 160 M138 138 L144 138 M176 138 L182 138 M145 123 L149 127 M171 149 L175 153 M175 123 L171 127 M149 149 L145 153" fill="none" stroke="#F7C548" stroke-width="4"/>
+      <circle cx="160" cy="138" r="10" fill="#F7C548" stroke-width="3"/>
+      <circle cx="160" cy="103" r="2.5" fill="#9A6526" stroke="none"/>
+      <circle cx="195" cy="138" r="2.5" fill="#9A6526" stroke="none"/>
+      <circle cx="160" cy="173" r="2.5" fill="#9A6526" stroke="none"/>
+    </g>
+    <g data-part="weapon" data-pivot="130 147" data-parent="armFront">
+      <!-- long spear over the shield -->
+      <path d="M36 172 L234 119" fill="none" stroke-width="8"/>
+      <path d="M36 172 L234 119" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M252 114 L232 112 L236 125 Z" fill="#D19A4A" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 108" data-parent="body">
+      <!-- near arm -->
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke-width="20"/>
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke="#E7A374" stroke-width="13"/>
+      <path d="M112 128 L124 126" fill="none" stroke="#D19A4A" stroke-width="5"/>
+      <circle cx="130" cy="147" r="8" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

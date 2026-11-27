@@ -1,0 +1,199 @@
+{
+ "name": "lance_knight",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    156,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    208,
+    16
+   ],
+   "offset": [
+    52,
+    232
+   ]
+  },
+  {
+   "name": "legFarRear",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    106,
+    170
+   ],
+   "rect": [
+    212,
+    2,
+    30,
+    80
+   ],
+   "offset": [
+    85,
+    161
+   ]
+  },
+  {
+   "name": "legFarFront",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    206,
+    168
+   ],
+   "rect": [
+    244,
+    2,
+    37,
+    81
+   ],
+   "offset": [
+    197,
+    159
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    84,
+    140
+   ],
+   "rect": [
+    283,
+    2,
+    38,
+    54
+   ],
+   "offset": [
+    52,
+    130
+   ]
+  },
+  {
+   "name": "horse",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    156,
+    150
+   ],
+   "rect": [
+    323,
+    2,
+    154,
+    87
+   ],
+   "offset": [
+    78,
+    99
+   ]
+  },
+  {
+   "name": "legNearRear",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    118,
+    174
+   ],
+   "rect": [
+    479,
+    2,
+    28,
+    78
+   ],
+   "offset": [
+    101,
+    164
+   ]
+  },
+  {
+   "name": "legNearFront",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    214,
+    172
+   ],
+   "rect": [
+    509,
+    2,
+    27,
+    78
+   ],
+   "offset": [
+    201,
+    162
+   ]
+  },
+  {
+   "name": "horseHead",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    214,
+    118
+   ],
+   "rect": [
+    538,
+    2,
+    85,
+    108
+   ],
+   "offset": [
+    200,
+    24
+   ]
+  },
+  {
+   "name": "rider",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    150,
+    104
+   ],
+   "rect": [
+    625,
+    2,
+    76,
+    157
+   ],
+   "offset": [
+    120,
+    5
+   ]
+  },
+  {
+   "name": "lanceArm",
+   "parent": "rider",
+   "detached": false,
+   "pivot": [
+    148,
+    66
+   ],
+   "rect": [
+    703,
+    2,
+    222,
+    84
+   ],
+   "offset": [
+    98,
+    22
+   ]
+  }
+ ]
+}

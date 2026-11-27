@@ -1,0 +1,147 @@
+import 'dart:ui' as ui;
+
+import 'package:flame/components.dart';
+
+import '../../../../core/theme/game_palette.dart';
+import '../../../../data/config/models/turret_config.dart';
+import '../../domain/entities/battle_side.dart';
+import '../animation/rig_animator.dart';
+import '../game/battle_colors.dart';
+import 'combat_target.dart';
+
+/// A turret standing on one base level. Firing logic lives in TurretSystem;
+/// this class keeps its timers, plays the fire clip and draws beams.
+class TurretComponent extends PositionComponent implements ShotOrigin {
+  TurretComponent({
+    required this.config,
+    required this.side,
+    required this.animator,
+    required Vector2 standPoint,
+  }) : super(
+         position: standPoint,
+         size: animator == null
+             ? Vector2(_fallbackWidth, _fallbackHeight)
+             : Vector2(animator.rig.width * animator.rig.scale, animator.rig.height * animator.rig.scale),
+         anchor: Anchor.bottomCenter,
+         priority: 6,
+       );
+
+  static const double _fallbackWidth = 100;
+  static const double _fallbackHeight = 80;
+
+  /// Default muzzle in rig units when the art has no `data-muzzle`.
+  static const ui.Offset _defaultMuzzle = ui.Offset(150, 70);
+
+  final TurretConfig config;
+  final BattleSide side;
+  final RigAnimator? animator;
+
+  /// Seconds until the next shot (or beam tick).
+  double cooldown = 0;
+
+  /// Beam turrets: the unit being burned and for how long.
+  CombatTarget? beamTarget;
+  double beamSeconds = 0;
+
+  bool _firing = false;
+  bool _removed = false;
+
+  final ui.Paint _paint = ui.Paint()..filterQuality = ui.FilterQuality.medium;
+  late final ui.Paint _placeholder = ui.Paint()..color = side.teamColor;
+  final ui.Paint _outline = ui.Paint()
+    ..color = GamePalette.ink
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 3;
+  final ui.Paint _beamGlow = ui.Paint()
+    ..color = GamePalette.amberLight.withValues(alpha: 0.45)
+    ..strokeWidth = 14
+    ..strokeCap = ui.StrokeCap.round;
+  final ui.Paint _beamCore = ui.Paint()
+    ..color = GamePalette.sun
+    ..strokeWidth = 5
+    ..strokeCap = ui.StrokeCap.round;
+
+  @override
+  bool get isAlive => !_removed;
+
+  /// Muzzle in local coordinates, following the arm's current pose (the
+  /// boulder of a lever catapult leaves from where the swing has carried it).
+  ui.Offset get _localMuzzle {
+    final animator = this.animator;
+    final rig = animator?.rig;
+    final rest = rig == null ? _defaultMuzzle : rig.metaPoint('muzzle', _defaultMuzzle);
+    final posed = animator == null ? rest : animator.transformPoint('arm', rest);
+    final scale = rig?.scale ?? 0.5;
+    final x = posed.dx * scale;
+    return ui.Offset(side == BattleSide.enemy ? width - x : x, posed.dy * scale);
+  }
+
+  @override
+  Vector2 get muzzlePosition {
+    final local = _localMuzzle;
+    return Vector2(position.x - width / 2 + local.dx, position.y - height + local.dy);
+  }
+
+  @override
+  void onLoad() => animator?.play('idle');
+
+  /// Takes the turret off the base (sold). Shots already released still land.
+  void retire() {
+    _removed = true;
+    beamTarget = null;
+    removeFromParent();
+  }
+
+  /// Starts the fire clip so its impact lines up with the release.
+  void playFire() {
+    final animator = this.animator;
+    if (animator == null) return;
+    final clip = animator.clip('attack');
+    final impact = (clip?.impact ?? 0.1) * (clip?.duration ?? 0.5);
+    final windup = config.windup;
+    // A short blend keeps the recoil snappy while easing out of idle.
+    animator.play('attack', speed: windup > 0 && impact > 0 ? impact / windup : 1, restart: true, blend: 0.04);
+    _firing = true;
+  }
+
+  @override
+  void update(double dt) {
+    super.update(dt);
+    final animator = this.animator;
+    if (animator == null) return;
+    if (_firing && animator.isFinished) {
+      _firing = false;
+      animator.play('idle');
+    }
+    animator.update(dt);
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    canvas.save();
+    if (side == BattleSide.enemy) {
+      canvas
+        ..translate(width, 0)
+        ..scale(-1, 1);
+    }
+    final animator = this.animator;
+    if (animator != null) {
+      animator.render(canvas, _paint);
+    } else {
+      final body = ui.RRect.fromLTRBR(width * 0.2, height * 0.3, width * 0.8, height, const ui.Radius.circular(8));
+      canvas
+        ..drawRRect(body, _placeholder)
+        ..drawRRect(body, _outline);
+    }
+    canvas.restore();
+
+    final target = beamTarget;
+    if (target != null && target.isAlive) {
+      final muzzle = _localMuzzle;
+      final end = ui.Offset(target.frontX - (position.x - width / 2), target.aimY - (position.y - height));
+      canvas
+        ..drawLine(muzzle, end, _beamGlow)
+        ..drawLine(muzzle, end, _beamCore);
+    }
+  }
+}

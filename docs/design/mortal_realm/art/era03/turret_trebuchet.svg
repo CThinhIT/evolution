@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="22 114">
+  <title>Counterweight Trebuchet (Máy Bắn Đối Trọng) – turret – concept (Project Evolution, Mortal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (wheeled base, A-frame, team pennant) + arm (throwing beam with the counterweight box and the sling;
+       fires by swinging clockwise, the long end flipping up and over). Muzzle = stone in the sling (rest pose, moves with the arm). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- far upright -->
+      <path d="M128 124 L110 58" fill="none" stroke-width="13"/>
+      <path d="M128 124 L110 58" fill="none" stroke="#74492A" stroke-width="7"/>
+      <!-- base beam -->
+      <rect x="18" y="118" width="164" height="16" rx="6" fill="#A06C3E"/>
+      <path d="M28 128 L172 128" fill="none" stroke="#74492A" stroke-width="4"/>
+      <path d="M18 118 L32 118 L32 134 L18 134 Z M168 118 L182 118 L182 134 L168 134 Z" fill="#8F98A3"/>
+      <!-- near A-frame -->
+      <path d="M78 124 L110 58 M146 124 L110 58" fill="none" stroke-width="15"/>
+      <path d="M78 124 L110 58 M146 124 L110 58" fill="none" stroke="#A06C3E" stroke-width="8"/>
+      <path d="M92 96 L128 96" fill="none" stroke-width="10"/>
+      <path d="M92 96 L128 96" fill="none" stroke="#74492A" stroke-width="4"/>
+      <!-- team pennant at the apex -->
+      <path d="M110 54 L110 26" fill="none" stroke-width="5"/>
+      <path d="M110 26 L138 32 L124 38 L138 44 L110 46 Z" class="pe-team" stroke-width="3"/>
+      <!-- wheels -->
+      <circle cx="44" cy="142" r="14" fill="#74492A"/>
+      <circle cx="44" cy="142" r="8.5" fill="#A06C3E" stroke-width="3"/>
+      <circle cx="44" cy="142" r="3.5" fill="#D6DCE2" stroke-width="2.5"/>
+      <circle cx="156" cy="142" r="14" fill="#74492A"/>
+      <circle cx="156" cy="142" r="8.5" fill="#A06C3E" stroke-width="3"/>
+      <circle cx="156" cy="142" r="3.5" fill="#D6DCE2" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="110 58" data-parent="mount">
+      <!-- sling rope + pouch with a stone -->
+      <path d="M30 98 Q20 104 22 108" fill="none" stroke="#6A4124" stroke-width="3"/>
+      <circle cx="22" cy="114" r="9" fill="#8C8577"/>
+      <path d="M12 112 Q22 126 32 112" fill="#8E5B34" stroke-width="3"/>
+      <!-- throwing beam -->
+      <path d="M150 37 L28 100" fill="none" stroke-width="15"/>
+      <path d="M150 37 L28 100" fill="none" stroke="#A06C3E" stroke-width="9"/>
+      <path d="M146 37 L34 94" fill="none" stroke="#C08A57" stroke-width="2.5"/>
+      <path d="M70 78.4 L62 82.6 M100 63 L92 67" fill="none" stroke="#6E7782" stroke-width="12" stroke-linecap="butt"/>
+      <path d="M70 78.4 L62 82.6 M100 63 L92 67" fill="none" stroke="#8F98A3" stroke-width="7" stroke-linecap="butt"/>
+      <!-- counterweight box hanging from the short end -->
+      <path d="M146 40 L146 48 M154 36 L154 48" fill="none" stroke="#6E7782" stroke-width="3"/>
+      <path d="M132 48 L168 48 L166 80 L134 80 Z" fill="#74492A"/>
+      <path d="M133 60 L167 60 M134 70 L166 70" fill="none" stroke="#8F98A3" stroke-width="4"/>
+      <path d="M138 50 Q146 42 154 46 Q162 42 166 50 Z" fill="#B9B2A4" stroke-width="3"/>
+      <!-- axle cap -->
+      <circle cx="110" cy="58" r="7" fill="#D6DCE2" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Longbowman – concept (Project Evolution, Mortal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="132 240" data-parent="none">
+    <ellipse cx="132" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="130 152" data-parent="body">
+      <!-- quiver at the hip, team fletchings -->
+      <path d="M92 122 L108 116 L124 176 L108 182 Z" fill="#8E5B34"/>
+      <path d="M95 128 L110 123" fill="none" stroke="#6A4124" stroke-width="3"/>
+      <path d="M96 120 L86 100 L100 114 M102 118 L96 96 L107 112 M108 116 L106 94 L113 110" class="pe-team" stroke-width="3"/>
+    </g>
+    <!-- wool hose + leather boots -->
+    <g data-part="legBack" data-pivot="118 160">
+      <path d="M118 160 L104 228" fill="none" stroke-width="20"/>
+      <path d="M118 160 L104 228" fill="none" stroke="#6F6250" stroke-width="13"/>
+      <path d="M98 204 L114 206 L110 228 L96 226 Z" fill="#6A4124"/>
+      <path d="M90 238 Q90 228 102 228 L114 230 Q118 236 116 238 Z" fill="#6A4124"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 160">
+      <path d="M138 160 L156 228" fill="none" stroke-width="20"/>
+      <path d="M138 160 L156 228" fill="none" stroke="#8F8068" stroke-width="13"/>
+      <path d="M147 204 L162 200 L166 224 L152 228 Z" fill="#8E5B34"/>
+      <path d="M148 238 Q148 228 160 228 L172 230 Q178 236 174 238 Z" fill="#8E5B34"/>
+    </g>
+    <g data-part="body" data-pivot="130 152">
+      <!-- quilted gambeson skirt -->
+      <path d="M106 148 L152 148 L158 188 L100 188 Z" fill="#D9C7A3"/>
+      <path d="M116 152 L113 186 M128 152 L128 186 M140 152 L143 186" fill="none" stroke="#B39F78" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="142 104" data-parent="body">
+      <!-- far arm (holds the bow) -->
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke-width="18"/>
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke="#B39F78" stroke-width="11"/>
+      <path d="M170 102 L172 114" fill="none" stroke="#8E5B34" stroke-width="5"/>
+    </g>
+    <g data-part="body_2" data-pivot="130 152" data-parent="body">
+      <!-- quilted gambeson torso -->
+      <path d="M108 100 Q108 92 118 92 L142 92 Q152 94 152 104 L150 152 Q130 158 110 152 Z" fill="#D9C7A3"/>
+      <path d="M110 134 Q130 140 151 134 L150 152 Q130 158 110 152 Z" fill="#B39F78" stroke="none"/>
+      <path d="M108 100 Q108 92 118 92 L142 92 Q152 94 152 104 L150 152 Q130 158 110 152 Z" fill="none"/>
+      <path d="M120 96 L118 150 M132 95 L132 152 M144 97 L145 150" fill="none" stroke="#B39F78" stroke-width="3"/>
+      <rect x="106" y="144" width="48" height="9" rx="3" fill="#8E5B34"/>
+      <path d="M112 96 L150 140" fill="none" stroke="#6A4124" stroke-width="5"/>
+    </g>
+    <g data-part="head" data-pivot="136 92" data-parent="body">
+      <!-- long hood tail (liripipe) -->
+      <path d="M114 50 Q88 52 76 96 Q90 92 100 74 Q106 64 116 62 Z" class="pe-team"/>
+      <path d="M104 58 Q90 66 82 88" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- face -->
+      <path d="M118 66 Q118 46 136 44 Q154 44 156 62 Q160 76 154 84 Q146 92 136 92 Q120 88 118 66 Z" fill="#E7A374"/>
+      <path d="M142 66 L153 65" fill="none" stroke-width="3"/>
+      <circle cx="149" cy="69" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M156 66 Q163 71 156 77" fill="#E7A374"/>
+      <path d="M146 84 Q151 86 155 82" fill="none" stroke-width="2.5"/>
+      <path d="M124 86 Q130 94 140 92" fill="none" stroke="#C47F55" stroke-width="3"/>
+      <!-- team hood with a pointed brim and dagged shoulder cape -->
+      <path d="M112 72 Q108 34 136 32 Q162 32 164 58 L156 60 Q150 46 136 46 Q122 48 120 68 Z" class="pe-team"/>
+      <path d="M120 40 Q134 34 152 38" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M106 92 Q104 74 116 70 L120 90 L132 98 L120 104 L110 100 Z" class="pe-team"/>
+      <path d="M112 92 L118 104 L124 98 L130 104" fill="none" class="pe-team-ds" stroke-width="3"/>
+    </g>
+    <g data-part="bow" data-pivot="188 108" data-parent="armBack">
+      <!-- yew longbow, taller than its owner -->
+      <path d="M176 12 Q170 10 172 18 Q206 50 198 108 Q206 166 172 198 Q170 206 176 204" fill="none" stroke-width="10"/>
+      <path d="M176 12 Q170 10 172 18 Q206 50 198 108 Q206 166 172 198 Q170 206 176 204" fill="none" stroke="#C08A57" stroke-width="5.5"/>
+      <path d="M194 100 L204 100 L204 116 L194 116 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M173 16 L132 99 L173 200" fill="none" stroke="#2A1B12" stroke-width="1.6"/>
+    </g>
+    <g data-part="arrow" data-pivot="132 99" data-parent="armFront">
+      <!-- arrow with a steel bodkin head -->
+      <path d="M124 100 L216 102" fill="none" stroke-width="6"/>
+      <path d="M124 100 L216 102" fill="none" stroke="#A06C3E" stroke-width="2.5"/>
+      <path d="M230 102 L214 96 L214 108 Z" fill="#A9B2BC" stroke-width="2.5"/>
+      <path d="M124 100 L114 93 L132 97 Z M124 100 L114 107 L132 103 Z" class="pe-team" stroke-width="2"/>
+    </g>
+    <g data-part="bowHand" data-pivot="188 108" data-parent="armBack">
+      <circle cx="188" cy="108" r="7" fill="#8E5B34"/>
+    </g>
+    <g data-part="armFront" data-pivot="122 106" data-parent="body">
+      <!-- near arm drawing the string -->
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke-width="18"/>
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke="#D9C7A3" stroke-width="11"/>
+      <path d="M108 97 L110 108" fill="none" stroke="#8E5B34" stroke-width="5"/>
+      <circle cx="132" cy="99" r="7" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

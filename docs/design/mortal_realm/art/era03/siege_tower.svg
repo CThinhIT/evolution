@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Siege Tower (super unit) – concept (Project Evolution, Mortal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Parts: wheelBack, archers (peek through the crenels, drawn under the tower), body (tower), banner,
+       ram (hangs from the front beam, pivot at the chains), wheelFront. -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="250" ry="12" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="wheelBack" data-pivot="236 450" data-parent="body">
+      <circle cx="236" cy="450" r="42" fill="none" stroke-width="18"/>
+      <circle cx="236" cy="450" r="42" fill="none" stroke="#5A3A20" stroke-width="10"/>
+      <path d="M236 410 L236 490 M196 450 L276 450 M208 422 L264 478 M208 478 L264 422" fill="none" stroke-width="9"/>
+      <path d="M236 410 L236 490 M196 450 L276 450 M208 422 L264 478 M208 478 L264 422" fill="none" stroke="#5A3A20" stroke-width="4.5"/>
+      <circle cx="236" cy="450" r="10" fill="#6E7782"/>
+    </g>
+    <g data-part="archers" data-pivot="300 104" data-parent="body">
+      <!-- two archers in kettle hats behind the crenels, a bow sticking up -->
+      <path d="M372 52 Q392 80 376 112" fill="none" stroke-width="7"/>
+      <path d="M372 52 Q392 80 376 112" fill="none" stroke="#C08A57" stroke-width="3.5"/>
+      <circle cx="222" cy="104" r="12" fill="#E7A374"/>
+      <path d="M204 96 Q222 74 240 96 Z" fill="#A9B2BC"/>
+      <path d="M200 96 L244 96" fill="none" stroke-width="7"/>
+      <path d="M200 96 L244 96" fill="none" stroke="#6E7782" stroke-width="3"/>
+      <circle cx="227" cy="104" r="2" fill="#2A1B12" stroke="none"/>
+      <circle cx="360" cy="104" r="12" fill="#E7A374"/>
+      <path d="M342 96 Q360 74 378 96 Z" fill="#A9B2BC"/>
+      <path d="M338 96 L382 96" fill="none" stroke-width="7"/>
+      <path d="M338 96 L382 96" fill="none" stroke="#6E7782" stroke-width="3"/>
+      <circle cx="365" cy="104" r="2" fill="#2A1B12" stroke="none"/>
+    </g>
+    <g data-part="body" data-pivot="320 450">
+      <!-- merlons around the archer deck -->
+      <path d="M188 70 L210 70 L210 116 L188 116 Z M234 70 L256 70 L256 116 L234 116 Z M280 70 L302 70 L302 116 L280 116 Z M326 70 L348 70 L348 116 L326 116 Z M372 70 L394 70 L394 116 L372 116 Z M418 70 L434 70 L434 116 L418 116 Z" fill="#A06C3E"/>
+      <path d="M186 66 L212 66 L212 74 L186 74 Z M232 66 L258 66 L258 74 L232 74 Z M278 66 L304 66 L304 74 L278 74 Z M324 66 L350 66 L350 74 L324 74 Z M370 66 L396 66 L396 74 L370 74 Z M416 66 L436 66 L436 74 L416 74 Z" fill="#A9B2BC" stroke-width="3.5"/>
+      <!-- timber tower -->
+      <path d="M176 428 L192 112 L428 112 L446 428 Z" fill="#A06C3E"/>
+      <path d="M372 428 L374 112 L428 112 L446 428 Z" fill="#8A5A31" stroke="none"/>
+      <path d="M220 130 L210 424 M252 130 L246 424 M284 130 L282 424 M316 130 L318 424 M348 130 L352 424 M382 130 L388 424 M412 130 L420 424" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M176 428 L192 112 L428 112 L446 428 Z" fill="none"/>
+      <!-- team drapes under the deck -->
+      <path d="M190 112 L430 112 L431 132 L414 146 L398 132 L382 146 L366 132 L350 146 L334 132 L318 146 L302 132 L286 146 L270 132 L254 146 L238 132 L222 146 L206 132 L190 146 Z" class="pe-team"/>
+      <path d="M190 112 L430 112" fill="none" stroke="#E2B24A" stroke-width="6"/>
+      <!-- steel bands with rivets on each tier -->
+      <path d="M186 238 L434 238 L435 252 L185 252 Z M181 336 L440 336 L441 350 L180 350 Z" fill="#8F98A3"/>
+      <path d="M198 245 h0 M228 245 h0 M258 245 h0 M288 245 h0 M318 245 h0 M348 245 h0 M378 245 h0 M408 245 h0 M194 343 h0 M224 343 h0 M254 343 h0 M284 343 h0 M314 343 h0 M344 343 h0 M374 343 h0 M404 343 h0 M432 343 h0" fill="none" stroke="#D6DCE2" stroke-width="5"/>
+      <!-- steel plates on the front face -->
+      <path d="M384 152 L424 152 L428 228 L386 228 Z M386 262 L430 262 L434 326 L388 326 Z M388 360 L436 360 L440 418 L390 418 Z" fill="#A9B2BC"/>
+      <path d="M392 160 L418 160 M394 270 L424 270 M396 368 L430 368" fill="none" stroke="#D6DCE2" stroke-width="4"/>
+      <circle cx="392" cy="218" r="2.5" fill="#6E7782" stroke="none"/>
+      <circle cx="418" cy="218" r="2.5" fill="#6E7782" stroke="none"/>
+      <circle cx="396" cy="316" r="2.5" fill="#6E7782" stroke="none"/>
+      <circle cx="424" cy="316" r="2.5" fill="#6E7782" stroke="none"/>
+      <circle cx="398" cy="408" r="2.5" fill="#6E7782" stroke="none"/>
+      <circle cx="430" cy="408" r="2.5" fill="#6E7782" stroke="none"/>
+      <!-- arrow slits -->
+      <rect x="232" y="176" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <rect x="304" y="176" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <rect x="226" y="276" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <rect x="300" y="276" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <rect x="220" y="372" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <rect x="298" y="372" width="10" height="36" rx="5" fill="#2A1B12"/>
+      <!-- folded gangplank with chains -->
+      <path d="M362 152 L386 152 L386 236 L362 236 Z" fill="#C08A57"/>
+      <path d="M362 172 L386 172 M362 194 L386 194 M362 216 L386 216" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M368 154 L372 116 M380 154 L384 116" fill="none" stroke="#6E7782" stroke-width="3" stroke-dasharray="4 4"/>
+      <!-- silver falcon plaque -->
+      <circle cx="292" cy="196" r="24" fill="#E2B24A"/>
+      <circle cx="292" cy="196" r="18" class="pe-team" stroke-width="3"/>
+      <path d="M292 192 L286 188 L279 189 L283 194 L278 197 L285 199 L282 204 L289 202 L292 210 L295 202 L302 204 L299 199 L306 197 L301 194 L305 189 L298 188 Z" fill="#F4F1EA" stroke-width="2"/>
+      <!-- beam the ram hangs from -->
+      <path d="M430 288 L548 288 L548 304 L430 304 Z" fill="#74492A"/>
+      <path d="M536 288 L548 288 L548 304 L536 304 Z" fill="#8F98A3"/>
+      <!-- wheeled base -->
+      <path d="M150 418 L470 418 Q476 418 476 424 L476 446 Q476 452 470 452 L150 452 Q144 452 144 446 L144 424 Q144 418 150 418 Z" fill="#74492A"/>
+      <path d="M152 428 L468 428" fill="none" stroke="#5A3A20" stroke-width="3"/>
+      <path d="M144 418 L170 418 L170 452 L144 452 Z M450 418 L476 418 L476 452 L450 452 Z" fill="#8F98A3"/>
+    </g>
+    <g data-part="banner" data-pivot="300 112" data-parent="body">
+      <path d="M300 112 L300 10" fill="none" stroke-width="9"/>
+      <path d="M300 112 L300 10" fill="none" stroke="#74492A" stroke-width="4"/>
+      <path d="M302 16 L376 22 L360 38 L378 56 L302 54 Z" class="pe-team"/>
+      <path d="M302 46 L370 48 L378 56 L302 54 Z" class="pe-team-d" stroke="none"/>
+      <path d="M302 16 L376 22 L360 38 L378 56 L302 54 Z" fill="none"/>
+      <path d="M330 32 L324 28 L317 29 L321 34 L316 37 L323 39 L320 43 L327 41 L330 48 L333 41 L340 43 L337 39 L344 37 L339 34 L343 29 L336 28 Z" fill="#F4F1EA" stroke-width="2"/>
+      <circle cx="300" cy="8" r="6" fill="#E2B24A" stroke-width="3"/>
+    </g>
+    <g data-part="ram" data-pivot="496 296" data-parent="body">
+      <!-- chains -->
+      <path d="M470 300 L470 362 M522 300 L522 362" fill="none" stroke="#6E7782" stroke-width="5" stroke-dasharray="6 5"/>
+      <!-- log with team stripes and an iron head -->
+      <path d="M420 360 L594 356 L596 388 L420 390 Z" fill="#A06C3E"/>
+      <path d="M424 372 L590 368" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M452 359 L452 390 M488 358 L488 389 M544 357 L544 388" fill="none" class="pe-team-s" stroke-width="9" stroke-linecap="butt"/>
+      <path d="M452 359 L452 390 M488 358 L488 389 M544 357 L544 388" fill="none" stroke="none"/>
+      <path d="M586 350 L620 354 L634 372 L620 390 L586 394 Z" fill="#6E7782"/>
+      <path d="M592 358 L616 360" fill="none" stroke="#A9B2BC" stroke-width="4"/>
+      <path d="M634 372 L648 366 M634 372 L648 378" fill="none" stroke-width="4"/>
+      <circle cx="596" cy="364" r="3" fill="#D6DCE2" stroke="none"/>
+      <circle cx="596" cy="382" r="3" fill="#D6DCE2" stroke="none"/>
+      <circle cx="420" cy="375" r="12" fill="#74492A"/>
+    </g>
+    <g data-part="wheelFront" data-pivot="404 452" data-parent="body">
+      <circle cx="404" cy="452" r="46" fill="none" stroke-width="20"/>
+      <circle cx="404" cy="452" r="46" fill="none" stroke="#A06C3E" stroke-width="12"/>
+      <circle cx="404" cy="452" r="46" fill="none" stroke="#8F98A3" stroke-width="4"/>
+      <path d="M404 408 L404 496 M360 452 L448 452 M373 421 L435 483 M373 483 L435 421" fill="none" stroke-width="10"/>
+      <path d="M404 408 L404 496 M360 452 L448 452 M373 421 L435 483 M373 483 L435 421" fill="none" stroke="#A06C3E" stroke-width="5"/>
+      <circle cx="404" cy="452" r="12" fill="#E2B24A"/>
+    </g>
+  </g>
+</svg>

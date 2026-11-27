@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Tribal Hunter – concept (Project Evolution, Mortal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="130 240" data-parent="none">
+    <ellipse cx="130" cy="240" rx="56" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="130 158" data-parent="body">
+      <!-- spare javelins on the back -->
+      <path d="M150 168 L104 40" fill="none" stroke-width="9"/>
+      <path d="M150 168 L104 40" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M160 166 L120 36" fill="none" stroke-width="9"/>
+      <path d="M160 166 L120 36" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M99 25 L110 38 L98 42 Z" fill="#71777E" stroke-width="3"/>
+      <path d="M115 21 L126 34 L114 38 Z" fill="#71777E" stroke-width="3"/>
+    </g>
+    <g data-part="hair" data-pivot="134 92" data-parent="head">
+      <!-- ponytail -->
+      <path d="M112 62 Q90 74 92 108 Q104 96 116 84 Z" fill="#3A2418"/>
+    </g>
+    <g data-part="armBack" data-pivot="118 104" data-parent="body">
+      <!-- back arm -->
+      <path d="M118 104 Q104 118 100 132" fill="none" stroke-width="18"/>
+      <path d="M118 104 Q104 118 100 132" fill="none" stroke="#C47F55" stroke-width="11"/>
+    </g>
+    <!-- legs -->
+    <g data-part="legBack" data-pivot="122 158">
+      <path d="M122 158 Q118 196 110 228" fill="none" stroke-width="20"/>
+      <path d="M122 158 Q118 196 110 228" fill="none" stroke="#C47F55" stroke-width="13"/>
+      <path d="M104 206 L121 208 L119 217 L103 215 Z" fill="#96683A"/>
+      <path d="M96 238 Q96 228 108 228 L118 230 Q122 236 120 238 Z" fill="#C47F55"/>
+    </g>
+    <g data-part="legFront" data-pivot="140 158">
+      <path d="M140 158 Q152 194 156 228" fill="none" stroke-width="20"/>
+      <path d="M140 158 Q152 194 156 228" fill="none" stroke="#E7A374" stroke-width="13"/>
+      <path d="M145 205 L161 203 L162 212 L147 214 Z" fill="#C8955C"/>
+      <path d="M148 238 Q148 228 160 228 L170 230 Q176 236 172 238 Z" fill="#E7A374"/>
+    </g>
+    <g data-part="body" data-pivot="130 160">
+      <!-- torso -->
+      <path d="M110 106 Q110 94 122 94 L142 94 Q154 96 152 108 L148 160 Q130 166 112 160 Z" fill="#E7A374"/>
+      <path d="M112 140 Q130 146 149 140 L148 160 Q130 166 112 160 Z" fill="#C47F55" stroke="none"/>
+      <path d="M110 106 Q110 94 122 94 L142 94 Q154 96 152 108 L148 160 Q130 166 112 160 Z" fill="none"/>
+      <!-- pelt over shoulders -->
+      <path d="M106 106 Q110 92 128 93 Q146 94 154 106 L140 118 L132 112 L124 122 L116 114 L108 126 Z" fill="#C8955C"/>
+      <!-- loincloth -->
+      <rect x="108" y="148" width="46" height="9" rx="3" fill="#96683A"/>
+      <path d="M108 155 L153 155 L151 180 L141 172 L131 184 L121 172 L110 180 Z" class="pe-team"/>
+      <!-- tooth necklace -->
+      <path d="M118 122 Q132 132 146 120" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+      <path d="M125 126 L127 133 L129 127 M132 128 L133 135 L135 128 M139 126 L141 132 L142 125" fill="#F2E7CF" stroke-width="1.5"/>
+    </g>
+    <g data-part="head" data-pivot="134 92" data-parent="body">
+      <!-- head -->
+      <path d="M112 66 Q112 42 132 40 Q152 40 156 60 Q162 74 156 82 Q148 92 134 92 Q116 90 112 66 Z" fill="#E7A374"/>
+      <path d="M110 68 Q104 40 128 34 Q154 30 160 54 Q146 46 132 50 Q118 54 118 72 Z" fill="#3A2418"/>
+      <path d="M112 54 Q134 44 158 54 L158 61 Q134 51 113 62 Z" class="pe-team"/>
+      <ellipse cx="106" cy="36" rx="5" ry="18" transform="rotate(-32 106 36)" class="pe-team"/>
+      <ellipse cx="115" cy="30" rx="5" ry="18" transform="rotate(-14 115 30)" fill="#F2E7CF"/>
+      <path d="M120 64 Q114 62 114 70 Q116 76 122 74" fill="#C47F55"/>
+      <path d="M138 58 L152 56" fill="none" stroke="#3A2418" stroke-width="4"/>
+      <path d="M140 64 Q146 61 152 63" fill="none" stroke-width="3"/>
+      <circle cx="147" cy="66" r="2.6" fill="#2A1B12" stroke="none"/>
+      <path d="M154 62 Q164 70 156 76" fill="#E7A374"/>
+      <path d="M146 84 L154 82" fill="none" stroke-width="2.5"/>
+      <path d="M138 72 L148 74" class="pe-team-s" fill="none" stroke-width="3"/>
+      <path d="M137 78 L146 80" class="pe-team-s" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="weapon" data-pivot="176 108" data-parent="armFront">
+      <!-- javelin, ready to throw -->
+      <path d="M84 140 L238 86" fill="none" stroke-width="9"/>
+      <path d="M84 140 L238 86" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M253 81 L236 80 L240 92 Z" fill="#71777E" stroke-width="3"/>
+      <ellipse cx="92" cy="135" rx="10" ry="4" transform="rotate(-19 92 135)" class="pe-team" stroke-width="2.5"/>
+      <ellipse cx="90" cy="142" rx="9" ry="3.5" transform="rotate(-30 90 142)" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="armBackHand" data-pivot="100 134" data-parent="armBack">
+      <circle cx="100" cy="134" r="8" fill="#C47F55"/>
+    </g>
+    <g data-part="armFront" data-pivot="144 104" data-parent="body">
+      <!-- front arm -->
+      <path d="M144 104 Q166 124 176 108" fill="none" stroke-width="18"/>
+      <path d="M144 104 Q166 124 176 108" fill="none" stroke="#E7A374" stroke-width="11"/>
+      <circle cx="176" cy="108" r="8" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

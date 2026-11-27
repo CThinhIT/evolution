@@ -1,0 +1,110 @@
+{
+  "_doc": "Unit skills, referenced by units.json skillIds. Kinds: strike (changes one attack: trigger 'every' fires on every Nth attack, 'opening' on the unit's first attack; optional damageMultiplier, stunSeconds, extraTargets (pierce), splashRadius, knockback + knockbackMaxSize, burnDps + burnSeconds, projectile, and killHaste + killHasteSeconds for a speed boost after any kill). pulse (every 'interval' seconds, or also at spawn when onSpawn, affects allies within 'radius': effect heal adds 'amount' HP, shield adds an 'amount' HP absorb layer, damageBuff adds 'amount' (fraction) damage for 'duration' seconds; target all or lowestHp). lastStand (below hpThreshold of max HP, takes damageReduction less damage for duration; then cooldown). formation (defensePerAlly for each other unit of the same kind whose body is within radius, up to maxBonus). rangedBlock (blocks one projectile hit completely, then cooldown). beam (every interval, if an enemy unit is within length in front, deals damage to every enemy unit along it; onSpawn makes the first beam ready at once). resilience (ccImmune ignores stuns and knockbacks; rangedDamageReduction cuts projectile damage). thorns (reflect: share of the melee damage actually taken that hits the attacker back as true damage). volley (every interval, shoots count projectiles at the frontmost enemy units within range, damage each; onSpawn makes the first volley ready at once). siege (baseDamageMultiplier: blows at a base deal this much more). Strike extras: armorPierce makes the empowered blow ignore defense; rearmSeconds lets an opening strike fire again after that long without attacking a unit. Pulse extra: cleanse makes a heal pulse also remove stuns and burns. Skills hit units only, never bases: a blow at a base is a plain attack and does not count towards a strike skill.",
+  "skills": [
+    {
+      "id": "rock_smash", "name": "Rock Smash", "localName": "Đập Đá",
+      "description": "Mỗi đòn thứ 4 làm choáng mục tiêu 0,6 giây.",
+      "kind": "strike", "trigger": "every", "every": 4, "stunSeconds": 0.6
+    },
+    {
+      "id": "piercing_javelin", "name": "Piercing Javelin", "localName": "Lao Xuyên",
+      "description": "Mỗi lần ném thứ 3 xuyên qua thêm tối đa 2 mục tiêu.",
+      "kind": "strike", "trigger": "every", "every": 3, "extraTargets": 2
+    },
+    {
+      "id": "pounce", "name": "Pounce", "localName": "Vồ Mồi",
+      "description": "Đòn đầu tiên lao vồ, +80% sát thương. Hạ gục mục tiêu thì +20% tốc chạy trong 3 giây.",
+      "kind": "strike", "trigger": "opening", "damageMultiplier": 1.8, "killHaste": 0.2, "killHasteSeconds": 3
+    },
+    {
+      "id": "ancestral_blessing", "name": "Ancestral Blessing", "localName": "Phúc Lành Tổ Tiên",
+      "description": "Mỗi 4 giây hồi 12 HP cho đồng minh trong bán kính 120.",
+      "kind": "pulse", "effect": "heal", "target": "all", "interval": 4, "radius": 120, "amount": 12
+    },
+    {
+      "id": "tusk_wall", "name": "Tusk Wall", "localName": "Tường Ngà",
+      "description": "Khi máu dưới 50%, giơ khiên giảm 40% sát thương nhận vào trong 4 giây. Hồi 12 giây.",
+      "kind": "lastStand", "hpThreshold": 0.5, "damageReduction": 0.4, "duration": 4, "cooldown": 12
+    },
+    {
+      "id": "earthshaker_stomp", "name": "Earthshaker Stomp", "localName": "Dậm Đất",
+      "description": "Mỗi đòn thứ 3 là một cú dậm đánh lan 120 phía trước, hất lùi lính địch cỡ nhỏ.",
+      "kind": "strike", "trigger": "every", "every": 3, "splashRadius": 120, "knockback": 45, "knockbackMaxSize": "small"
+    },
+    {
+      "id": "ancient_roar", "name": "Ancient Roar", "localName": "Tiếng Gầm Cổ Đại",
+      "description": "Khi xuất hiện và mỗi 20 giây, quân mình trong bán kính 200 được +20% sát thương trong 6 giây.",
+      "kind": "pulse", "effect": "damageBuff", "target": "all", "interval": 20, "radius": 200, "amount": 0.2, "duration": 6, "onSpawn": true
+    },
+    {
+      "id": "shield_wall", "name": "Shield Wall", "localName": "Đội Hình Khiên",
+      "description": "Mỗi Lính Giáo Đồng khác đứng sát bên (trong 60) cho +6 phòng thủ, tối đa +12.",
+      "kind": "formation", "radius": 60, "defensePerAlly": 6, "maxBonus": 12
+    },
+    {
+      "id": "fire_arrow", "name": "Fire Arrow", "localName": "Tên Lửa",
+      "description": "Mỗi phát thứ 4 là tên lửa, đốt 6 sát thương mỗi giây trong 3 giây.",
+      "kind": "strike", "trigger": "every", "every": 4, "burnDps": 6, "burnSeconds": 3, "projectile": "fireArrow"
+    },
+    {
+      "id": "charge", "name": "Charge", "localName": "Xung Phong",
+      "description": "Lần va chạm đầu tiên gây gấp đôi sát thương và hất lùi lính cỡ nhỏ.",
+      "kind": "strike", "trigger": "opening", "damageMultiplier": 2.0, "knockback": 60, "knockbackMaxSize": "small"
+    },
+    {
+      "id": "sunward_ward", "name": "Sunward Ward", "localName": "Khiên Ánh Dương",
+      "description": "Mỗi 6 giây tạo khiên chặn 60 sát thương cho đồng minh máu thấp nhất trong bán kính 160.",
+      "kind": "pulse", "effect": "shield", "target": "lowestHp", "interval": 6, "radius": 160, "amount": 60
+    },
+    {
+      "id": "bronze_wall", "name": "Bronze Wall", "localName": "Tường Đồng",
+      "description": "Chặn hoàn toàn 1 đòn đánh xa mỗi 3 giây.",
+      "kind": "rangedBlock", "cooldown": 3
+    },
+    {
+      "id": "solar_beam", "name": "Solar Beam", "localName": "Tia Mặt Trời",
+      "description": "Mỗi 10 giây bắn một tia thẳng dài 320, gây 120 sát thương cho mọi lính địch trên đường.",
+      "kind": "beam", "interval": 10, "length": 320, "damage": 120, "onSpawn": true
+    },
+    {
+      "id": "bronze_body", "name": "Bronze Body", "localName": "Thân Đồng",
+      "description": "Miễn choáng và hất lùi, nhận ít hơn 30% sát thương từ đòn đánh xa.",
+      "kind": "resilience", "ccImmune": true, "rangedDamageReduction": 0.3
+    },
+    {
+      "id": "armor_breaker", "name": "Armor Breaker", "localName": "Nhát Xẻ Giáp",
+      "description": "Mỗi đòn thứ 3 chém xuyên giáp, bỏ qua toàn bộ phòng thủ của mục tiêu.",
+      "kind": "strike", "trigger": "every", "every": 3, "armorPierce": true
+    },
+    {
+      "id": "arcing_volley", "name": "Arcing Volley", "localName": "Loạt Tên Cao",
+      "description": "Mỗi phát thứ 3 bắn vồng lên rồi rơi xuống, đánh lan bán kính 50 quanh mục tiêu.",
+      "kind": "strike", "trigger": "every", "every": 3, "splashRadius": 50
+    },
+    {
+      "id": "lance_charge", "name": "Lance Charge", "localName": "Cú Đâm Thương",
+      "description": "Đòn đầu tiên mỗi khi lao vào trận gây 220% sát thương và choáng 1 giây; nạp lại sau 3 giây không đánh.",
+      "kind": "strike", "trigger": "opening", "damageMultiplier": 2.2, "stunSeconds": 1.0, "rearmSeconds": 3
+    },
+    {
+      "id": "cleansing_bell", "name": "Cleansing Bell", "localName": "Chuông Thanh Tẩy",
+      "description": "Mỗi 5 giây gióng chuông: đồng minh trong bán kính 150 hồi 18 HP và được gỡ choáng, cháy.",
+      "kind": "pulse", "effect": "heal", "target": "all", "interval": 5, "radius": 150, "amount": 18, "cleanse": true
+    },
+    {
+      "id": "thorn_plate", "name": "Thorn Plate", "localName": "Giáp Gai",
+      "description": "Phản 30% sát thương cận chiến nhận vào lên kẻ đánh, bỏ qua phòng thủ.",
+      "kind": "thorns", "reflect": 0.3
+    },
+    {
+      "id": "battering_ram", "name": "Battering Ram", "localName": "Búa Phá Thành",
+      "description": "Đòn đánh vào căn cứ gây gấp đôi sát thương.",
+      "kind": "siege", "baseDamageMultiplier": 2.0
+    },
+    {
+      "id": "tower_archers", "name": "Tower Archers", "localName": "Cung Thủ Trên Tháp",
+      "description": "Mỗi 3 giây bắn 3 mũi tên vào tối đa 3 lính địch trong 340 phía trước, mỗi mũi 36 sát thương.",
+      "kind": "volley", "interval": 3, "count": 3, "range": 340, "damage": 36, "projectile": "arrow", "onSpawn": true
+    }
+  ]
+}

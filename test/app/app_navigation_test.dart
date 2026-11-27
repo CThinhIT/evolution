@@ -1,0 +1,119 @@
+import 'package:flame/game.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:project_evolution/app/app.dart';
+import 'package:project_evolution/app/router/app_router.dart';
+import 'package:project_evolution/core/constants/app_strings.dart';
+import 'package:project_evolution/data/config/game_catalog.dart';
+import 'package:project_evolution/features/battle/domain/usecases/prepare_battle.dart';
+import 'package:project_evolution/features/battle/presentation/widgets/battle_hud.dart';
+
+import '../helpers/test_catalog.dart';
+
+void main() {
+  late GameCatalog catalog;
+
+  setUpAll(() async => catalog = await loadBundledCatalog());
+
+  /// A common Android phone in landscape, to catch layout overflow.
+  Future<void> pumpApp(WidgetTester tester) async {
+    tester.view.physicalSize = const Size(915, 412);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    // The menu backdrop animates forever; reduced motion holds it still so
+    // pumpAndSettle can settle.
+    tester.platformDispatcher.accessibilityFeaturesTestValue = const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await tester.pumpWidget(
+      ProjectEvolutionApp(router: AppRouter(catalog: catalog, prepareBattle: PrepareBattle(catalog))),
+    );
+    await tester.pumpAndSettle();
+  }
+
+  Finder button(String label) => find.text(label.toUpperCase());
+
+  testWidgets('main menu shows the title and the three actions', (tester) async {
+    await pumpApp(tester);
+
+    expect(find.text(AppStrings.titleMain), findsOneWidget);
+    expect(find.text('Hạ Giới · 7 thời tiến hóa'), findsOneWidget);
+    expect(button(AppStrings.play), findsOneWidget);
+    expect(button(AppStrings.army), findsOneWidget);
+    expect(button(AppStrings.settings), findsOneWidget);
+  });
+
+  testWidgets('army screen lists the era roster from config and goes back', (tester) async {
+    await pumpApp(tester);
+
+    await tester.tap(button(AppStrings.army));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Thời 01 · Nguyên Thủy'), findsOneWidget);
+    expect(find.text('Stone Warrior'), findsOneWidget);
+    expect(find.text('Mammoth King'), findsOneWidget);
+    expect(find.text('Đập Đá'), findsOneWidget, reason: 'unit skills are listed');
+    expect(find.text('Tiếng Gầm Cổ Đại'), findsOneWidget);
+
+    await tester.tap(find.byTooltip(AppStrings.back));
+    await tester.pumpAndSettle();
+    expect(find.text(AppStrings.titleMain), findsOneWidget);
+  });
+
+  testWidgets('settings opens its placeholder', (tester) async {
+    await pumpApp(tester);
+
+    await tester.tap(button(AppStrings.settings));
+    await tester.pumpAndSettle();
+
+    expect(find.text(AppStrings.settingsComingTitle), findsOneWidget);
+  });
+
+  testWidgets('battle opens with the HUD, pauses and returns to the menu', (tester) async {
+    await pumpApp(tester);
+
+    await tester.tap(button(AppStrings.play));
+    await tester.pumpAndSettle();
+    expect(find.text('Thung Lũng Khói'), findsOneWidget);
+    expect(find.text('Đồng Bằng Mặt Trời'), findsOneWidget);
+
+    await tester.tap(button(AppStrings.enterBattle).first);
+    // The Flame game loop keeps scheduling frames, so pump fixed durations
+    // instead of pumpAndSettle.
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+
+    final gameWidget = find.byWidgetPredicate((widget) => widget is GameWidget);
+    expect(gameWidget, findsOneWidget);
+    // Regression: the battle Stack once collapsed to 0x0 and hid everything.
+    expect(tester.getSize(gameWidget), const Size(915, 412));
+    expect(tester.getSize(find.byType(BattleHud)).width, greaterThan(800));
+    // The pause button hugs the right edge.
+    expect(tester.getRect(find.byTooltip(AppStrings.pause)).right, greaterThan(880));
+    expect(find.text('Thời 01 · Nguyên Thủy'), findsOneWidget);
+    expect(find.text('Mammoth King'), findsOneWidget);
+    expect(find.text('175'), findsOneWidget, reason: 'starting Battle Gold');
+    expect(find.text(AppStrings.xpProgress(0, 1000)), findsOneWidget);
+    expect(find.text(AppStrings.enemyEra(1)), findsOneWidget, reason: 'the enemy era is shown');
+    expect(find.bySemanticsLabel(AppStrings.evolve), findsOneWidget);
+    expect(find.bySemanticsLabel(AppStrings.summonTooltip('Stone Warrior', 50)), findsOneWidget);
+
+    await tester.tap(find.byTooltip(AppStrings.build));
+    await tester.pump();
+    expect(find.text(AppStrings.levelLabel(1)), findsOneWidget);
+    expect(find.text('Ná Đá'), findsOneWidget);
+    expect(find.text('Cần Bật Đá'), findsOneWidget);
+    await tester.tap(find.byTooltip(AppStrings.close));
+    await tester.pump();
+    expect(find.text(AppStrings.levelLabel(1)), findsNothing);
+
+    await tester.tap(find.byTooltip(AppStrings.pause));
+    await tester.pump();
+    expect(button(AppStrings.resume), findsOneWidget);
+
+    await tester.tap(button(AppStrings.leaveBattle));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('Thung Lũng Khói'), findsOneWidget, reason: 'back on stage selection');
+    expect(find.byWidgetPredicate((widget) => widget is GameWidget), findsNothing);
+  });
+}

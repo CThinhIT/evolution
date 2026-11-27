@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Bulwark Knight – concept (Project Evolution, Mortal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="166 304" data-parent="none">
+    <ellipse cx="166" cy="304" rx="94" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="124 140" data-parent="body">
+      <!-- flanged mace raised behind -->
+      <path d="M98 126 L94 66" fill="none" stroke-width="12"/>
+      <path d="M98 126 L94 66" fill="none" stroke="#6A4124" stroke-width="6"/>
+      <path d="M94 32 L100 42 L112 40 L106 50 L114 60 L102 60 L98 72 L90 62 L78 64 L84 54 L76 44 L88 44 Z" fill="#8F98A3"/>
+      <circle cx="95" cy="53" r="11" fill="#A9B2BC"/>
+      <path d="M90 48 Q94 44 99 46" fill="none" stroke="#D6DCE2" stroke-width="3"/>
+      <circle cx="94" cy="28" r="4" fill="#E2B24A" stroke-width="3"/>
+      <!-- arm in plate -->
+      <path d="M124 140 Q100 150 98 126" fill="none" stroke-width="26"/>
+      <path d="M124 140 Q100 150 98 126" fill="none" stroke="#8F98A3" stroke-width="18"/>
+      <circle cx="99" cy="122" r="12" fill="#6E7782"/>
+    </g>
+    <g data-part="cape" data-pivot="104 128" data-parent="body">
+      <path d="M106 124 Q80 200 88 280 L152 272 L152 140 Z" class="pe-team-d"/>
+      <path d="M96 200 Q100 240 96 272 M116 160 Q118 220 114 270" fill="none" class="pe-team-s" stroke-width="3"/>
+    </g>
+    <!-- plate legs -->
+    <g data-part="legBack" data-pivot="124 236">
+      <path d="M124 236 L116 286" fill="none" stroke-width="38"/>
+      <path d="M124 236 L116 286" fill="none" stroke="#6E7782" stroke-width="30"/>
+      <path d="M100 262 L132 262" fill="none" stroke="#565E68" stroke-width="3"/>
+      <path d="M88 302 Q86 284 102 282 L132 284 Q144 292 138 302 Z" fill="#565E68"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 236">
+      <path d="M176 236 L188 286" fill="none" stroke-width="38"/>
+      <path d="M176 236 L188 286" fill="none" stroke="#A9B2BC" stroke-width="30"/>
+      <path d="M170 262 L200 258" fill="none" stroke="#6E7782" stroke-width="3"/>
+      <circle cx="182" cy="250" r="12" fill="#D6DCE2" stroke-width="3"/>
+      <path d="M182 238 L182 232 M194 250 L200 250" fill="none" stroke-width="3"/>
+      <path d="M168 302 Q166 284 186 282 L210 284 Q226 290 220 302 Z" fill="#8F98A3"/>
+    </g>
+    <g data-part="body" data-pivot="160 236">
+      <!-- plate cuirass with a ridge of spikes on the shoulders -->
+      <path d="M114 118 L120 104 L126 116 L134 100 L140 114 M180 114 L186 100 L194 116 L200 104 L206 118" fill="#D6DCE2" stroke-width="3"/>
+      <path d="M106 136 Q104 116 128 112 L190 112 Q214 116 212 140 L206 238 Q160 252 112 238 Z" fill="#A9B2BC"/>
+      <path d="M110 196 Q160 210 208 196 L206 238 Q160 252 112 238 Z" fill="#6E7782" stroke="none"/>
+      <path d="M160 116 L160 238" fill="none" stroke="#6E7782" stroke-width="3"/>
+      <path d="M124 128 Q140 120 158 124" fill="none" stroke="#D6DCE2" stroke-width="5"/>
+      <path d="M116 170 Q160 182 206 170 M114 196 Q160 210 208 196" fill="none" stroke="#565E68" stroke-width="3"/>
+      <circle cx="122" cy="150" r="3" fill="#E2B24A" stroke="none"/>
+      <circle cx="198" cy="150" r="3" fill="#E2B24A" stroke="none"/>
+      <path d="M106 136 Q104 116 128 112 L190 112 Q214 116 212 140 L206 238 Q160 252 112 238 Z" fill="none"/>
+      <!-- team tassets + belt -->
+      <path d="M108 236 L210 236 L214 268 L106 268 Z" class="pe-team"/>
+      <path d="M126 240 L124 266 M144 240 L143 266 M162 240 L162 266 M180 240 L181 266 M198 240 L200 266" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <rect x="104" y="224" width="110" height="16" rx="5" fill="#6A4124"/>
+      <rect x="150" y="222" width="20" height="20" rx="3" fill="#E2B24A" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="158 130" data-parent="body">
+      <!-- team mantling behind the helm -->
+      <path d="M126 70 Q100 86 104 128 Q116 112 124 108 Q118 124 130 132 Z" class="pe-team"/>
+      <!-- bucket helm with a spiked crest -->
+      <path d="M136 30 L142 18 L148 30 L156 14 L162 30 L170 18 L176 32" fill="#D6DCE2" stroke-width="3"/>
+      <path d="M124 128 L122 50 Q122 32 158 30 Q196 32 196 50 L194 128 Q160 136 124 128 Z" fill="#A9B2BC"/>
+      <path d="M130 120 L128 54 Q130 42 146 38" fill="none" stroke="#D6DCE2" stroke-width="5"/>
+      <path d="M126 104 Q160 112 194 104 L194 128 Q160 136 124 128 Z" fill="#6E7782" stroke="none"/>
+      <path d="M124 128 L122 50 Q122 32 158 30 Q196 32 196 50 L194 128 Q160 136 124 128 Z" fill="none"/>
+      <path d="M158 78 L196 76" fill="none" stroke="#2A1B12" stroke-width="8"/>
+      <path d="M176 34 L176 72 M176 82 L176 128" fill="none" stroke="#E2B24A" stroke-width="5"/>
+      <circle cx="184" cy="96" r="2.4" fill="#2A1B12" stroke="none"/>
+      <circle cx="190" cy="104" r="2.4" fill="#2A1B12" stroke="none"/>
+      <circle cx="184" cy="110" r="2.4" fill="#2A1B12" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="196 150" data-parent="body">
+      <!-- spiked tower shield: steel rim, team bands, silver falcon -->
+      <path d="M252 132 L266 140 L254 148 M254 172 L268 180 L255 188 M255 212 L269 220 L256 228 M256 252 L270 260 L256 268" fill="#D6DCE2" stroke-width="3"/>
+      <path d="M166 120 Q210 112 252 120 L256 284 Q212 292 170 284 Z" fill="#8F98A3"/>
+      <path d="M176 130 Q210 124 244 130 L246 274 Q212 280 178 274 Z" class="pe-team"/>
+      <path d="M220 128 Q234 128 244 130 L246 274 Q234 276 222 277 Z" class="pe-team-d" stroke="none"/>
+      <path d="M176 130 Q210 124 244 130 L246 274 Q212 280 178 274 Z" fill="none"/>
+      <path d="M178 160 L245 160 M178 248 L246 248" fill="none" stroke="#6E7782" stroke-width="8"/>
+      <path d="M212 192 L200 184 L186 186 L194 196 L182 200 L196 204 L190 214 L204 210 L212 226 L220 210 L234 214 L228 204 L242 200 L230 196 L238 186 L224 184 Z" fill="#F4F1EA" stroke-width="3"/>
+      <circle cx="212" cy="184" r="6" fill="#F4F1EA" stroke-width="3"/>
+      <circle cx="186" cy="142" r="3.5" fill="#E2B24A" stroke="none"/>
+      <circle cx="238" cy="142" r="3.5" fill="#E2B24A" stroke="none"/>
+      <circle cx="186" cy="264" r="3.5" fill="#E2B24A" stroke="none"/>
+      <circle cx="238" cy="264" r="3.5" fill="#E2B24A" stroke="none"/>
+      <circle cx="172" cy="204" r="12" fill="#6E7782"/>
+    </g>
+  </g>
+</svg>

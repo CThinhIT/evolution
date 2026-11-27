@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Bronze Archer – concept (Project Evolution, Mortal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="132 240" data-parent="none">
+    <ellipse cx="132" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="130 152" data-parent="body">
+      <!-- quiver on the back -->
+      <path d="M96 98 L114 92 L130 160 L112 166 Z" fill="#8E5B34"/>
+      <path d="M100 96 L94 80 L104 90 M106 94 L104 76 L111 90" class="pe-team" stroke-width="3"/>
+    </g>
+    <!-- legs -->
+    <g data-part="legBack" data-pivot="118 160">
+      <path d="M118 160 L104 228" fill="none" stroke-width="20"/>
+      <path d="M118 160 L104 228" fill="none" stroke="#C47F55" stroke-width="13"/>
+      <path d="M98 214 L112 216" fill="none" stroke="#8E5B34" stroke-width="4"/>
+      <path d="M90 238 Q90 228 102 228 L114 230 Q118 236 116 238 Z" fill="#6A4124"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 160">
+      <path d="M138 160 L156 228" fill="none" stroke-width="20"/>
+      <path d="M138 160 L156 228" fill="none" stroke="#E7A374" stroke-width="13"/>
+      <path d="M150 212 L163 210" fill="none" stroke="#8E5B34" stroke-width="4"/>
+      <path d="M148 238 Q148 228 160 228 L172 230 Q178 236 174 238 Z" fill="#8E5B34"/>
+    </g>
+    <g data-part="body" data-pivot="130 152">
+      <!-- linen kilt with team hem -->
+      <path d="M108 150 L150 150 L156 184 L102 184 Z" fill="#EFE4CC"/>
+      <path d="M103 175 L155 175 L156 184 L102 184 Z" class="pe-team"/>
+    </g>
+    <g data-part="armBack" data-pivot="142 104" data-parent="body">
+      <!-- far arm (holds the bow) -->
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke-width="18"/>
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke="#C47F55" stroke-width="11"/>
+    </g>
+    <g data-part="body_2" data-pivot="130 152" data-parent="body">
+      <!-- torso -->
+      <path d="M110 100 Q110 92 120 92 L140 92 Q150 94 150 104 L148 152 Q130 158 112 152 Z" fill="#EFE4CC"/>
+      <path d="M112 134 Q130 140 149 134 L148 152 Q130 158 112 152 Z" fill="#CDBF9F" stroke="none"/>
+      <path d="M110 100 Q110 92 120 92 L140 92 Q150 94 150 104 L148 152 Q130 158 112 152 Z" fill="none"/>
+      <rect x="108" y="144" width="44" height="9" rx="3" fill="#8E5B34"/>
+      <path d="M114 96 L148 144" fill="none" stroke="#8E5B34" stroke-width="5"/>
+    </g>
+    <g data-part="head" data-pivot="136 92" data-parent="body">
+      <!-- head + linen headwrap -->
+      <path d="M112 62 Q98 70 96 94 Q106 88 114 74 Z" fill="#EFE4CC"/>
+      <path d="M116 66 Q116 44 136 42 Q156 42 158 62 Q162 76 156 84 Q148 92 136 92 Q118 88 116 66 Z" fill="#E7A374"/>
+      <path d="M112 64 Q110 38 136 36 Q160 36 160 56 Q146 50 134 52 Q120 54 118 70 Z" fill="#EFE4CC"/>
+      <path d="M112 58 Q136 46 160 54 L160 60 Q136 52 114 64 Z" class="pe-team"/>
+      <path d="M122 70 Q116 68 116 76 Q118 82 124 80" fill="#C47F55"/>
+      <path d="M142 66 L153 65" fill="none" stroke-width="3"/>
+      <circle cx="149" cy="68" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M157 64 Q165 70 157 76" fill="#E7A374"/>
+      <path d="M148 84 L155 82" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="bow" data-pivot="188 108" data-parent="armBack">
+      <!-- composite bow -->
+      <path d="M176 48 Q170 46 172 54 Q198 64 194 108 Q198 152 172 162 Q170 170 176 168" fill="none" stroke-width="9"/>
+      <path d="M176 48 Q170 46 172 54 Q198 64 194 108 Q198 152 172 162 Q170 170 176 168" fill="none" stroke="#8E5B34" stroke-width="5"/>
+      <path d="M190 100 L198 100 L198 116 L190 116 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M173 52 L132 99 L173 164" fill="none" stroke="#2A1B12" stroke-width="1.6"/>
+    </g>
+    <g data-part="arrow" data-pivot="132 99" data-parent="armFront">
+      <!-- arrow -->
+      <path d="M126 100 L214 102" fill="none" stroke-width="6"/>
+      <path d="M126 100 L214 102" fill="none" stroke="#A06C3E" stroke-width="2.5"/>
+      <path d="M226 102 L212 96 L212 108 Z" fill="#D19A4A" stroke-width="2.5"/>
+      <path d="M126 100 L118 94 L132 97 Z M126 100 L118 106 L132 103 Z" class="pe-team" stroke-width="2"/>
+    </g>
+    <g data-part="bowHand" data-pivot="188 108" data-parent="armBack">
+      <circle cx="188" cy="108" r="7" fill="#C47F55"/>
+    </g>
+    <g data-part="armFront" data-pivot="122 106" data-parent="body">
+      <!-- near arm drawing the string -->
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke-width="18"/>
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke="#E7A374" stroke-width="11"/>
+      <path d="M110 98 L112 108" fill="none" stroke="#D19A4A" stroke-width="5"/>
+      <circle cx="132" cy="99" r="7" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

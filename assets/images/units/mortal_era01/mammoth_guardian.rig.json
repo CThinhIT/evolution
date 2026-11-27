@@ -1,0 +1,161 @@
+{
+ "name": "mammoth_guardian",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    176,
+    18
+   ],
+   "offset": [
+    72,
+    295
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    122,
+    138
+   ],
+   "rect": [
+    180,
+    2,
+    98,
+    149
+   ],
+   "offset": [
+    37,
+    8
+   ]
+  },
+  {
+   "name": "cape",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    128
+   ],
+   "rect": [
+    280,
+    2,
+    71,
+    170
+   ],
+   "offset": [
+    81,
+    122
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    124,
+    236
+   ],
+   "rect": [
+    353,
+    2,
+    56,
+    88
+   ],
+   "offset": [
+    87,
+    217
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    176,
+    236
+   ],
+   "rect": [
+    411,
+    2,
+    63,
+    88
+   ],
+   "offset": [
+    157,
+    217
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    236
+   ],
+   "rect": [
+    476,
+    2,
+    124,
+    165
+   ],
+   "offset": [
+    96,
+    111
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    158,
+    128
+   ],
+   "rect": [
+    602,
+    2,
+    110,
+    110
+   ],
+   "offset": [
+    117,
+    38
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    196,
+    150
+   ],
+   "rect": [
+    714,
+    2,
+    103,
+    152
+   ],
+   "offset": [
+    158,
+    118
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "name": "bronze_colossus",
+ "width": 640,
+ "height": 512,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    340,
+    496
+   ],
+   "rect": [
+    2,
+    2,
+    300,
+    26
+   ],
+   "offset": [
+    190,
+    483
+   ]
+  },
+  {
+   "name": "halo",
+   "parent": "head",
+   "detached": false,
+   "pivot": [
+    326,
+    96
+   ],
+   "rect": [
+    304,
+    2,
+    162,
+    162
+   ],
+   "offset": [
+    245,
+    15
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    272,
+    160
+   ],
+   "rect": [
+    468,
+    2,
+    86,
+    184
+   ],
+   "offset": [
+    209,
+    137
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    306,
+    320
+   ],
+   "rect": [
+    556,
+    2,
+    104,
+    182
+   ],
+   "offset": [
+    229,
+    317
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    334,
+    320
+   ],
+   "rect": [
+    662,
+    2,
+    134,
+    184
+   ],
+   "offset": [
+    307,
+    315
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    330,
+    300
+   ],
+   "rect": [
+    798,
+    2,
+    140,
+    246
+   ],
+   "offset": [
+    259,
+    129
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    330,
+    154
+   ],
+   "rect": [
+    940,
+    2,
+    77,
+    98
+   ],
+   "offset": [
+    293,
+    75
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    472,
+    242
+   ],
+   "rect": [
+    2,
+    250,
+    109,
+    475
+   ],
+   "offset": [
+    393,
+    5
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    398,
+    178
+   ],
+   "rect": [
+    113,
+    250,
+    128,
+    118
+   ],
+   "offset": [
+    374,
+    154
+   ]
+  },
+  {
+   "name": "shoulderPlate",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    398,
+    178
+   ],
+   "rect": [
+    243,
+    250,
+    66,
+    57
+   ],
+   "offset": [
+    369,
+    144
+   ]
+  },
+  {
+   "name": "embers",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    330,
+    214
+   ],
+   "rect": [
+    311,
+    250,
+    91,
+    19
+   ],
+   "offset": [
+    297,
+    228
+   ]
+  }
+ ]
+}

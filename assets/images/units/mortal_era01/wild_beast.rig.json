@@ -1,0 +1,161 @@
+{
+ "name": "wild_beast",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    168,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    224,
+    16
+   ],
+   "offset": [
+    56,
+    232
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    82,
+    140
+   ],
+   "rect": [
+    228,
+    2,
+    49,
+    59
+   ],
+   "offset": [
+    37,
+    93
+   ]
+  },
+  {
+   "name": "legFarRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    186
+   ],
+   "rect": [
+    279,
+    2,
+    38,
+    76
+   ],
+   "offset": [
+    81,
+    171
+   ]
+  },
+  {
+   "name": "legFarFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    206,
+    186
+   ],
+   "rect": [
+    319,
+    2,
+    36,
+    76
+   ],
+   "offset": [
+    191,
+    171
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    160
+   ],
+   "rect": [
+    357,
+    2,
+    179,
+    110
+   ],
+   "offset": [
+    71,
+    92
+   ]
+  },
+  {
+   "name": "legNearRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    128,
+    186
+   ],
+   "rect": [
+    538,
+    2,
+    43,
+    76
+   ],
+   "offset": [
+    104,
+    171
+   ]
+  },
+  {
+   "name": "legNearFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    226,
+    184
+   ],
+   "rect": [
+    583,
+    2,
+    48,
+    78
+   ],
+   "offset": [
+    211,
+    169
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    226,
+    140
+   ],
+   "rect": [
+    633,
+    2,
+    87,
+    114
+   ],
+   "offset": [
+    214,
+    86
+   ]
+  }
+ ]
+}

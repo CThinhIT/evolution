@@ -1,0 +1,17 @@
+{
+  "_doc": "Era abilities, one per era, triggered by the player (or the AI). meteorShower: 'count' burning rocks fall over 'duration' seconds at random spots in the enemy half, each dealing 'damage' to enemy units within 'radius'. charge: 'count' spectral chariots run from the caster's base across the field at 'speed', one every duration/count seconds; each hits every enemy unit it passes once for 'damage' and pushes it back 'knockback' world units. Abilities never hit bases. falconDive: 'count' falcons stoop over 'duration' seconds, each on a different enemy unit from the front of their line backwards (going round again when there are fewer units), dealing 'damage' and stunning for 'stunSeconds'. All are locked for battle_rules.eraAbilityUnlockSeconds at the start of a match.",
+  "abilities": [
+    {
+      "id": "volcanic_hail", "eraId": "mortal_era01", "name": "Volcanic Hail", "localName": "Mưa Đá Núi Lửa",
+      "kind": "meteorShower", "cooldown": 75, "damage": 40, "count": 12, "duration": 3.0, "radius": 50
+    },
+    {
+      "id": "chariot_stampede", "eraId": "mortal_era02", "name": "Chariot Stampede", "localName": "Đoàn Chiến Xa",
+      "kind": "charge", "cooldown": 80, "damage": 90, "count": 3, "duration": 0.9, "knockback": 60, "speed": 1100
+    },
+    {
+      "id": "steel_falcons", "eraId": "mortal_era03", "name": "Steel Falcons", "localName": "Đàn Ưng Thép",
+      "kind": "falconDive", "cooldown": 85, "damage": 110, "count": 6, "duration": 1.2, "stunSeconds": 1.0
+    }
+  ]
+}
