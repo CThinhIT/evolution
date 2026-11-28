@@ -104,7 +104,7 @@ Concept: `art/era03/base_ground.svg`, `base_floor.svg`, `turret_*.svg`. Số li�
 | **Nỏ Liên Hoàn** (Repeating Arbalest) | Nỏ thép trên chân đá có hộp tên phía trên, bắn liên tục một mục tiêu. | 420 vàng · 34 sát thương · 0,7 giây/phát · tầm 520 |
 | **Nỏ Thương Lớn** (Great Ballista) | Nỏ gỗ khổng lồ bọc thép bắn mũi thương dài, xuyên một hàng lính. | 620 vàng · 110 sát thương · 2,6 giây/phát · tầm 640 · xuyên 3 mục tiêu |
 | **Máy Bắn Đối Trọng** (Trebuchet) | Khung gỗ cao, đầu kia là thùng đối trọng đá. Chậm nhất, xa nhất, nổ lan rộng nhất. | 820 vàng · 160 sát thương · 5 giây/phát · tầm 760 · nổ lan 110 |
-| Kỹ năng thời đại – **Đàn Ưng Thép** (Steel Falcons) | 6 chim ưng thép lao từ trời xuống, mỗi con nhắm một lính địch đứng đầu hàng (ít lính hơn thì vòng lại từ lính đầu). | 110 sát thương và choáng 1 giây mỗi cú · rải trong 1,2 giây · hồi 85 giây |
+| Kỹ năng thời đại – **Đàn Ưng Thép** (Steel Falcons) | 12 chim ưng thép lao từ trời xuống, mỗi con nhắm một lính địch đứng đầu hàng (ít lính hơn thì vòng lại từ lính đầu). | 12 chim · 340 sát thương và choáng 1 giây mỗi cú · rải trong 2 giây · hồi 85 giây · tốn 1.000 KN mỗi lần |
 
 ## 4. Animation riêng của Thời 03
 
@@ -129,5 +129,5 @@ Các trạng thái chung (Idle, Walk, Attack, Hurt, Death) và quy tắc khung h
 ## 5. Việc tiếp theo
 
 1. Duyệt concept 6 nhân vật, nhà và súng/pháo.
-2. Cân bằng chỉ số Thời 01–03 sau khi chơi thử.
-3. Thiết kế Thời 04 – Thuốc Súng.
+2. ~~Cân bằng chỉ số Thời 01–03 sau khi chơi thử.~~ Xong cùng lượt cân bằng trọn trận 7 thời, xem `docs/ARCHITECTURE.md` mục 11.
+3. ~~Thiết kế Thời 04 – Thuốc Súng.~~ Xong, xem `era04_gunpowder.md`.

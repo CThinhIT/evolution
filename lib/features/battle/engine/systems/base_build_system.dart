@@ -13,8 +13,7 @@ enum BuildBlock { none, notEnoughGold, maxLevel, slotLocked, slotOccupied, slotE
 /// from battle_rules.json and adds one turret slot. Selling a turret refunds
 /// `turretSellRefundRatio` of its price.
 class BaseBuildSystem {
-  BaseBuildSystem({required BattleRulesConfig rules, required this.createTurret, required this.spawn})
-    : _rules = rules;
+  BaseBuildSystem({required BattleRulesConfig rules, required this.createTurret, required this.spawn}) : _rules = rules;
 
   final BattleRulesConfig _rules;
   final TurretComponent Function(TurretConfig config, BaseComponent base, int level) createTurret;
@@ -23,8 +22,7 @@ class BaseBuildSystem {
   int get maxLevels => _rules.turretSlotCosts.length;
 
   /// Price of the next floor, or null when the base is at full height.
-  int? nextFloorCost(BaseComponent base) =>
-      base.levels < maxLevels ? _rules.turretSlotCosts[base.levels] : null;
+  int? nextFloorCost(BaseComponent base) => base.levels < maxLevels ? _rules.turretSlotCosts[base.levels] : null;
 
   int sellValue(TurretConfig turret) => (turret.cost * _rules.turretSellRefundRatio).floor();
 

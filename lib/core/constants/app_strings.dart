@@ -5,7 +5,8 @@ abstract final class AppStrings {
   static const titleTop = 'PROJECT';
   static const titleMain = 'EVOLUTION';
 
-  static const play = 'Chiến đấu';
+  static const modeMatch = 'Trận đấu';
+  static const modeTrial = 'Thử thời';
   static const army = 'Quân đội';
   static const settings = 'Cài đặt';
   static const back = 'Quay lại';
@@ -62,12 +63,19 @@ abstract final class AppStrings {
   static const enemyEraTooltip = 'Thời hiện tại của đối phương';
   static const eraAbility = 'Kỹ năng thời đại';
   static String abilityUnlocksIn(int seconds) => '${seconds}s';
+  static String xpCost(int xp) => '$xp KN';
+  static String abilityWithCost(String name, int xp) => xp > 0 ? '$name · tốn $xp KN' : name;
   static const statEra = 'Thời đạt tới';
 
-  static const chooseStage = 'Chọn màn';
-  static String startsIn(String eraLabel) => 'Bắt đầu: $eraLabel';
+  static const chooseRealm = 'Chọn khu vực';
+  static const chooseEra = 'Chọn thời';
+  static const comingSoon = 'Sắp ra mắt';
+  static String matchSpan(int first, int last) =>
+      'Thời ${first.toString().padLeft(2, '0')} → Thời ${last.toString().padLeft(2, '0')} trong một trận';
+  static String trialCount(int count) => '$count thời để chọn';
   static const enterBattle = 'Vào trận';
 
   static const bootErrorTitle = 'Không tải được dữ liệu game';
-  static const bootErrorBody = 'File cấu hình trong bản cài đặt bị thiếu hoặc sai. Hãy cài lại game; nếu vẫn lỗi, gửi nội dung dưới đây cho nhóm phát triển.';
+  static const bootErrorBody =
+      'File cấu hình trong bản cài đặt bị thiếu hoặc sai. Hãy cài lại game; nếu vẫn lỗi, gửi nội dung dưới đây cho nhóm phát triển.';
 }

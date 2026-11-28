@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Mech Walker – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       mech rig (biped based): bird-legged walker, cockpit pod (head), shield arm (armBack),
+       twin plasma cannon arm (armFront, recoils), flash hidden at rest. -->
+  <g data-part="shadow" data-pivot="160 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="96" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="110 150" data-parent="body">
+      <!-- shield projector arm -->
+      <path d="M110 150 L92 196" fill="none" stroke-width="22"/><path d="M110 150 L92 196" fill="none" stroke="#262B35" stroke-width="14"/>
+      <path d="M70 190 L98 184 L104 222 L76 228 Z" fill="#B4BDC6"/>
+      <path d="M78 198 L98 194 L102 214 L82 218 Z" fill="#A77BFF" stroke-width="3"/>
+    </g>
+    <g data-part="legBack" data-pivot="140 210">
+      <path d="M140 210 L118 254" fill="none" stroke-width="26"/><path d="M140 210 L118 254" fill="none" stroke="#3B4250" stroke-width="17"/>
+      <path d="M118 254 L132 290" fill="none" stroke-width="22"/><path d="M118 254 L132 290" fill="none" stroke="#3B4250" stroke-width="14"/>
+      <path d="M128 214 L154 210 L130 250 L108 256 Z" fill="#B4BDC6"/>
+      <circle cx="118" cy="254" r="11" fill="#C9D3DC"/>
+      <path d="M106 304 Q108 286 126 286 L156 290 Q164 298 162 304 Z" fill="#B4BDC6"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 210">
+      <path d="M176 210 L206 252" fill="none" stroke-width="26"/><path d="M176 210 L206 252" fill="none" stroke="#3B4250" stroke-width="17"/>
+      <path d="M206 252 L190 290" fill="none" stroke-width="22"/><path d="M206 252 L190 290" fill="none" stroke="#3B4250" stroke-width="14"/>
+      <path d="M164 214 L190 210 L218 248 L196 254 Z" fill="#E6EAEE"/>
+      <circle cx="206" cy="252" r="11" fill="#C9D3DC"/>
+      <path d="M164 304 Q166 286 184 286 L214 290 Q222 298 220 304 Z" fill="#E6EAEE"/>
+    </g>
+    <g data-part="body" data-pivot="160 210">
+      <!-- box hull with a team hexagon, violet vents, graphite hips -->
+      <path d="M98 132 Q98 112 120 110 L206 108 Q230 110 230 134 L226 200 Q160 214 102 200 Z" fill="#E6EAEE"/>
+      <path d="M206 110 Q230 112 230 134 L226 200 Q214 204 200 206 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M98 132 Q98 112 120 110 L206 108 Q230 110 230 134 L226 200 Q160 214 102 200 Z" fill="none"/>
+      <path d="M140.0 142.0 L155.6 151.0 L155.6 169.0 L140.0 178.0 L124.4 169.0 L124.4 151.0 Z" class="pe-team" stroke-width="4"/>
+      <path d="M140.0 153.0 L146.1 156.5 L146.1 163.5 L140.0 167.0 L133.9 163.5 L133.9 156.5 Z" fill="#F2ECFF" stroke-width="2.5"/>
+      <path d="M180 150 L216 148 M180 162 L216 160 M180 174 L214 172" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M110 120 L196 116" fill="none" stroke="#F7F9FB" stroke-width="5"/>
+      <path d="M114 198 L206 196 L202 216 L118 218 Z" fill="#3B4250"/>
+      <circle cx="224" cy="118" r="6" fill="#FF4A3A" stroke-width="2.5"/>
+    </g>
+    <g data-part="head" data-pivot="170 112" data-parent="body">
+      <!-- cockpit pod with violet glass, pilot silhouette -->
+      <path d="M130 112 Q132 76 172 72 Q212 74 214 106 L212 116 L132 118 Z" fill="#E6EAEE"/>
+      <path d="M160 82 Q200 80 208 104 L160 106 Z" fill="#2E2A4A"/>
+      <path d="M170 88 Q192 88 200 100" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M176 104 Q176 94 184 94 Q192 94 192 104 Z" fill="#1C1930" stroke="none"/>
+      <path d="M136 92 Q150 80 168 78" fill="none" class="pe-team-s" stroke-width="6"/>
+    </g>
+    <g data-part="armFront" data-pivot="210 146" data-parent="body">
+      <!-- twin plasma cannon arm -->
+      <path d="M210 146 L226 176" fill="none" stroke-width="24"/><path d="M210 146 L226 176" fill="none" stroke="#3B4250" stroke-width="15"/>
+      <path d="M212 160 L262 156 L264 196 L214 200 Z" fill="#E6EAEE"/>
+      <path d="M262 164 L310 162 M262 186 L310 184" fill="none" stroke-width="14"/>
+      <path d="M262 164 L310 162 M262 186 L310 184" fill="none" stroke="#3B4250" stroke-width="8"/>
+      <path d="M232 166 L232 190 M244 165 L244 189" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M304 156 L316 156 L316 192 L304 192 Z" fill="#A77BFF" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="318 174" data-parent="armFront" data-rest-alpha="0">
+      <path d="M315.6 174.0 L327.6 159.6 L332.4 169.2 L346.8 162.0 L337.2 174.0 L349.2 183.6 L332.4 180.0 L327.6 190.8 L322.8 178.8 Z" fill="#F2ECFF" stroke="#6E46D9" stroke-width="3"/>
+      <circle cx="328.8" cy="174" r="6.0" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

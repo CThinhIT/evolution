@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Shield Trooper – concept (Project Evolution, Mortal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_shield rig: the baton arm (armBack) swings forward over the shield, the shield arm (armFront) shoves. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- baton arm behind the body, baton raised over the shoulder -->
+    <g data-part="armBack" data-pivot="132 110" data-parent="body">
+      <path d="M132 110 Q150 120 150 102" fill="none" stroke-width="17"/>
+      <path d="M132 110 Q150 120 150 102" fill="none" stroke="#5A6640" stroke-width="10"/>
+      <path d="M154 112 L140 46" fill="none" stroke-width="10"/>
+      <path d="M154 112 L140 46" fill="none" stroke="#3A3D40" stroke-width="5"/>
+      <path d="M150 96 L160 92" fill="none" stroke-width="5"/>
+      <circle cx="150" cy="100" r="7.5" fill="#3A3D40"/>
+    </g>
+    <!-- legs: olive trousers, knee pads, black boots -->
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L100 228" fill="none" stroke-width="20"/>
+      <path d="M114 170 L100 228" fill="none" stroke="#5A6640" stroke-width="13"/>
+      <ellipse cx="106" cy="200" rx="7.5" ry="9" fill="#232527" stroke-width="3"/>
+      <path d="M84 238 Q84 226 96 226 L110 228 Q114 234 112 238 Z" fill="#232527"/>
+    </g>
+    <g data-part="legFront" data-pivot="134 170">
+      <path d="M134 170 L150 228" fill="none" stroke-width="20"/>
+      <path d="M134 170 L150 228" fill="none" stroke="#7C8A5A" stroke-width="13"/>
+      <ellipse cx="143" cy="200" rx="8" ry="9.5" fill="#3A3D40" stroke-width="3"/>
+      <path d="M142 238 Q142 226 154 226 L168 228 Q174 234 170 238 Z" fill="#3A3D40"/>
+    </g>
+    <g data-part="body" data-pivot="124 170">
+      <!-- olive fatigues under a dark kevlar vest -->
+      <path d="M104 106 Q104 94 118 94 L134 94 Q146 96 146 108 L146 172 L104 172 Z" fill="#7C8A5A"/>
+      <path d="M106 104 L144 104 L146 160 L104 160 Z" fill="#3A3D40"/>
+      <path d="M134 104 L144 104 L146 160 L134 160 Z" fill="#232527" stroke="none"/>
+      <path d="M106 104 L144 104 L146 160 L104 160 Z" fill="none"/>
+      <path d="M108 118 L144 118 M108 130 L144 130" fill="none" stroke="#4A4F56" stroke-width="3"/>
+      <path d="M110 134 L124 134 L124 152 L110 152 Z" fill="#5A6640" stroke-width="3"/>
+      <path d="M102 158 L148 158 L148 170 L102 170 Z" fill="#232527"/>
+      <path d="M102 168 L150 168 L156 196 L98 196 Z" fill="#7C8A5A"/>
+      <path d="M126 170 L126 196" fill="none" stroke-width="3"/>
+      <!-- team armband -->
+      <path d="M104 100 L118 98 L118 108 L104 110 Z" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="130 94" data-parent="body">
+      <path d="M114 68 Q114 52 132 50 Q150 50 152 66 Q156 80 148 88 Q140 94 130 92 Q116 88 114 68 Z" fill="#E7A374"/>
+      <path d="M140 74 L150 74" fill="none" stroke-width="3.5"/>
+      <path d="M116 66 Q118 84 130 90" fill="none" stroke="#232527" stroke-width="3"/>
+      <!-- riot helmet with a team stripe -->
+      <path d="M106 68 Q104 36 132 32 Q158 32 162 58 L162 64 L106 70 Z" fill="#5A6640"/>
+      <path d="M110 58 Q132 50 160 52" fill="none" stroke-width="8"/>
+      <path d="M110 58 Q132 50 160 52" fill="none" class="pe-team-s" stroke-width="4.5"/>
+      <path d="M118 44 Q128 38 142 38" fill="none" stroke="#8C9768" stroke-width="4"/>
+      <path d="M106 68 Q104 36 132 32 Q158 32 162 58 L162 64 L106 70 Z" fill="none"/>
+      <!-- clear visor down over the face -->
+      <path d="M142 62 L166 62 Q170 76 162 88 L146 88 Z" fill="#9FD3E6" opacity="0.55"/>
+      <path d="M142 62 L166 62 Q170 76 162 88 L146 88 Z" fill="none" stroke-width="3"/>
+      <path d="M152 67 L160 67" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="138 110" data-parent="body">
+      <!-- near arm braced behind the shield -->
+      <path d="M138 110 Q140 128 158 124" fill="none" stroke-width="18"/>
+      <path d="M138 110 Q140 128 158 124" fill="none" stroke="#7C8A5A" stroke-width="11"/>
+      <!-- tall ballistic shield: view port and three team chevrons -->
+      <path d="M154 78 L192 82 L192 212 L154 216 Z" fill="#3A3D40"/>
+      <path d="M184 81 L192 82 L192 212 L184 213 Z" fill="#232527" stroke="none"/>
+      <path d="M159 86 L159 210" fill="none" stroke="#6E747C" stroke-width="3"/>
+      <path d="M154 78 L192 82 L192 212 L154 216 Z" fill="none"/>
+      <path d="M161 90 L185 92 L185 108 L161 108 Z" fill="#9FD3E6"/>
+      <path d="M165 95 L173 95" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+      <path d="M161 140 L173 128 L185 140 L185 149 L173 137 L161 149 Z" class="pe-team" stroke-width="3"/>
+      <path d="M161 157 L173 145 L185 157 L185 166 L173 154 L161 166 Z" class="pe-team" stroke-width="3"/>
+      <path d="M161 174 L173 162 L185 174 L185 183 L173 171 L161 183 Z" class="pe-team" stroke-width="3"/>
+      <path d="M163 198 L183 197" fill="none" stroke="#B9B4A8" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

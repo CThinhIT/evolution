@@ -5,6 +5,8 @@
       "name": "Hạ Giới",
       "order": 1,
       "playable": true,
+      "theme": "mortal",
+      "description": "Cõi của loài người. Từ bộ lạc đồ đá tới siêu đô thị của rô-bốt, bảy thời đại tiến hóa ngay trong một trận.",
       "eraIds": [
         "mortal_era01",
         "mortal_era02",
@@ -20,6 +22,8 @@
       "name": "Thiên Giới",
       "order": 2,
       "playable": false,
+      "theme": "celestial",
+      "description": "Cõi trời trên những tầng mây, nơi đền vàng và thiên binh canh giữ. Đang được thiết kế.",
       "eraIds": []
     },
     {
@@ -27,6 +31,8 @@
       "name": "Địa Ngục",
       "order": 3,
       "playable": false,
+      "theme": "infernal",
+      "description": "Cõi dưới lòng đất, sông dung nham và những ngọn tháp đen. Đang được thiết kế.",
       "eraIds": []
     }
   ]

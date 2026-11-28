@@ -120,11 +120,7 @@ class _BattleScreenState extends State<BattleScreen> {
                             maxWidth: 420 * context.uiScale,
                             maxHeight: MediaQuery.sizeOf(context).height - 200 * context.uiScale,
                           ),
-                          child: BuildPanel(
-                            controller: _game,
-                            hud: _game.hud,
-                            onClose: _toggleBuild,
-                          ),
+                          child: BuildPanel(controller: _game, hud: _game.hud, onClose: _toggleBuild),
                         ),
                       ),
                     ),

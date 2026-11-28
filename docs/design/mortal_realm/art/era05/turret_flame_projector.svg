@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="198 76">
+  <title>Flame Projector (Súng Phun Lửa) – turret – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (iron stand, two copper fuel tanks) + arm (nozzle with a pilot flame; tilts around the pin).
+       Muzzle = nozzle tip (rest pose); the flame stream starts here. -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <path d="M38 128 L162 128 L158 140 L42 140 Z" fill="#4A4F56"/>
+      <path d="M46 140 L42 156 M154 140 L158 156" fill="none" stroke-width="8"/>
+      <!-- copper fuel tanks banded in the team colour -->
+      <path d="M46 72 Q46 60 58 60 Q70 60 70 72 L70 128 L46 128 Z" fill="#C77B4A"/>
+      <path d="M72 80 Q72 68 83 68 Q94 68 94 80 L94 128 L72 128 Z" fill="#C77B4A"/>
+      <path d="M50 74 L50 120 M76 82 L76 120" fill="none" stroke="#E0A070" stroke-width="3"/>
+      <path d="M46 100 L94 100 L94 110 L46 110 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="58" cy="82" r="7" fill="#F4F1EA" stroke-width="3"/>
+      <path d="M58 82 L62 78" fill="none" stroke="#D9483B" stroke-width="2"/>
+      <!-- upright -->
+      <path d="M112 128 L112 100" fill="none" stroke-width="16"/>
+      <path d="M112 128 L112 100" fill="none" stroke="#6E747C" stroke-width="9"/>
+    </g>
+    <g data-part="arm" data-pivot="112 92" data-parent="mount">
+      <!-- fuel hose, long nozzle, brass cone, grip, pilot flame -->
+      <path d="M90 96 Q100 112 114 98" fill="none" stroke-width="10"/>
+      <path d="M90 96 Q100 112 114 98" fill="none" stroke="#94532E" stroke-width="5"/>
+      <path d="M104 92 L186 78" fill="none" stroke-width="14"/>
+      <path d="M104 92 L186 78" fill="none" stroke="#4A4F56" stroke-width="8"/>
+      <path d="M110 88 L180 76" fill="none" stroke="#9AA1A9" stroke-width="2.5"/>
+      <path d="M182 70 L198 74 L186 86 Z" fill="#C9A24A"/>
+      <path d="M130 94 L126 110" fill="none" stroke-width="9"/>
+      <path d="M130 94 L126 110" fill="none" stroke="#6A4124" stroke-width="5"/>
+      <path d="M150 84 L152 92 M166 81 L168 89" fill="none" stroke="#C9A24A" stroke-width="5"/>
+      <path d="M197 76 Q203 66 208 72 Q207 80 199 81 Z" fill="#FFB45A" stroke="#E0622A" stroke-width="2.5"/>
+      <circle cx="112" cy="92" r="5" fill="#E9CD7E" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

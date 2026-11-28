@@ -4,6 +4,7 @@ import 'package:flame/cache.dart';
 import 'package:flutter/foundation.dart';
 
 import '../../../../data/config/models/animation_config.dart';
+import '../../../../data/config/models/realm_config.dart';
 import '../../../../data/config/models/turret_config.dart';
 import '../../../../data/config/models/unit_config.dart';
 import '../../domain/entities/battle_side.dart';
@@ -12,8 +13,7 @@ import '../animation/rig_animator.dart';
 
 /// Where `tools/build_art.py` writes each kind of art.
 abstract final class ArtPaths {
-  static String _image(String folder, String eraId, String name, String suffix) =>
-      '$folder/$eraId/${name}_$suffix.png';
+  static String _image(String folder, String eraId, String name, String suffix) => '$folder/$eraId/${name}_$suffix.png';
   static String _rig(String folder, String eraId, String name) => 'images/$folder/$eraId/$name.rig.json';
 
   /// Full asset path of a unit's portrait, for Flutter's `Image.asset`.
@@ -30,6 +30,10 @@ abstract final class ArtPaths {
 
   static ({String image, String rig}) base(String eraId, String piece, BattleSide side) =>
       (image: _image('bases', eraId, 'base_$piece', side.name), rig: _rig('bases', eraId, 'base_$piece'));
+
+  /// Full asset path of a realm's floating island on the realm map (a whole
+  /// picture on a 1000x800 frame), for Flutter's `Image.asset`.
+  static String realmIsland(RealmTheme theme) => 'assets/images/world/island_${theme.name}.png';
 }
 
 /// A rig with the atlas for one team colour.

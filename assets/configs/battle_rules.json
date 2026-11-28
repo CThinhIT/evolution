@@ -1,9 +1,7 @@
 {
   "regularUnitsPerEra": 5,
   "startingGold": 175,
-  "passiveGoldPerSecond": 3,
   "killGoldRatio": 0.6,
-  "defenseScaling": 50,
   "minimumDamage": 1,
   "maxUnitsPerSide": 30,
   "killXpRatio": 2.0,

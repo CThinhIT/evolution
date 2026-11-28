@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Land Ironclad (super unit) – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Parts: banner, chimney, three wheels (spin when it rolls), hull, crew (commander in the hatch),
+       turret, barrel (recoils), flash (hidden at rest). Muzzle (606,226); the steam vent sits on the nose. -->
+  <g data-part="shadow" data-pivot="340 496" data-parent="none">
+    <ellipse cx="340" cy="496" rx="262" ry="12" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="banner" data-pivot="124 262" data-parent="hull">
+      <path d="M124 262 L124 116" fill="none" stroke-width="9"/>
+      <path d="M124 262 L124 116" fill="none" stroke="#4A4F56" stroke-width="4"/>
+      <path d="M126 122 L194 130 L180 146 L196 162 L126 158 Z" class="pe-team"/>
+      <path d="M126 150 L188 154 L196 162 L126 158 Z" class="pe-team-d" stroke="none"/>
+      <path d="M126 122 L194 130 L180 146 L196 162 L126 158 Z" fill="none"/>
+      <circle cx="152" cy="141" r="9" fill="#E9CD7E" stroke-width="2.5"/>
+      <circle cx="152" cy="141" r="3" fill="#2A1B12" stroke="none"/>
+      <circle cx="124" cy="112" r="6" fill="#C9A24A" stroke-width="3"/>
+    </g>
+    <g data-part="chimney" data-pivot="222 262" data-parent="hull">
+      <!-- tall copper stack with a flared soot cap -->
+      <path d="M204 262 L208 110 L236 110 L240 262 Z" fill="#C77B4A"/>
+      <path d="M206 150 L238 150 M206 200 L239 200" fill="none" stroke="#94532E" stroke-width="6"/>
+      <path d="M214 120 L212 250" fill="none" stroke="#E0A070" stroke-width="4"/>
+      <path d="M196 110 L248 110 L242 92 L202 92 Z" fill="#24201F"/>
+    </g>
+    <g data-part="wheelBack" data-pivot="180 440" data-parent="hull">
+      <circle cx="180" cy="440" r="54" fill="#4A4F56"/>
+      <circle cx="180" cy="440" r="40" fill="none" stroke="#6E747C" stroke-width="6"/>
+      <path d="M180 400 L180 480 M140 440 L220 440 M152 412 L208 468 M152 468 L208 412" fill="none" stroke="#6E747C" stroke-width="7"/>
+      <path d="M180 386 L180 394 M180 486 L180 494 M126 440 L134 440 M226 440 L234 440 M142 402 L148 408 M212 472 L218 478 M218 402 L212 408 M148 472 L142 478" fill="none" stroke="#2A1B12" stroke-width="8"/>
+      <circle cx="180" cy="440" r="12" fill="#C9A24A"/>
+    </g>
+    <g data-part="wheelMid" data-pivot="330 440" data-parent="hull">
+      <circle cx="330" cy="440" r="54" fill="#4A4F56"/>
+      <circle cx="330" cy="440" r="40" fill="none" stroke="#6E747C" stroke-width="6"/>
+      <path d="M330 400 L330 480 M290 440 L370 440 M302 412 L358 468 M302 468 L358 412" fill="none" stroke="#6E747C" stroke-width="7"/>
+      <path d="M330 386 L330 394 M330 486 L330 494 M276 440 L284 440 M376 440 L384 440 M292 402 L298 408 M362 472 L368 478 M368 402 L362 408 M298 472 L292 478" fill="none" stroke="#2A1B12" stroke-width="8"/>
+      <circle cx="330" cy="440" r="12" fill="#C9A24A"/>
+    </g>
+    <g data-part="wheelFront" data-pivot="480 440" data-parent="hull">
+      <circle cx="480" cy="440" r="54" fill="#4A4F56"/>
+      <circle cx="480" cy="440" r="40" fill="none" stroke="#6E747C" stroke-width="6"/>
+      <path d="M480 400 L480 480 M440 440 L520 440 M452 412 L508 468 M452 468 L508 412" fill="none" stroke="#6E747C" stroke-width="7"/>
+      <path d="M480 386 L480 394 M480 486 L480 494 M426 440 L434 440 M526 440 L534 440 M442 402 L448 408 M512 472 L518 478 M518 402 L512 408 M448 472 L442 478" fill="none" stroke="#2A1B12" stroke-width="8"/>
+      <circle cx="480" cy="440" r="12" fill="#C9A24A"/>
+    </g>
+    <g data-part="hull" data-pivot="330 440">
+      <!-- riveted hull with a sloped nose, side skirt over the wheels -->
+      <path d="M96 420 L114 300 Q122 262 170 258 L470 252 Q522 252 548 290 L588 360 L582 420 Z" fill="#6E747C"/>
+      <path d="M100 392 L584 384 L582 420 L96 420 Z" fill="#4A4F56" stroke="none"/>
+      <path d="M96 420 L114 300 Q122 262 170 258 L470 252 Q522 252 548 290 L588 360 L582 420 Z" fill="none"/>
+      <path d="M130 282 Q150 270 200 268" fill="none" stroke="#9AA1A9" stroke-width="6"/>
+      <path d="M200 262 L196 418 M300 258 L298 418 M400 255 L400 418 M500 256 L506 418" fill="none" stroke="#4A4F56" stroke-width="4"/>
+      <path d="M204 282 L204 282 M204 316 L204 316 M204 380 L204 380 M304 280 L304 280 M304 380 L304 380 M404 278 L404 278 M404 314 L404 314 M404 380 L404 380 M508 290 L508 290 M510 380 L510 380" fill="none" stroke="#2A1B12" stroke-width="7"/>
+      <!-- team stripe, brass cog, firebox glow, vision slits -->
+      <path d="M112 350 L574 338 L578 360 L110 372 Z" class="pe-team"/>
+      <circle cx="300" cy="306" r="24" fill="#C9A24A" stroke-width="4"/>
+      <path d="M300 276 L300 282 M300 330 L300 336 M270 306 L276 306 M324 306 L330 306 M279 285 L283 289 M317 323 L321 327 M321 285 L317 289 M283 323 L279 327" fill="none" stroke="#94722C" stroke-width="6"/>
+      <circle cx="300" cy="306" r="8" fill="#2A1B12" stroke="none"/>
+      <path d="M132 312 L172 310 L172 334 L132 336 Z" fill="#2A1B12"/>
+      <path d="M138 318 L166 317 M138 326 L166 325" fill="none" stroke="#FFB45A" stroke-width="3.5"/>
+      <path d="M520 298 L548 300 M528 312 L556 316" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <!-- steam vent on the nose -->
+      <path d="M556 330 L600 334" fill="none" stroke-width="16"/>
+      <path d="M556 330 L600 334" fill="none" stroke="#C77B4A" stroke-width="10"/>
+      <path d="M598 322 L606 324 L604 346 L596 344 Z" fill="#94532E"/>
+    </g>
+    <g data-part="crew" data-pivot="290 262" data-parent="hull">
+      <!-- commander in the hatch: team cap, brass goggles -->
+      <path d="M264 262 Q268 248 290 248 Q312 248 316 262 Z" fill="#8E5B34"/>
+      <path d="M272 234 Q272 212 290 210 Q308 212 308 232 Q306 250 290 252 Q274 250 272 234 Z" fill="#E7A374"/>
+      <path d="M268 222 Q270 200 290 198 Q310 200 312 220 Z" class="pe-team"/>
+      <path d="M264 222 L314 220" fill="none" stroke-width="6"/>
+      <circle cx="294" cy="230" r="6" fill="#CFE6EC" stroke="#C9A24A" stroke-width="3.5"/>
+      <circle cx="306" cy="229" r="5" fill="#CFE6EC" stroke="#C9A24A" stroke-width="3.5"/>
+      <ellipse cx="290" cy="262" rx="30" ry="7" fill="#4A4F56"/>
+    </g>
+    <g data-part="turret" data-pivot="420 262" data-parent="hull">
+      <!-- riveted gun turret -->
+      <path d="M360 262 L368 214 Q380 196 420 196 L452 198 Q478 204 480 232 L482 262 Z" fill="#6E747C"/>
+      <path d="M454 200 Q478 206 480 232 L482 262 L456 262 Z" fill="#4A4F56" stroke="none"/>
+      <path d="M360 262 L368 214 Q380 196 420 196 L452 198 Q478 204 480 232 L482 262 Z" fill="none"/>
+      <path d="M364 240 L480 236 L481 250 L362 254 Z" class="pe-team"/>
+      <path d="M388 220 L418 218" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <path d="M376 212 Q390 202 410 202" fill="none" stroke="#9AA1A9" stroke-width="5"/>
+      <path d="M440 210 L440 210 M462 218 L462 218 M392 252 L392 252" fill="none" stroke="#2A1B12" stroke-width="7"/>
+    </g>
+    <g data-part="barrel" data-pivot="470 232" data-parent="turret">
+      <!-- short naval-style gun with brass bands and a muzzle ring -->
+      <path d="M458 230 L592 226" fill="none" stroke-width="28"/>
+      <path d="M458 230 L592 226" fill="none" stroke="#4A4F56" stroke-width="20"/>
+      <path d="M470 222 L586 219" fill="none" stroke="#6E747C" stroke-width="5"/>
+      <path d="M512 216 L512 240 M548 215 L548 238" fill="none" stroke="#C9A24A" stroke-width="7"/>
+      <path d="M590 212 L604 212 L604 240 L590 240 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="flash" data-pivot="606 226" data-parent="barrel" data-rest-alpha="0">
+      <path d="M602 226 L620 196 L630 216 L658 202 L642 226 L664 248 L632 242 L624 262 L614 238 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="4"/>
+      <circle cx="622" cy="226" r="11" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

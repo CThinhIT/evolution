@@ -54,10 +54,7 @@ class BattleHud extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Flexible(
-                        child: _HudChip(
-                          icon: Icons.flag_rounded,
-                          text: '${setup.realm.name} · ${setup.stage.name}',
-                        ),
+                        child: _HudChip(icon: Icons.flag_rounded, text: '${setup.realm.name} · ${setup.stage.name}'),
                       ),
                       SizedBox(width: 8 * scale),
                       EraPanel(status: hud.era, onEvolve: onEvolve),

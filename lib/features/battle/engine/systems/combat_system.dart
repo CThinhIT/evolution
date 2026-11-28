@@ -13,7 +13,8 @@ import 'unit_registry.dart';
 ///
 /// Targeting rule for a single lane: every unit faces the enemy's frontline
 /// unit, or the enemy base once no enemy unit is left. Units queue behind
-/// the ally in front of them instead of overlapping. Strike skills (every
+/// the ally in front of them instead of overlapping, except that a super
+/// unit never blocks the allies behind it. Strike skills (every
 /// Nth hit, opening blows) are folded into the attack as it starts.
 class CombatSystem {
   CombatSystem({
@@ -58,8 +59,10 @@ class CombatSystem {
         target: target,
         gapToTarget: target == null ? double.infinity : forwardGap(side, unit.frontX, target.frontX),
         freeSpaceAhead: ahead == null ? double.infinity : forwardGap(side, unit.frontX, ahead.backX) - spacing,
-        stunned: unit.status.stunned,
+        // A paratrooper still floating down cannot act yet.
+        stunned: unit.status.stunned || unit.landing,
         speedMultiplier: unit.status.speedMultiplier,
+        attackSpeedMultiplier: unit.status.attackSpeedMultiplier,
       );
       final step = unit.brain.advance;
       if (step > 0) unit.moveForward(step);
@@ -86,7 +89,11 @@ class CombatSystem {
           bonus: bonus.triggered ? bonus : null,
         );
       }
-      ahead = unit;
+      // A super unit towers over the line: smaller allies walk on between
+      // its legs instead of queueing behind it, so a giant holding the
+      // front never strands the whole army (and its ranged units) out of
+      // reach. Behind other units it still queues like anyone else.
+      if (!unit.config.isSuper) ahead = unit;
     }
   }
 

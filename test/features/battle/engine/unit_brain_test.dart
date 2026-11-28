@@ -23,6 +23,9 @@ class _Dummy implements CombatTarget {
   int get defense => 0;
 
   @override
+  double get defenseScaling => 50;
+
+  @override
   int receiveDamage(int amount, {bool ranged = false}) => 0;
 }
 
@@ -31,6 +34,7 @@ void main() {
     maxHp: 100,
     damage: 10,
     defense: 0,
+    defenseScaling: 50,
     moveSpeed: 50,
     attackInterval: 1,
     attackRange: 30,
@@ -108,6 +112,15 @@ void main() {
 
     brain.think(1, target: target, gapToTarget: 500, freeSpaceAhead: double.infinity, stunned: true);
     expect(brain.advance, 0);
+  });
+
+  test('a faster attack rate shortens the wait, but never below the swing', () {
+    brain.think(0.016, target: target, gapToTarget: 20, freeSpaceAhead: double.infinity, attackSpeedMultiplier: 2);
+    expect(brain.attackCooldown, closeTo(0.5, 1e-9));
+
+    final quick = UnitBrain(stats);
+    quick.think(0.016, target: target, gapToTarget: 20, freeSpaceAhead: double.infinity, attackSpeedMultiplier: 10);
+    expect(quick.attackCooldown, closeTo(stats.attackWindup + 0.05, 1e-9));
   });
 
   test('haste makes the unit walk faster', () {

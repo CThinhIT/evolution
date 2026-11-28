@@ -341,7 +341,7 @@ footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; g
         ['Ná Đá', '100 vàng. 12 sát thương, 0,8 giây một phát, tầm 420. Bắn nhanh một mục tiêu.', 'turret_sling'],
         ['Ụ Lao Lửa', '180 vàng. 34 sát thương, 2,2 giây một phát, tầm 480, nổ lan 50.', 'turret_fire_spear'],
         ['Cần Bật Đá', '300 vàng. 60 sát thương, 3,5 giây một phát, tầm 560, nổ lan 80. Chậm nhất, mạnh nhất.', 'turret_boulder'],
-        ['Mưa Đá Núi Lửa', 'Kỹ năng thời đại. 12 tảng đá lửa rơi rải trên nửa sân địch trong 3 giây, mỗi tảng 40 sát thương. Hồi 75 giây.', null]
+        ['Mưa Đá Núi Lửa', 'Kỹ năng thời đại. 18 tảng đá lửa rơi rải trên nửa sân địch trong 4,5 giây, mỗi tảng 60 sát thương. Hồi 75 giây, mỗi lần dùng tốn 200 KN.', null]
       ],
       walkNote: 'Đơn vị lớn bước nặng. Wild Beast dùng nhịp phi 6 frame.',
       superAnims: [
@@ -405,7 +405,7 @@ footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; g
         ['Nỏ Đồng', '260 vàng. 55 sát thương, 2 giây một phát, tầm 560, xuyên 2 mục tiêu.', 'turret_scorpion'],
         ['Gương Thiêu', '380 vàng. Tia nắng 30 sát thương mỗi giây, nóng thêm 15% mỗi giây trên cùng mục tiêu (tối đa +60%), tầm 440.', 'turret_mirror'],
         ['Máy Bắn Đá', '520 vàng. 90 sát thương, 4 giây một phát, tầm 620, hũ lửa nổ lan 90.', 'turret_onager'],
-        ['Đoàn Chiến Xa', 'Kỹ năng thời đại. 3 chiến xa ánh vàng lao ngang sân, 90 sát thương và hất lùi. Hồi 80 giây.', null]
+        ['Đoàn Chiến Xa', 'Kỹ năng thời đại. 4 chiến xa ánh vàng lao ngang sân, mỗi xe 120 sát thương và hất lùi. Hồi 80 giây, mỗi lần dùng tốn 500 KN.', null]
       ],
       walkNote: 'Đơn vị lớn bước nặng. War Chariot dùng nhịp phi 6 frame, bánh xe xoay theo tốc độ.',
       superAnims: [
@@ -469,7 +469,7 @@ footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; g
         ['Nỏ Liên Hoàn', '420 vàng. 34 sát thương, 0,7 giây một phát, tầm 520, một mục tiêu.', 'turret_arbalest'],
         ['Nỏ Thương Lớn', '620 vàng. 110 sát thương, 2,6 giây một phát, tầm 640, xuyên 3 mục tiêu.', 'turret_ballista'],
         ['Máy Bắn Đối Trọng', '820 vàng. 160 sát thương, 5 giây một phát, tầm 760, đá nổ lan 110.', 'turret_trebuchet'],
-        ['Đàn Ưng Thép', 'Kỹ năng thời đại. 6 chim ưng thép lao xuống các lính địch đứng đầu hàng, mỗi cú 110 sát thương và choáng 1 giây. Hồi 85 giây.', null]
+        ['Đàn Ưng Thép', 'Kỹ năng thời đại. 12 chim ưng thép lao xuống các lính địch đứng đầu hàng trong 2 giây, mỗi cú 340 sát thương và choáng 1 giây. Hồi 85 giây, mỗi lần dùng tốn 1.000 KN.', null]
       ],
       walkNote: 'Kỵ Sĩ Thương dùng nhịp phi như chiến xa. Tháp Công Thành lăn bánh, bánh xe xoay theo tốc độ, cờ trên nóc phấp phới.',
       superAnims: [
@@ -483,10 +483,262 @@ footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; g
         ['Siêu lính', '320×256', 'Siege Tower']
       ]
     },
-    { id: 'era04', num: '04', name: 'Thuốc Súng', ready: false },
-    { id: 'era05', num: '05', name: 'Công Nghiệp', ready: false },
-    { id: 'era06', num: '06', name: 'Hiện Đại', ready: false },
-    { id: 'era07', num: '07', name: 'Tương Lai', ready: false }
+    {
+      id: 'era04', num: '04', name: 'Thuốc Súng', en: 'Age of Powder', ready: true, art: 'art/era04/',
+      lead: 'Thuốc súng, đồng thau và biển. Súng hỏa mai, đại bác, pháo đài hình sao và những đoàn tàu buồm; mỗi loạt đạn để lại một làn khói trắng. Biểu tượng của thời này là hoa gió la bàn tám cánh trên cờ, mặt trống và phù hiệu mũ.',
+      silhouette: 'Mũ ba góc đen, áo khoác dạ màu phe có ve kem, súng hỏa mai dài, ngựa hạt dẻ với súng loe nòng, trống lớn đeo hông, mũ chóp cao bọc đồng, đại pháo đồng miệng đầu rồng trên bệ hai bánh.',
+      max: { hp: 2600, dmg: 110, def: 80, spd: 110, aps: 1.5, rng: 280 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Vải kem (ve áo, quần)', '#EFE6CF', '#CFC2A2'], ['Đồng thau', '#C9A24A', '#94722C'],
+        ['Mũ và ủng đen', '#3A3533', '#24201F'], ['Thép nòng súng', '#8F98A3', '#5E6670'], ['Gỗ báng súng', '#A06C3E', '#74492A'],
+        ['Ngựa hạt dẻ', '#A4673E', '#7A4A2A'], ['Khói thuốc súng', '#E6E4DE', '#BDB9B0'], ['Lửa đầu nòng', '#FFE38A', '#FF8A3D']
+      ],
+      units: [
+        { id: 'bayonet_infantry', w: 256, h: 256, name: 'Bayonet Infantry', vi: 'Lính Lưỡi Lê', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 340,
+          s: { hp: 750, dmg: 84, def: 36, spd: 48, aps: 1.0, rng: 42 },
+          skills: [{ n: 'Liều Mạng · Last Charge', t: 'Khi máu dưới 40%, tốc đánh tăng 50%.' }],
+          persona: 'Lính mới tuyển, sợ mà vẫn xông lên. Càng bị dồn vào đường cùng càng đánh dữ.',
+          read: 'Mũ ba góc, áo khoác màu phe có ve kem, súng hỏa mai gắn lưỡi lê chĩa thẳng về trước.' },
+        { id: 'musketeer', w: 256, h: 256, name: 'Musketeer', vi: 'Lính Hỏa Mai', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 440,
+          s: { hp: 390, dmg: 105, def: 12, spd: 46, aps: 0.5, rng: 270 },
+          skills: [{ n: 'Phát Bắn Chí Mạng · Aimed Shot', t: 'Mỗi phát thứ 3 gây 200% sát thương.' }],
+          persona: 'Xạ thủ già dặn, nạp đạn chậm rãi, bắn một phát là trúng.',
+          read: 'Mũ rộng vành có lông, áo choàng ngắn màu phe, súng hỏa mai dài, túi thuốc súng đeo chéo; chớp lửa và khói ở đầu nòng mỗi phát.' },
+        { id: 'dragoon', w: 320, h: 256, name: 'Dragoon', vi: 'Kỵ Binh Súng Ngắn', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 600,
+          s: { hp: 880, dmg: 92, def: 32, spd: 104, aps: 0.9, rng: 120 },
+          skills: [{ n: 'Đạn Ghém · Scattershot', t: 'Mỗi phát thứ 2 đánh lan bán kính 60 quanh mục tiêu và hất lùi lính cỡ nhỏ 30.' }],
+          persona: 'Kỵ binh nóng nảy, thích phi sát mặt địch rồi bóp cò.',
+          read: 'Ngựa hạt dẻ, yên vải màu phe, mũ ba góc có lông, súng loe nòng giơ về trước.' },
+        { id: 'war_drummer', w: 256, h: 256, name: 'War Drummer', vi: 'Lính Đánh Trống', role: 'Hỗ trợ · tầm trung', size: 'Nhỏ · 128×128', cost: 500,
+          s: { hp: 440, dmg: 34, def: 16, spd: 44, aps: 0.7, rng: 140 },
+          skills: [{ n: 'Trống Trận · War Drums', t: 'Khi xuất hiện và mỗi 6 giây, đồng minh trong bán kính 200 được +30% tốc đánh trong 4 giây.' }],
+          persona: 'Cậu bé đánh trống của trung đoàn, không bao giờ để nhịp trống ngừng.',
+          read: 'Trống lớn đeo hông có mặt hoa gió la bàn, hai dùi trống luôn chuyển động, mũ cao.' },
+        { id: 'grenadier', w: 320, h: 320, name: 'Grenadier', vi: 'Lính Lựu Đạn', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 950,
+          s: { hp: 2550, dmg: 86, def: 72, spd: 30, aps: 0.6, rng: 44 },
+          skills: [{ n: 'Lựu Đạn · Grenade', t: 'Mỗi 7 giây ném lựu đạn vào lính địch đầu hàng trong 240 phía trước: 90 sát thương, nổ lan 70.' }],
+          persona: 'Gã khổng lồ của đại đội, đội mũ cao, giắt lựu đạn khắp người.',
+          read: 'Mũ chóp cao bọc đồng, áo khoác dày, giáp ngực đồng, rìu chiến, túi lựu đạn bên hông.' },
+        { id: 'great_bombard', w: 640, h: 512, super: true, name: 'Great Bombard', vi: 'Đại Pháo Rồng', role: 'Siêu lính Thời 04', size: 'Siêu lính · 320×256', cost: 4400, note: 'Hồi 60 giây · tối đa 1 trên sân',
+          s: { hp: 7000, dmg: 230, def: 60, spd: 14, aps: 0.25, rng: 330 },
+          skills: [
+            { n: 'Đạn Nổ · Explosive Shell', t: 'Mọi phát pháo nổ lan bán kính 90.' },
+            { n: 'Pháo Kích Dồn Dập · Barrage', t: 'Khi có địch trong tầm và sau đó mỗi 12 giây, bắn thêm 4 quả vào 4 lính địch đầu hàng trong 520, mỗi quả 120 sát thương, nổ lan 60.' }
+          ],
+          persona: 'Khẩu đại pháo đồng đúc hình đầu rồng, do hai pháo thủ vừa đẩy vừa bắn. Đứng xa, chậm, nhưng mỗi phát làm rung cả chiến trường.',
+          read: 'Nòng đồng dài miệng đầu rồng, bệ gỗ hai bánh lớn, hai pháo thủ (que mồi lửa, thông nòng), cờ hoa gió trên bệ.' }
+      ],
+      kit: [
+        ['Thành Pháo', 'Nhà. Pháo đài gạch đỏ có mũi tường nhọn hình sao, ụ đất phía trước, lỗ châu mai có nòng đại bác, cột cờ hoa gió màu phe. Máu 4.096. Xây thêm 2 tầng gạch có sàn pháo bằng gỗ viền đồng.', 'base_ground'],
+        ['Súng Bắn Loạt', '700 vàng. 46 sát thương, 0,5 giây một phát, tầm 560, một mục tiêu.', 'turret_organ_gun'],
+        ['Đại Bác Hải Quân', '1.050 vàng. 190 sát thương, 3 giây một phát, tầm 700, xuyên 3 mục tiêu.', 'turret_naval_cannon'],
+        ['Súng Cối', '1.350 vàng. 250 sát thương, 5,5 giây một phát, tầm 840, bom nổ lan 130.', 'turret_mortar'],
+        ['Hạm Đội Pháo Kích', 'Kỹ năng thời đại. Chiến hạm ngoài khơi bắn 10 quả đạn đại bác trong 2,5 giây, rơi thành dải dài 640 từ lính địch đầu hàng lùi về phía căn cứ địch; mỗi quả 250 sát thương, nổ lan 70, hất lùi 30. Hồi 90 giây, mỗi lần dùng tốn 1.800 KN.', null]
+      ],
+      walkNote: 'Kỵ Binh Súng Ngắn dùng nhịp phi như Kỵ Sĩ Thương. Lính Đánh Trống gõ trống cả khi đi. Đại Pháo Rồng lăn bánh, cờ hoa gió phấp phới.',
+      superAnims: [
+        ['Fire (siêu lính)', 10, 12, 'Không', 'Nòng giật lùi rồi hất lên, bệ lùi lại, chớp lửa ở miệng rồng frame 5, pháo thủ né.'],
+        ['Walk (siêu lính)', 8, 6, 'Có', 'Bánh xe lăn, hai pháo thủ đẩy bệ, nòng nhấp nhô nhẹ.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Bayonet Infantry, Musketeer, War Drummer'],
+        ['Vừa', '160×128', 'Dragoon'],
+        ['Lớn', '160×160', 'Grenadier'],
+        ['Siêu lính', '320×256', 'Great Bombard']
+      ]
+    },
+    {
+      id: 'era05', num: '05', name: 'Công Nghiệp', en: 'Age of Steam', ready: true, art: 'art/era05/',
+      lead: 'Máy hơi nước, sắt tán đinh và than đá. Nhà máy, đường ray, súng trường nạp hậu và những cỗ xe bọc thép đầu tiên; chiến trường mù hơi nước và muội than. Biểu tượng của thời này là bánh răng đồng thau trên phù hiệu, khóa thắt lưng, mặt giáp và cờ.',
+      silhouette: 'Mũ sắt tròn và mũ kepi, áo len kaki, xẻng chiến, súng trường dài, ngựa máy tán đinh có ống khói, mũ trắng chữ thập, bộ giáp hơi nước có ô kính tròn và nồi hơi sau lưng, xe bọc thép ba bánh có tháp pháo và ống khói cao.',
+      max: { hp: 4400, dmg: 180, def: 120, spd: 110, aps: 1.5, rng: 320 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Len kaki (quân phục)', '#B8A77A', '#8E7F55'], ['Sắt rèn', '#6E747C', '#4A4F56'],
+        ['Đồng đỏ (ống, nồi hơi)', '#C77B4A', '#94532E'], ['Đồng thau (bánh răng)', '#C9A24A', '#94722C'], ['Da thuộc', '#8E5B34', '#6A4124'],
+        ['Than, muội', '#3A3533', '#24201F'], ['Hơi nước', '#EEF0F0', '#C9CED2'], ['Lửa lò', '#FFB45A', '#E0622A']
+      ],
+      units: [
+        { id: 'sapper', w: 256, h: 256, name: 'Sapper', vi: 'Lính Công Binh', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 560,
+          s: { hp: 1240, dmg: 138, def: 58, spd: 46, aps: 1.0, rng: 42 },
+          skills: [{ n: 'Đào Công Sự · Dig In', t: 'Đứng yên 1,5 giây thì nhận ít hơn 25% sát thương, cho tới khi đi tiếp.' }],
+          persona: 'Thợ đào hầm lì lợm. Đến đâu cũng đào hố, chất bao cát rồi bám trụ.',
+          read: 'Mũ sắt tròn có đai màu phe, áo kaki xắn tay, xẻng chiến lưỡi sắt to, bao cát bên hông.' },
+        { id: 'rifleman', w: 256, h: 256, name: 'Rifleman', vi: 'Lính Súng Trường', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 720,
+          s: { hp: 640, dmg: 172, def: 20, spd: 46, aps: 0.55, rng: 300 },
+          skills: [{ n: 'Đạn Xuyên · Piercing Round', t: 'Mỗi phát thứ 3 xuyên qua mục tiêu, trúng thêm 2 lính đứng ngay sau.' }],
+          persona: 'Xạ thủ kỷ luật, ngắm qua thước ngắm, bắn đều như máy.',
+          read: 'Mũ kepi có đai màu phe và phù hiệu bánh răng, áo khoác kaki dài, súng trường nạp hậu, dây đeo súng màu phe.' },
+        { id: 'steam_rider', w: 320, h: 256, name: 'Steam Rider', vi: 'Kỵ Sĩ Hơi Nước', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 980,
+          s: { hp: 1460, dmg: 150, def: 52, spd: 108, aps: 0.9, rng: 46 },
+          skills: [{ n: 'Xung Hơi · Steam Ram', t: 'Đòn đầu tiên mỗi khi lao vào trận gây 200% sát thương, hất lùi lính cỡ vừa trở xuống 50 và làm bỏng 12 sát thương/giây trong 3 giây; nạp lại sau 3 giây không đánh.' }],
+          persona: 'Kỵ sĩ liều lĩnh cưỡi ngựa sắt chạy bằng nồi hơi, luôn lao lên đầu tiên.',
+          read: 'Ngựa máy tán đinh, mắt đèn vàng, ống khói nhỏ trên lưng; kỵ sĩ đội mũ phi công có kính, khăn quàng màu phe bay, thương piston đầu đồng.' },
+        { id: 'field_medic', w: 256, h: 256, name: 'Field Medic', vi: 'Y Tá Chiến Trường', role: 'Hỗ trợ · tầm trung', size: 'Nhỏ · 128×128', cost: 820,
+          s: { hp: 720, dmg: 56, def: 26, spd: 44, aps: 0.7, rng: 150 },
+          skills: [{ n: 'Thuốc Hồi Sức · Field Dressing', t: 'Khi xuất hiện và mỗi 5 giây, đồng minh yếu nhất trong bán kính 220 hồi 35 HP mỗi giây trong 4 giây.' }],
+          persona: 'Y tá gan dạ chạy giữa làn đạn, túi thuốc không bao giờ rời tay.',
+          read: 'Mũ mềm trắng có chữ thập màu phe, áo choàng trắng ngắn, túi thuốc da, súng lục.' },
+        { id: 'steam_armor', w: 320, h: 320, name: 'Steam Armor', vi: 'Giáp Hơi Nước', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 1580,
+          s: { hp: 4200, dmg: 140, def: 118, spd: 30, aps: 0.6, rng: 46 },
+          skills: [{ n: 'Giáp Tán Đinh · Riveted Plate', t: 'Mỗi đòn trúng mất thêm 30 sát thương sau phòng thủ (còn ít nhất 1).' }],
+          persona: 'Người lính trong bộ giáp sắt chạy bằng nồi hơi. Chậm, ồn, gần như không gì xuyên nổi.',
+          read: 'Thân giáp tròn tán đinh, mũ giáp có ô kính tròn viền đồng, nồi hơi và ống khói sau lưng, nắm đấm piston.' },
+        { id: 'land_ironclad', w: 640, h: 512, super: true, name: 'Land Ironclad', vi: 'Thiết Giáp Hơi Nước', role: 'Siêu lính Thời 05', size: 'Siêu lính · 320×256', cost: 7200, note: 'Hồi 65 giây · tối đa 1 trên sân',
+          s: { hp: 11500, dmg: 340, def: 96, spd: 16, aps: 0.3, rng: 300 },
+          skills: [
+            { n: 'Vỏ Thép · Iron Hull', t: 'Mỗi đòn trúng mất thêm 45 sát thương sau phòng thủ (còn ít nhất 1).' },
+            { n: 'Xả Hơi Bỏng · Scalding Vent', t: 'Mỗi 6 giây, khi có địch trong 170 phía trước, phun hơi nóng: mọi lính địch trong vùng đó nhận 90 sát thương và bị bỏng 20 sát thương/giây trong 3 giây.' }
+          ],
+          persona: 'Cỗ xe bọc thép đời đầu: nồi hơi khổng lồ, ống khói phun than, tháp pháo xoay, người chỉ huy thò đầu khỏi nắp.',
+          read: 'Thân xe sắt tán đinh, ba bánh lớn có gân, ống khói đồng cao, tháp pháo nòng ngắn, ống xả hơi ở mũi, cờ bánh răng.' }
+      ],
+      kit: [
+        ['Xưởng Thép', 'Nhà. Xưởng gạch bọc sắt tán đinh, ống khói gạch cao, bánh răng đồng thau lớn có tâm màu phe, cửa sổ lò sáng, cổng sắt kéo ngang, sàn thép có lan can. Máu 6.554. Xây thêm 2 tầng sắt có cửa sổ tròn và ống dẫn hơi.', 'base_ground'],
+        ['Súng Quay Tay', '1.150 vàng. 44 sát thương, 0,25 giây một phát, tầm 600, một mục tiêu.', 'turret_gatling'],
+        ['Súng Phun Lửa', '1.500 vàng. 150 sát thương mỗi giây, luồng lửa liên tục nóng dần tới +100%, tầm 420.', 'turret_flame_projector'],
+        ['Lựu Pháo', '1.900 vàng. 360 sát thương, 5 giây một phát, tầm 920, đạn nhọn nổ lan 140.', 'turret_howitzer'],
+        ['Trận Địa Mìn', 'Kỹ năng thời đại. Rải 8 quả mìn thành dải dài 600 từ lính địch đầu hàng lùi về phía căn cứ địch; lính địch giẫm lên thì nổ: 520 sát thương, nổ lan 80, hất lùi 40. Mìn chờ 45 giây. Hồi 95 giây, mỗi lần dùng tốn 3.000 KN.', null]
+      ],
+      walkNote: 'Ngựa máy của Kỵ Sĩ Hơi Nước dùng nhịp phi kỵ binh, ống khói trên lưng ngựa và khăn quàng đung đưa theo quán tính. Thiết Giáp lăn ba bánh, thân xe rung nhẹ.',
+      superAnims: [
+        ['Fire (siêu lính)', 10, 12, 'Không', 'Nòng giật lùi, tháp pháo nảy, chớp lửa ở frame 6, người chỉ huy thụt vào nắp.'],
+        ['Walk (siêu lính)', 8, 6, 'Có', 'Ba bánh lăn đều, thân xe chòng chành, ống khói và cờ đung đưa.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Sapper, Rifleman, Field Medic'],
+        ['Vừa', '160×128', 'Steam Rider'],
+        ['Lớn', '160×160', 'Steam Armor'],
+        ['Siêu lính', '320×256', 'Land Ironclad']
+      ]
+    },
+    {
+      id: 'era06', num: '06', name: 'Hiện Đại', en: 'Age of Armor', ready: true, art: 'art/era06/',
+      lead: 'Bê tông, thép sơn ô liu và động cơ đốt trong. Bộ binh đội mũ sắt, xe tăng bánh xích, xe trinh sát và trực thăng; chiến trường là vùng ngoại ô với những dãy nhà cao tầng mờ khói bụi phía sau. Biểu tượng của thời này là ba vạch chevron màu phe, kẻ sơn trên mũ, khiên, thân xe, đuôi trực thăng và cửa hầm.',
+      silhouette: 'Mũ sắt có kính che, khiên chống đạn cao, súng máy có dây đạn, mũ mềm vành tròn và ăng-ten roi, xe mui trần có súng trên giá xoay, xe tăng dải xích dài, trực thăng thân hẹp với cánh quạt và giá rốc-két.',
+      max: { hp: 7200, dmg: 320, def: 200, spd: 120, aps: 2.2, rng: 320 },
+      palette: [
+        ['Da người', '#E7A374', '#C47F55'], ['Quân phục ô liu', '#7C8A5A', '#5A6640'], ['Rằn ri nâu lá', '#A39A6B', '#4E5A38'],
+        ['Sơn xe ô liu', '#6F7A4E', '#4F5838'], ['Kim loại tối', '#4A4F56', '#2F3338'], ['Kevlar, cao su', '#3A3D40', '#232527'],
+        ['Bê tông', '#B9B4A8', '#8F8A7E'], ['Kính, đèn', '#9FD3E6', '#5FA8C4'], ['Lửa đầu nòng', '#FFE38A', '#FF8A3D']
+      ],
+      units: [
+        { id: 'shield_trooper', w: 256, h: 256, name: 'Shield Trooper', vi: 'Lính Khiên Chống Đạn', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 920,
+          s: { hp: 2050, dmg: 228, def: 96, spd: 46, aps: 1.0, rng: 44 },
+          skills: [{ n: 'Lựu Đạn Choáng · Flashbang', t: 'Mỗi đòn thứ 4 ném lựu đạn choáng: mọi lính địch trong bán kính 70 quanh mục tiêu bị choáng 1 giây.' }],
+          persona: 'Lính xung kích đi đầu, nép sau tấm khiên lớn và tiến từng bước.',
+          read: 'Mũ sắt có kính che mặt, áo giáp kevlar, khiên chữ nhật cao có ô kính và ba vạch chevron màu phe, dùi cui.' },
+        { id: 'machine_gunner', w: 256, h: 256, name: 'Machine Gunner', vi: 'Lính Súng Máy', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 1180,
+          s: { hp: 1060, dmg: 74, def: 33, spd: 44, aps: 2.0, rng: 290 },
+          skills: [{ n: 'Hỏa Lực Áp Chế · Suppressive Fire', t: 'Mỗi phát trúng làm mục tiêu đánh chậm 25% trong 1,5 giây (không cộng dồn).' }],
+          persona: 'Xạ thủ to con kê súng máy bên hông, bắn từng tràng không dứt.',
+          read: 'Mũ bọc vải rằn ri có dải màu phe, dây đạn đồng vắt chéo ngực, súng máy nòng có ống tản nhiệt, hộp đạn bên hông.' },
+        { id: 'scout_jeep', w: 320, h: 256, name: 'Scout Jeep', vi: 'Xe Trinh Sát', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 1620,
+          s: { hp: 2400, dmg: 150, def: 86, spd: 112, aps: 1.4, rng: 130 },
+          skills: [{ n: 'Lướt Bắn · Strafing Run', t: 'Tràng đạn đầu tiên mỗi khi lao vào trận gây 200% sát thương và xuyên trúng thêm 2 lính đứng ngay sau; nạp lại sau 3 giây không đánh.' }],
+          persona: 'Tổ trinh sát hai người: một lái, một đứng sau súng máy trên giá xoay, luôn lao lên trước.',
+          read: 'Xe mui trần thấp, hai bánh lớn, chevron màu phe trên nắp ca-pô, súng máy trên giá, ăng-ten roi có cờ nhỏ, khăn màu phe của xạ thủ.' },
+        { id: 'radio_operator', w: 256, h: 256, name: 'Radio Operator', vi: 'Lính Thông Tin', role: 'Hỗ trợ · tầm trung', size: 'Nhỏ · 128×128', cost: 1350,
+          s: { hp: 1190, dmg: 92, def: 43, spd: 44, aps: 0.7, rng: 220 },
+          skills: [{ n: 'Gọi Pháo Binh · Call Artillery', t: 'Mỗi 9 giây, khi có địch trong 560 phía trước, đánh dấu chỗ địch đứng dày nhất bằng khói đỏ; khoảng 1,4 giây sau 3 quả đạn pháo rơi quanh đó, mỗi quả 120 sát thương trong bán kính 70.' }],
+          persona: 'Lính liên lạc điềm tĩnh, gọi pháo binh từ xa xuống đầu địch.',
+          read: 'Mũ mềm vành tròn có dải màu phe, máy bộ đàm sau lưng với ăng-ten roi và cờ nhỏ, ống nghe trên ngực, súng trường ngắn.' },
+        { id: 'battle_tank', w: 320, h: 320, name: 'Battle Tank', vi: 'Xe Tăng', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 2620,
+          s: { hp: 6900, dmg: 300, def: 190, spd: 30, aps: 0.45, rng: 150 },
+          skills: [{ n: 'Màn Khói · Smoke Screen', t: 'Khi máu xuống dưới 70%, phóng lựu đạn khói: trong 5 giây, xe và mọi đồng minh trong bán kính 180 nhận ít hơn 40% sát thương đòn xa. Hồi 15 giây.' }],
+          persona: 'Xe tăng hạng trung chậm mà chắc, pháo chính bắn đạn nổ ở cự ly gần.',
+          read: 'Thân vát góc, dải xích với năm bánh, tháp pháo dẹt có chevron màu phe, nòng dài có ống hãm, trưởng xe thò khỏi nắp, ăng-ten roi.' },
+        { id: 'gunship', w: 640, h: 512, super: true, name: 'Gunship', vi: 'Trực Thăng Vũ Trang', role: 'Siêu lính Thời 06', size: 'Siêu lính · 320×256', cost: 11800, note: 'Hồi 70 giây · tối đa 1 trên sân',
+          s: { hp: 18800, dmg: 260, def: 150, spd: 34, aps: 0.6, rng: 330 },
+          skills: [
+            { n: 'Bay Lượn · Hover', t: 'Bay trên đầu trận: đòn không phải đạn bay (cận chiến, hơi nóng, lửa cháy) chỉ gây 50% sát thương; không bị hất lùi; mìn không nổ khi bay qua.' },
+            { n: 'Loạt Rốc-két · Rocket Salvo', t: 'Mỗi 7 giây, phóng 4 rốc-két vào 4 lính địch gần nhất trong tầm 380, mỗi quả 170 sát thương và nổ lan 50.' }
+          ],
+          persona: 'Trực thăng tấn công hai chỗ ngồi lượn ngay trên đầu trận, súng dưới mũi xả liên tục.',
+          read: 'Thân hẹp, buồng lái kính hai tầng, cánh phụ ngắn treo ống rốc-két đầu màu phe, cánh quạt chính quay mờ, đuôi dài có chevron, càng trượt.' }
+      ],
+      kit: [
+        ['Căn Cứ Bê Tông', 'Nhà. Hầm chỉ huy bê tông tường vát có lỗ châu mai, bao cát trên nóc, lưới ngụy trang, cột radar có đèn đỏ, cửa thép chống nổ kẻ sọc vàng đen và chevron màu phe. Máu 10.486. Xây thêm 2 tầng bê tông có khe bắn và bao cát.', 'base_ground'],
+        ['Pháo Tự Động', '1.900 vàng. 80 sát thương, 0,3 giây một phát, tầm 650, xuyên trúng 2 lính.', 'turret_autocannon'],
+        ['Giàn Rốc-két', '2.500 vàng. Mỗi 4,5 giây phóng 4 rốc-két vào 4 lính địch gần nhất, mỗi quả 150 sát thương và nổ lan 55, tầm 820.', 'turret_rocket_battery'],
+        ['Tên Lửa Chống Tăng', '3.100 vàng. 640 sát thương bỏ qua phòng thủ, 6 giây một phát, tầm 1.000.', 'turret_guided_missile'],
+        ['Đổ Bộ Đường Không', 'Kỹ năng thời đại. Một máy bay vận tải thả 6 Lính Súng Máy bằng dù (trị giá 7.080 vàng), ngay sau lính đi đầu của phe mình; lính dù là lính thật, không tốn vàng, đáp đất sau 2 giây. Hồi 100 giây, mỗi lần dùng tốn 4.800 KN; không dùng được khi quân đã đủ số.', null]
+      ],
+      walkNote: 'Xe Trinh Sát và Xe Tăng lăn bánh theo tốc độ, thân xe nảy nhẹ, ăng-ten roi đung đưa theo quán tính. Ăng-ten trên máy bộ đàm của Lính Thông Tin lắc theo bước chân.',
+      superAnims: [
+        ['Fire (siêu lính)', 8, 14, 'Không', 'Súng dưới mũi giật, chớp lửa ở frame 3, thân trực thăng hẩy nhẹ ra sau.'],
+        ['Walk (siêu lính)', 8, 6, 'Có', 'Chúi mũi khi bay tới, thân nhấp nhô, cánh quạt chính nhấp nháy như đang quay, cánh quạt đuôi quay tròn.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Shield Trooper, Machine Gunner, Radio Operator'],
+        ['Vừa', '160×128', 'Scout Jeep'],
+        ['Lớn', '160×160', 'Battle Tank'],
+        ['Siêu lính', '320×256', 'Gunship']
+      ]
+    },
+    {
+      id: 'era07', num: '07', name: 'Tương Lai', en: 'Age of Machines', ready: true, art: 'art/era07/',
+      lead: 'Rô-bốt, drone và vũ khí năng lượng: giáp gốm trắng, khung than chì, đường sáng tím. Chiến trường là rìa một siêu đô thị có tháp mảnh, làn xe bay và thang máy vũ trụ. Biểu tượng của thời này là ô lục giác: lõi năng lượng, khiên, ngực giáp và mặt pháo đài. Năng lượng màu tím để không lẫn với màu phe. Đây là thời cuối của Hạ Giới.',
+      silhouette: 'Đầu rô-bốt tròn có một khe mắt, kiếm plasma tím, mũ kín kính tím, súng laser có cuộn sáng, mô tô bay không bánh, drone tròn có vòng phản trọng lực, mech chân chim có buồng lái kính, titan khổng lồ có lõi lục giác và pháo plasma.',
+      max: { hp: 11500, dmg: 500, def: 320, spd: 130, aps: 1.3, rng: 340 },
+      palette: [
+        ['Da người (phi công)', '#E7A374', '#C47F55'], ['Giáp gốm trắng', '#E6EAEE', '#B4BDC6'], ['Than chì', '#3B4250', '#262B35'],
+        ['Kim loại chrome', '#C9D3DC', '#8E99A6'], ['Năng lượng tím', '#A77BFF', '#6E46D9'], ['Lõi sáng', '#F2ECFF', '#D2C2FF'],
+        ['Kính tối', '#2E2A4A', '#1C1930']
+      ],
+      units: [
+        { id: 'plasma_droid', w: 256, h: 256, name: 'Plasma Droid', vi: 'Rô-bốt Kiếm Plasma', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 1480,
+          s: { hp: 3300, dmg: 365, def: 150, spd: 50, aps: 1.0, rng: 46 },
+          skills: [{ n: 'Lá Chắn Năng Lượng · Energy Barrier', t: 'Mang lớp khiên năng lượng 400; không bị trúng đòn trong 3 giây thì khiên nạp lại đầy.' }],
+          persona: 'Rô-bốt xung kích không biết sợ, lao vào hàng đầu với lưỡi kiếm năng lượng.',
+          read: 'Đầu tròn một khe mắt tím, thân gốm trắng có lục giác màu phe trên ngực, kiếm plasma tím.' },
+        { id: 'laser_trooper', w: 256, h: 256, name: 'Laser Trooper', vi: 'Lính Súng Laser', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 1880,
+          s: { hp: 1700, dmg: 200, def: 52, spd: 46, aps: 1.2, rng: 320 },
+          skills: [{ n: 'Khóa Mục Tiêu · Target Lock', t: 'Mỗi phát thứ 3 khóa mục tiêu: trong 4 giây nó nhận thêm 20% sát thương từ mọi nguồn.' }],
+          persona: 'Xạ thủ bình tĩnh trong bộ giáp trắng, ngắm qua kính mũ phát sáng.',
+          read: 'Mũ kín kính tím có sọc màu phe, lục giác màu phe trên vai, súng laser có cuộn năng lượng tím.' },
+        { id: 'hover_bike', w: 320, h: 256, name: 'Hover Bike', vi: 'Mô Tô Phản Lực', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 2600,
+          s: { hp: 3850, dmg: 250, def: 140, spd: 125, aps: 1.1, rng: 50 },
+          skills: [{ n: 'Xung EMP · EMP Strike', t: 'Đòn đầu tiên mỗi khi lao vào trận gây 180% sát thương và làm nhiễu mục tiêu 3 giây: kỹ năng của nó ngừng hoạt động. Nạp lại sau 3 giây không đánh.' }],
+          persona: 'Tay lái liều lĩnh trên chiếc mô tô bay sát mặt đất, cầm thương điện lao thẳng vào địch.',
+          read: 'Thân xe thuôn trắng không bánh, lửa phản lực tím bên dưới, sọc và lục giác màu phe, khăn màu phe bay, thương điện.' },
+        { id: 'repair_drone', w: 256, h: 256, name: 'Repair Drone', vi: 'Drone Sửa Chữa', role: 'Hỗ trợ · tầm trung', size: 'Nhỏ · 128×128', cost: 2150,
+          s: { hp: 1900, dmg: 90, def: 70, spd: 48, aps: 0.8, rng: 240 },
+          skills: [{ n: 'Sửa Chữa Nano · Nano Repair', t: 'Khi xuất hiện và mỗi 6 giây, mọi đồng minh bị thương trong bán kính 200 hồi 30 HP mỗi giây trong 3 giây.' }],
+          persona: 'Drone nhỏ lơ lửng sau hàng quân, phun hạt nano vá lành đồng đội.',
+          read: 'Thân tròn dẹt có vòng màu phe, một mắt cảm biến tím, vòng phản trọng lực bên dưới, tay kẹp sửa chữa, ăng-ten có cờ.' },
+        { id: 'mech_walker', w: 320, h: 320, name: 'Mech Walker', vi: 'Cỗ Máy Bộ Chiến', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 4200,
+          s: { hp: 11000, dmg: 470, def: 300, spd: 30, aps: 0.45, rng: 160 },
+          skills: [{ n: 'Lá Chắn Phản Xạ · Deflector', t: '30% sát thương mỗi đòn xa trúng nó dội ngược lại lính đã bắn (bỏ qua phòng thủ). Bị nhiễu thì lá chắn tắt.' }],
+          persona: 'Cỗ máy hai chân nặng nề có buồng lái kính, mỗi bước làm rung đất.',
+          read: 'Chân gập ngược kiểu chim, thân hộp có lục giác màu phe, buồng lái kính tím, pháo plasma nòng đôi, máy phát lá chắn.' },
+        { id: 'quantum_titan', w: 640, h: 512, super: true, name: 'Quantum Titan', vi: 'Titan Lượng Tử', role: 'Siêu lính Thời 07', size: 'Siêu lính · 320×256', cost: 18800, note: 'Hồi 75 giây · tối đa 1 trên sân',
+          s: { hp: 30000, dmg: 420, def: 240, spd: 20, aps: 0.5, rng: 340 },
+          skills: [
+            { n: 'Khiên Lượng Tử · Quantum Shield', t: 'Mang lớp khiên 2.400; không bị trúng đòn trong 5 giây thì khiên nạp lại đầy.' },
+            { n: 'Pháo Plasma · Plasma Lance', t: 'Mỗi 8 giây, khi có địch trong 520 phía trước, bắn tia plasma trúng mọi lính địch trên đường, mỗi lính 380 sát thương.' }
+          ],
+          persona: 'Người máy khổng lồ cao như tòa nhà, lõi lượng tử tím đập như tim, cánh tay phải là khẩu pháo plasma.',
+          read: 'Đầu nhỏ có khe mắt và ăng-ten đôi, vai bọc lục giác màu phe, lõi tím giữa ngực, lá chắn lục giác, pháo plasma.' }
+      ],
+      kit: [
+        ['Pháo Đài Lượng Tử', 'Nhà. Pháo đài gốm trắng ốp lục giác, lõi năng lượng tím lớn, tháp ăng-ten có vòng lơ lửng, cửa trượt có lục giác màu phe, dải đèn tím. Máu 16.777. Xây thêm 2 tầng gốm có khe sáng.', 'base_ground'],
+        ['Tháp Laser', '3.000 vàng. Tia laser tím liên tục 260 sát thương/giây, nóng dần tới +120%, tầm 560.', 'turret_laser_turret'],
+        ['Cuộn Tesla', '4.000 vàng. Sét 320 sát thương nhảy sang 3 lính địch gần đó, mỗi lần còn 70%, 2,5 giây một phát, tầm 640.', 'turret_tesla_coil'],
+        ['Súng Ray', '5.000 vàng. 900 sát thương bỏ qua phòng thủ, xuyên 5 lính, 6 giây một phát, tầm 1.100.', 'turret_railgun'],
+        ['Pháo Quỹ Đạo', 'Kỹ năng thời đại. Cột sáng tím từ vệ tinh rơi xuống lính địch đi đầu rồi quét 640 về phía căn cứ địch trong 5,5 giây, 2.400 sát thương mỗi giây lên mọi lính địch trong bán kính 90. Hồi 110 giây, mỗi lần dùng tốn 7.600 KN.', null]
+      ],
+      walkNote: 'Mô Tô Phản Lực và Drone Sửa Chữa lơ lửng, nhấp nhô, chúi mũi khi lao tới; lửa phản lực và vòng phản trọng lực nhấp nháy. Mech và Titan bước nặng, thân dập xuống mỗi bước; lõi Titan đập sáng.',
+      superAnims: [
+        ['Fire (siêu lính)', 10, 12, 'Không', 'Pháo plasma giật lùi, lõi ngực lóe sáng, chớp tím ở frame 5, thân ngả ra sau.'],
+        ['Walk (siêu lính)', 8, 5, 'Có', 'Bước rất chậm và nặng, thân dập xuống, ăng-ten đôi đung đưa, lõi đập nhịp.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Plasma Droid, Laser Trooper, Repair Drone'],
+        ['Vừa', '160×128', 'Hover Bike'],
+        ['Lớn', '160×160', 'Mech Walker'],
+        ['Siêu lính', '320×256', 'Quantum Titan']
+      ]
+    }
   ];
 
   var NS = 'http://www.w3.org/2000/svg';

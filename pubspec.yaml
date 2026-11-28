@@ -69,12 +69,25 @@ flutter:
     - assets/images/units/mortal_era01/
     - assets/images/units/mortal_era02/
     - assets/images/units/mortal_era03/
+    - assets/images/units/mortal_era04/
+    - assets/images/units/mortal_era05/
+    - assets/images/units/mortal_era06/
+    - assets/images/units/mortal_era07/
     - assets/images/turrets/mortal_era01/
     - assets/images/turrets/mortal_era02/
     - assets/images/turrets/mortal_era03/
+    - assets/images/turrets/mortal_era04/
+    - assets/images/turrets/mortal_era05/
+    - assets/images/turrets/mortal_era06/
+    - assets/images/turrets/mortal_era07/
     - assets/images/bases/mortal_era01/
     - assets/images/bases/mortal_era02/
     - assets/images/bases/mortal_era03/
+    - assets/images/bases/mortal_era04/
+    - assets/images/bases/mortal_era05/
+    - assets/images/bases/mortal_era06/
+    - assets/images/bases/mortal_era07/
+    - assets/images/world/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

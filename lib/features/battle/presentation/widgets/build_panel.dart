@@ -14,12 +14,7 @@ import '../../engine/game/battle_hud_model.dart';
 /// Lets the player add floors to the base and put a turret on each floor.
 /// The game keeps running while it is open, as in the rest of the HUD.
 class BuildPanel extends StatelessWidget {
-  const BuildPanel({
-    super.key,
-    required this.controller,
-    required this.hud,
-    required this.onClose,
-  });
+  const BuildPanel({super.key, required this.controller, required this.hud, required this.onClose});
 
   final BaseBuildController controller;
   final BattleHudModel hud;

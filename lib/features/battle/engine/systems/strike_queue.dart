@@ -25,6 +25,11 @@ class Strike {
   double burnSeconds = 0;
   double knockback = 0;
   UnitSizeClass? knockbackMaxSize;
+  double suppress = 0;
+  double suppressSeconds = 0;
+  double expose = 0;
+  double exposeSeconds = 0;
+  double jamSeconds = 0;
 
   /// The hit ignores defense (armor-piercing blows).
   bool trueDamage = false;
@@ -38,7 +43,8 @@ class Strike {
   /// Shots with a projectile count as ranged hits.
   bool get ranged => projectile != null;
 
-  bool get hasEffects => stunSeconds > 0 || burnDps > 0 || knockback > 0;
+  bool get hasEffects =>
+      stunSeconds > 0 || burnDps > 0 || knockback > 0 || suppress > 0 || expose > 0 || jamSeconds > 0;
 
   /// The unit that made the attack, if a unit made it.
   UnitComponent? get attacker => switch (origin) {
@@ -119,6 +125,11 @@ class StrikeQueue {
       ..burnSeconds = bonus?.burnSeconds ?? 0
       ..knockback = bonus?.knockback ?? 0
       ..knockbackMaxSize = bonus?.knockbackMaxSize
+      ..suppress = bonus?.suppress ?? 0
+      ..suppressSeconds = bonus?.suppressSeconds ?? 0
+      ..expose = bonus?.expose ?? 0
+      ..exposeSeconds = bonus?.exposeSeconds ?? 0
+      ..jamSeconds = bonus?.jamSeconds ?? 0
       ..trueDamage = bonus?.armorPierce ?? false
       ..releaseIn = windup
       ..impactIn = 0
@@ -168,7 +179,7 @@ class StrikeQueue {
 
   void _impact(Strike strike) {
     switch (strike.mode) {
-      case TurretMode.splash:
+      case TurretMode.splash || TurretMode.salvo:
         // A splash aimed at a base (a stomp with no unit left) still hits it.
         final aimed = strike.target;
         if (aimed is! UnitComponent && aimed.isAlive) {
@@ -203,6 +214,7 @@ class StrikeQueue {
         }
       case TurretMode.single:
       case TurretMode.beam:
+      case TurretMode.chain:
         final target = strike.target;
         if (!target.isAlive) break;
         if (target is UnitComponent) {
@@ -234,7 +246,9 @@ class StrikeQueue {
     bool trueDamage = false,
     UnitComponent? by,
   }) {
-    final dealt = trueDamage ? damage : _damage.compute(attack: damage, defense: target.defense);
+    final dealt = trueDamage
+        ? damage
+        : _damage.compute(attack: damage, defense: target.defense, defenseScaling: target.defenseScaling);
     final wasAlive = target.isAlive;
     final taken = target.receiveDamage(dealt, ranged: ranged);
     if (taken > 0) onDamage?.call(side, target, taken);

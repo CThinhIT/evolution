@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Cannon Fort (Thành Pháo) – base, ground level – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (behind the parapet): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Studded gate under the ledge. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 168 L36 128 L334 128 L336 168 Z" fill="#E3DCCB"/>
+    <path d="M60 128 L63 138 L73 138 L76 128 Z M106 128 L109 138 L119 138 L122 128 Z M152 128 L155 138 L165 138 L168 128 Z M198 128 L201 138 L211 138 L214 128 Z M244 128 L247 138 L257 138 L260 128 Z M290 128 L293 138 L303 138 L306 128 Z" fill="#BDB4A0" stroke-width="3"/>
+    <path d="M40 132 L326 132" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.5"/>
+    <path d="M10 404 L22 320 L22 236 L36 236 L36 166 L330 166 L330 404 Z" fill="#B5523B"/>
+    <path d="M38 180 L328 180 M38 192 L328 192 M38 204 L328 204 M38 216 L328 216 M38 228 L328 228 M62 170 L62 178 M86 170 L86 178 M110 170 L110 178 M134 170 L134 178 M158 170 L158 178 M182 170 L182 178 M206 170 L206 178 M230 170 L230 178 M254 170 L254 178 M278 170 L278 178 M302 170 L302 178 M50 182 L50 190 M74 182 L74 190 M98 182 L98 190 M122 182 L122 190 M146 182 L146 190 M170 182 L170 190 M194 182 L194 190 M218 182 L218 190 M242 182 L242 190 M266 182 L266 190 M290 182 L290 190 M314 182 L314 190 M62 194 L62 202 M86 194 L86 202 M110 194 L110 202 M134 194 L134 202 M158 194 L158 202 M182 194 L182 202 M206 194 L206 202 M230 194 L230 202 M254 194 L254 202 M278 194 L278 202 M302 194 L302 202 M50 206 L50 214 M74 206 L74 214 M98 206 L98 214 M122 206 L122 214 M146 206 L146 214 M170 206 L170 214 M194 206 L194 214 M218 206 L218 214 M242 206 L242 214 M266 206 L266 214 M290 206 L290 214 M314 206 L314 214 M62 218 L62 226 M86 218 L86 226 M110 218 L110 226 M134 218 L134 226 M158 218 L158 226 M182 218 L182 226 M206 218 L206 226 M230 218 L230 226 M254 218 L254 226 M278 218 L278 226 M302 218 L302 226" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <path d="M24 252 L328 252 M24 264 L328 264 M24 276 L328 276 M24 288 L328 288 M24 300 L328 300 M48 242 L48 250 M72 242 L72 250 M96 242 L96 250 M120 242 L120 250 M144 242 L144 250 M168 242 L168 250 M192 242 L192 250 M216 242 L216 250 M240 242 L240 250 M264 242 L264 250 M288 242 L288 250 M312 242 L312 250 M36 254 L36 262 M60 254 L60 262 M84 254 L84 262 M108 254 L108 262 M132 254 L132 262 M156 254 L156 262 M180 254 L180 262 M204 254 L204 262 M228 254 L228 262 M252 254 L252 262 M276 254 L276 262 M300 254 L300 262 M324 254 L324 262 M48 266 L48 274 M72 266 L72 274 M96 266 L96 274 M120 266 L120 274 M144 266 L144 274 M168 266 L168 274 M192 266 L192 274 M216 266 L216 274 M240 266 L240 274 M264 266 L264 274 M288 266 L288 274 M312 266 L312 274 M36 278 L36 286 M60 278 L60 286 M84 278 L84 286 M108 278 L108 286 M132 278 L132 286 M156 278 L156 286 M180 278 L180 286 M204 278 L204 286 M228 278 L228 286 M252 278 L252 286 M276 278 L276 286 M300 278 L300 286 M324 278 L324 286 M48 290 L48 298 M72 290 L72 298 M96 290 L96 298 M120 290 L120 298 M144 290 L144 298 M168 290 L168 298 M192 290 L192 298 M216 290 L216 298 M240 290 L240 298 M264 290 L264 298 M288 290 L288 298 M312 290 L312 298 M36 302 L36 308 M60 302 L60 308 M84 302 L84 308 M108 302 L108 308 M132 302 L132 308 M156 302 L156 308 M180 302 L180 308 M204 302 L204 308 M228 302 L228 308 M252 302 L252 308 M276 302 L276 308 M300 302 L300 308 M324 302 L324 308" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <path d="M16 334 L328 334 M16 346 L328 346 M16 358 L328 358 M16 370 L328 370 M16 382 L328 382 M40 324 L40 332 M64 324 L64 332 M88 324 L88 332 M112 324 L112 332 M136 324 L136 332 M160 324 L160 332 M184 324 L184 332 M208 324 L208 332 M232 324 L232 332 M256 324 L256 332 M280 324 L280 332 M304 324 L304 332 M28 336 L28 344 M52 336 L52 344 M76 336 L76 344 M100 336 L100 344 M124 336 L124 344 M148 336 L148 344 M172 336 L172 344 M196 336 L196 344 M220 336 L220 344 M244 336 L244 344 M268 336 L268 344 M292 336 L292 344 M316 336 L316 344 M40 348 L40 356 M64 348 L64 356 M88 348 L88 356 M112 348 L112 356 M136 348 L136 356 M160 348 L160 356 M184 348 L184 356 M208 348 L208 356 M232 348 L232 356 M256 348 L256 356 M280 348 L280 356 M304 348 L304 356 M28 360 L28 368 M52 360 L52 368 M76 360 L76 368 M100 360 L100 368 M124 360 L124 368 M148 360 L148 368 M172 360 L172 368 M196 360 L196 368 M220 360 L220 368 M244 360 L244 368 M268 360 L268 368 M292 360 L292 368 M316 360 L316 368 M40 372 L40 380 M64 372 L64 380 M88 372 L88 380 M112 372 L112 380 M136 372 L136 380 M160 372 L160 380 M184 372 L184 380 M208 372 L208 380 M232 372 L232 380 M256 372 L256 380 M280 372 L280 380 M304 372 L304 380 M28 384 L28 384 M52 384 L52 384 M76 384 L76 384 M100 384 L100 384 M124 384 L124 384 M148 384 L148 384 M172 384 L172 384 M196 384 L196 384 M220 384 L220 384 M244 384 L244 384 M268 384 L268 384 M292 384 L292 384 M316 384 L316 384" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <path d="M38.5 168 L327.5 168 L327.5 180 L38.5 180 Z" fill="#8A3A28" stroke="none"/>
+    <path d="M10 404 L22 320 L22 236 L36 236 L36 166 L330 166 L330 404 Z" fill="none"/>
+    <!-- stone quoins and string courses -->
+    <rect x="312" y="186" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="312" y="214" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="312" y="246" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="312" y="274" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="312" y="330" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="312" y="358" width="18" height="14" fill="#E3DCCB" stroke-width="3"/>
+    <rect x="18" y="228" width="316" height="12" fill="#E3DCCB"/>
+    <rect x="10" y="310" width="324" height="12" fill="#E3DCCB"/>
+    <!-- gun ports with cannon muzzles -->
+    <rect x="143" y="188" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="148" y="193" width="16" height="14" fill="#2A1B12"/>
+    <path d="M154 200 L174 199" fill="none" stroke-width="12"/>
+    <path d="M154 200 L174 199" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="175" cy="199" r="3" fill="#2A1B12" stroke="none"/>
+    <rect x="273" y="188" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="278" y="193" width="16" height="14" fill="#2A1B12"/>
+    <path d="M284 200 L304 199" fill="none" stroke-width="12"/>
+    <path d="M284 200 L304 199" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="305" cy="199" r="3" fill="#2A1B12" stroke="none"/>
+    <rect x="143" y="262" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="148" y="267" width="16" height="14" fill="#2A1B12"/>
+    <path d="M154 274 L174 273" fill="none" stroke-width="12"/>
+    <path d="M154 274 L174 273" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="175" cy="273" r="3" fill="#2A1B12" stroke="none"/>
+    <rect x="273" y="262" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="278" y="267" width="16" height="14" fill="#2A1B12"/>
+    <path d="M284 274 L304 273" fill="none" stroke-width="12"/>
+    <path d="M284 274 L304 273" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="305" cy="273" r="3" fill="#2A1B12" stroke="none"/>
+    <!-- team banners with the compass rose -->
+    <path d="M62 190 L110 190 L110 294 L86.0 280 L62 294 Z" class="pe-team"/>
+    <path d="M97.6 192.5 L107.5 192.5 L107.5 290 L97.6 278 Z" class="pe-team-d" stroke="none"/>
+    <path d="M62 190 L110 190 L110 294 L86.0 280 L62 294 Z" fill="none"/>
+    <path d="M67 202 L105 202 M67 270 L105 270" fill="none" stroke="#E9CD7E" stroke-width="3.5"/>
+    <path d="M86.0 222.0 L87.8 233.6 L92.2 231.8 L90.4 236.2 L102.0 238.0 L90.4 239.8 L92.2 244.2 L87.8 242.4 L86.0 254.0 L84.2 242.4 L79.8 244.2 L81.6 239.8 L70.0 238.0 L81.6 236.2 L79.8 231.8 L84.2 233.6 Z" fill="#E9CD7E" stroke-width="2.5"/>
+    <rect x="54" y="184" width="64" height="9" rx="4.5" fill="#C9A24A"/>
+    <circle cx="54" cy="188.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <circle cx="118" cy="188.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <path d="M200 190 L248 190 L248 294 L224.0 280 L200 294 Z" class="pe-team"/>
+    <path d="M235.6 192.5 L245.5 192.5 L245.5 290 L235.6 278 Z" class="pe-team-d" stroke="none"/>
+    <path d="M200 190 L248 190 L248 294 L224.0 280 L200 294 Z" fill="none"/>
+    <path d="M205 202 L243 202 M205 270 L243 270" fill="none" stroke="#E9CD7E" stroke-width="3.5"/>
+    <path d="M224.0 222.0 L225.8 233.6 L230.2 231.8 L228.4 236.2 L240.0 238.0 L228.4 239.8 L230.2 244.2 L225.8 242.4 L224.0 254.0 L222.2 242.4 L217.8 244.2 L219.6 239.8 L208.0 238.0 L219.6 236.2 L217.8 231.8 L222.2 233.6 Z" fill="#E9CD7E" stroke-width="2.5"/>
+    <rect x="192" y="184" width="64" height="9" rx="4.5" fill="#C9A24A"/>
+    <circle cx="192" cy="188.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <circle cx="256" cy="188.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <rect x="6" y="384" width="332" height="22" fill="#E3DCCB"/>
+    <path d="M8.5 398 L335.5 398" fill="none" stroke="#BDB4A0" stroke-width="8" stroke-linecap="butt"/>
+    <!-- gate bastion: arched gate with studded doors, compass medallion -->
+    <rect x="316" y="284" width="158" height="122" fill="#B5523B"/>
+    <path d="M318 298 L472 298 M318 310 L472 310 M318 322 L472 322 M318 334 L472 334 M318 346 L472 346 M318 358 L472 358 M318 370 L472 370 M318 382 L472 382 M342 288 L342 296 M366 288 L366 296 M390 288 L390 296 M414 288 L414 296 M438 288 L438 296 M462 288 L462 296 M330 300 L330 308 M354 300 L354 308 M378 300 L378 308 M402 300 L402 308 M426 300 L426 308 M450 300 L450 308 M342 312 L342 320 M366 312 L366 320 M390 312 L390 320 M414 312 L414 320 M438 312 L438 320 M462 312 L462 320 M330 324 L330 332 M354 324 L354 332 M378 324 L378 332 M402 324 L402 332 M426 324 L426 332 M450 324 L450 332 M342 336 L342 344 M366 336 L366 344 M390 336 L390 344 M414 336 L414 344 M438 336 L438 344 M462 336 L462 344 M330 348 L330 356 M354 348 L354 356 M378 348 L378 356 M402 348 L402 356 M426 348 L426 356 M450 348 L450 356 M342 360 L342 368 M366 360 L366 368 M390 360 L390 368 M414 360 L414 368 M438 360 L438 368 M462 360 L462 368 M330 372 L330 380 M354 372 L354 380 M378 372 L378 380 M402 372 L402 380 M426 372 L426 380 M450 372 L450 380" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <rect x="316" y="284" width="158" height="122" fill="none"/>
+    <rect x="310" y="384" width="170" height="22" fill="#E3DCCB"/>
+    <path d="M312.5 398 L477.5 398" fill="none" stroke="#BDB4A0" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M344 404 L344 346 Q344 304 397 304 Q450 304 450 346 L450 404 Z" fill="#E3DCCB"/>
+    <path d="M356 404 L356 348 Q356 316 397 316 Q438 316 438 348 L438 404 Z" fill="#A06C3E"/>
+    <path d="M397 317 L397 404" fill="none" stroke-width="3.5"/>
+    <path d="M358 340 L436 340 M358 376 L436 376" fill="none" stroke="#3A3533" stroke-width="6"/>
+    <circle cx="366" cy="340" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="380" cy="340" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="394" cy="340" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="408" cy="340" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="422" cy="340" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="366" cy="376" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="380" cy="376" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="394" cy="376" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="408" cy="376" r="2.6" fill="#E9CD7E" stroke="none"/><circle cx="422" cy="376" r="2.6" fill="#E9CD7E" stroke="none"/>
+    <circle cx="397" cy="296" r="15" fill="#C9A24A" stroke-width="3.5"/>
+    <path d="M397.0 285.0 L398.3 293.0 L401.3 291.7 L400.0 294.7 L408.0 296.0 L400.0 297.3 L401.3 300.3 L398.3 299.0 L397.0 307.0 L395.7 299.0 L392.7 300.3 L394.0 297.3 L386.0 296.0 L394.0 294.7 L392.7 291.7 L395.7 293.0 Z" fill="#F4F1EA" stroke-width="2"/>
+    <!-- front ledge deck, top y=266: timber gun platform with a brass rim -->
+    <rect x="308" y="266" width="172" height="18" fill="#A06C3E"/>
+    <path d="M330 268 L330 280 M356 268 L356 280 M382 268 L382 280 M408 268 L408 280 M434 268 L434 280 M460 268 L460 280" fill="none" stroke="#74492A" stroke-width="3"/>
+    <path d="M314 272 L360 272 M403 272 L470 272" fill="none" stroke="#C08A57" stroke-width="3"/>
+    <rect x="310" y="280" width="168" height="9" fill="#C9A24A"/>
+    <circle cx="320" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="335" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="350" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="365" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="380" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="395" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="410" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="425" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="440" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="455" cy="284.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="470" cy="284.5" r="2.4" fill="#94722C" stroke="none"/>
+  </g>
+</svg>

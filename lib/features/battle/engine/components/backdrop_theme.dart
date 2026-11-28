@@ -43,6 +43,10 @@ class BackdropTheme {
     BackdropStyle.volcano => volcano,
     BackdropStyle.sunTemple => sunTemple,
     BackdropStyle.castle => castle,
+    BackdropStyle.harbor => harbor,
+    BackdropStyle.foundry => foundry,
+    BackdropStyle.city => city,
+    BackdropStyle.future => future,
   };
 
   static const plains = BackdropTheme(
@@ -87,6 +91,72 @@ class BackdropTheme {
     foliage: Color(0xFF5D7A43),
     mote: Color(0xFFFFD866),
     moteRise: 5,
+  );
+
+  /// Thời 04: the sea on the horizon, sailing ships and a lighthouse; wisps
+  /// of powder smoke. The landmark colour is the sea.
+  static const harbor = BackdropTheme(
+    skyTop: Color(0xFF6DB8DA),
+    skyBottom: Color(0xFFEAF0E2),
+    sun: Color(0xFFFFF4D2),
+    landmark: Color(0xFF6FAFCB),
+    landmarkLight: Color(0xFFF7F4EC),
+    hillFar: Color(0xFF97AE97),
+    hillMid: Color(0xFF7A9C72),
+    hillNear: Color(0xFF5F8350),
+    foliage: Color(0xFF4F7543),
+    mote: Color(0xFFE6E4DE),
+    moteRise: 6,
+  );
+
+  /// Thời 05: a hazy, smoky sky over factories and a railway viaduct; soot
+  /// drifts in the air. The landmark light is furnace glow.
+  static const foundry = BackdropTheme(
+    skyTop: Color(0xFF8DAFC0),
+    skyBottom: Color(0xFFEBD8B6),
+    sun: Color(0xFFFFE7BC),
+    landmark: Color(0xFF8A8079),
+    landmarkLight: Color(0xFFFFB45A),
+    hillFar: Color(0xFF9DA28C),
+    hillMid: Color(0xFF7F8C6A),
+    hillNear: Color(0xFF61744A),
+    foliage: Color(0xFF52683E),
+    mote: Color(0xFF6A625C),
+    moteRise: 7,
+  );
+
+  /// Thời 06: a clear, dusty sky over a city skyline, tower blocks with lit
+  /// windows and a TV tower; concrete dust in the air. The landmark light
+  /// is lit windows.
+  static const city = BackdropTheme(
+    skyTop: Color(0xFF7FA9CC),
+    skyBottom: Color(0xFFE6DCC8),
+    sun: Color(0xFFFFF0CF),
+    landmark: Color(0xFF8E98A3),
+    landmarkLight: Color(0xFFFFE6A0),
+    hillFar: Color(0xFF9AA391),
+    hillMid: Color(0xFF7E8B6C),
+    hillNear: Color(0xFF667451),
+    foliage: Color(0xFF55663F),
+    mote: Color(0xFFB9B4A8),
+    moteRise: 5,
+  );
+
+  /// Thời 07: a lavender sky over the spires of a megacity, skyways of
+  /// hover traffic and a space elevator; violet sparks drift up. The
+  /// landmark light is the violet glow of the towers.
+  static const future = BackdropTheme(
+    skyTop: Color(0xFF7686D0),
+    skyBottom: Color(0xFFEADFF2),
+    sun: Color(0xFFFFF3E6),
+    landmark: Color(0xFFA3A9C4),
+    landmarkLight: Color(0xFFB98CFF),
+    hillFar: Color(0xFF97A5A6),
+    hillMid: Color(0xFF7C9180),
+    hillNear: Color(0xFF62785C),
+    foliage: Color(0xFF4F6B50),
+    mote: Color(0xFFC9A8FF),
+    moteRise: 10,
   );
 
   /// Thời 03: cooler air, stone castles on the ridges; pale pollen.

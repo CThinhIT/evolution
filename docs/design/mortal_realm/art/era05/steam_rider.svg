@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Steam Rider – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       Uses the cavalry rig names (horse, horseHead, legs, rider, lanceArm) on a riveted steam horse.
+       Extra parts with springy secondary motion: chimney (on the horse's back) and scarf (rider). -->
+  <g data-part="shadow" data-pivot="156 240" data-parent="none">
+    <ellipse cx="156" cy="240" rx="104" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="legFarRear" data-pivot="106 172" data-parent="horse">
+      <path d="M106 172 L100 204 L98 228" fill="none" stroke-width="16"/>
+      <path d="M106 172 L100 204 L98 228" fill="none" stroke="#4A4F56" stroke-width="10"/>
+      <circle cx="101" cy="203" r="6" fill="#94722C"/>
+      <path d="M88 238 L90 228 L108 228 L108 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="206 170" data-parent="horse">
+      <path d="M206 170 L213 204 L218 228" fill="none" stroke-width="16"/>
+      <path d="M206 170 L213 204 L218 228" fill="none" stroke="#4A4F56" stroke-width="10"/>
+      <circle cx="213" cy="203" r="6" fill="#94722C"/>
+      <path d="M208 238 L210 228 L228 228 L228 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="chimney" data-pivot="110 112" data-parent="horse">
+      <!-- little boiler stack behind the saddle -->
+      <path d="M100 112 L102 72 L118 72 L120 112 Z" fill="#C77B4A"/>
+      <path d="M101 90 L119 90" fill="none" stroke="#94532E" stroke-width="4"/>
+      <path d="M96 72 L124 72 L121 60 L99 60 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="horse" data-pivot="156 150">
+      <!-- riveted iron barrel body, copper boiler belly, glowing firebox -->
+      <path d="M82 148 Q80 114 114 110 L194 108 Q226 110 228 142 Q226 178 194 182 L112 184 Q82 180 82 148 Z" fill="#6E747C"/>
+      <path d="M86 162 Q110 184 194 180 Q220 172 226 154 Q198 168 150 168 Q108 168 86 162 Z" fill="#4A4F56" stroke="none"/>
+      <path d="M110 156 L196 154 L194 176 L112 178 Z" fill="#C77B4A"/>
+      <path d="M126 156 L126 177 M180 155 L180 176" fill="none" stroke="#94532E" stroke-width="4"/>
+      <path d="M138 160 L168 160 L168 172 L138 172 Z" fill="#2A1B12"/>
+      <path d="M142 164 L164 164 M142 168 L164 168" fill="none" stroke="#FFB45A" stroke-width="2.5"/>
+      <path d="M82 148 Q80 114 114 110 L194 108 Q226 110 228 142 Q226 178 194 182 L112 184 Q82 180 82 148 Z" fill="none"/>
+      <path d="M98 128 Q100 120 112 118" fill="none" stroke="#9AA1A9" stroke-width="4"/>
+      <!-- team saddle cloth with a brass cog -->
+      <path d="M120 106 L186 106 L190 142 L116 142 Z" class="pe-team"/>
+      <path d="M116 142 L190 142 L189 150 L117 150 Z" class="pe-team-d"/>
+      <circle cx="153" cy="124" r="9" fill="#C9A24A" stroke-width="2.5"/>
+      <path d="M153 111 L153 114 M153 134 L153 137 M140 124 L143 124 M163 124 L166 124 M144 115 L146 117 M160 131 L162 133 M162 115 L160 117 M146 131 L144 133" fill="none" stroke="#94722C" stroke-width="3"/>
+      <circle cx="153" cy="124" r="3" fill="#2A1B12" stroke="none"/>
+      <!-- rivets -->
+      <path d="M96 140 L96 140 M100 168 L100 168 M206 116 L206 116 M216 126 L216 126 M212 168 L212 168" fill="none" stroke="#2A1B12" stroke-width="5"/>
+    </g>
+    <g data-part="legNearRear" data-pivot="120 176" data-parent="horse">
+      <path d="M120 176 L118 206 L112 228" fill="none" stroke-width="18"/>
+      <path d="M120 176 L118 206 L112 228" fill="none" stroke="#6E747C" stroke-width="12"/>
+      <path d="M121 182 L119 200" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+      <circle cx="118" cy="205" r="7" fill="#C9A24A"/>
+      <path d="M102 238 L104 228 L122 228 L122 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="212 174" data-parent="horse">
+      <path d="M212 174 L210 206 L216 228" fill="none" stroke-width="18"/>
+      <path d="M212 174 L210 206 L216 228" fill="none" stroke="#6E747C" stroke-width="12"/>
+      <path d="M213 180 L211 200" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+      <circle cx="210" cy="205" r="7" fill="#C9A24A"/>
+      <path d="M206 238 L208 228 L226 228 L226 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="horseHead" data-pivot="214 120" data-parent="horse">
+      <!-- plated neck and head, lamp eye, muzzle grille -->
+      <path d="M200 124 Q210 88 238 68 L256 76 Q252 106 230 132 Z" fill="#6E747C"/>
+      <path d="M210 108 Q222 96 240 86 M206 120 Q220 108 236 100" fill="none" stroke="#4A4F56" stroke-width="3"/>
+      <path d="M236 68 Q246 52 266 58 Q282 64 284 82 Q286 98 272 104 Q256 104 248 94 Q238 86 236 68 Z" fill="#6E747C"/>
+      <path d="M270 86 L284 88 L282 102 L270 102 Z" fill="#4A4F56"/>
+      <path d="M273 92 L281 93 M273 97 L281 98" fill="none" stroke="#2A1B12" stroke-width="2"/>
+      <path d="M244 62 L240 44 L254 56 Z" fill="#4A4F56"/>
+      <circle cx="256" cy="74" r="6.5" fill="#FFE38A"/>
+      <circle cx="257" cy="73" r="2.2" fill="#FFFFFF" stroke="none"/>
+      <path d="M244 70 Q246 62 256 60" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+    </g>
+    <g data-part="scarf" data-pivot="146 62" data-parent="rider">
+      <!-- long team scarf streaming back -->
+      <path d="M148 58 Q130 54 108 62 Q96 68 84 66 Q96 76 112 74 Q130 70 146 68 Z" class="pe-team"/>
+      <path d="M112 74 Q100 82 90 82 Q100 76 108 70 Z" class="pe-team-d"/>
+    </g>
+    <g data-part="rider" data-pivot="150 106" data-parent="horse">
+      <!-- near leg in a tall boot -->
+      <path d="M144 102 L162 122 L158 152" fill="none" stroke-width="19"/>
+      <path d="M144 102 L162 122 L158 152" fill="none" stroke="#B8A77A" stroke-width="12"/>
+      <path d="M152 124 L168 122 L166 156 L150 158 Z" fill="#3A3533"/>
+      <path d="M148 158 L172 158 L172 164 L146 164 Z" fill="#24201F"/>
+      <!-- leather riding jacket with brass buttons -->
+      <path d="M132 72 Q132 60 146 60 L158 60 Q168 62 168 72 L166 108 L132 108 Z" fill="#8E5B34"/>
+      <path d="M148 62 L158 62 L160 104 L150 104 Z" fill="#A9774A"/>
+      <circle cx="155" cy="74" r="2.4" fill="#E9CD7E" stroke-width="2"/>
+      <circle cx="155" cy="88" r="2.4" fill="#E9CD7E" stroke-width="2"/>
+      <path d="M128 102 L170 102 L172 112 L126 112 Z" fill="#6A4124"/>
+      <!-- head: leather flying cap, brass goggles pushed up -->
+      <path d="M138 46 Q138 32 152 30 Q166 30 168 42 Q172 54 164 60 Q156 66 150 64 Q138 60 138 46 Z" fill="#E7A374"/>
+      <path d="M156 46 L166 45" fill="none" stroke-width="3"/>
+      <circle cx="162" cy="49" r="2" fill="#2A1B12" stroke="none"/>
+      <path d="M154 57 Q160 60 166 56" fill="none" stroke-width="2.5"/>
+      <path d="M134 46 Q132 24 152 22 Q170 24 170 40 Q156 34 140 40 L140 56 Q134 54 134 46 Z" fill="#6A4124"/>
+      <circle cx="150" cy="34" r="6" fill="#CFE6EC" stroke="#C9A24A" stroke-width="3.5"/>
+      <circle cx="162" cy="33" r="6" fill="#CFE6EC" stroke="#C9A24A" stroke-width="3.5"/>
+    </g>
+    <g data-part="lanceArm" data-pivot="156 74" data-parent="rider">
+      <!-- piston lance: iron shaft, brass rings and tip, team pennant -->
+      <path d="M126 106 L294 26" fill="none" stroke-width="11"/>
+      <path d="M126 106 L294 26" fill="none" stroke="#4A4F56" stroke-width="6"/>
+      <path d="M206 62 L213 76 M232 50 L239 64" fill="none" stroke="#C9A24A" stroke-width="5"/>
+      <path d="M288 20 L312 12 L298 34 Z" fill="#E9CD7E"/>
+      <path d="M252 46 L278 34 L266 54 Z" class="pe-team" stroke-width="3"/>
+      <!-- arm -->
+      <path d="M156 74 L152 92 L172 84" fill="none" stroke-width="17"/>
+      <path d="M156 74 L152 92 L172 84" fill="none" stroke="#8E5B34" stroke-width="10"/>
+      <circle cx="174" cy="83" r="7.5" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

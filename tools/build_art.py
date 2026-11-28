@@ -13,9 +13,17 @@ atlas per team colour. Output, per SVG:
     <out>/<name>_portrait.png whole picture, player colour (units only)
 
 Coordinates in the rig are SVG units (2x the in-game size); the game scales
-by 0.5. Run from the repository root:
+by 0.5.
 
-    python tools/build_art.py
+World art (docs/design/world/art/, e.g. the floating islands of the realm
+map) has no parts and no team colour: each SVG becomes one whole picture at
+its viewBox size, not cropped, so pictures drawn on the same frame line up:
+assets/images/world/<name>.png.
+
+Run from the repository root; name folders (era07, world, ...) to build only
+those:
+
+    python tools/build_art.py [folder ...]
 """
 
 from __future__ import annotations
@@ -32,7 +40,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "docs/design/mortal_realm/art"
-ERAS = {"era01": "mortal_era01", "era02": "mortal_era02", "era03": "mortal_era03"}
+WORLD = ROOT / "docs/design/world/art"
+ERAS = {
+    "era01": "mortal_era01",
+    "era02": "mortal_era02",
+    "era03": "mortal_era03",
+    "era04": "mortal_era04",
+    "era05": "mortal_era05",
+    "era06": "mortal_era06",
+    "era07": "mortal_era07",
+}
 SIDES = {
     "player": ("#2FB5A8", "#1D7F77"),
     "enemy": ("#D9483B", "#9C2B22"),
@@ -64,7 +81,11 @@ function withTeam(text, team, dark) {
 function isolate(doc, keepIndex, partEls) {
   const copy = doc.cloneNode(true);
   const all = copy.querySelectorAll('g[data-part]');
-  all.forEach((g, i) => { if (keepIndex !== null && i !== keepIndex) g.setAttribute('display', 'none'); });
+  // The kept part is forced visible: a part hidden at rest (data-rest-alpha) still gets its pixels.
+  all.forEach((g, i) => {
+    if (keepIndex !== null && i !== keepIndex) g.setAttribute('display', 'none');
+    else if (keepIndex !== null) g.setAttribute('style', 'opacity:1');
+  });
   return new XMLSerializer().serializeToString(copy);
 }
 async function renderCrop(svgText, w, h) {
@@ -90,7 +111,17 @@ function readData(root) {
   }
   return meta;
 }
+async function buildWhole(job) {
+  const doc = new DOMParser().parseFromString(job.svg, 'image/svg+xml');
+  const vb = doc.documentElement.getAttribute('viewBox').trim().split(/\s+/).map(Number);
+  const img = await loadImage(job.svg);
+  const c = document.createElement('canvas');
+  c.width = vb[2]; c.height = vb[3];
+  c.getContext('2d').drawImage(img, 0, 0, vb[2], vb[3]);
+  return { name: job.name, whole: c.toDataURL('image/png'), size: [vb[2], vb[3]] };
+}
 async function buildJob(job) {
+  if (job.whole) return buildWhole(job);
   const doc = new DOMParser().parseFromString(job.svg, 'image/svg+xml');
   const root = doc.documentElement;
   const vb = root.getAttribute('viewBox').trim().split(/\s+/).map(Number);
@@ -100,7 +131,8 @@ async function buildJob(job) {
     name: g.getAttribute('data-part'),
     pivot: (g.getAttribute('data-pivot') || `${W / 2} ${H}`).trim().split(/\s+/).map(Number),
     parent: (g.getAttribute('data-parent') || null),
-  })) : [{ name: 'all', pivot: [W / 2, H], parent: null }];
+    restAlpha: parseFloat(g.getAttribute('data-rest-alpha') ?? '1'),
+  })) : [{ name: 'all', pivot: [W / 2, H], parent: null, restAlpha: 1 }];
   const names = new Set(parts.map(p => p.name));
   for (const p of parts) {
     if (p.parent && p.parent !== 'none' && !names.has(p.parent)) throw new Error(`${job.name}: part ${p.name} has unknown parent ${p.parent}`);
@@ -138,6 +170,7 @@ async function buildJob(job) {
         parts: parts.map((p, i) => crops[i] ? {
           name: p.name, parent: p.parent === 'none' ? null : p.parent, detached: p.parent === 'none',
           pivot: p.pivot, rect: [layout[i].x, layout[i].y, crops[i].w, crops[i].h], offset: [crops[i].x, crops[i].y],
+          ...(p.restAlpha !== 1 ? { restAlpha: p.restAlpha } : {}),
         } : null).filter(Boolean),
       };
     }
@@ -171,10 +204,13 @@ def find_chrome() -> str:
     sys.exit("Chrome or Edge not found; edit CHROME_CANDIDATES.")
 
 
-def collect_jobs() -> list[dict]:
-    """Every SVG under the era folders, routed to its asset folder by name."""
+def collect_jobs(only: set[str]) -> list[dict]:
+    """Every SVG under the era folders, routed to its asset folder by name,
+    then the world art. `only` limits the build to those folder names."""
     jobs = []
     for era_folder, era_id in ERAS.items():
+        if only and era_folder not in only:
+            continue
         for svg in sorted((ART / era_folder).glob("*.svg")):
             stem = svg.stem
             if stem.startswith("turret_"):
@@ -190,6 +226,14 @@ def collect_jobs() -> list[dict]:
                 "portrait": portrait,
                 "out": out,
             })
+    if not only or "world" in only:
+        for svg in sorted(WORLD.glob("*.svg")):
+            jobs.append({
+                "name": svg.stem,
+                "svg": svg.read_text(encoding="utf-8"),
+                "whole": True,
+                "out": ROOT / "assets/images/world",
+            })
     return jobs
 
 
@@ -201,7 +245,9 @@ def write_data_url(url: str, path: Path) -> None:
 
 def main() -> None:
     chrome = find_chrome()
-    jobs = collect_jobs()
+    jobs = collect_jobs(set(sys.argv[1:]))
+    if not jobs:
+        sys.exit(f"Nothing to build for {sys.argv[1:]}")
     page_jobs = [{k: v for k, v in job.items() if k != "out"} for job in jobs]
     with tempfile.TemporaryDirectory() as tmp:
         page = Path(tmp) / "build.html"
@@ -228,6 +274,10 @@ def main() -> None:
         out: Path = job["out"]
         out.mkdir(parents=True, exist_ok=True)
         name = result["name"]
+        if "whole" in result:
+            write_data_url(result["whole"], out / f"{name}.png")
+            print(f"{out.relative_to(ROOT)}/{name}.png: {result['size'][0]}x{result['size'][1]}")
+            continue
         for side, url in result["atlases"].items():
             write_data_url(url, out / f"{name}_{side}.png")
         if result["portrait"]:

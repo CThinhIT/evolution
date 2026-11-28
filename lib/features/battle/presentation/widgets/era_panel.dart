@@ -80,10 +80,9 @@ class EraPanel extends StatelessWidget {
                     SizedBox(height: 2 * scale),
                     Text(
                       caption,
-                      style: AppTextStyles.label(scale).copyWith(
-                        fontSize: 10 * scale,
-                        fontFeatures: const [FontFeature.tabularFigures()],
-                      ),
+                      style: AppTextStyles.label(
+                        scale,
+                      ).copyWith(fontSize: 10 * scale, fontFeatures: const [FontFeature.tabularFigures()]),
                     ),
                   ],
                 ),

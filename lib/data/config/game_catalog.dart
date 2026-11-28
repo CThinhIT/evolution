@@ -92,11 +92,20 @@ class GameCatalog {
 
   List<TurretConfig> turretsOf(EraConfig era) => [for (final id in era.turretIds) ?_turretsById[id]];
 
-  /// Stages of [realm], in order.
-  List<StageConfig> stagesOf(RealmConfig realm) => [
+  /// Stages of [realm], in order; only those of [mode] when given.
+  List<StageConfig> stagesOf(RealmConfig realm, {StageMode? mode}) => [
     for (final stage in stages)
-      if (stage.realmId == realm.id) stage,
+      if (stage.realmId == realm.id && (mode == null || stage.mode == mode)) stage,
   ];
+
+  /// The realm's main battle (first era to last), if it has one.
+  StageConfig? matchOf(RealmConfig realm) {
+    final matches = stagesOf(realm, mode: StageMode.match);
+    return matches.isEmpty ? null : matches.first;
+  }
+
+  /// The realm's era trials, one per starting era, in order.
+  List<StageConfig> trialsOf(RealmConfig realm) => stagesOf(realm, mode: StageMode.trial);
 
   /// The realm's eras in evolution order. Unknown ids are skipped; the
   /// validator reports them at load time.
@@ -127,4 +136,7 @@ class GameCatalog {
     }
     return null;
   }
+
+  /// A realm can be entered when it is playable and has its main battle.
+  bool canPlay(RealmConfig realm) => realm.playable && matchOf(realm) != null;
 }

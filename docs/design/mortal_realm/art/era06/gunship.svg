@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Gunship (super unit) – concept (Project Evolution, Mortal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       It hovers: the skids sit at y=330, about 83 world units over the ground; only the shadow touches it.
+       gunship rig: body (fuselage, stub wings, rocket pods, skids, rotor blur), tailRotor (spins),
+       rotor (the main blades seen edge-on: their length flickers), gun (chin turret, recoils),
+       flash (hidden at rest). Muzzle (594,312). -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="190" ry="13" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="body" data-pivot="340 250">
+      <!-- the blur of the spinning main rotor -->
+      <ellipse cx="350" cy="160" rx="250" ry="12" fill="#D6DCE2" opacity="0.3" stroke="none"/>
+      <!-- skids -->
+      <path d="M302 292 L292 330 M440 292 L452 330" fill="none" stroke-width="9"/>
+      <path d="M302 292 L292 330 M440 292 L452 330" fill="none" stroke="#4A4F56" stroke-width="4"/>
+      <path d="M262 330 L486 330 Q500 330 504 318" fill="none" stroke-width="11"/>
+      <path d="M262 330 L486 330 Q500 330 504 318" fill="none" stroke="#3A3D40" stroke-width="6"/>
+      <!-- tail boom and fin with team chevrons -->
+      <path d="M260 222 L96 226 L96 244 L250 262 Z" fill="#6F7A4E"/>
+      <path d="M250 246 L96 238 L96 244 L250 262 Z" fill="#4F5838" stroke="none"/>
+      <path d="M260 222 L96 226 L96 244 L250 262 Z" fill="none"/>
+      <path d="M104 228 L70 152 L50 152 L66 232 L74 272 L98 272 L104 246 Z" fill="#6F7A4E"/>
+      <path d="M66 232 L74 272 L98 272 L104 246 Z" fill="#4F5838" stroke="none"/>
+      <path d="M104 228 L70 152 L50 152 L66 232 L74 272 L98 272 L104 246 Z" fill="none"/>
+      <path d="M150 226 L162 234 L150 242 L144 242 L156 234 L144 226 Z M168 226 L180 234 L168 242 L162 242 L174 234 L162 226 Z M186 226 L198 234 L186 242 L180 242 L192 234 L180 226 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M58 176 L72 176" fill="none" class="pe-team-s" stroke-width="8"/>
+      <!-- engine housing, exhausts, rotor mast -->
+      <path d="M262 226 L284 190 L410 182 L440 200 L440 226 Z" fill="#6F7A4E"/>
+      <path d="M292 196 L404 190" fill="none" stroke="#8C9768" stroke-width="4"/>
+      <path d="M262 226 L284 190 L410 182 L440 200 L440 226 Z" fill="none"/>
+      <path d="M300 200 L330 200 L330 214 L300 214 Z M342 198 L372 198 L372 212 L342 212 Z" fill="#3A3D40" stroke-width="3"/>
+      <path d="M266 206 L250 210" fill="none" stroke-width="12"/>
+      <path d="M266 206 L250 210" fill="none" stroke="#2F3338" stroke-width="6"/>
+      <path d="M342 184 L344 160 L360 160 L362 184 Z" fill="#4A4F56"/>
+      <ellipse cx="352" cy="158" rx="20" ry="7" fill="#3A3D40"/>
+      <!-- slim fuselage with a two-step canopy -->
+      <path d="M250 220 L440 216 L470 228 L528 252 Q556 262 552 280 Q548 296 520 298 L300 298 Q262 296 250 262 Z" fill="#6F7A4E"/>
+      <path d="M252 272 Q268 296 300 298 L520 298 Q548 296 552 280 L540 282 Q520 288 500 286 L300 286 Q272 284 260 266 Z" fill="#4F5838" stroke="none"/>
+      <path d="M250 220 L440 216 L470 228 L528 252 Q556 262 552 280 Q548 296 520 298 L300 298 Q262 296 250 262 Z" fill="none"/>
+      <path d="M440 218 L452 196 L488 196 L500 238 L470 230 Z" fill="#9FD3E6"/>
+      <path d="M492 238 L500 212 L522 214 L544 254 L528 254 Z" fill="#9FD3E6"/>
+      <path d="M452 202 L470 202 M502 220 L514 220" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+      <path d="M488 196 L500 238 M500 212 L494 238" fill="none" stroke-width="4"/>
+      <path d="M440 218 L452 196 L488 196 L500 238 L470 230 Z M492 238 L500 212 L522 214 L544 254 L528 254 Z" fill="none"/>
+      <!-- crew in the cockpit: helmets with team visors -->
+      <path d="M460 214 Q462 202 472 202 Q482 202 482 214 Z" fill="#3A3D40" stroke-width="3"/>
+      <path d="M468 208 L482 208" fill="none" class="pe-team-s" stroke-width="3.5"/>
+      <path d="M508 232 Q510 220 520 220 Q530 220 530 232 Z" fill="#3A3D40" stroke-width="3"/>
+      <path d="M516 226 L530 226" fill="none" class="pe-team-s" stroke-width="3.5"/>
+      <path d="M268 248 L520 246" fill="none" class="pe-team-s" stroke-width="6"/>
+      <!-- stub wing with a rocket pod -->
+      <path d="M330 252 L436 250 L436 262 L330 264 Z" fill="#4F5838"/>
+      <path d="M338 266 L436 264 Q450 264 452 276 Q450 288 436 288 L338 290 Z" fill="#3A3D40"/>
+      <path d="M436 264 Q450 264 452 276 Q450 288 436 288 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="444" cy="270" r="2.5" fill="#2A1B12" stroke="none"/>
+      <circle cx="444" cy="282" r="2.5" fill="#2A1B12" stroke="none"/>
+      <path d="M352 266 L352 290 M400 265 L400 289" fill="none" stroke="#4A4F56" stroke-width="3"/>
+      <path d="M384 262 L384 266" fill="none" stroke-width="5"/>
+    </g>
+    <!-- tail rotor: two blades and a hub, spins -->
+    <g data-part="tailRotor" data-pivot="64 196" data-parent="body">
+      <circle cx="64" cy="196" r="30" fill="#D6DCE2" opacity="0.35" stroke="none"/>
+      <path d="M64 166 L64 226" fill="none" stroke-width="8"/>
+      <path d="M64 166 L64 226" fill="none" stroke="#3A3D40" stroke-width="4"/>
+      <circle cx="64" cy="196" r="6" fill="#4A4F56" stroke-width="3"/>
+    </g>
+    <!-- chin gun turret -->
+    <g data-part="gun" data-pivot="526 306" data-parent="body">
+      <circle cx="526" cy="304" r="14" fill="#3A3D40"/>
+      <path d="M530 308 L588 312" fill="none" stroke-width="10"/>
+      <path d="M530 308 L588 312" fill="none" stroke="#2F3338" stroke-width="5"/>
+      <path d="M548 304 L548 316" fill="none" stroke="#4A4F56" stroke-width="5"/>
+      <path d="M584 306 L592 306 L592 318 L584 318 Z" fill="#232527" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="594 312" data-parent="gun" data-rest-alpha="0">
+      <path d="M592 312 L602 298 L608 308 L622 300 L614 312 L626 322 L608 318 L604 328 L598 316 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="602" cy="312" r="5.5" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <!-- main rotor blades seen edge-on -->
+    <g data-part="rotor" data-pivot="352 156" data-parent="body">
+      <path d="M126 156 L578 156" fill="none" stroke-width="12"/>
+      <path d="M126 156 L578 156" fill="none" stroke="#3A3D40" stroke-width="6"/>
+      <path d="M126 156 L148 156 M556 156 L578 156" fill="none" class="pe-team-s" stroke-width="6"/>
+      <ellipse cx="352" cy="154" rx="14" ry="8" fill="#4A4F56" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

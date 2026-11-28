@@ -53,6 +53,7 @@ class UnitBrain {
     required double freeSpaceAhead,
     bool stunned = false,
     double speedMultiplier = 1,
+    double attackSpeedMultiplier = 1,
   }) {
     _advance = 0;
     _attackTarget = null;
@@ -72,7 +73,10 @@ class UnitBrain {
     if (gapToTarget <= stats.attackRange) {
       _state = UnitState.attack;
       if (_cooldown > 0) return;
-      _cooldown = stats.attackInterval;
+      // Faster attacks never cut into the swing itself.
+      _cooldown = attackSpeedMultiplier == 1
+          ? stats.attackInterval
+          : math.max(stats.attackInterval / attackSpeedMultiplier, stats.attackWindup + 0.05);
       _attackTarget = target;
       return;
     }

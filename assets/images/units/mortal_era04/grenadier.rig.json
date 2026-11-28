@@ -1,0 +1,161 @@
+{
+ "name": "grenadier",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    164,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    188,
+    18
+   ],
+   "offset": [
+    70,
+    295
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    124,
+    140
+   ],
+   "rect": [
+    192,
+    2,
+    60,
+    113
+   ],
+   "offset": [
+    77,
+    40
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    236
+   ],
+   "rect": [
+    254,
+    2,
+    58,
+    88
+   ],
+   "offset": [
+    87,
+    217
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    176,
+    236
+   ],
+   "rect": [
+    314,
+    2,
+    67,
+    88
+   ],
+   "offset": [
+    157,
+    217
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    236
+   ],
+   "rect": [
+    383,
+    2,
+    116,
+    162
+   ],
+   "offset": [
+    102,
+    110
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    160,
+    130
+   ],
+   "rect": [
+    501,
+    2,
+    82,
+    128
+   ],
+   "offset": [
+    121,
+    4
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    210,
+    206
+   ],
+   "rect": [
+    585,
+    2,
+    74,
+    130
+   ],
+   "offset": [
+    198,
+    106
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    196,
+    150
+   ],
+   "rect": [
+    661,
+    2,
+    43,
+    85
+   ],
+   "offset": [
+    183,
+    137
+   ]
+  }
+ ]
+}

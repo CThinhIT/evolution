@@ -5,6 +5,7 @@ import '../../../app/theme/app_text_styles.dart';
 import '../../../core/constants/app_strings.dart';
 import '../../../core/theme/game_palette.dart';
 import '../../../core/utils/ui_scale.dart';
+import '../../../data/config/models/stage_config.dart';
 import '../../../shared/widgets/game_backdrop.dart';
 import '../../../shared/widgets/game_button.dart';
 
@@ -14,7 +15,7 @@ class MainMenuScreen extends StatelessWidget {
   /// Realm and era count, e.g. "Hạ Giới · 7 thời tiến hóa".
   final String tagline;
 
-  /// False when no realm is playable; disables the Play button.
+  /// False when no realm is playable; disables both play modes.
   final bool canPlay;
 
   @override
@@ -35,18 +36,25 @@ class MainMenuScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     GameButton(
-                      label: AppStrings.play,
+                      label: AppStrings.modeMatch,
                       icon: Icons.sports_martial_arts_rounded,
-                      onPressed: canPlay ? () => Navigator.of(context).pushNamed(AppRoutes.stages) : null,
+                      onPressed: canPlay ? () => _openRealms(context, StageMode.match) : null,
                     ),
-                    SizedBox(height: 14 * scale),
+                    SizedBox(height: 12 * scale),
+                    GameButton(
+                      label: AppStrings.modeTrial,
+                      icon: Icons.hourglass_bottom_rounded,
+                      tone: GameButtonTone.secondary,
+                      onPressed: canPlay ? () => _openRealms(context, StageMode.trial) : null,
+                    ),
+                    SizedBox(height: 12 * scale),
                     GameButton(
                       label: AppStrings.army,
                       icon: Icons.groups_rounded,
-                      tone: GameButtonTone.secondary,
+                      tone: GameButtonTone.neutral,
                       onPressed: () => Navigator.of(context).pushNamed(AppRoutes.army),
                     ),
-                    SizedBox(height: 14 * scale),
+                    SizedBox(height: 12 * scale),
                     GameButton(
                       label: AppStrings.settings,
                       icon: Icons.settings_rounded,
@@ -62,6 +70,10 @@ class MainMenuScreen extends StatelessWidget {
       ),
     );
   }
+
+  /// The realm map, in the main-battle or the era-trial mode.
+  void _openRealms(BuildContext context, StageMode mode) =>
+      Navigator.of(context).pushNamed(AppRoutes.realms, arguments: RealmsRouteArgs(mode: mode));
 }
 
 class _TitleBlock extends StatelessWidget {

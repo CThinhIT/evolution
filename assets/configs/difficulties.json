@@ -4,22 +4,22 @@
     {
       "id": "easy", "name": "Dễ", "order": 1,
       "enemyHpMultiplier": 0.8, "enemyDamageMultiplier": 0.8, "rewardMultiplier": 0.8,
-      "aiIncomeMultiplier": 0.85, "aiEvolveXpMultiplier": 1.2, "aiDecisionInterval": 3.0, "aiEvolveLeadAt": 0.95
+      "aiIncomeMultiplier": 0.85, "aiEvolveXpMultiplier": 1.2, "aiDecisionInterval": 3.0, "aiEvolveLeadAt": 0.95, "aiMaxEraLead": 1
     },
     {
       "id": "normal", "name": "Thường", "order": 2,
       "enemyHpMultiplier": 1.0, "enemyDamageMultiplier": 1.0, "rewardMultiplier": 1.0,
-      "aiIncomeMultiplier": 1.0, "aiEvolveXpMultiplier": 1.0, "aiDecisionInterval": 2.0, "aiEvolveLeadAt": 0.85
+      "aiIncomeMultiplier": 1.0, "aiEvolveXpMultiplier": 1.0, "aiDecisionInterval": 2.0, "aiEvolveLeadAt": 0.85, "aiMaxEraLead": 1
     },
     {
       "id": "hard", "name": "Khó", "order": 3,
       "enemyHpMultiplier": 1.4, "enemyDamageMultiplier": 1.25, "rewardMultiplier": 1.5,
-      "aiIncomeMultiplier": 1.2, "aiEvolveXpMultiplier": 0.85, "aiDecisionInterval": 1.4, "aiEvolveLeadAt": 0.7
+      "aiIncomeMultiplier": 1.2, "aiEvolveXpMultiplier": 0.85, "aiDecisionInterval": 1.4, "aiEvolveLeadAt": 0.7, "aiMaxEraLead": 1
     },
     {
       "id": "nightmare", "name": "Ác Mộng", "order": 4,
       "enemyHpMultiplier": 1.9, "enemyDamageMultiplier": 1.6, "rewardMultiplier": 2.2,
-      "aiIncomeMultiplier": 1.45, "aiEvolveXpMultiplier": 0.7, "aiDecisionInterval": 1.0, "aiEvolveLeadAt": 0.5
+      "aiIncomeMultiplier": 1.45, "aiEvolveXpMultiplier": 0.7, "aiDecisionInterval": 1.0, "aiEvolveLeadAt": 0.5, "aiMaxEraLead": 2
     }
   ]
 }

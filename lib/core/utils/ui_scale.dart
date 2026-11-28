@@ -7,6 +7,5 @@ const double _minScale = 0.85;
 const double _maxScale = 1.35;
 
 extension UiScale on BuildContext {
-  double get uiScale =>
-      (MediaQuery.sizeOf(this).shortestSide / _referenceShortSide).clamp(_minScale, _maxScale);
+  double get uiScale => (MediaQuery.sizeOf(this).shortestSide / _referenceShortSide).clamp(_minScale, _maxScale);
 }

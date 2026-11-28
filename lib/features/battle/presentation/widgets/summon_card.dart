@@ -15,13 +15,7 @@ import '../../engine/game/art_library.dart';
 /// One button of the summon bar: portrait, name, cost, and a dark curtain
 /// that drops as the cooldown runs out. Rebuilds only when [status] changes.
 class SummonCard extends StatelessWidget {
-  const SummonCard({
-    super.key,
-    required this.unit,
-    required this.side,
-    required this.status,
-    required this.onTap,
-  });
+  const SummonCard({super.key, required this.unit, required this.side, required this.status, required this.onTap});
 
   final UnitConfig unit;
   final BattleSide side;
@@ -86,10 +80,7 @@ class SummonCard extends StatelessWidget {
                         ],
                       ),
                     ),
-                    if (!ready)
-                      Positioned.fill(
-                        child: ColoredBox(color: GamePalette.ink.withValues(alpha: 0.25)),
-                      ),
+                    if (!ready) Positioned.fill(child: ColoredBox(color: GamePalette.ink.withValues(alpha: 0.25))),
                     if (slot.cooldown > 0)
                       Positioned.fill(
                         child: Align(

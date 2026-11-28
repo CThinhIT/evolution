@@ -13,9 +13,14 @@ import '../game/battle_colors.dart';
 /// Stacking data of one base piece, in rig units, read from the SVG's
 /// `data-stack-top`, `data-stack-x` and `data-turret-anchor`.
 class _PieceGeometry {
-  _PieceGeometry(ArtAsset? art, {required ui.Size size, required this.stackTop, required this.stackX, required this.anchor})
-    : width = art?.rig.width ?? size.width,
-      height = art?.rig.height ?? size.height {
+  _PieceGeometry(
+    ArtAsset? art, {
+    required ui.Size size,
+    required this.stackTop,
+    required this.stackX,
+    required this.anchor,
+  }) : width = art?.rig.width ?? size.width,
+       height = art?.rig.height ?? size.height {
     final rig = art?.rig;
     if (rig != null) {
       stackTop = rig.metaNumber('stackTop', stackTop);
@@ -156,6 +161,10 @@ class BaseComponent extends PositionComponent implements CombatTarget {
 
   @override
   int get defense => 0;
+
+  /// Bases have no defense, so the scaling never matters.
+  @override
+  double get defenseScaling => 1;
 
   @override
   int receiveDamage(int amount, {bool ranged = false}) {
@@ -306,7 +315,12 @@ class BaseComponent extends PositionComponent implements CombatTarget {
   void _drawPlaceholder(ui.Canvas canvas, ui.Rect piece, int level) {
     final geometry = level == 0 ? _ground : _floor;
     final deckY = piece.top + geometry.anchor.dy * _scale;
-    final body = ui.Rect.fromLTRB(piece.left + piece.width * 0.08, piece.top + 12, piece.left + piece.width * 0.7, piece.bottom);
+    final body = ui.Rect.fromLTRB(
+      piece.left + piece.width * 0.08,
+      piece.top + 12,
+      piece.left + piece.width * 0.7,
+      piece.bottom,
+    );
     final ledge = ui.Rect.fromLTRB(body.right - 8, deckY, piece.right - 6, deckY + 12);
     canvas
       ..drawRect(body, _woodPaint)

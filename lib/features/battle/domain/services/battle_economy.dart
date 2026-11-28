@@ -1,4 +1,5 @@
 import '../../../../data/config/models/battle_rules_config.dart';
+import '../../../../data/config/models/era_config.dart';
 import '../../../../data/config/models/unit_config.dart';
 
 /// Battle Gold rules. [multiplier] is 1 for the player and the difficulty's
@@ -8,10 +9,9 @@ class BattleEconomy {
 
   final BattleRulesConfig _rules;
 
-  int get startingGold => _rules.startingGold;
-
-  double passiveIncome(double seconds, {double multiplier = 1}) =>
-      _rules.passiveGoldPerSecond * multiplier * seconds;
+  /// Passive gold over [seconds] for a side in [era].
+  double passiveIncome(EraConfig era, double seconds, {double multiplier = 1}) =>
+      era.passiveGoldPerSecond * multiplier * seconds;
 
   double killReward(UnitConfig victim, {double multiplier = 1}) =>
       (victim.summonCost * _rules.killGoldRatio).floorToDouble() * multiplier;

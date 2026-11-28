@@ -1,17 +1,33 @@
 {
-  "_doc": "Era abilities, one per era, triggered by the player (or the AI). meteorShower: 'count' burning rocks fall over 'duration' seconds at random spots in the enemy half, each dealing 'damage' to enemy units within 'radius'. charge: 'count' spectral chariots run from the caster's base across the field at 'speed', one every duration/count seconds; each hits every enemy unit it passes once for 'damage' and pushes it back 'knockback' world units. Abilities never hit bases. falconDive: 'count' falcons stoop over 'duration' seconds, each on a different enemy unit from the front of their line backwards (going round again when there are fewer units), dealing 'damage' and stunning for 'stunSeconds'. All are locked for battle_rules.eraAbilityUnlockSeconds at the start of a match.",
+  "_doc": "Era abilities, one per era, triggered by the player (or the AI). meteorShower: 'count' burning rocks fall over 'duration' seconds at random spots in the enemy half, each dealing 'damage' to enemy units within 'radius'. charge: 'count' spectral chariots run from the caster's base across the field at 'speed', one every duration/count seconds; each hits every enemy unit it passes once for 'damage' and pushes it back 'knockback' world units. Abilities never hit bases. falconDive: 'count' falcons stoop over 'duration' seconds, each on a different enemy unit from the front of their line backwards (going round again when there are fewer units), dealing 'damage' and stunning for 'stunSeconds'. broadside: 'count' cannonballs land one after another over 'duration' seconds in a line 'length' long, from the enemy's front unit (or mid-field) back towards the enemy base, each dealing 'damage' within 'radius' and pushing units back 'knockback'. minefield: 'count' mines are laid one after another in a line 'length' long from the enemy's front unit (or mid-field) back towards the enemy base; each arms a moment after landing and blows up when an enemy unit steps on it, dealing 'damage' within 'radius' and pushing units back 'knockback'; unexploded mines fizzle out after 'duration' seconds. airdrop: a transport plane flies over at 'speed' and drops 'count' real units of 'unitId' (a regular unit of the same era) by parachute, in a line just behind the caster's front unit (or 30% of the field out from its gate when it has none), never past the enemy's front unit; they cost no gold, float down for 2 seconds before they can fight, and each lands only while the army has room (the ability is refused when it is already full); 'damage' is unused. orbitalBeam: a beam from orbit lands on the enemy's front unit (or mid-field) and sweeps 'length' back towards the enemy base over 'duration' seconds, dealing 'damage' per second (in 0.25 s ticks) to every enemy unit within 'radius' of it. All are locked for battle_rules.eraAbilityUnlockSeconds at the start of a match. Each use costs 'xpCost' XP from the bar towards the next era (about 20% of the era's xpToEvolve) and is refused when the side has less; the AI pays it times the difficulty's aiEvolveXpMultiplier.",
   "abilities": [
     {
       "id": "volcanic_hail", "eraId": "mortal_era01", "name": "Volcanic Hail", "localName": "Mưa Đá Núi Lửa",
-      "kind": "meteorShower", "cooldown": 75, "damage": 40, "count": 12, "duration": 3.0, "radius": 50
+      "kind": "meteorShower", "cooldown": 75, "xpCost": 200, "damage": 60, "count": 18, "duration": 4.5, "radius": 50
     },
     {
       "id": "chariot_stampede", "eraId": "mortal_era02", "name": "Chariot Stampede", "localName": "Đoàn Chiến Xa",
-      "kind": "charge", "cooldown": 80, "damage": 90, "count": 3, "duration": 0.9, "knockback": 60, "speed": 1100
+      "kind": "charge", "cooldown": 80, "xpCost": 500, "damage": 120, "count": 4, "duration": 0.9, "knockback": 60, "speed": 1100
     },
     {
       "id": "steel_falcons", "eraId": "mortal_era03", "name": "Steel Falcons", "localName": "Đàn Ưng Thép",
-      "kind": "falconDive", "cooldown": 85, "damage": 110, "count": 6, "duration": 1.2, "stunSeconds": 1.0
+      "kind": "falconDive", "cooldown": 85, "xpCost": 1000, "damage": 340, "count": 12, "duration": 2.0, "stunSeconds": 1.0
+    },
+    {
+      "id": "broadside", "eraId": "mortal_era04", "name": "Broadside", "localName": "Hạm Đội Pháo Kích",
+      "kind": "broadside", "cooldown": 90, "xpCost": 1800, "damage": 250, "count": 10, "duration": 2.5, "radius": 70, "knockback": 30, "length": 640
+    },
+    {
+      "id": "minefield", "eraId": "mortal_era05", "name": "Minefield", "localName": "Trận Địa Mìn",
+      "kind": "minefield", "cooldown": 95, "xpCost": 3000, "damage": 520, "count": 8, "duration": 45, "radius": 80, "knockback": 40, "length": 600
+    },
+    {
+      "id": "airborne_drop", "eraId": "mortal_era06", "name": "Airborne Drop", "localName": "Đổ Bộ Đường Không",
+      "kind": "airdrop", "cooldown": 100, "xpCost": 4800, "damage": 0, "count": 6, "duration": 0, "unitId": "machine_gunner", "speed": 620
+    },
+    {
+      "id": "orbital_lance", "eraId": "mortal_era07", "name": "Orbital Lance", "localName": "Pháo Quỹ Đạo",
+      "kind": "orbitalBeam", "cooldown": 110, "xpCost": 7600, "damage": 2400, "count": 1, "duration": 5.5, "radius": 90, "length": 640
     }
   ]
 }

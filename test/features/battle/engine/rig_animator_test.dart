@@ -15,7 +15,9 @@ Rig _rig() => Rig.fromJson({
   'width': 256,
   'height': 256,
   'scale': 0.5,
-  'meta': {'muzzle': [150, 70]},
+  'meta': {
+    'muzzle': [150, 70],
+  },
   'parts': [
     for (final (name, parent) in [
       ('shadow', null),
@@ -54,7 +56,9 @@ void main() {
 
   group('Keyframes', () {
     Keyframes keys(String json, {KeyCurve curve = KeyCurve.smooth, bool loop = false}) => Keyframes.fromJson(
-      JsonReader({'k': [for (final pair in json.split(';')) pair.split(',').map(double.parse).toList()]}, 'test'),
+      JsonReader({
+        'k': [for (final pair in json.split(';')) pair.split(',').map(double.parse).toList()],
+      }, 'test'),
       'k',
       curve: curve,
       loop: loop,
@@ -88,6 +92,16 @@ void main() {
       expect(smooth.sample(0.01), lessThan(0.03), reason: 'a one-shot clip still starts at rest');
     });
 
+    test('a smooth curve never overshoots a hold or a peak', () {
+      final knee = keys('0,1;0.5,1;0.75,0.86;1,1', loop: true);
+      final squash = keys('0,1;0.31,0.94;0.45,1.07;0.67,0.99;1,1');
+      for (var t = 0.0; t <= 1; t += 0.01) {
+        expect(knee.sample(t), inInclusiveRange(0.86, 1));
+        expect(squash.sample(t), inInclusiveRange(0.94, 1.07));
+      }
+      expect(knee.sample(0.25), 1, reason: 'the hold stays put');
+    });
+
     test('a looping curve keeps its speed across the seam', () {
       final loop = keys('0,0;0.25,10;0.5,0;0.75,-10;1,0', loop: true);
       final once = keys('0,0;0.25,10;0.5,0;0.75,-10;1,0');
@@ -98,7 +112,13 @@ void main() {
     test('alpha keys never overshoot', () {
       final track = PartTrack.fromJson(
         JsonReader({
-          'alpha': [[0, 1], [0.6, 1], [0.62, 0], [0.9, 0], [1, 1]],
+          'alpha': [
+            [0, 1],
+            [0.6, 1],
+            [0.62, 0],
+            [0.9, 0],
+            [1, 1],
+          ],
         }, 'test'),
       );
       for (var t = 0.0; t <= 1; t += 0.01) {
@@ -125,6 +145,100 @@ void main() {
       for (final turret in catalog.turrets) {
         expect(catalog.animations[turret.animationSet]?['attack'], isNotNull, reason: turret.id);
       }
+    });
+  });
+
+  group('secondary motion', () {
+    const headSpring = SpringSpec(frequency: 2.5, damping: 0.3, follow: 0.5, sway: -1, max: 8);
+
+    AnimationClip clip(Map<String, PartTrack> tracks, {bool loop = true}) =>
+        AnimationClip(duration: 1, loop: loop, tracks: tracks);
+
+    RigAnimator animatorWith(Map<String, AnimationClip> clips, SecondaryMotion secondary) {
+      final animator = RigAnimator(
+        rig: _rig(),
+        image: image,
+        clips: AnimationSet(clips, secondary: secondary),
+      )..play(clips.keys.first, blend: 0);
+      return animator;
+    }
+
+    void run(RigAnimator animator, double seconds, {double speed = 0}) {
+      for (var t = 0.0; t < seconds; t += 1 / 60) {
+        animator.update(1 / 60, travel: speed / 60);
+      }
+    }
+
+    test('a springy head lags when the body turns, then settles on the clip', () {
+      final turn = clip({
+        'body': PartTrack(rotate: Keyframes([0, 0.1, 0.2, 1], [0, 0, 20, 20], curve: KeyCurve.ease)),
+      }, loop: false);
+      final animator = animatorWith({'turn': turn}, const SecondaryMotion(parts: {'head': headSpring}));
+
+      run(animator, 0.2);
+      expect(animator.lifeOf('head'), lessThan(-0.5 * math.pi / 180), reason: 'the head is left behind');
+      run(animator, 4);
+      expect(animator.lifeOf('head').abs(), lessThan(0.05 * math.pi / 180), reason: 'and catches up');
+      expect(
+        animator.poseOf('body').rotation,
+        closeTo(20 * math.pi / 180, 1e-9),
+        reason: 'parts without a spring stay on the clip',
+      );
+    });
+
+    test('setting off tips the head back, a shove whips it, never past max', () {
+      final still = clip({});
+      final animator = animatorWith({'idle': still}, const SecondaryMotion(parts: {'head': headSpring}));
+      run(animator, 0.5);
+      expect(animator.lifeOf('head'), 0);
+
+      run(animator, 0.15, speed: 46);
+      expect(animator.lifeOf('head'), lessThan(-0.5 * math.pi / 180), reason: 'tips back as it sets off');
+
+      var peak = 0.0;
+      animator.update(1 / 60, travel: -60); // shoved back in one frame
+      for (var i = 0; i < 30; i++) {
+        animator.update(1 / 60);
+        peak = math.max(peak, animator.lifeOf('head').abs());
+      }
+      expect(peak, greaterThan(3 * math.pi / 180));
+      expect(peak, lessThanOrEqualTo(8 * math.pi / 180 + 1e-9));
+    });
+
+    test('the body shifts its weight while idling, each figure at its own phase', () {
+      final still = clip({});
+      const secondary = SecondaryMotion(sway: 1.2, swayPeriod: 4);
+      final a = animatorWith({'idle': still}, secondary)..seed = 0.1;
+      final b = animatorWith({'idle': still}, secondary)..seed = 0.6;
+      var moved = false;
+      var different = false;
+      for (var i = 0; i < 400; i++) {
+        a.update(1 / 60);
+        b.update(1 / 60);
+        expect(a.lifeOf('body').abs(), lessThanOrEqualTo(1.2 * math.pi / 180 + 1e-9));
+        if (a.lifeOf('body').abs() > 0.3 * math.pi / 180) moved = true;
+        if ((a.lifeOf('body') - b.lifeOf('body')).abs() > 0.2 * math.pi / 180) different = true;
+      }
+      expect(moved, isTrue);
+      expect(different, isTrue);
+    });
+
+    test('blending into a new clip does not count the springs twice', () {
+      final still = clip({});
+      final animator = animatorWith({'idle': still, 'walk': clip({})}, const SecondaryMotion(sway: 1.2, swayPeriod: 4));
+      run(animator, 1);
+      final before = animator.poseOf('body').rotation;
+      animator
+        ..play('walk')
+        ..update(1 / 60);
+      expect(animator.poseOf('body').rotation, closeTo(before, 0.05 * math.pi / 180));
+    });
+
+    test('the shipped config gives heads, hair, capes and tails a spring', () {
+      final parts = catalog.animations.secondary.parts;
+      expect(parts.keys, containsAll(['head', 'hair', 'cape', 'tail']));
+      expect(catalog.animations['biped_swing']!.secondary.parts['head'], isNotNull, reason: 'every set gets it');
+      expect(catalog.animations.secondary.sway, greaterThan(0));
     });
   });
 
@@ -245,6 +359,58 @@ void main() {
       final lift = animator.rootPose.dy;
       expect(animator.transformPoint('legBack', feet).dy, closeTo(feet.dy + lift, 1e-9));
       expect(animator.transformPoint('legBack', head).dy, closeTo(feet.dy + lift - 102.2, 1e-6));
+    });
+
+    test('a part hidden at rest only shows when a clip keys it', () {
+      final rig = Rig.fromJson({
+        'name': 'gun',
+        'width': 256,
+        'height': 256,
+        'scale': 0.5,
+        'meta': <String, dynamic>{},
+        'parts': [
+          for (final (name, parent) in [
+            ('body', null),
+            ('armFront', 'body'),
+            ('weapon', 'armFront'),
+            ('flash', 'weapon'),
+          ])
+            {
+              'name': name,
+              'parent': parent,
+              'pivot': [128, 170],
+              'rect': [0, 0, 10, 10],
+              'offset': [120, 160],
+              if (name == 'flash') 'restAlpha': 0,
+            },
+        ],
+      });
+      final musket = catalog.animations['biped_musket']!;
+      final gun = RigAnimator(rig: rig, image: image, clips: musket)
+        ..play('idle')
+        ..update(0);
+      expect(gun.poseOf('flash').alpha, 0);
+      expect(gun.poseOf('body').alpha, 1);
+
+      final attack = musket['attack']!;
+      gun
+        ..play('attack', blend: 0)
+        ..update(attack.duration * attack.impact!);
+      expect(gun.poseOf('flash').alpha, closeTo(1, 1e-9), reason: 'the muzzle flash at the shot');
+      gun.update(attack.duration * 0.3);
+      expect(gun.poseOf('flash').alpha, closeTo(0, 1e-9));
+    });
+
+    test('a walking leg shortens while it swings forward, so the foot lifts', () {
+      final walk = catalog.animations['biped']!['walk']!;
+      animator
+        ..play('walk')
+        ..update(walk.duration * 0.25);
+      expect(animator.poseOf('legFront').scaleY, closeTo(1, 0.02), reason: 'planted');
+      expect(animator.poseOf('legBack').scaleY, lessThan(0.9), reason: 'mid-swing');
+      animator.update(walk.duration * 0.5);
+      expect(animator.poseOf('legFront').scaleY, lessThan(0.9));
+      expect(animator.poseOf('legBack').scaleY, closeTo(1, 0.02));
     });
 
     test('reads data attributes from the rig', () {

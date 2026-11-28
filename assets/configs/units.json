@@ -143,6 +143,198 @@
       "summonCost": 2600, "summonCooldown": 55.0, "maxOnField": 1,
       "stats": { "hp": 4200, "damage": 150, "defense": 46, "moveSpeed": 16, "attackSpeed": 0.3, "attackRange": 70 },
       "skillIds": ["battering_ram", "tower_archers"]
+    },
+    {
+      "id": "bayonet_infantry", "eraId": "mortal_era04", "name": "Bayonet Infantry", "localName": "Lính Lưỡi Lê",
+      "animationSet": "biped_thrust", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 340, "summonCooldown": 1.5,
+      "stats": { "hp": 750, "damage": 84, "defense": 36, "moveSpeed": 48, "attackSpeed": 1.0, "attackRange": 42 },
+      "skillIds": ["last_charge"]
+    },
+    {
+      "id": "musketeer", "eraId": "mortal_era04", "name": "Musketeer", "localName": "Lính Hỏa Mai",
+      "animationSet": "biped_musket", "attackWindup": 0.55, "projectile": "bullet",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 440, "summonCooldown": 2.0,
+      "stats": { "hp": 390, "damage": 105, "defense": 12, "moveSpeed": 46, "attackSpeed": 0.5, "attackRange": 270 },
+      "skillIds": ["aimed_shot"]
+    },
+    {
+      "id": "dragoon", "eraId": "mortal_era04", "name": "Dragoon", "localName": "Kỵ Binh Súng Ngắn",
+      "animationSet": "cavalry_gun", "attackWindup": 0.3, "projectile": "bullet",
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 600, "summonCooldown": 2.5,
+      "stats": { "hp": 880, "damage": 92, "defense": 32, "moveSpeed": 104, "attackSpeed": 0.9, "attackRange": 120 },
+      "skillIds": ["scattershot"]
+    },
+    {
+      "id": "war_drummer", "eraId": "mortal_era04", "name": "War Drummer", "localName": "Lính Đánh Trống",
+      "animationSet": "biped_drum", "attackWindup": 0.3, "projectile": "chime",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 500, "summonCooldown": 3.0,
+      "stats": { "hp": 440, "damage": 34, "defense": 16, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 140 },
+      "skillIds": ["war_drums"]
+    },
+    {
+      "id": "grenadier", "eraId": "mortal_era04", "name": "Grenadier", "localName": "Lính Lựu Đạn",
+      "animationSet": "biped_swing", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 950, "summonCooldown": 4.0,
+      "stats": { "hp": 2550, "damage": 86, "defense": 72, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 44 },
+      "skillIds": ["grenade"]
+    },
+    {
+      "id": "great_bombard", "eraId": "mortal_era04", "name": "Great Bombard", "localName": "Đại Pháo Rồng",
+      "animationSet": "bombard", "attackWindup": 0.8, "projectile": "cannonball",
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 4400, "summonCooldown": 60.0, "maxOnField": 1,
+      "stats": { "hp": 7000, "damage": 230, "defense": 60, "moveSpeed": 14, "attackSpeed": 0.25, "attackRange": 330 },
+      "skillIds": ["explosive_shell", "barrage"]
+    },
+    {
+      "id": "sapper", "eraId": "mortal_era05", "name": "Sapper", "localName": "Lính Công Binh",
+      "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 560, "summonCooldown": 1.5,
+      "stats": { "hp": 1240, "damage": 138, "defense": 58, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 42 },
+      "skillIds": ["dig_in"]
+    },
+    {
+      "id": "rifleman", "eraId": "mortal_era05", "name": "Rifleman", "localName": "Lính Súng Trường",
+      "animationSet": "biped_musket", "attackWindup": 0.55, "projectile": "bullet",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 720, "summonCooldown": 2.0,
+      "stats": { "hp": 640, "damage": 172, "defense": 20, "moveSpeed": 46, "attackSpeed": 0.55, "attackRange": 300 },
+      "skillIds": ["piercing_round"]
+    },
+    {
+      "id": "steam_rider", "eraId": "mortal_era05", "name": "Steam Rider", "localName": "Kỵ Sĩ Hơi Nước",
+      "animationSet": "cavalry", "attackWindup": 0.25, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 980, "summonCooldown": 2.5,
+      "stats": { "hp": 1460, "damage": 150, "defense": 52, "moveSpeed": 108, "attackSpeed": 0.9, "attackRange": 46 },
+      "skillIds": ["steam_ram"]
+    },
+    {
+      "id": "field_medic", "eraId": "mortal_era05", "name": "Field Medic", "localName": "Y Tá Chiến Trường",
+      "animationSet": "biped_musket", "attackWindup": 0.45, "projectile": "bullet",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 820, "summonCooldown": 3.0,
+      "stats": { "hp": 720, "damage": 56, "defense": 26, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 150 },
+      "skillIds": ["field_dressing"]
+    },
+    {
+      "id": "steam_armor", "eraId": "mortal_era05", "name": "Steam Armor", "localName": "Giáp Hơi Nước",
+      "animationSet": "biped_thrust", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 1580, "summonCooldown": 4.0,
+      "stats": { "hp": 4200, "damage": 140, "defense": 118, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 46 },
+      "skillIds": ["riveted_plate"]
+    },
+    {
+      "id": "land_ironclad", "eraId": "mortal_era05", "name": "Land Ironclad", "localName": "Thiết Giáp Hơi Nước",
+      "animationSet": "ironclad", "attackWindup": 0.9, "projectile": "shell",
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 7200, "summonCooldown": 65.0, "maxOnField": 1,
+      "stats": { "hp": 11500, "damage": 340, "defense": 96, "moveSpeed": 16, "attackSpeed": 0.3, "attackRange": 300 },
+      "skillIds": ["iron_hull", "scalding_vent"]
+    },
+    {
+      "id": "shield_trooper", "eraId": "mortal_era06", "name": "Shield Trooper", "localName": "Lính Khiên Chống Đạn",
+      "animationSet": "biped_shield", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 920, "summonCooldown": 1.5,
+      "stats": { "hp": 2050, "damage": 228, "defense": 96, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 44 },
+      "skillIds": ["flashbang"]
+    },
+    {
+      "id": "machine_gunner", "eraId": "mortal_era06", "name": "Machine Gunner", "localName": "Lính Súng Máy",
+      "animationSet": "biped_musket", "attackWindup": 0.14, "projectile": "bullet",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 1180, "summonCooldown": 2.0,
+      "stats": { "hp": 1060, "damage": 74, "defense": 33, "moveSpeed": 44, "attackSpeed": 2.0, "attackRange": 290 },
+      "skillIds": ["suppressive_fire"]
+    },
+    {
+      "id": "scout_jeep", "eraId": "mortal_era06", "name": "Scout Jeep", "localName": "Xe Trinh Sát",
+      "animationSet": "jeep", "attackWindup": 0.16, "projectile": "bullet",
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 1620, "summonCooldown": 2.5,
+      "stats": { "hp": 2400, "damage": 150, "defense": 86, "moveSpeed": 112, "attackSpeed": 1.4, "attackRange": 130 },
+      "skillIds": ["strafing_run"]
+    },
+    {
+      "id": "radio_operator", "eraId": "mortal_era06", "name": "Radio Operator", "localName": "Lính Thông Tin",
+      "animationSet": "biped_musket", "attackWindup": 0.4, "projectile": "bullet",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 1350, "summonCooldown": 3.0,
+      "stats": { "hp": 1190, "damage": 92, "defense": 43, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 220 },
+      "skillIds": ["call_artillery"]
+    },
+    {
+      "id": "battle_tank", "eraId": "mortal_era06", "name": "Battle Tank", "localName": "Xe Tăng",
+      "animationSet": "tank", "attackWindup": 0.35, "projectile": "shell",
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 2620, "summonCooldown": 4.0,
+      "stats": { "hp": 6900, "damage": 300, "defense": 190, "moveSpeed": 30, "attackSpeed": 0.45, "attackRange": 150 },
+      "skillIds": ["smoke_screen"]
+    },
+    {
+      "id": "gunship", "eraId": "mortal_era06", "name": "Gunship", "localName": "Trực Thăng Vũ Trang",
+      "animationSet": "gunship", "attackWindup": 0.25, "projectile": "bullet",
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 11800, "summonCooldown": 70.0, "maxOnField": 1,
+      "stats": { "hp": 18800, "damage": 260, "defense": 150, "moveSpeed": 34, "attackSpeed": 0.6, "attackRange": 330 },
+      "skillIds": ["hover", "rocket_salvo"]
+    },
+    {
+      "id": "plasma_droid", "eraId": "mortal_era07", "name": "Plasma Droid", "localName": "Rô-bốt Kiếm Plasma",
+      "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 1480, "summonCooldown": 1.5,
+      "stats": { "hp": 3300, "damage": 365, "defense": 150, "moveSpeed": 50, "attackSpeed": 1.0, "attackRange": 46 },
+      "skillIds": ["energy_barrier"]
+    },
+    {
+      "id": "laser_trooper", "eraId": "mortal_era07", "name": "Laser Trooper", "localName": "Lính Súng Laser",
+      "animationSet": "biped_musket", "attackWindup": 0.3, "projectile": "laser",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 1880, "summonCooldown": 2.0,
+      "stats": { "hp": 1700, "damage": 200, "defense": 52, "moveSpeed": 46, "attackSpeed": 1.2, "attackRange": 320 },
+      "skillIds": ["target_lock"]
+    },
+    {
+      "id": "hover_bike", "eraId": "mortal_era07", "name": "Hover Bike", "localName": "Mô Tô Phản Lực",
+      "animationSet": "hoverbike", "attackWindup": 0.22, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 2600, "summonCooldown": 2.5,
+      "stats": { "hp": 3850, "damage": 250, "defense": 140, "moveSpeed": 125, "attackSpeed": 1.1, "attackRange": 50 },
+      "skillIds": ["emp_strike"]
+    },
+    {
+      "id": "repair_drone", "eraId": "mortal_era07", "name": "Repair Drone", "localName": "Drone Sửa Chữa",
+      "animationSet": "drone", "attackWindup": 0.3, "projectile": "laser",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 2150, "summonCooldown": 3.0,
+      "stats": { "hp": 1900, "damage": 90, "defense": 70, "moveSpeed": 48, "attackSpeed": 0.8, "attackRange": 240 },
+      "skillIds": ["nano_repair"]
+    },
+    {
+      "id": "mech_walker", "eraId": "mortal_era07", "name": "Mech Walker", "localName": "Cỗ Máy Bộ Chiến",
+      "animationSet": "mech", "attackWindup": 0.4, "projectile": "plasma",
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 4200, "summonCooldown": 4.0,
+      "stats": { "hp": 11000, "damage": 470, "defense": 300, "moveSpeed": 30, "attackSpeed": 0.45, "attackRange": 160 },
+      "skillIds": ["deflector"]
+    },
+    {
+      "id": "quantum_titan", "eraId": "mortal_era07", "name": "Quantum Titan", "localName": "Titan Lượng Tử",
+      "animationSet": "titan", "attackWindup": 0.6, "projectile": "plasma",
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 18800, "summonCooldown": 75.0, "maxOnField": 1,
+      "stats": { "hp": 30000, "damage": 420, "defense": 240, "moveSpeed": 20, "attackSpeed": 0.5, "attackRange": 340 },
+      "skillIds": ["quantum_shield", "plasma_lance"]
     }
   ]
 }

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>War Drummer – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Parts: legs, body (coat), drum (on the hip), head, armBack/armFront (each holding a drumstick). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="56" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="140 110" data-parent="body">
+      <!-- far arm, drumstick raised -->
+      <path d="M140 110 Q160 116 168 132" fill="none" stroke-width="16"/>
+      <path d="M140 110 Q160 116 168 132" fill="none" class="pe-team-ds" stroke-width="10"/>
+      <path d="M168 134 L194 116" fill="none" stroke-width="7"/>
+      <path d="M168 134 L194 116" fill="none" stroke="#EFE6CF" stroke-width="3"/>
+      <circle cx="196" cy="114" r="5" fill="#EFE6CF" stroke-width="2.5"/>
+      <circle cx="168" cy="134" r="6.5" fill="#C47F55"/>
+    </g>
+    <g data-part="legBack" data-pivot="116 176">
+      <path d="M116 176 L110 228" fill="none" stroke-width="20"/>
+      <path d="M116 176 L110 228" fill="none" stroke="#CFC2A2" stroke-width="13"/>
+      <path d="M102 204 L118 204 L116 228 L102 226 Z" fill="#24201F"/>
+      <path d="M94 238 Q94 228 106 228 L120 230 Q124 236 122 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 176">
+      <path d="M136 176 L144 228" fill="none" stroke-width="20"/>
+      <path d="M136 176 L144 228" fill="none" stroke="#EFE6CF" stroke-width="13"/>
+      <path d="M136 204 L152 202 L154 226 L140 228 Z" fill="#3A3533"/>
+      <path d="M134 238 Q134 228 146 228 L160 230 Q166 236 162 238 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="126 172">
+      <!-- team coat with cream lace bars, drum sling -->
+      <path d="M104 110 Q104 96 116 96 L136 96 Q148 98 148 110 L148 176 L104 176 Z" class="pe-team"/>
+      <path d="M108 112 L144 112 M108 124 L144 124 M108 136 L144 136 M108 148 L144 148" fill="none" stroke="#EFE6CF" stroke-width="3"/>
+      <path d="M104 110 Q104 96 116 96 L136 96 Q148 98 148 110 L148 176 L104 176 Z" fill="none"/>
+      <path d="M140 98 L112 168" fill="none" stroke-width="8"/>
+      <path d="M140 98 L112 168" fill="none" stroke="#F4F1EA" stroke-width="4"/>
+      <path d="M102 174 L150 174 L152 190 L100 190 Z" class="pe-team-d"/>
+    </g>
+    <g data-part="drum" data-pivot="152 160" data-parent="body">
+      <!-- side drum: brass shell, team hoops, rope tension, compass rose -->
+      <path d="M126 140 L178 140 L178 182 L126 182 Z" fill="#C9A24A"/>
+      <path d="M128 144 L152 180 L176 144 M128 178 L152 144 L176 178" fill="none" stroke="#EFE6CF" stroke-width="2.5"/>
+      <rect x="122" y="134" width="60" height="10" rx="4" class="pe-team"/>
+      <rect x="122" y="178" width="60" height="10" rx="4" class="pe-team"/>
+      <circle cx="152" cy="161" r="10" fill="#F4F1EA" stroke-width="2.5"/>
+      <path d="M152 152 L154 159 L161 161 L154 163 L152 170 L150 163 L143 161 L150 159 Z" class="pe-team-d" stroke-width="1.5"/>
+    </g>
+    <g data-part="head" data-pivot="128 96" data-parent="body">
+      <!-- young face -->
+      <path d="M112 68 Q112 50 130 48 Q148 48 150 64 Q154 78 146 86 Q138 94 128 92 Q114 88 112 68 Z" fill="#E7A374"/>
+      <path d="M136 72 L146 71" fill="none" stroke-width="3"/>
+      <circle cx="142" cy="74" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M151 70 Q158 75 151 81" fill="#E7A374"/>
+      <path d="M136 84 Q142 88 148 84" fill="none" stroke-width="2.5"/>
+      <circle cx="140" cy="80" r="3" fill="#F09A80" stroke="none" opacity="0.6"/>
+      <!-- tall cap with a brass front plate and team top -->
+      <path d="M110 62 L114 20 L148 18 L152 62 Z" fill="#3A3533"/>
+      <path d="M114 22 L148 18 L148 30 L114 34 Z" class="pe-team"/>
+      <path d="M118 40 L146 38 L148 60 L116 62 Z" fill="#C9A24A"/>
+      <path d="M132 42 L134 49 L141 51 L134 53 L132 60 L130 53 L123 51 L130 49 Z" fill="#F4F1EA" stroke-width="1.5"/>
+      <path d="M106 62 L156 60" fill="none" stroke-width="5"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 110" data-parent="body">
+      <!-- near arm, drumstick down on the skin -->
+      <path d="M116 110 Q108 130 126 140" fill="none" stroke-width="18"/>
+      <path d="M116 110 Q108 130 126 140" fill="none" class="pe-team-s" stroke-width="11"/>
+      <path d="M128 140 L158 132" fill="none" stroke-width="7"/>
+      <path d="M128 140 L158 132" fill="none" stroke="#EFE6CF" stroke-width="3"/>
+      <circle cx="160" cy="131" r="5" fill="#EFE6CF" stroke-width="2.5"/>
+      <circle cx="128" cy="140" r="7" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

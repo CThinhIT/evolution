@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Quantum Titan (super unit) – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       titan rig (colossus based): heavy legs, torso, quantum core (pulses), head with twin antennae
+       (spring), shield arm (armBack), plasma cannon arm (armFront, recoils), flash hidden at rest. -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="190" ry="13" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="antenna" data-pivot="318 112" data-parent="head">
+      <path d="M318 112 L300 40 M330 110 L338 46" fill="none" stroke-width="6"/>
+      <path d="M318 112 L300 40 M330 110 L338 46" fill="none" stroke="#3B4250" stroke-width="3"/>
+      <circle cx="300" cy="38" r="6" fill="#A77BFF" stroke-width="3"/>
+      <circle cx="338" cy="44" r="5" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="262 176" data-parent="body">
+      <!-- shield arm with a hexagon energy plate -->
+      <path d="M262 176 L228 270" fill="none" stroke-width="40"/><path d="M262 176 L228 270" fill="none" stroke="#262B35" stroke-width="28"/>
+      <path d="M186 250 L246 236 L262 340 L202 354 Z" fill="#B4BDC6"/>
+      <path d="M224.0 266.0 L250.0 281.0 L250.0 311.0 L224.0 326.0 L198.0 311.0 L198.0 281.0 Z" fill="#A77BFF" stroke-width="4"/>
+      <path d="M224.0 282.0 L236.1 289.0 L236.1 303.0 L224.0 310.0 L211.9 303.0 L211.9 289.0 Z" fill="#F2ECFF" stroke-width="3"/>
+    </g>
+    <g data-part="legBack" data-pivot="300 320">
+      <path d="M300 320 L282 466" fill="none" stroke-width="50"/><path d="M300 320 L282 466" fill="none" stroke="#3B4250" stroke-width="36"/>
+      <path d="M270 330 L334 326 L312 436 L250 440 Z" fill="#B4BDC6"/>
+      <path d="M291.0 384.0 L303.1 391.0 L303.1 405.0 L291.0 412.0 L278.9 405.0 L278.9 391.0 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="291" cy="358" r="16" fill="#C9D3DC"/>
+      <path d="M238 496 Q240 466 270 464 L322 468 Q336 482 332 496 Z" fill="#B4BDC6"/>
+      <path d="M246 490 L326 490" fill="none" stroke="#A77BFF" stroke-width="4"/>
+    </g>
+    <g data-part="legFront" data-pivot="360 320">
+      <path d="M360 320 L386 466" fill="none" stroke-width="50"/><path d="M360 320 L386 466" fill="none" stroke="#3B4250" stroke-width="36"/>
+      <path d="M330 330 L394 326 L416 436 L354 440 Z" fill="#E6EAEE"/>
+      <path d="M373.0 384.0 L385.1 391.0 L385.1 405.0 L373.0 412.0 L360.9 405.0 L360.9 391.0 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="373" cy="358" r="16" fill="#C9D3DC"/>
+      <path d="M342 496 Q344 466 374 464 L426 468 Q440 482 436 496 Z" fill="#E6EAEE"/>
+      <path d="M350 490 L430 490" fill="none" stroke="#A77BFF" stroke-width="4"/>
+    </g>
+    <g data-part="body" data-pivot="330 320">
+      <!-- massive ceramic torso, hexagon shoulder plates, graphite waist -->
+      <path d="M244 180 Q244 136 292 130 L374 128 Q424 134 424 182 L410 316 Q330 336 256 316 Z" fill="#E6EAEE"/>
+      <path d="M380 130 Q424 136 424 182 L410 316 Q394 322 372 326 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M244 180 Q244 136 292 130 L374 128 Q424 134 424 182 L410 316 Q330 336 256 316 Z" fill="none"/>
+      <path d="M262 150 L352 144" fill="none" stroke="#F7F9FB" stroke-width="7"/>
+      <path d="M262 300 Q330 316 404 300 L402 330 Q330 346 262 330 Z" fill="#3B4250"/>
+      <path d="M270 316 L394 314" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M258 262 L298 256 M362 256 L404 260" fill="none" class="pe-team-s" stroke-width="10"/>
+      <path d="M268.0 144.0 L287.1 155.0 L287.1 177.0 L268.0 188.0 L248.9 177.0 L248.9 155.0 Z" class="pe-team" stroke-width="4"/>
+      <path d="M334.0 178.0 L372.1 200.0 L372.1 244.0 L334.0 266.0 L295.9 244.0 L295.9 200.0 Z" fill="#262B35" stroke-width="5"/>
+    </g>
+    <g data-part="core" data-pivot="334 222" data-parent="body">
+      <!-- quantum core: violet hexagon heart -->
+      <path d="M334.0 188.0 L363.4 205.0 L363.4 239.0 L334.0 256.0 L304.6 239.0 L304.6 205.0 Z" fill="#A77BFF" stroke-width="4"/>
+      <path d="M334.0 204.0 L349.6 213.0 L349.6 231.0 L334.0 240.0 L318.4 231.0 L318.4 213.0 Z" fill="#F2ECFF" stroke-width="3"/>
+      <circle cx="334" cy="222" r="6" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="head" data-pivot="330 132" data-parent="body">
+      <!-- small head with a violet eye slit and a team crest -->
+      <path d="M294 120 Q294 80 332 76 Q370 80 372 116 L368 134 L298 136 Z" fill="#E6EAEE"/>
+      <path d="M352 82 Q372 92 372 116 L368 134 L352 134 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M294 120 Q294 80 332 76 Q370 80 372 116 L368 134 L298 136 Z" fill="none"/>
+      <path d="M320 100 L380 96 L380 114 L320 118 Z" fill="#2E2A4A"/>
+      <path d="M330 107 L374 104" fill="none" stroke="#A77BFF" stroke-width="7"/>
+      <path d="M334 106 L356 105" fill="none" stroke="#F2ECFF" stroke-width="3"/>
+      <path d="M300 92 Q320 76 352 80" fill="none" class="pe-team-s" stroke-width="9"/>
+    </g>
+    <g data-part="armFront" data-pivot="410 176" data-parent="body">
+      <!-- plasma cannon arm -->
+      <path d="M410 176 L438 244" fill="none" stroke-width="42"/><path d="M410 176 L438 244" fill="none" stroke="#3B4250" stroke-width="30"/>
+      <path d="M396 160 Q420 140 448 158 L446 196 L404 202 Z" fill="#E6EAEE"/>
+      <path d="M424.0 162.0 L436.1 169.0 L436.1 183.0 L424.0 190.0 L411.9 183.0 L411.9 169.0 Z" class="pe-team" stroke-width="3"/>
+      <path d="M420 226 L520 218 L524 290 L424 298 Z" fill="#E6EAEE"/>
+      <path d="M424 280 L522 272 L524 290 L424 298 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M420 226 L520 218 L524 290 L424 298 Z" fill="none"/>
+      <path d="M520 242 L600 238 L600 274 L522 276 Z" fill="#3B4250"/>
+      <path d="M446 238 L446 284 M466 236 L466 282 M486 234 L486 280" fill="none" stroke="#A77BFF" stroke-width="6"/>
+      <path d="M596 232 L612 232 L612 280 L596 280 Z" fill="#A77BFF" stroke-width="4"/>
+    </g>
+    <g data-part="flash" data-pivot="614 256" data-parent="armFront" data-rest-alpha="0">
+      <path d="M610.4 256.0 L628.4 234.4 L635.6 248.8 L657.2 238.0 L642.8 256.0 L660.8 270.4 L635.6 265.0 L628.4 281.2 L621.2 263.2 Z" fill="#F2ECFF" stroke="#6E46D9" stroke-width="3"/>
+      <circle cx="630.2" cy="256" r="9.0" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

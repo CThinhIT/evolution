@@ -11,7 +11,7 @@ void main() {
   setUpAll(() async => catalog = await loadBundledCatalog());
 
   test('keeps config stats for the player', () {
-    final resolver = CombatStatsResolver(catalog.findDifficulty('hard')!);
+    final resolver = CombatStatsResolver(catalog.findDifficulty('hard')!, catalog.eras);
     final stats = resolver.resolve(catalog.findUnit('stone_warrior')!, BattleSide.player);
 
     expect(stats.maxHp, 150);
@@ -22,7 +22,7 @@ void main() {
   });
 
   test('scales enemy HP and damage by difficulty', () {
-    final resolver = CombatStatsResolver(catalog.findDifficulty('hard')!);
+    final resolver = CombatStatsResolver(catalog.findDifficulty('hard')!, catalog.eras);
     final stats = resolver.resolve(catalog.findUnit('stone_warrior')!, BattleSide.enemy);
 
     expect(stats.maxHp, 210); // 150 × 1.4
@@ -31,10 +31,17 @@ void main() {
   });
 
   test('turns attacks per second into seconds between attacks', () {
-    final resolver = CombatStatsResolver(catalog.findDifficulty('normal')!);
+    final resolver = CombatStatsResolver(catalog.findDifficulty('normal')!, catalog.eras);
     final stats = resolver.resolve(catalog.findUnit('tribal_hunter')!, BattleSide.enemy);
 
     expect(stats.attackInterval, closeTo(1 / 0.8, 1e-9));
     expect(stats.maxHp, 85);
+  });
+
+  test("takes the defense scaling from the unit's era", () {
+    final resolver = CombatStatsResolver(catalog.findDifficulty('normal')!, catalog.eras);
+
+    expect(resolver.resolve(catalog.findUnit('stone_warrior')!, BattleSide.player).defenseScaling, 50);
+    expect(resolver.resolve(catalog.findUnit('plasma_droid')!, BattleSide.enemy).defenseScaling, 839);
   });
 }

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Musketeer – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       The muzzle flash part is hidden at rest (data-rest-alpha="0"); the attack clip shows it. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs braced for the shot -->
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L96 228" fill="none" stroke-width="20"/>
+      <path d="M114 170 L96 228" fill="none" stroke="#CFC2A2" stroke-width="13"/>
+      <path d="M88 206 L104 210 L98 230 L84 228 Z" fill="#24201F"/>
+      <path d="M80 238 Q80 228 92 228 L106 230 Q110 236 108 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 170">
+      <path d="M136 170 L154 228" fill="none" stroke-width="20"/>
+      <path d="M136 170 L154 228" fill="none" stroke="#EFE6CF" stroke-width="13"/>
+      <path d="M144 206 L160 200 L166 224 L152 230 Z" fill="#3A3533"/>
+      <path d="M146 238 Q146 228 158 228 L172 230 Q178 236 174 238 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="126 168">
+      <!-- short team cape on the far shoulder -->
+      <path d="M104 100 Q90 130 96 168 L118 160 L120 104 Z" class="pe-team-d"/>
+      <!-- buff coat, bandolier with brass powder flasks -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L146 166 L106 166 Z" fill="#C9A877"/>
+      <path d="M106 146 Q126 152 147 146 L146 166 L106 166 Z" fill="#A58757" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L146 166 L106 166 Z" fill="none"/>
+      <path d="M108 98 L144 150" fill="none" stroke-width="9"/>
+      <path d="M108 98 L144 150" fill="none" stroke="#6A4124" stroke-width="5"/>
+      <rect x="116" y="112" width="7" height="12" rx="3" fill="#E9CD7E" stroke-width="2.5"/>
+      <rect x="126" y="125" width="7" height="12" rx="3" fill="#E9CD7E" stroke-width="2.5"/>
+      <rect x="136" y="138" width="7" height="12" rx="3" fill="#E9CD7E" stroke-width="2.5"/>
+      <!-- team sash at the waist -->
+      <path d="M104 154 Q126 160 148 154 L148 164 Q126 170 104 164 Z" class="pe-team"/>
+      <path d="M140 162 L148 182 L136 178 Z" class="pe-team"/>
+      <path d="M104 166 L148 166 L152 186 L100 186 Z" fill="#C9A877"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- face sighting down the barrel -->
+      <path d="M116 68 Q116 50 134 48 Q152 48 154 64 Q158 78 150 86 Q142 94 132 92 Q118 88 116 68 Z" fill="#E7A374"/>
+      <path d="M130 84 Q136 96 146 92 Q154 86 152 78 Q146 86 138 84 Z" fill="#5A3A26"/>
+      <path d="M140 72 L152 74" fill="none" stroke-width="3.5"/>
+      <path d="M144 76 L152 76" fill="none" stroke-width="2.5"/>
+      <path d="M155 70 Q162 75 155 81" fill="#E7A374"/>
+      <!-- wide-brimmed hat with a team plume -->
+      <path d="M118 46 Q96 30 80 40 Q96 42 110 54 Z" class="pe-team"/>
+      <path d="M112 48 Q98 38 86 40" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M112 60 Q112 34 134 32 Q154 34 154 58 Z" fill="#3A3533"/>
+      <path d="M94 60 Q132 46 172 58 Q172 66 162 66 Q132 58 102 68 Q92 66 94 60 Z" fill="#3A3533"/>
+      <path d="M114 56 Q134 50 154 54" fill="none" stroke="#C9A24A" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <!-- far arm supports the long barrel -->
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke-width="17"/>
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke="#A58757" stroke-width="10"/>
+      <circle cx="186" cy="105" r="7" fill="#C47F55"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 110" data-parent="armFront">
+      <!-- long matchlock musket at the shoulder -->
+      <path d="M104 106 L150 98 L152 108 L112 122 Z" fill="#A06C3E"/>
+      <path d="M110 114 L148 104" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M148 101 L238 94" fill="none" stroke-width="9"/>
+      <path d="M148 101 L238 94" fill="none" stroke="#5E6670" stroke-width="4.5"/>
+      <path d="M156 102 L157 96 M200 99 L200 93" fill="none" stroke="#C9A24A" stroke-width="4"/>
+      <path d="M140 108 Q136 116 142 118" fill="none" stroke="#C9A24A" stroke-width="3"/>
+      <circle cx="146" cy="96" r="3" fill="#FF8A3D" stroke-width="2"/>
+    </g>
+    <g data-part="flash" data-pivot="240 94" data-parent="weapon" data-rest-alpha="0">
+      <path d="M240 94 L250 82 L254 90 L266 84 L258 94 L268 102 L254 99 L250 108 L246 98 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="248" cy="94" r="5" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <!-- near arm on the trigger -->
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke-width="18"/>
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke="#C9A877" stroke-width="11"/>
+      <path d="M126 112 L130 120" fill="none" class="pe-team-s" stroke-width="5"/>
+      <circle cx="138" cy="114" r="7.5" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

@@ -75,4 +75,7 @@ class BattleSetup {
   int get playerBaseMaxHp => playerEra.baseMaxHp;
   int get enemyBaseMaxHp => enemyEra.baseMaxHp;
   double get battlefieldWidth => stage.battlefieldWidth;
+
+  /// Gold each side starts with: the stage's own amount, else the rules'.
+  int get startingGold => stage.startingGold ?? rules.startingGold;
 }

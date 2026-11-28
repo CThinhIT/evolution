@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Field Medic – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_musket rig with a revolver; the satchel (bag) swings on its strap. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="54" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="112 110" data-parent="body">
+      <!-- far arm with a roll of bandage -->
+      <path d="M112 110 Q100 128 108 148" fill="none" stroke-width="17"/>
+      <path d="M112 110 Q100 128 108 148" fill="none" stroke="#8E7F55" stroke-width="10"/>
+      <circle cx="109" cy="152" r="7" fill="#C47F55"/>
+      <rect x="98" y="150" width="20" height="14" rx="6" fill="#F4F1EA" stroke-width="3"/>
+      <path d="M104 157 Q108 153 112 157" fill="none" stroke="#C9CED2" stroke-width="2.5"/>
+    </g>
+    <g data-part="bag" data-pivot="100 126" data-parent="body">
+      <!-- leather medical satchel with a team cross -->
+      <path d="M86 128 L114 126 L116 158 L88 160 Z" fill="#8E5B34"/>
+      <path d="M86 128 L114 126 L113 140 L87 142 Z" fill="#6A4124"/>
+      <path d="M100 129 L100 139 M95 134 L105 134" fill="none" class="pe-team-s" stroke-width="4.5"/>
+      <circle cx="100" cy="146" r="2.5" fill="#C9A24A" stroke="none"/>
+    </g>
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L102 228" fill="none" stroke-width="20"/>
+      <path d="M114 170 L102 228" fill="none" stroke="#8E7F55" stroke-width="13"/>
+      <path d="M96 206 L110 209 L104 230 L92 228 Z" fill="#24201F"/>
+      <path d="M86 238 Q86 228 98 228 L112 230 Q116 236 114 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 170">
+      <path d="M138 170 L150 228" fill="none" stroke-width="20"/>
+      <path d="M138 170 L150 228" fill="none" stroke="#B8A77A" stroke-width="13"/>
+      <path d="M142 206 L156 203 L160 226 L146 230 Z" fill="#3A3533"/>
+      <path d="M142 238 Q142 228 154 228 L168 230 Q174 236 170 238 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="126 168">
+      <!-- khaki tunic under a short white cape with the team cross -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 170 L104 170 Z" fill="#B8A77A"/>
+      <path d="M136 96 Q148 98 148 110 L148 170 L136 170 Z" fill="#8E7F55" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 170 L104 170 Z" fill="none"/>
+      <path d="M100 104 Q102 92 118 92 L138 92 Q152 94 152 106 L150 130 Q126 138 102 130 Z" fill="#EEF0F0"/>
+      <path d="M140 94 Q152 96 152 106 L150 130 Q144 132 138 133 Z" fill="#C9CED2" stroke="none"/>
+      <path d="M100 104 Q102 92 118 92 L138 92 Q152 94 152 106 L150 130 Q126 138 102 130 Z" fill="none"/>
+      <path d="M118 104 L118 122 M109 113 L127 113" fill="none" class="pe-team-s" stroke-width="6"/>
+      <!-- satchel strap, belt, trousers -->
+      <path d="M142 96 L104 128" fill="none" stroke-width="8"/>
+      <path d="M142 96 L104 128" fill="none" stroke="#8E5B34" stroke-width="4"/>
+      <path d="M102 150 L150 150 L150 162 L102 162 Z" fill="#6A4124"/>
+      <rect x="120" y="149" width="12" height="14" rx="2" fill="#C9A24A" stroke-width="2.5"/>
+      <path d="M104 168 L148 168 L152 186 L100 186 Z" fill="#8E7F55"/>
+    </g>
+    <g data-part="head" data-pivot="130 92" data-parent="body">
+      <!-- calm face, short hair, soft cap with the team cross -->
+      <path d="M114 66 Q114 48 132 46 Q150 46 152 62 Q156 76 148 84 Q140 92 130 90 Q116 86 114 66 Z" fill="#E7A374"/>
+      <path d="M114 62 Q110 76 118 84 L122 70 Z" fill="#5A3A26"/>
+      <path d="M138 66 L149 66" fill="none" stroke-width="3"/>
+      <circle cx="145" cy="70" r="2.3" fill="#2A1B12" stroke="none"/>
+      <path d="M153 64 Q160 70 153 76" fill="#E7A374"/>
+      <path d="M140 80 Q145 83 150 80" fill="none" stroke-width="2.5"/>
+      <path d="M112 56 Q114 32 134 30 Q154 32 156 54 Z" fill="#EEF0F0"/>
+      <path d="M108 56 L160 54 L160 62 L108 62 Z" fill="#C9CED2"/>
+      <path d="M134 36 L134 50 M127 43 L141 43" fill="none" class="pe-team-s" stroke-width="5"/>
+    </g>
+    <g data-part="weapon" data-pivot="174 104" data-parent="armFront">
+      <!-- service revolver -->
+      <path d="M166 106 L176 104 L180 118 L170 120 Z" fill="#6A4124"/>
+      <path d="M168 98 L196 96 L196 104 L172 108 Z" fill="#4A4F56"/>
+      <circle cx="181" cy="101" r="5" fill="#6E747C" stroke-width="3"/>
+      <path d="M192 99 L208 98" fill="none" stroke-width="7"/>
+      <path d="M192 99 L208 98" fill="none" stroke="#4A4F56" stroke-width="3"/>
+      <path d="M168 98 L164 92" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="212 98" data-parent="weapon" data-rest-alpha="0">
+      <path d="M210 98 L218 88 L221 95 L231 91 L224 98 L232 105 L221 102 L218 110 L215 101 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="217" cy="98" r="4" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="140 106" data-parent="body">
+      <!-- near arm aims the revolver; team armband -->
+      <path d="M140 106 Q156 114 172 106" fill="none" stroke-width="18"/>
+      <path d="M140 106 Q156 114 172 106" fill="none" stroke="#B8A77A" stroke-width="11"/>
+      <path d="M150 104 L152 117" fill="none" class="pe-team-s" stroke-width="7"/>
+      <circle cx="174" cy="105" r="7.5" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

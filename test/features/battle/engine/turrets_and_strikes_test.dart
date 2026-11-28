@@ -21,12 +21,16 @@ void main() {
   late GameCatalog catalog;
   late BattleSetup era1;
   late BattleSetup era2;
+  late BattleSetup era6;
+  late BattleSetup era7;
 
   setUpAll(() async {
     catalog = await loadBundledCatalog();
     final prepare = PrepareBattle(catalog);
     era1 = prepare(stageId: 'mortal_stage01', difficultyId: 'normal');
     era2 = prepare(stageId: 'mortal_stage_era02_trial', difficultyId: 'normal');
+    era6 = prepare(stageId: 'mortal_stage_era06_trial', difficultyId: 'normal');
+    era7 = prepare(stageId: 'mortal_stage_era07_trial', difficultyId: 'normal');
   });
 
   UnitConfig unit(String id) => catalog.findUnit(id)!;
@@ -201,6 +205,55 @@ void main() {
       final fifthSecond = beforeFifth - enemy.hp;
       expect(firstSecond, greaterThan(0));
       expect(fifthSecond, greaterThan(firstSecond));
+    });
+  });
+
+  group('era 06 turrets', () {
+    testWithGame('a rocket battery spreads one salvo over the enemy line', () => game(era6), (g) async {
+      final targets = [
+        for (final x in [620.0, 760.0, 900.0, 1040.0]) placeEnemy(g, 'battle_tank', x),
+      ];
+      fund(g, BattleSide.player);
+      g.buildTurret(0, turret('rocket_battery'));
+
+      simulate(g, 2);
+      expect(targets.every((t) => t.hp < t.stats.maxHp), isTrue);
+    });
+
+    testWithGame('a guided missile ignores armour', () => game(era6), (g) async {
+      final tank = placeEnemy(g, 'battle_tank', 700);
+      fund(g, BattleSide.player);
+      g.buildTurret(0, turret('guided_missile'));
+
+      simulate(g, 2);
+      expect(tank.stats.maxHp - tank.hp, 640, reason: 'full damage through 190 defense');
+    });
+  });
+
+  group('era 07 turrets', () {
+    testWithGame('a tesla coil chains through four enemies, weaker at each jump', () => game(era7), (g) async {
+      final line = [
+        for (final x in [620.0, 700.0, 780.0, 860.0, 1400.0]) placeEnemy(g, 'laser_trooper', x),
+      ];
+      fund(g, BattleSide.player, 10000);
+      g.buildTurret(0, turret('tesla_coil'));
+
+      simulate(g, 1);
+      final lost = [for (final unit in line) unit.stats.maxHp - unit.hp];
+      expect(lost.take(4).every((hp) => hp > 0), isTrue);
+      expect(lost[0], greaterThan(lost[3]));
+      expect(lost[4], 0, reason: 'too far for the last jump');
+    });
+
+    testWithGame('a railgun slug goes through the line and ignores armour', () => game(era7), (g) async {
+      final first = placeEnemy(g, 'mech_walker', 700);
+      final second = placeEnemy(g, 'mech_walker', 800);
+      fund(g, BattleSide.player, 10000);
+      g.buildTurret(0, turret('railgun'));
+
+      simulate(g, 1);
+      expect(first.stats.maxHp - first.hp, 900);
+      expect(second.stats.maxHp - second.hp, 900);
     });
   });
 

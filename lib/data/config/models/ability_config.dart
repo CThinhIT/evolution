@@ -3,9 +3,17 @@ import '../json_reader.dart';
 /// meteorShower: burning rocks rain on the enemy half.
 /// charge: spectral riders sweep across the field.
 /// falconDive: birds dive on the enemy's frontmost units, one each.
-enum AbilityKind { meteorShower, charge, falconDive }
+/// broadside: cannonballs land in a line from the enemy front backwards.
+/// minefield: mines laid in a line from the enemy front backwards blow up
+/// when an enemy unit steps on them.
+/// airdrop: a transport plane drops real units of [AbilityConfig.unitId] by
+/// parachute just behind the caster's front line.
+/// orbitalBeam: a beam from the sky lands on the enemy front and sweeps
+/// back towards the enemy base, burning every enemy unit under it.
+enum AbilityKind { meteorShower, charge, falconDive, broadside, minefield, airdrop, orbitalBeam }
 
-/// An era ability: one per era, triggered by hand, long cooldown.
+/// An era ability: one per era, triggered by hand, long cooldown. Each use
+/// costs [xpCost] of the XP saved up towards the next era.
 class AbilityConfig {
   const AbilityConfig({
     required this.id,
@@ -17,10 +25,13 @@ class AbilityConfig {
     required this.damage,
     required this.count,
     required this.duration,
+    this.xpCost = 0,
     this.radius = 0,
     this.knockback = 0,
     this.speed = 0,
     this.stunSeconds = 0,
+    this.length = 0,
+    this.unitId,
   });
 
   factory AbilityConfig.fromJson(JsonReader json) => AbilityConfig(
@@ -33,10 +44,13 @@ class AbilityConfig {
     damage: json.integer('damage'),
     count: json.integer('count'),
     duration: json.number('duration'),
+    xpCost: json.integerOr('xpCost', 0),
     radius: json.has('radius') ? json.number('radius') : 0,
     knockback: json.has('knockback') ? json.number('knockback') : 0,
     speed: json.has('speed') ? json.number('speed') : 0,
     stunSeconds: json.numberOr('stunSeconds', 0),
+    length: json.numberOr('length', 0),
+    unitId: json.optionalString('unitId'),
   );
 
   final String id;
@@ -49,13 +63,22 @@ class AbilityConfig {
 
   /// Seconds before it can be used again.
   final double cooldown;
+
+  /// Damage per hit; for an orbital beam, damage per second.
   final int damage;
 
-  /// Rocks for a meteor shower, riders for a charge.
+  /// Rocks for a meteor shower, riders for a charge, units for an airdrop.
   final int count;
 
-  /// Seconds over which the [count] hits are spread.
+  /// Seconds over which the [count] hits are spread; for a minefield, how
+  /// long the mines wait before they fizzle out; for an orbital beam, how
+  /// long its sweep takes.
   final double duration;
+
+  /// XP spent on each use, taken from the XP towards the next era. The AI
+  /// pays it scaled by the difficulty's XP multiplier, like its evolve
+  /// threshold.
+  final int xpCost;
 
   /// Meteor splash radius, world units.
   final double radius;
@@ -63,9 +86,16 @@ class AbilityConfig {
   /// Charge push-back, world units.
   final double knockback;
 
-  /// Charge rider speed, world units per second.
+  /// Charge rider or transport plane speed, world units per second.
   final double speed;
 
   /// Stun applied by each hit (falcon dives).
   final double stunSeconds;
+
+  /// World units a broadside's line of hits (or a minefield, or an orbital
+  /// beam's sweep) covers.
+  final double length;
+
+  /// The unit an airdrop lands, one of the same era's regular units.
+  final String? unitId;
 }

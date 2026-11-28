@@ -1,5 +1,5 @@
 {
-  "_doc": "Unit skills, referenced by units.json skillIds. Kinds: strike (changes one attack: trigger 'every' fires on every Nth attack, 'opening' on the unit's first attack; optional damageMultiplier, stunSeconds, extraTargets (pierce), splashRadius, knockback + knockbackMaxSize, burnDps + burnSeconds, projectile, and killHaste + killHasteSeconds for a speed boost after any kill). pulse (every 'interval' seconds, or also at spawn when onSpawn, affects allies within 'radius': effect heal adds 'amount' HP, shield adds an 'amount' HP absorb layer, damageBuff adds 'amount' (fraction) damage for 'duration' seconds; target all or lowestHp). lastStand (below hpThreshold of max HP, takes damageReduction less damage for duration; then cooldown). formation (defensePerAlly for each other unit of the same kind whose body is within radius, up to maxBonus). rangedBlock (blocks one projectile hit completely, then cooldown). beam (every interval, if an enemy unit is within length in front, deals damage to every enemy unit along it; onSpawn makes the first beam ready at once). resilience (ccImmune ignores stuns and knockbacks; rangedDamageReduction cuts projectile damage). thorns (reflect: share of the melee damage actually taken that hits the attacker back as true damage). volley (every interval, shoots count projectiles at the frontmost enemy units within range, damage each; onSpawn makes the first volley ready at once). siege (baseDamageMultiplier: blows at a base deal this much more). Strike extras: armorPierce makes the empowered blow ignore defense; rearmSeconds lets an opening strike fire again after that long without attacking a unit. Pulse extra: cleanse makes a heal pulse also remove stuns and burns. Skills hit units only, never bases: a blow at a base is a plain attack and does not count towards a strike skill.",
+  "_doc": "Unit skills, referenced by units.json skillIds. Kinds: strike (changes one attack: trigger 'every' fires on every Nth attack, 'opening' on the unit's first attack; optional damageMultiplier, stunSeconds, extraTargets (pierce), splashRadius, knockback + knockbackMaxSize, burnDps + burnSeconds, projectile, and killHaste + killHasteSeconds for a speed boost after any kill). pulse (every 'interval' seconds, or also at spawn when onSpawn, affects allies within 'radius': effect heal adds 'amount' HP, shield adds an 'amount' HP absorb layer, damageBuff adds 'amount' (fraction) damage for 'duration' seconds; target all or lowestHp). lastStand (below hpThreshold of max HP, takes damageReduction less damage for duration; then cooldown). formation (defensePerAlly for each other unit of the same kind whose body is within radius, up to maxBonus). rangedBlock (blocks one projectile hit completely, then cooldown). beam (every interval, if an enemy unit is within length in front, deals damage to every enemy unit along it; onSpawn makes the first beam ready at once). resilience (ccImmune ignores stuns and knockbacks; rangedDamageReduction cuts projectile damage). thorns (reflect: share of the melee damage actually taken that hits the attacker back as true damage). volley (every interval, shoots count projectiles at the frontmost enemy units within range, damage each; onSpawn makes the first volley ready at once). siege (baseDamageMultiplier: blows at a base deal this much more). Strike extras: armorPierce makes the empowered blow ignore defense; rearmSeconds lets an opening strike fire again after that long without attacking a unit. Pulse extra: cleanse makes a heal pulse also remove stuns and burns. Skills hit units only, never bases: a blow at a base is a plain attack and does not count towards a strike skill. frenzy (below hpThreshold of max HP, attacks amount faster, e.g. 0.5 = +50%). Pulse effect rally raises attack speed by amount for duration. A volley with splashRadius explodes where it lands. entrench (after standing still for 'delay' seconds, takes damageReduction less damage until it moves). plating (every hit taken loses 'amount' damage after defense, never below 1; burns too). vent (every interval, when an enemy stands within 'length' in front: damage to every enemy there plus a burn). Pulse effect regen heals 'amount' HP per second for 'duration' (skips allies at full HP). Strike extra suppress + suppressSeconds: each empowered hit makes the target attack 'suppress' (fraction) slower for that long, never below 20% speed; use every 1 for every hit. artillery (every interval, when an enemy stands within 'range' in front: marks the enemy with the most others within 1.5 radius of it with red smoke, and 'count' shells land around it about 'delay' seconds later, 'damage' each within 'radius'). smokeScreen (below hpThreshold of max HP: the unit and every ally within 'radius' take 'amount' (fraction) less damage from shots for 'duration' seconds; then cooldown). airborne (hovers over the fight: every hit that is not a shot loses damageReduction; knockbacks and mines do not affect it). Strike extras expose + exposeSeconds (target lock: the target takes 'expose' (fraction) more damage from every source for that long) and jamSeconds (EMP: the target's skills stop working for that long; units immune to crowd control are immune). barrier (an energy shield of 'amount' HP, full when the unit appears and refilled after 'delay' seconds without being hit). deflect (reflect: share of the shot damage actually taken that hits the shooter back as true damage; off while jammed).",
   "skills": [
     {
       "id": "rock_smash", "name": "Rock Smash", "localName": "Đập Đá",
@@ -105,6 +105,147 @@
       "id": "tower_archers", "name": "Tower Archers", "localName": "Cung Thủ Trên Tháp",
       "description": "Mỗi 3 giây bắn 3 mũi tên vào tối đa 3 lính địch trong 340 phía trước, mỗi mũi 36 sát thương.",
       "kind": "volley", "interval": 3, "count": 3, "range": 340, "damage": 36, "projectile": "arrow", "onSpawn": true
+    },
+    {
+      "id": "last_charge", "name": "Last Charge", "localName": "Liều Mạng",
+      "description": "Khi máu dưới 40%, tốc đánh tăng 50%.",
+      "kind": "frenzy", "hpThreshold": 0.4, "amount": 0.5
+    },
+    {
+      "id": "aimed_shot", "name": "Aimed Shot", "localName": "Phát Bắn Chí Mạng",
+      "description": "Mỗi phát thứ 3 gây 200% sát thương.",
+      "kind": "strike", "trigger": "every", "every": 3, "damageMultiplier": 2.0
+    },
+    {
+      "id": "scattershot", "name": "Scattershot", "localName": "Đạn Ghém",
+      "description": "Mỗi phát thứ 2 là đạn ghém, đánh lan bán kính 60 quanh mục tiêu và hất lùi lính cỡ nhỏ 30.",
+      "kind": "strike", "trigger": "every", "every": 2, "splashRadius": 60, "knockback": 30, "knockbackMaxSize": "small"
+    },
+    {
+      "id": "war_drums", "name": "War Drums", "localName": "Trống Trận",
+      "description": "Khi xuất hiện và mỗi 6 giây, đồng minh trong bán kính 200 được +30% tốc đánh trong 4 giây.",
+      "kind": "pulse", "effect": "rally", "target": "all", "interval": 6, "radius": 200, "amount": 0.3, "duration": 4, "onSpawn": true
+    },
+    {
+      "id": "grenade", "name": "Grenade", "localName": "Lựu Đạn",
+      "description": "Mỗi 7 giây ném một quả lựu đạn vào lính địch đầu hàng trong 240 phía trước: 90 sát thương, nổ lan 70.",
+      "kind": "volley", "interval": 7, "count": 1, "range": 240, "damage": 90, "splashRadius": 70, "projectile": "bomb", "onSpawn": true
+    },
+    {
+      "id": "explosive_shell", "name": "Explosive Shell", "localName": "Đạn Nổ",
+      "description": "Mọi phát pháo nổ lan bán kính 90.",
+      "kind": "strike", "trigger": "every", "every": 1, "splashRadius": 90
+    },
+    {
+      "id": "barrage", "name": "Barrage", "localName": "Pháo Kích Dồn Dập",
+      "description": "Mỗi 12 giây bắn thêm 4 quả đạn vào 4 lính địch đầu hàng trong 520, mỗi quả 120 sát thương, nổ lan 60.",
+      "kind": "volley", "interval": 12, "count": 4, "range": 520, "damage": 120, "splashRadius": 60, "projectile": "cannonball", "onSpawn": true
+    },
+    {
+      "id": "dig_in", "name": "Dig In", "localName": "Đào Công Sự",
+      "description": "Đứng yên 1,5 giây thì nhận ít hơn 25% sát thương, cho tới khi đi tiếp.",
+      "kind": "entrench", "delay": 1.5, "damageReduction": 0.25
+    },
+    {
+      "id": "piercing_round", "name": "Piercing Round", "localName": "Đạn Xuyên",
+      "description": "Mỗi phát thứ 3 xuyên qua mục tiêu, trúng thêm 2 lính đứng ngay sau.",
+      "kind": "strike", "trigger": "every", "every": 3, "extraTargets": 2
+    },
+    {
+      "id": "steam_ram", "name": "Steam Ram", "localName": "Xung Hơi",
+      "description": "Đòn đầu tiên mỗi khi lao vào trận gây 200% sát thương, hất lùi lính cỡ vừa trở xuống 50 và làm bỏng 12 sát thương/giây trong 3 giây; nạp lại sau 3 giây không đánh.",
+      "kind": "strike", "trigger": "opening", "rearmSeconds": 3, "damageMultiplier": 2.0,
+      "knockback": 50, "knockbackMaxSize": "medium", "burnDps": 12, "burnSeconds": 3
+    },
+    {
+      "id": "field_dressing", "name": "Field Dressing", "localName": "Thuốc Hồi Sức",
+      "description": "Khi xuất hiện và mỗi 5 giây, đồng minh yếu nhất trong bán kính 220 hồi 35 HP mỗi giây trong 4 giây.",
+      "kind": "pulse", "effect": "regen", "target": "lowestHp", "interval": 5, "radius": 220, "amount": 35, "duration": 4, "onSpawn": true
+    },
+    {
+      "id": "riveted_plate", "name": "Riveted Plate", "localName": "Giáp Tán Đinh",
+      "description": "Mỗi đòn trúng mất thêm 30 sát thương sau phòng thủ (còn ít nhất 1).",
+      "kind": "plating", "amount": 30
+    },
+    {
+      "id": "iron_hull", "name": "Iron Hull", "localName": "Vỏ Thép",
+      "description": "Mỗi đòn trúng mất thêm 45 sát thương sau phòng thủ (còn ít nhất 1).",
+      "kind": "plating", "amount": 45
+    },
+    {
+      "id": "scalding_vent", "name": "Scalding Vent", "localName": "Xả Hơi Bỏng",
+      "description": "Mỗi 6 giây, khi có địch trong 170 phía trước, phun hơi nóng: mọi lính địch trong vùng đó nhận 90 sát thương và bị bỏng 20 sát thương/giây trong 3 giây.",
+      "kind": "vent", "interval": 6, "length": 170, "damage": 90, "burnDps": 20, "burnSeconds": 3
+    },
+    {
+      "id": "flashbang", "name": "Flashbang", "localName": "Lựu Đạn Choáng",
+      "description": "Mỗi đòn thứ 4 ném lựu đạn choáng: mọi lính địch trong bán kính 70 quanh mục tiêu bị choáng 1 giây.",
+      "kind": "strike", "trigger": "every", "every": 4, "splashRadius": 70, "stunSeconds": 1.0, "projectile": "flashbang"
+    },
+    {
+      "id": "suppressive_fire", "name": "Suppressive Fire", "localName": "Hỏa Lực Áp Chế",
+      "description": "Mỗi phát trúng làm mục tiêu đánh chậm 25% trong 1,5 giây (không cộng dồn).",
+      "kind": "strike", "trigger": "every", "every": 1, "suppress": 0.25, "suppressSeconds": 1.5
+    },
+    {
+      "id": "strafing_run", "name": "Strafing Run", "localName": "Lướt Bắn",
+      "description": "Tràng đạn đầu tiên mỗi khi lao vào trận gây 200% sát thương và xuyên trúng thêm 2 lính đứng ngay sau; nạp lại sau 3 giây không đánh.",
+      "kind": "strike", "trigger": "opening", "rearmSeconds": 3, "damageMultiplier": 2.0, "extraTargets": 2
+    },
+    {
+      "id": "call_artillery", "name": "Call Artillery", "localName": "Gọi Pháo Binh",
+      "description": "Mỗi 9 giây, khi có địch trong 560 phía trước, đánh dấu chỗ địch đứng dày nhất bằng khói đỏ; khoảng 1,4 giây sau 3 quả đạn pháo rơi quanh đó, mỗi quả 120 sát thương trong bán kính 70.",
+      "kind": "artillery", "interval": 9, "range": 560, "count": 3, "damage": 120, "radius": 70, "delay": 1.4
+    },
+    {
+      "id": "smoke_screen", "name": "Smoke Screen", "localName": "Màn Khói",
+      "description": "Khi máu xuống dưới 70%, phóng lựu đạn khói: trong 5 giây, xe và mọi đồng minh trong bán kính 180 nhận ít hơn 40% sát thương đòn xa. Hồi 15 giây.",
+      "kind": "smokeScreen", "hpThreshold": 0.7, "radius": 180, "amount": 0.4, "duration": 5, "cooldown": 15
+    },
+    {
+      "id": "hover", "name": "Hover", "localName": "Bay Lượn",
+      "description": "Bay trên đầu trận: đòn không phải đạn bay (cận chiến, hơi nóng, lửa cháy) chỉ gây 50% sát thương; không bị hất lùi; mìn không nổ khi bay qua.",
+      "kind": "airborne", "damageReduction": 0.5
+    },
+    {
+      "id": "rocket_salvo", "name": "Rocket Salvo", "localName": "Loạt Rốc-két",
+      "description": "Mỗi 7 giây, phóng 4 rốc-két vào 4 lính địch gần nhất trong tầm 380, mỗi quả 170 sát thương và nổ lan 50.",
+      "kind": "volley", "interval": 7, "count": 4, "range": 380, "damage": 170, "splashRadius": 50, "projectile": "missile"
+    },
+    {
+      "id": "energy_barrier", "name": "Energy Barrier", "localName": "Lá Chắn Năng Lượng",
+      "description": "Mang lớp khiên năng lượng 400; không bị trúng đòn trong 3 giây thì khiên nạp lại đầy.",
+      "kind": "barrier", "amount": 400, "delay": 3
+    },
+    {
+      "id": "target_lock", "name": "Target Lock", "localName": "Khóa Mục Tiêu",
+      "description": "Mỗi phát thứ 3 khóa mục tiêu: trong 4 giây nó nhận thêm 20% sát thương từ mọi nguồn.",
+      "kind": "strike", "trigger": "every", "every": 3, "expose": 0.2, "exposeSeconds": 4
+    },
+    {
+      "id": "emp_strike", "name": "EMP Strike", "localName": "Xung EMP",
+      "description": "Đòn đầu tiên mỗi khi lao vào trận gây 180% sát thương và làm nhiễu mục tiêu 3 giây: kỹ năng của nó ngừng hoạt động. Nạp lại sau 3 giây không đánh.",
+      "kind": "strike", "trigger": "opening", "rearmSeconds": 3, "damageMultiplier": 1.8, "jamSeconds": 3
+    },
+    {
+      "id": "nano_repair", "name": "Nano Repair", "localName": "Sửa Chữa Nano",
+      "description": "Khi xuất hiện và mỗi 6 giây, mọi đồng minh bị thương trong bán kính 200 hồi 30 HP mỗi giây trong 3 giây.",
+      "kind": "pulse", "effect": "regen", "target": "all", "interval": 6, "radius": 200, "amount": 30, "duration": 3, "onSpawn": true
+    },
+    {
+      "id": "deflector", "name": "Deflector", "localName": "Lá Chắn Phản Xạ",
+      "description": "30% sát thương mỗi đòn xa trúng nó dội ngược lại lính đã bắn (bỏ qua phòng thủ). Bị nhiễu thì lá chắn tắt.",
+      "kind": "deflect", "reflect": 0.3
+    },
+    {
+      "id": "quantum_shield", "name": "Quantum Shield", "localName": "Khiên Lượng Tử",
+      "description": "Mang lớp khiên 2.400; không bị trúng đòn trong 5 giây thì khiên nạp lại đầy.",
+      "kind": "barrier", "amount": 2400, "delay": 5
+    },
+    {
+      "id": "plasma_lance", "name": "Plasma Lance", "localName": "Pháo Plasma",
+      "description": "Mỗi 8 giây, khi có địch trong 520 phía trước, bắn tia plasma trúng mọi lính địch trên đường, mỗi lính 380 sát thương.",
+      "kind": "beam", "interval": 8, "length": 520, "damage": 380, "projectile": "plasma"
     }
   ]
 }

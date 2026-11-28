@@ -16,7 +16,5 @@ Future<void> configureDependencies({AssetBundle? bundle}) async {
   sl
     ..registerSingleton<GameCatalog>(catalog)
     ..registerLazySingleton<PrepareBattle>(() => PrepareBattle(sl<GameCatalog>()))
-    ..registerLazySingleton<AppRouter>(
-      () => AppRouter(catalog: sl<GameCatalog>(), prepareBattle: sl<PrepareBattle>()),
-    );
+    ..registerLazySingleton<AppRouter>(() => AppRouter(catalog: sl<GameCatalog>(), prepareBattle: sl<PrepareBattle>()));
 }

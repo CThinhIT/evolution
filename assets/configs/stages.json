@@ -1,11 +1,25 @@
 {
+  "_doc": "Stages per realm. mode 'match' is the realm's main battle: both sides start in era 1 and evolve through every era to the last (exactly one per playable realm). mode 'trial' is the era-trial mode: both sides start straight in one era (and may still evolve). startingGold overrides battle_rules.startingGold for stages that open in a later era.",
   "stages": [
+    {
+      "id": "mortal_match",
+      "realmId": "mortal_realm",
+      "mode": "match",
+      "order": 1,
+      "name": "Hành Trình Bảy Thời",
+      "description": "Trận chính của Hạ Giới: hai phe bắt đầu ở Thời Nguyên Thủy và tiến hóa qua đủ 7 thời, từ đồ đá tới Tương Lai. Phá căn cứ đối phương để thắng.",
+      "aiProfile": "balanced",
+      "playerStartEra": 1,
+      "enemyStartEra": 1,
+      "battlefieldWidth": 2800
+    },
     {
       "id": "mortal_stage01",
       "realmId": "mortal_realm",
+      "mode": "trial",
       "order": 1,
       "name": "Thung Lũng Khói",
-      "description": "Trận mở màn ở Thời Nguyên Thủy.",
+      "description": "Thử thời: cả hai phe bắt đầu ở Thời Nguyên Thủy, chiến trường ngắn để làm quen với quân đồ đá.",
       "aiProfile": "balanced",
       "playerStartEra": 1,
       "enemyStartEra": 1,
@@ -14,24 +28,80 @@
     {
       "id": "mortal_stage_era02_trial",
       "realmId": "mortal_realm",
+      "mode": "trial",
       "order": 2,
       "name": "Đồng Bằng Mặt Trời",
       "description": "Màn thử: cả hai phe bắt đầu ở Thời Cổ Đại, để xem quân và công trình Thời 02 khi chưa có tiến hóa.",
       "aiProfile": "balanced",
       "playerStartEra": 2,
       "enemyStartEra": 2,
+      "startingGold": 420,
       "battlefieldWidth": 2600
     },
     {
       "id": "mortal_stage_era03_trial",
       "realmId": "mortal_realm",
+      "mode": "trial",
       "order": 3,
       "name": "Đèo Pháo Đài",
       "description": "Màn thử: cả hai phe bắt đầu ở Thời Trung Cổ, để xem quân và công trình Thời 03 khi chưa phải đánh qua hai thời đầu.",
       "aiProfile": "balanced",
       "playerStartEra": 3,
       "enemyStartEra": 3,
+      "startingGold": 700,
       "battlefieldWidth": 2800
+    },
+    {
+      "id": "mortal_stage_era04_trial",
+      "realmId": "mortal_realm",
+      "mode": "trial",
+      "order": 4,
+      "name": "Vịnh Khói Súng",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Thuốc Súng, để xem quân và công trình Thời 04 khi chưa phải đánh qua ba thời đầu.",
+      "aiProfile": "balanced",
+      "playerStartEra": 4,
+      "enemyStartEra": 4,
+      "startingGold": 1200,
+      "battlefieldWidth": 3000
+    },
+    {
+      "id": "mortal_stage_era05_trial",
+      "realmId": "mortal_realm",
+      "mode": "trial",
+      "order": 5,
+      "name": "Đồi Ống Khói",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Công Nghiệp, để xem quân và công trình Thời 05 khi chưa phải đánh qua bốn thời đầu.",
+      "aiProfile": "balanced",
+      "playerStartEra": 5,
+      "enemyStartEra": 5,
+      "startingGold": 2000,
+      "battlefieldWidth": 3200
+    },
+    {
+      "id": "mortal_stage_era06_trial",
+      "realmId": "mortal_realm",
+      "mode": "trial",
+      "order": 6,
+      "name": "Ngoại Ô Bê Tông",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Hiện Đại, để xem quân và công trình Thời 06 khi chưa phải đánh qua năm thời đầu.",
+      "aiProfile": "balanced",
+      "playerStartEra": 6,
+      "enemyStartEra": 6,
+      "startingGold": 3200,
+      "battlefieldWidth": 3400
+    },
+    {
+      "id": "mortal_stage_era07_trial",
+      "realmId": "mortal_realm",
+      "mode": "trial",
+      "order": 7,
+      "name": "Thành Phố Trên Mây",
+      "description": "Màn thử: cả hai phe bắt đầu ở Thời Tương Lai, để xem quân và công trình Thời 07 khi chưa phải đánh qua sáu thời đầu.",
+      "aiProfile": "balanced",
+      "playerStartEra": 7,
+      "enemyStartEra": 7,
+      "startingGold": 5200,
+      "battlefieldWidth": 3600
     }
   ]
 }

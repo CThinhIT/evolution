@@ -39,7 +39,23 @@ class GameCatalogValidator {
     _checkDifficulties(catalog, errors);
     _checkStages(catalog, errors);
     _checkRules(catalog, errors);
+    _checkSecondaryMotion(catalog, errors);
     return errors;
+  }
+
+  void _checkSecondaryMotion(GameCatalog catalog, List<String> errors) {
+    final secondary = catalog.animations.secondary;
+    if (secondary.sway < 0 || secondary.swayPeriod <= 0) {
+      errors.add('animations.json secondary: sway must not be negative and swayPeriod must be positive');
+    }
+    for (final MapEntry(key: part, value: spring) in secondary.parts.entries) {
+      if (spring.frequency <= 0 || spring.damping < 0 || spring.max < 0 || spring.follow < 0 || spring.follow > 1) {
+        errors.add(
+          'animations.json secondary part "$part" needs a positive frequency, a damping and max of at least 0, '
+          'and a follow between 0 and 1',
+        );
+      }
+    }
   }
 
   void _checkUniqueIds(String kind, Iterable<String> ids, List<String> errors) {
@@ -56,6 +72,10 @@ class GameCatalogValidator {
     for (final realm in catalog.realms) {
       if (realm.playable && realm.eraIds.isEmpty) {
         errors.add('Realm "${realm.id}" is playable but has no eras');
+      }
+      final matches = catalog.stagesOf(realm, mode: StageMode.match).length;
+      if (realm.playable && matches != 1) {
+        errors.add('Playable realm "${realm.id}" needs exactly one main battle (stage mode "match"), found $matches');
       }
       for (final eraId in realm.eraIds) {
         final era = catalog.findEra(eraId);
@@ -94,6 +114,12 @@ class GameCatalogValidator {
       }
       if (era.baseMaxHp <= 0) {
         errors.add('Era "${era.id}" needs a positive baseMaxHp');
+      }
+      if (era.passiveGoldPerSecond < 0) {
+        errors.add('Era "${era.id}" must not have a negative passiveGoldPerSecond');
+      }
+      if (era.defenseScaling <= 0) {
+        errors.add('Era "${era.id}" needs a positive defenseScaling');
       }
       for (final unitId in era.unitIds) {
         final unit = catalog.findUnit(unitId);
@@ -204,6 +230,13 @@ class GameCatalogValidator {
           errors.add('$where uses pierce mode and needs pierceCount of at least 2');
         case TurretMode.beam when turret.rampPerSecond < 0 || turret.rampMax < 0:
           errors.add('$where: beam ramp values must not be negative');
+        case TurretMode.salvo when turret.salvoCount < 2 || turret.splashRadius <= 0:
+          errors.add('$where uses salvo mode and needs salvoCount of at least 2 and a positive splashRadius');
+        case TurretMode.chain
+            when turret.chainCount < 1 || turret.chainRange <= 0 || turret.chainFalloff <= 0 || turret.chainFalloff > 1:
+          errors.add(
+            '$where uses chain mode and needs chainCount of at least 1, a positive chainRange and a chainFalloff in (0, 1]',
+          );
         default:
           break;
       }
@@ -214,22 +247,57 @@ class GameCatalogValidator {
   void _checkAbilities(GameCatalog catalog, List<String> errors) {
     for (final ability in catalog.abilities) {
       final where = 'Ability "${ability.id}"';
-      if (catalog.findEra(ability.eraId) == null) {
+      final era = catalog.findEra(ability.eraId);
+      if (era == null) {
         errors.add('$where references unknown era "${ability.eraId}"');
       }
-      if (ability.cooldown <= 0 || ability.damage <= 0 || ability.count <= 0 || ability.duration < 0) {
+      final xpToEvolve = era?.xpToEvolve;
+      if (ability.xpCost < 0) {
+        errors.add('$where must not have a negative xpCost');
+      } else if (xpToEvolve != null && ability.xpCost >= xpToEvolve) {
+        errors.add('$where costs ${ability.xpCost} XP, which must be below the $xpToEvolve XP its era needs to evolve');
+      }
+      // An airdrop lands units instead of dealing damage itself.
+      final dealsDamage = ability.kind != AbilityKind.airdrop;
+      if (ability.cooldown <= 0 ||
+          (dealsDamage ? ability.damage <= 0 : ability.damage < 0) ||
+          ability.count <= 0 ||
+          ability.duration < 0) {
         errors.add('$where needs positive cooldown, damage and count, and a duration of at least 0');
       }
+      if (ability.kind == AbilityKind.airdrop) _checkAirdrop(catalog, ability, where, errors);
       switch (ability.kind) {
         case AbilityKind.meteorShower when ability.radius <= 0:
           errors.add('$where is a meteor shower and needs a positive radius');
         case AbilityKind.charge when ability.speed <= 0 || ability.knockback < 0:
           errors.add('$where is a charge and needs a positive speed and a knockback of at least 0');
+        case AbilityKind.broadside when ability.radius <= 0 || ability.length <= 0 || ability.knockback < 0:
+          errors.add('$where is a broadside and needs a positive radius and length, and a knockback of at least 0');
+        case AbilityKind.minefield
+            when ability.radius <= 0 || ability.length <= 0 || ability.duration <= 0 || ability.knockback < 0:
+          errors.add(
+            '$where is a minefield and needs a positive radius, length and duration, and a knockback of at least 0',
+          );
+        case AbilityKind.orbitalBeam when ability.radius <= 0 || ability.length <= 0 || ability.duration <= 0:
+          errors.add('$where is an orbital beam and needs a positive radius, length and duration');
         case AbilityKind.falconDive when ability.stunSeconds < 0:
           errors.add('$where is a falcon dive and must not have a negative stunSeconds');
         default:
           break;
       }
+    }
+  }
+
+  /// An airdrop's plane needs a speed, and the units it lands must be
+  /// regular units of the ability's own era.
+  void _checkAirdrop(GameCatalog catalog, AbilityConfig ability, String where, List<String> errors) {
+    if (ability.speed <= 0) errors.add('$where is an airdrop and needs a positive speed');
+    final unitId = ability.unitId;
+    final unit = unitId == null ? null : catalog.findUnit(unitId);
+    if (unit == null) {
+      errors.add('$where is an airdrop and needs the unitId of an existing unit');
+    } else if (unit.eraId != ability.eraId || unit.isSuper) {
+      errors.add('$where drops "${unit.id}", which must be a regular unit of era "${ability.eraId}"');
     }
   }
 
@@ -241,9 +309,14 @@ class GameCatalogValidator {
         continue;
       }
       final where = 'AI profile "${profile.name}"';
-      for (final (label, chance) in [('buildChance', config.buildChance), ('superChance', config.superChance)]) {
+      for (final (label, chance) in [
+        ('buildChance', config.buildChance),
+        ('superChance', config.superChance),
+        ('superSaveChance', config.superSaveChance),
+      ]) {
         if (chance < 0 || chance > 1) errors.add('$where: $label must be between 0 and 1');
       }
+      if (config.saveMinArmy < 0) errors.add('$where: saveMinArmy must not be negative');
       if (config.abilityMinThreats < 1 || config.threatRange <= 0) {
         errors.add('$where needs abilityMinThreats of at least 1 and a positive threatRange');
       }
@@ -282,14 +355,25 @@ class GameCatalogValidator {
             skill.rearmSeconds == 0 || skill.trigger == StrikeTrigger.opening,
             'uses rearmSeconds, which only applies to opening strikes',
           );
+          need(
+            skill.suppress >= 0 && skill.suppress < 1 && (skill.suppress > 0) == (skill.suppressSeconds > 0),
+            'needs a suppress in [0, 1), with suppressSeconds exactly when suppress is set',
+          );
+          need(
+            skill.expose >= 0 && (skill.expose > 0) == (skill.exposeSeconds > 0) && skill.jamSeconds >= 0,
+            'needs exposeSeconds exactly when expose is set, and no negative jamSeconds',
+          );
         case SkillKind.pulse:
           need(
             skill.interval > 0 && skill.radius > 0 && skill.amount > 0,
             'is a pulse and needs a positive interval, radius and amount',
           );
           need(
-            skill.effect != PulseEffect.damageBuff || skill.duration > 0,
-            'is a damage buff and needs a positive duration',
+            (skill.effect != PulseEffect.damageBuff &&
+                    skill.effect != PulseEffect.rally &&
+                    skill.effect != PulseEffect.regen) ||
+                skill.duration > 0,
+            'is a timed buff and needs a positive duration',
           );
         case SkillKind.lastStand:
           need(
@@ -315,6 +399,25 @@ class GameCatalogValidator {
             skill.interval > 0 && skill.count >= 1 && skill.range > 0 && skill.damage > 0,
             'is a volley and needs a positive interval, range and damage, and a count of at least 1',
           );
+          need(skill.splashRadius >= 0, 'must not have a negative splashRadius');
+        case SkillKind.frenzy:
+          need(
+            fraction(skill.hpThreshold) && skill.amount > 0,
+            'is a frenzy and needs hpThreshold in (0, 1] and a positive amount',
+          );
+        case SkillKind.entrench:
+          need(
+            skill.delay > 0 && fraction(skill.damageReduction),
+            'is an entrench and needs a positive delay and damageReduction in (0, 1]',
+          );
+        case SkillKind.plating:
+          need(skill.amount > 0, 'is plating and needs a positive amount');
+        case SkillKind.vent:
+          need(
+            skill.interval > 0 && skill.length > 0 && skill.damage > 0,
+            'is a vent and needs a positive interval, length and damage',
+          );
+          need((skill.burnDps > 0) == (skill.burnSeconds > 0), 'needs both burnDps and burnSeconds, or neither');
         case SkillKind.siege:
           need(skill.baseDamageMultiplier > 0, 'is a siege skill and needs a positive baseDamageMultiplier');
         case SkillKind.resilience:
@@ -322,6 +425,37 @@ class GameCatalogValidator {
             skill.rangedDamageReduction >= 0 && skill.rangedDamageReduction < 1,
             'needs a rangedDamageReduction in [0, 1)',
           );
+        case SkillKind.artillery:
+          need(
+            skill.interval > 0 &&
+                skill.range > 0 &&
+                skill.count >= 1 &&
+                skill.damage > 0 &&
+                skill.radius > 0 &&
+                skill.delay >= 0,
+            'is artillery and needs a positive interval, range, damage and radius, a count of at least 1 '
+            'and a delay of at least 0',
+          );
+        case SkillKind.smokeScreen:
+          need(
+            fraction(skill.hpThreshold) &&
+                skill.radius > 0 &&
+                skill.amount > 0 &&
+                skill.amount < 1 &&
+                skill.duration > 0 &&
+                skill.cooldown >= 0,
+            'is a smoke screen and needs hpThreshold in (0, 1], a positive radius and duration, '
+            'an amount in (0, 1) and a cooldown of at least 0',
+          );
+        case SkillKind.airborne:
+          need(
+            skill.damageReduction >= 0 && skill.damageReduction < 1,
+            'is airborne and needs a damageReduction in [0, 1)',
+          );
+        case SkillKind.barrier:
+          need(skill.amount > 0 && skill.delay > 0, 'is a barrier and needs a positive amount and delay');
+        case SkillKind.deflect:
+          need(fraction(skill.reflect), 'is a deflector and needs a reflect in (0, 1]');
       }
     }
   }
@@ -361,6 +495,9 @@ class GameCatalogValidator {
       if (difficulty.aiEvolveLeadAt <= 0 || difficulty.aiEvolveLeadAt > 1) {
         errors.add('Difficulty "${difficulty.id}": aiEvolveLeadAt must be above 0 and at most 1');
       }
+      if (difficulty.aiMaxEraLead < 1) {
+        errors.add('Difficulty "${difficulty.id}": aiMaxEraLead must be at least 1, the AI always evolves first');
+      }
     }
   }
 
@@ -382,6 +519,12 @@ class GameCatalogValidator {
           errors.add('Stage "${stage.id}": $label points at era "${eras[start - 1].id}", which is not designed yet');
         }
       }
+      if ((stage.startingGold ?? 0) < 0) {
+        errors.add('Stage "${stage.id}": startingGold must not be negative');
+      }
+      if (stage.mode == StageMode.match && (stage.playerStartEra != 1 || stage.enemyStartEra != 1)) {
+        errors.add('Stage "${stage.id}" is a main battle, so both sides must start in era 1');
+      }
       if (stage.battlefieldWidth <= 0) {
         errors.add('Stage "${stage.id}" needs a positive battlefieldWidth');
       }
@@ -394,7 +537,6 @@ class GameCatalogValidator {
     if (rules.startingGold < 0) errors.add('startingGold must not be negative');
     if (rules.turretSlotCosts.isEmpty) errors.add('turretSlotCosts needs at least one slot');
     if (rules.realmGoldScoreDivisor <= 0) errors.add('realmGoldScoreDivisor must be positive');
-    if (rules.defenseScaling <= 0) errors.add('defenseScaling must be positive');
     if (rules.minimumDamage < 0) errors.add('minimumDamage must not be negative');
     if (rules.maxUnitsPerSide <= 0) errors.add('maxUnitsPerSide must be positive');
   }

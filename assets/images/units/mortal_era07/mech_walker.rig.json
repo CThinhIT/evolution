@@ -1,0 +1,162 @@
+{
+ "name": "mech_walker",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    192,
+    18
+   ],
+   "offset": [
+    64,
+    295
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    110,
+    150
+   ],
+   "rect": [
+    196,
+    2,
+    55,
+    92
+   ],
+   "offset": [
+    67,
+    139
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    140,
+    210
+   ],
+   "rect": [
+    253,
+    2,
+    62,
+    110
+   ],
+   "offset": [
+    103,
+    197
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    176,
+    210
+   ],
+   "rect": [
+    317,
+    2,
+    62,
+    110
+   ],
+   "offset": [
+    161,
+    197
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    210
+   ],
+   "rect": [
+    381,
+    2,
+    138,
+    116
+   ],
+   "offset": [
+    95,
+    105
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    170,
+    112
+   ],
+   "rect": [
+    521,
+    2,
+    90,
+    52
+   ],
+   "offset": [
+    127,
+    69
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    210,
+    146
+   ],
+   "rect": [
+    613,
+    2,
+    120,
+    69
+   ],
+   "offset": [
+    198,
+    134
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    318,
+    174
+   ],
+   "rect": [
+    735,
+    2,
+    6,
+    13
+   ],
+   "offset": [
+    314,
+    166
+   ],
+   "restAlpha": 0
+  }
+ ]
+}

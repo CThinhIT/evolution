@@ -37,43 +37,21 @@ abstract final class AppTextStyles {
     shadows: softOutline,
   );
 
-  static TextStyle screenTitle(double scale) => TextStyle(
-    fontSize: 26 * scale,
-    fontWeight: FontWeight.w900,
-    color: GamePalette.textLight,
-    shadows: inkOutline,
-  );
+  static TextStyle screenTitle(double scale) =>
+      TextStyle(fontSize: 26 * scale, fontWeight: FontWeight.w900, color: GamePalette.textLight, shadows: inkOutline);
 
-  static TextStyle button(double scale) => TextStyle(
-    fontSize: 18 * scale,
-    fontWeight: FontWeight.w900,
-    letterSpacing: 1.2,
-  );
+  static TextStyle button(double scale) =>
+      TextStyle(fontSize: 18 * scale, fontWeight: FontWeight.w900, letterSpacing: 1.2);
 
-  static TextStyle panelTitle(double scale) => TextStyle(
-    fontSize: 18 * scale,
-    fontWeight: FontWeight.w900,
-    color: GamePalette.ink,
-  );
+  static TextStyle panelTitle(double scale) =>
+      TextStyle(fontSize: 18 * scale, fontWeight: FontWeight.w900, color: GamePalette.ink);
 
-  static TextStyle body(double scale) => TextStyle(
-    fontSize: 14 * scale,
-    fontWeight: FontWeight.w500,
-    height: 1.35,
-    color: GamePalette.ink,
-  );
+  static TextStyle body(double scale) =>
+      TextStyle(fontSize: 14 * scale, fontWeight: FontWeight.w500, height: 1.35, color: GamePalette.ink);
 
-  static TextStyle label(double scale) => TextStyle(
-    fontSize: 12 * scale,
-    fontWeight: FontWeight.w800,
-    letterSpacing: 0.6,
-    color: GamePalette.ink,
-  );
+  static TextStyle label(double scale) =>
+      TextStyle(fontSize: 12 * scale, fontWeight: FontWeight.w800, letterSpacing: 0.6, color: GamePalette.ink);
 
-  static TextStyle hud(double scale) => TextStyle(
-    fontSize: 14 * scale,
-    fontWeight: FontWeight.w800,
-    color: GamePalette.textLight,
-    shadows: softOutline,
-  );
+  static TextStyle hud(double scale) =>
+      TextStyle(fontSize: 14 * scale, fontWeight: FontWeight.w800, color: GamePalette.textLight, shadows: softOutline);
 }

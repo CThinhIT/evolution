@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Battle Tank – concept (Project Evolution, Mortal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       tank rig: five road wheels (radius 18, spin when it drives) inside the track, hull, turret, barrel (recoils),
+       muzzle flash (hidden at rest), commander in the hatch, whip antenna on a spring. -->
+  <g data-part="shadow" data-pivot="160 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="138" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="antenna" data-pivot="112 168" data-parent="turret">
+      <path d="M112 168 L90 44" fill="none" stroke-width="5"/>
+      <path d="M112 168 L90 44" fill="none" stroke="#4A4F56" stroke-width="2"/>
+      <path d="M91 48 L116 54 L93 64 Z" class="pe-team" stroke-width="2.5"/>
+    </g>
+    <!-- road wheels -->
+    <g data-part="wheel1" data-pivot="76 272" data-parent="hull">
+      <circle cx="76" cy="272" r="18" fill="#4A4F56"/>
+      <circle cx="76" cy="272" r="9" fill="#6F7A4E" stroke-width="3"/>
+      <path d="M76 256 L76 262 M76 282 L76 288 M60 272 L66 272 M86 272 L92 272" fill="none" stroke="#2F3338" stroke-width="4"/>
+    </g>
+    <g data-part="wheel2" data-pivot="118 272" data-parent="hull">
+      <circle cx="118" cy="272" r="18" fill="#4A4F56"/>
+      <circle cx="118" cy="272" r="9" fill="#6F7A4E" stroke-width="3"/>
+      <path d="M118 256 L118 262 M118 282 L118 288 M102 272 L108 272 M128 272 L134 272" fill="none" stroke="#2F3338" stroke-width="4"/>
+    </g>
+    <g data-part="wheel3" data-pivot="160 272" data-parent="hull">
+      <circle cx="160" cy="272" r="18" fill="#4A4F56"/>
+      <circle cx="160" cy="272" r="9" fill="#6F7A4E" stroke-width="3"/>
+      <path d="M160 256 L160 262 M160 282 L160 288 M144 272 L150 272 M170 272 L176 272" fill="none" stroke="#2F3338" stroke-width="4"/>
+    </g>
+    <g data-part="wheel4" data-pivot="202 272" data-parent="hull">
+      <circle cx="202" cy="272" r="18" fill="#4A4F56"/>
+      <circle cx="202" cy="272" r="9" fill="#6F7A4E" stroke-width="3"/>
+      <path d="M202 256 L202 262 M202 282 L202 288 M186 272 L192 272 M212 272 L218 272" fill="none" stroke="#2F3338" stroke-width="4"/>
+    </g>
+    <g data-part="wheel5" data-pivot="244 272" data-parent="hull">
+      <circle cx="244" cy="272" r="18" fill="#4A4F56"/>
+      <circle cx="244" cy="272" r="9" fill="#6F7A4E" stroke-width="3"/>
+      <path d="M244 256 L244 262 M244 282 L244 288 M228 272 L234 272 M254 272 L260 272 " fill="none" stroke="#2F3338" stroke-width="4"/>
+    </g>
+    <g data-part="hull" data-pivot="160 270">
+      <!-- track belt around the wheels, sprocket and idler at the ends -->
+      <path d="M58 238 L262 238 Q296 238 296 270 Q296 302 262 302 L58 302 Q24 302 24 270 Q24 238 58 238 Z M58 250 Q36 250 36 270 Q36 291 58 291 L262 291 Q284 291 284 270 Q284 250 262 250 Z" fill="#3A3D40" fill-rule="evenodd"/>
+      <path d="M40 300 L48 302 M72 302 L72 302 M96 302 L96 302 M120 302 L120 302 M144 302 L144 302 M168 302 L168 302 M192 302 L192 302 M216 302 L216 302 M240 302 L240 302 M266 300 L274 298" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <circle cx="46" cy="268" r="14" fill="#4A4F56"/>
+      <path d="M46 254 L46 282 M32 268 L60 268" fill="none" stroke="#2F3338" stroke-width="4"/>
+      <circle cx="274" cy="268" r="12" fill="#4A4F56"/>
+      <circle cx="274" cy="268" r="4" fill="#2F3338" stroke="none"/>
+      <!-- sloped hull with a side skirt over the top run of the track -->
+      <path d="M30 236 L46 206 L236 200 L300 226 L298 240 L28 244 Z" fill="#6F7A4E"/>
+      <path d="M236 200 L300 226 L298 240 L250 240 Z" fill="#4F5838" stroke="none"/>
+      <path d="M30 236 L46 206 L236 200 L300 226 L298 240 L28 244 Z" fill="none"/>
+      <path d="M50 212 L230 206" fill="none" stroke="#8C9768" stroke-width="4"/>
+      <path d="M40 232 L290 230 L286 256 L44 258 Z" fill="#6F7A4E"/>
+      <path d="M44 250 L287 248 L286 256 L44 258 Z" fill="#4F5838" stroke="none"/>
+      <path d="M40 232 L290 230 L286 256 L44 258 Z" fill="none"/>
+      <path d="M90 232 L90 256 M140 231 L140 257 M190 231 L190 257 M240 230 L240 256" fill="none" stroke="#4F5838" stroke-width="3"/>
+      <path d="M48 240 L284 238" fill="none" class="pe-team-s" stroke-width="5"/>
+      <!-- headlamp guard and tow hook on the nose -->
+      <path d="M284 222 L294 226 L292 234 L282 232 Z" fill="#FFE38A" stroke-width="2.5"/>
+      <path d="M300 234 Q310 236 306 244" fill="none" stroke-width="4"/>
+    </g>
+    <!-- commander out of the hatch: padded tanker's helmet, headset -->
+    <g data-part="crew" data-pivot="148 164" data-parent="turret">
+      <path d="M130 164 Q132 146 148 144 Q164 146 166 164 Z" fill="#7C8A5A"/>
+      <path d="M136 126 Q136 110 150 108 Q164 108 166 122 Q168 136 158 142 Q142 142 136 126 Z" fill="#E7A374"/>
+      <path d="M154 124 L163 124" fill="none" stroke-width="3"/>
+      <path d="M132 120 Q132 98 150 96 Q168 96 170 116 L170 120 L132 124 Z" fill="#3A3D40"/>
+      <path d="M134 112 Q150 106 168 108" fill="none" class="pe-team-s" stroke-width="4"/>
+      <circle cx="140" cy="124" r="6" fill="#232527" stroke-width="2.5"/>
+      <path d="M140 130 Q146 140 156 138" fill="none" stroke="#232527" stroke-width="2.5"/>
+    </g>
+    <g data-part="turret" data-pivot="170 200" data-parent="hull">
+      <!-- flat, angled turret; hatch ring, smoke grenade launchers, team chevrons -->
+      <path d="M96 202 L106 170 Q112 160 130 158 L224 154 Q244 156 252 172 L254 200 Z" fill="#6F7A4E"/>
+      <path d="M226 155 Q244 157 252 172 L254 200 L228 201 Z" fill="#4F5838" stroke="none"/>
+      <path d="M96 202 L106 170 Q112 160 130 158 L224 154 Q244 156 252 172 L254 200 Z" fill="none"/>
+      <path d="M112 168 Q120 162 140 162" fill="none" stroke="#8C9768" stroke-width="4"/>
+      <ellipse cx="148" cy="162" rx="22" ry="5" fill="#4A4F56"/>
+      <path d="M180 176 L192 166 L204 176 L204 183 L192 173 L180 183 Z M180 188 L192 178 L204 188 L204 195 L192 185 L180 195 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M216 152 L232 144 M222 156 L238 148 M228 160 L244 152" fill="none" stroke-width="8"/>
+      <path d="M216 152 L232 144 M222 156 L238 148 M228 160 L244 152" fill="none" stroke="#4A4F56" stroke-width="4"/>
+      <path d="M108 196 L250 192" fill="none" stroke="#4F5838" stroke-width="3"/>
+    </g>
+    <g data-part="barrel" data-pivot="244 178" data-parent="turret">
+      <!-- long gun with a fume extractor and a muzzle brake -->
+      <path d="M236 178 L304 174" fill="none" stroke-width="15"/>
+      <path d="M236 178 L304 174" fill="none" stroke="#4F5838" stroke-width="9"/>
+      <path d="M240 173 L300 170" fill="none" stroke="#8C9768" stroke-width="2.5"/>
+      <path d="M262 177 L284 176" fill="none" stroke-width="21"/>
+      <path d="M262 177 L284 176" fill="none" stroke="#6F7A4E" stroke-width="15"/>
+      <path d="M300 166 L312 165 L312 183 L300 184 Z" fill="#3A3D40" stroke-width="3"/>
+      <path d="M306 166 L306 183" fill="none" stroke="#2A1B12" stroke-width="2.5"/>
+    </g>
+    <g data-part="flash" data-pivot="314 174" data-parent="barrel" data-rest-alpha="0">
+      <path d="M312 174 L320 158 L326 170 L340 162 L332 174 L342 186 L326 180 L320 192 L316 180 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="322" cy="174" r="6" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

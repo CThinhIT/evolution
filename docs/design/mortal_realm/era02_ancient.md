@@ -100,7 +100,7 @@ Concept: `art/era02/base_ground.svg`, `base_floor.svg`, `turret_*.svg`. Số li�
 | **Nỏ Đồng** (Bronze Scorpion) | Nỏ lớn bọc đồng trên giá. Mũi tên xuyên 2 mục tiêu. | 260 vàng · 55 sát thương · 2 giây/phát · tầm 560 |
 | **Gương Thiêu** (Burning Mirror) | Gương đồng lõm trên chân ba hội tụ nắng thành tia. Càng giữ lâu trên một mục tiêu càng nóng. | 380 vàng · 30 sát thương/giây · +15%/giây, tối đa +60% · tầm 440 |
 | **Máy Bắn Đá** (Onager) | Khung gỗ với cần ném hũ lửa. Chậm, nổ lan rộng. | 520 vàng · 90 sát thương · 4 giây/phát · tầm 620 · nổ lan 90 |
-| Kỹ năng thời đại – **Đoàn Chiến Xa** | 3 chiến xa ánh vàng lao ngang sân. | 90 sát thương và hất lùi · hồi 80 giây |
+| Kỹ năng thời đại – **Đoàn Chiến Xa** | 4 chiến xa ánh vàng lao ngang sân. | 120 sát thương và hất lùi · hồi 80 giây · tốn 500 KN mỗi lần |
 
 ## 4. Animation riêng của Thời 02
 

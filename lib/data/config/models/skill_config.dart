@@ -12,12 +12,44 @@ import 'unit_config.dart';
 /// thorns: reflects part of the melee damage taken back to the attacker.
 /// volley: periodic arrows at several enemies in range.
 /// siege: blows at a base deal extra damage.
-enum SkillKind { strike, pulse, lastStand, formation, rangedBlock, beam, resilience, thorns, volley, siege }
+/// frenzy: attacks faster while HP is low.
+/// entrench: takes less damage after standing still for a while.
+/// plating: every hit taken loses a flat amount of damage.
+/// vent: a periodic short blast in front that damages and burns.
+/// artillery: calls shells down on the thickest group of enemies ahead.
+/// smokeScreen: at low HP, smoke that shields nearby allies from shots.
+/// airborne: hovers over the fight; blows that are not shots hurt less.
+/// barrier: an energy shield that refills after a spell without being hit.
+/// deflect: sends part of the shot damage taken back to the shooter.
+enum SkillKind {
+  strike,
+  pulse,
+  lastStand,
+  formation,
+  rangedBlock,
+  beam,
+  resilience,
+  thorns,
+  volley,
+  siege,
+  frenzy,
+  entrench,
+  plating,
+  vent,
+  artillery,
+  smokeScreen,
+  airborne,
+  barrier,
+  deflect,
+}
 
 /// When a strike skill fires: on every Nth attack, or on the first one.
 enum StrikeTrigger { every, opening }
 
-enum PulseEffect { heal, shield, damageBuff }
+/// heal restores HP, shield adds an absorb layer, damageBuff raises damage,
+/// rally raises attack speed, regen heals [SkillConfig.amount] HP per second
+/// for [SkillConfig.duration].
+enum PulseEffect { heal, shield, damageBuff, rally, regen }
 
 /// Which allies a pulse reaches: everyone in range, or the one with the
 /// lowest share of HP.
@@ -68,6 +100,12 @@ class SkillConfig {
     this.damage = 0,
     this.ccImmune = false,
     this.rangedDamageReduction = 0,
+    this.delay = 0,
+    this.suppress = 0,
+    this.suppressSeconds = 0,
+    this.expose = 0,
+    this.exposeSeconds = 0,
+    this.jamSeconds = 0,
   });
 
   factory SkillConfig.fromJson(JsonReader json) => SkillConfig(
@@ -112,6 +150,12 @@ class SkillConfig {
     damage: json.integerOr('damage', 0),
     ccImmune: json.booleanOr('ccImmune', false),
     rangedDamageReduction: json.numberOr('rangedDamageReduction', 0),
+    delay: json.numberOr('delay', 0),
+    suppress: json.numberOr('suppress', 0),
+    suppressSeconds: json.numberOr('suppressSeconds', 0),
+    expose: json.numberOr('expose', 0),
+    exposeSeconds: json.numberOr('exposeSeconds', 0),
+    jamSeconds: json.numberOr('jamSeconds', 0),
   );
 
   final String id;
@@ -162,15 +206,31 @@ class SkillConfig {
   /// A heal pulse also removes stuns and burns.
   final bool cleanse;
 
-  // thorns --------------------------------------------------------------------
-  /// Share of the melee damage taken that hits the attacker back.
+  /// Share of attack speed the target loses for [suppressSeconds]
+  /// (suppressive fire); a new hit refreshes it, the larger share stays.
+  final double suppress;
+  final double suppressSeconds;
+
+  /// Extra share of damage the target takes from every source for
+  /// [exposeSeconds] (a target lock); a new lock refreshes it.
+  final double expose;
+  final double exposeSeconds;
+
+  /// Seconds the target's skills stop working (an EMP).
+  final double jamSeconds;
+
+  // thorns / deflect ---------------------------------------------------------
+  /// Share of the melee damage (thorns) or shot damage (deflect) taken that
+  /// hits the attacker back.
   final double reflect;
 
-  // volley --------------------------------------------------------------------
-  /// Shots per volley, each at a different enemy unit.
+  // volley / artillery ------------------------------------------------------
+  /// Shots per volley, each at a different enemy unit; shells per artillery
+  /// call.
   final int count;
 
-  /// World units in front of the unit that a volley reaches.
+  /// World units in front of the unit that a volley or an artillery call
+  /// reaches.
   final double range;
 
   // siege ---------------------------------------------------------------------
@@ -181,27 +241,33 @@ class SkillConfig {
   final PulseEffect effect;
   final PulseTarget target;
 
-  /// Seconds between pulses or beams.
+  /// Seconds between pulses, beams, volleys or artillery calls.
   final double interval;
 
-  /// World units, for pulses and formations.
+  /// World units: pulse and formation reach, a smoke screen's spread, an
+  /// artillery shell's blast.
   final double radius;
 
-  /// HP healed, HP of shield, or damage bonus fraction.
+  /// HP healed (per second for regen), HP of shield (a pulse or a barrier),
+  /// damage bonus fraction, the flat damage a plating skill removes from
+  /// each hit, or the share of shot damage a smoke screen stops.
   final double amount;
 
-  /// Seconds a buff or a last stand lasts.
+  /// Seconds a buff, a last stand or a smoke screen lasts.
   final double duration;
 
   /// Also pulses the moment the unit appears.
   final bool onSpawn;
 
-  // lastStand / rangedBlock -------------------------------------------------
-  /// Share of max HP under which a last stand starts.
+  // lastStand / rangedBlock / smokeScreen / airborne -------------------------
+  /// Share of max HP under which a last stand or a smoke screen starts.
   final double hpThreshold;
+
+  /// Share of damage removed: by a last stand or a dug-in guard, or, for an
+  /// airborne unit, from every blow that is not a shot.
   final double damageReduction;
 
-  /// Seconds before a last stand or a block can happen again.
+  /// Seconds before a last stand, a block or a smoke screen can happen again.
   final double cooldown;
 
   // formation ---------------------------------------------------------------
@@ -215,4 +281,10 @@ class SkillConfig {
   // resilience ----------------------------------------------------------------
   final bool ccImmune;
   final double rangedDamageReduction;
+
+  // entrench / artillery / barrier --------------------------------------------
+  /// Seconds a unit must stand still before it digs in; for artillery, the
+  /// seconds between marking the spot and the first shell landing; for a
+  /// barrier, the seconds without being hit before it refills.
+  final double delay;
 }

@@ -13,8 +13,8 @@ typedef SummonSlotStatus = ({SummonBlock block, double cooldown});
 /// The player's era and progress towards the next one.
 typedef EraStatus = ({EraConfig era, int xp, int? needed, EvolveBlock block});
 
-/// The era ability button.
-typedef AbilityStatus = ({String? name, AbilityBlock block, double cooldown, int lockedSeconds});
+/// The era ability button; [xpCost] is the XP one use takes from the bar.
+typedef AbilityStatus = ({String? name, AbilityBlock block, double cooldown, int lockedSeconds, int xpCost});
 
 /// The few values the Flutter HUD shows, published by the game.
 ///
@@ -31,7 +31,7 @@ class BattleHudModel {
        enemyEra = ValueNotifier(enemyEra),
        roster = ValueNotifier(List.unmodifiable(roster)),
        era = ValueNotifier((era: era, xp: 0, needed: era.xpToEvolve, block: EvolveBlock.notEnoughXp)),
-       ability = ValueNotifier((name: null, block: AbilityBlock.noAbility, cooldown: 0, lockedSeconds: 0)) {
+       ability = ValueNotifier((name: null, block: AbilityBlock.noAbility, cooldown: 0, lockedSeconds: 0, xpCost: 0)) {
     _addSlots(roster);
   }
 
@@ -81,12 +81,20 @@ class BattleHudModel {
     era.value = (era: current, xp: xp.floor(), needed: needed, block: block);
   }
 
-  void publishAbility(String? name, AbilityBlock block, double remaining, double total, double lockedFor) {
+  void publishAbility(
+    String? name,
+    AbilityBlock block,
+    double remaining,
+    double total,
+    double lockedFor, {
+    double xpCost = 0,
+  }) {
     ability.value = (
       name: name,
       block: block,
       cooldown: _stepped(remaining, total),
       lockedSeconds: lockedFor > 0 ? lockedFor.ceil() : 0,
+      xpCost: xpCost.ceil(),
     );
   }
 

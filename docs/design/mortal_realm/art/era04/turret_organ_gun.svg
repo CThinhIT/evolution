@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="192 84">
+  <title>Organ Gun (Súng Bắn Loạt) – turret – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (two-wheeled cart, team pennant) + arm (block of five barrels; recoils around the pin).
+       Muzzle = middle barrel (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- cart bed and pole -->
+      <path d="M40 120 L160 120 L156 132 L44 132 Z" fill="#A06C3E"/>
+      <path d="M48 126 L152 126" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M40 120 L14 108" fill="none" stroke-width="10"/>
+      <path d="M40 120 L14 108" fill="none" stroke="#A06C3E" stroke-width="5"/>
+      <!-- upright and pin bracket -->
+      <path d="M100 120 L100 96" fill="none" stroke-width="16"/>
+      <path d="M100 120 L100 96" fill="none" stroke="#74492A" stroke-width="9"/>
+      <!-- team pennant -->
+      <path d="M58 120 L58 84" fill="none" stroke-width="4"/>
+      <path d="M58 84 L84 90 L72 96 L84 102 L58 104 Z" class="pe-team" stroke-width="3"/>
+      <!-- wheels -->
+      <circle cx="66" cy="140" r="16" fill="#74492A"/>
+      <circle cx="66" cy="140" r="10" fill="#A06C3E" stroke-width="3"/>
+      <path d="M66 130 L66 150 M56 140 L76 140" fill="none" stroke="#74492A" stroke-width="3"/>
+      <circle cx="66" cy="140" r="4" fill="#C9A24A" stroke-width="2.5"/>
+      <circle cx="134" cy="140" r="16" fill="#74492A"/>
+      <circle cx="134" cy="140" r="10" fill="#A06C3E" stroke-width="3"/>
+      <path d="M134 130 L134 150 M124 140 L144 140" fill="none" stroke="#74492A" stroke-width="3"/>
+      <circle cx="134" cy="140" r="4" fill="#C9A24A" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="100 92" data-parent="mount">
+      <!-- wooden block -->
+      <path d="M58 70 L104 66 L108 112 L62 116 Z" fill="#A06C3E"/>
+      <path d="M64 78 L102 75" fill="none" stroke="#C08A57" stroke-width="3"/>
+      <!-- five barrels -->
+      <path d="M100 70 L188 64 M100 78 L190 74 M100 86 L192 84 M100 94 L190 94 M100 102 L188 104" fill="none" stroke-width="9"/>
+      <path d="M100 70 L188 64 M100 78 L190 74 M100 86 L192 84 M100 94 L190 94 M100 102 L188 104" fill="none" stroke="#5E6670" stroke-width="4.5"/>
+      <path d="M136 62 L138 108 M166 60 L168 108" fill="none" stroke-width="8"/>
+      <path d="M136 62 L138 108 M166 60 L168 108" fill="none" stroke="#C9A24A" stroke-width="4"/>
+      <!-- touch holes and pin -->
+      <path d="M70 66 L94 64" fill="none" stroke="#24201F" stroke-width="4"/>
+      <circle cx="100" cy="92" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

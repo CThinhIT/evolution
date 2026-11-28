@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Plasma Droid – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_swing rig: the plasma sword (weapon) rides on the sword arm (armFront). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="56" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="112 110" data-parent="body">
+      <path d="M112 110 L100 146" fill="none" stroke-width="17"/><path d="M112 110 L100 146" fill="none" stroke="#262B35" stroke-width="10"/>
+      <circle cx="99" cy="149" r="8" fill="#3B4250"/>
+    </g>
+    <g data-part="legBack" data-pivot="116 170">
+      <path d="M116 170 L104 230" fill="none" stroke-width="20"/><path d="M116 170 L104 230" fill="none" stroke="#3B4250" stroke-width="13"/>
+      <path d="M103 203 L117 201 L110 226 L96 228 Z" fill="#B4BDC6"/>
+      <circle cx="110" cy="201" r="6" fill="#C9D3DC" stroke-width="3"/>
+      <path d="M90 238 Q90 226 102 226 L120 228 Q126 234 124 238 Z" fill="#B4BDC6"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 170">
+      <path d="M138 170 L150 230" fill="none" stroke-width="20"/><path d="M138 170 L150 230" fill="none" stroke="#3B4250" stroke-width="13"/>
+      <path d="M137 203 L151 201 L156 226 L142 228 Z" fill="#E6EAEE"/>
+      <circle cx="144" cy="201" r="6" fill="#C9D3DC" stroke-width="3"/>
+      <path d="M136 238 Q136 226 148 226 L166 228 Q172 234 170 238 Z" fill="#E6EAEE"/>
+    </g>
+    <g data-part="body" data-pivot="128 168">
+      <!-- ceramic torso with a team hexagon, graphite waist, violet light seams -->
+      <path d="M102 110 Q102 94 120 92 L138 92 Q154 94 154 110 L150 160 L106 160 Z" fill="#E6EAEE"/>
+      <path d="M140 94 Q154 96 154 110 L150 160 L140 160 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M102 110 Q102 94 120 92 L138 92 Q154 94 154 110 L150 160 L106 160 Z" fill="none"/>
+      <path d="M128.0 111.0 L139.3 117.5 L139.3 130.5 L128.0 137.0 L116.7 130.5 L116.7 117.5 Z" class="pe-team" stroke-width="3"/>
+      <path d="M128.0 119.0 L132.3 121.5 L132.3 126.5 L128.0 129.0 L123.7 126.5 L123.7 121.5 Z" fill="#F2ECFF" stroke-width="2"/>
+      <path d="M108 104 L116 100 M148 104 L140 100" fill="none" stroke="#A77BFF" stroke-width="3"/>
+      <path d="M106 158 L150 158 L148 174 L108 174 Z" fill="#3B4250"/>
+      <path d="M112 166 L144 166" fill="none" stroke="#A77BFF" stroke-width="3"/>
+      <path d="M104 172 L152 172 L156 194 L100 194 Z" fill="#262B35"/>
+    </g>
+    <g data-part="head" data-pivot="130 94" data-parent="body">
+      <!-- round dome with one violet eye slit and a team crest -->
+      <path d="M110 70 Q110 42 132 40 Q154 42 156 68 Q156 88 134 92 Q112 90 110 70 Z" fill="#E6EAEE"/>
+      <path d="M144 46 Q156 52 156 68 Q156 84 142 90 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M110 70 Q110 42 132 40 Q154 42 156 68 Q156 88 134 92 Q112 90 110 70 Z" fill="none"/>
+      <path d="M126 62 L160 60 L160 74 L126 76 Z" fill="#2E2A4A"/>
+      <path d="M134 68 L156 67" fill="none" stroke="#A77BFF" stroke-width="5"/>
+      <path d="M136 67 L148 66" fill="none" stroke="#F2ECFF" stroke-width="2"/>
+      <path d="M118 46 Q130 36 146 42" fill="none" class="pe-team-s" stroke-width="7"/>
+      <path d="M114 58 L112 36" fill="none" stroke-width="3"/>
+      <circle cx="112" cy="34" r="3.5" fill="#A77BFF" stroke-width="2"/>
+    </g>
+    <g data-part="weapon" data-pivot="154 150" data-parent="armFront">
+      <!-- plasma sword: chrome hilt, violet blade with a white-hot core -->
+      <path d="M146 166 L158 136" fill="none" stroke-width="9"/>
+      <path d="M146 166 L158 136" fill="none" stroke="#3B4250" stroke-width="5"/>
+      <path d="M146 140 L170 148" fill="none" stroke-width="6"/>
+      <path d="M146 140 L170 148" fill="none" stroke="#C9D3DC" stroke-width="3"/>
+      <path d="M157 138 L196 34 Q204 30 206 38 L166 142 Z" fill="#A77BFF" stroke="#6E46D9" stroke-width="3"/>
+      <path d="M163 136 L199 40" fill="none" stroke="#F2ECFF" stroke-width="4"/>
+    </g>
+    <g data-part="armFront" data-pivot="146 110" data-parent="body">
+      <path d="M146 110 L154 148" fill="none" stroke-width="18"/><path d="M146 110 L154 148" fill="none" stroke="#3B4250" stroke-width="11"/>
+      <path d="M140 104 Q150 98 158 106 L156 120 L142 122 Z" fill="#E6EAEE"/>
+      <path d="M144 112 L156 110" fill="none" class="pe-team-s" stroke-width="5"/>
+      <circle cx="154" cy="150" r="8.5" fill="#262B35"/>
+    </g>
+  </g>
+</svg>
