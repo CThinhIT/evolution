@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Steam Armor – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       biped_thrust rig: the piston fist (armFront) punches forward. The back chimney sways on a spring. -->
+  <g data-part="shadow" data-pivot="164 304" data-parent="none">
+    <ellipse cx="164" cy="304" rx="96" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="126 146" data-parent="body">
+      <path d="M126 146 Q104 164 110 200" fill="none" stroke-width="30"/>
+      <path d="M126 146 Q104 164 110 200" fill="none" stroke="#4A4F56" stroke-width="22"/>
+      <circle cx="111" cy="208" r="14" fill="#4A4F56"/>
+      <path d="M104 212 L118 212" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="chimney" data-pivot="112 112" data-parent="body">
+      <!-- boiler stack with a soot-black cap -->
+      <path d="M100 112 L102 40 L122 40 L124 112 Z" fill="#C77B4A"/>
+      <path d="M101 62 L123 62 M101 88 L123 88" fill="none" stroke="#94532E" stroke-width="5"/>
+      <path d="M94 40 L130 40 L127 28 L97 28 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="legBack" data-pivot="134 236">
+      <path d="M134 236 L126 284" fill="none" stroke-width="40"/>
+      <path d="M134 236 L126 284" fill="none" stroke="#4A4F56" stroke-width="32"/>
+      <circle cx="130" cy="260" r="8" fill="#6E747C" stroke-width="3"/>
+      <path d="M102 304 Q98 284 118 282 L144 284 Q152 292 148 304 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="184 236">
+      <path d="M184 236 L192 284" fill="none" stroke-width="40"/>
+      <path d="M184 236 L192 284" fill="none" stroke="#6E747C" stroke-width="32"/>
+      <circle cx="188" cy="260" r="10" fill="#9AA1A9" stroke-width="3"/>
+      <path d="M172 304 Q170 284 190 282 L216 284 Q230 290 224 304 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="160 240">
+      <!-- copper boiler on the back, fed by a pipe to the helmet -->
+      <path d="M84 118 Q84 104 98 104 L118 104 L118 214 L98 214 Q84 214 84 200 Z" fill="#C77B4A"/>
+      <path d="M85 136 L117 136 M85 184 L117 184" fill="none" stroke="#94532E" stroke-width="5"/>
+      <path d="M90 120 L90 196" fill="none" stroke="#E0A070" stroke-width="4"/>
+      <!-- riveted iron torso -->
+      <path d="M108 150 Q108 112 160 110 Q212 112 214 150 L210 236 Q160 252 110 236 Z" fill="#6E747C"/>
+      <path d="M186 114 Q212 118 214 150 L210 236 Q198 242 186 244 Z" fill="#4A4F56" stroke="none"/>
+      <path d="M108 150 Q108 112 160 110 Q212 112 214 150 L210 236 Q160 252 110 236 Z" fill="none"/>
+      <path d="M118 128 Q130 118 146 116" fill="none" stroke="#9AA1A9" stroke-width="5"/>
+      <!-- team stripe across the chest, brass cog, pressure gauge -->
+      <path d="M112 166 L208 150 L208 168 L112 184 Z" class="pe-team"/>
+      <circle cx="166" cy="206" r="14" fill="#C9A24A" stroke-width="3"/>
+      <path d="M166 188 L166 192 M166 220 L166 224 M148 206 L152 206 M180 206 L184 206 M153 193 L156 196 M176 216 L179 219 M179 193 L176 196 M156 216 L153 219" fill="none" stroke="#94722C" stroke-width="4"/>
+      <circle cx="166" cy="206" r="5" fill="#2A1B12" stroke="none"/>
+      <circle cx="132" cy="136" r="10" fill="#F4F1EA" stroke-width="3"/>
+      <path d="M132 136 L137 130" fill="none" stroke="#D9483B" stroke-width="2.5"/>
+      <path d="M120 222 L120 222 M200 216 L200 216 M128 152 L128 152 M200 136 L200 136" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <!-- hip plates -->
+      <path d="M108 226 L212 226 L218 256 L104 256 Z" fill="#4A4F56"/>
+      <path d="M142 227 L140 256 M178 227 L180 256" fill="none" stroke-width="3"/>
+      <path d="M106 120 Q112 98 132 96" fill="none" stroke-width="9"/>
+      <path d="M106 120 Q112 98 132 96" fill="none" stroke="#C77B4A" stroke-width="5"/>
+    </g>
+    <g data-part="head" data-pivot="162 116" data-parent="body">
+      <!-- dome helmet with a brass-ringed porthole and a team crest -->
+      <path d="M126 104 Q126 58 164 56 Q202 58 202 104 Q190 118 164 120 Q138 118 126 104 Z" fill="#6E747C"/>
+      <path d="M182 62 Q202 70 202 104 Q194 112 184 116 Z" fill="#4A4F56" stroke="none"/>
+      <path d="M126 104 Q126 58 164 56 Q202 58 202 104 Q190 118 164 120 Q138 118 126 104 Z" fill="none"/>
+      <path d="M150 60 Q164 50 178 60 L176 68 Q164 60 152 68 Z" class="pe-team"/>
+      <circle cx="176" cy="90" r="21" fill="#C9A24A"/>
+      <circle cx="176" cy="90" r="14" fill="#FFE9A8" stroke-width="3"/>
+      <path d="M168 84 Q172 79 178 79" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+      <path d="M176 66 L176 66 M196 80 L196 80 M196 100 L196 100 M156 80 L156 80 M156 100 L156 100 M176 114 L176 114" fill="none" stroke="#2A1B12" stroke-width="5"/>
+      <path d="M134 82 Q136 72 144 68" fill="none" stroke="#9AA1A9" stroke-width="4"/>
+    </g>
+    <g data-part="armFront" data-pivot="206 152" data-parent="body">
+      <!-- piston arm: shoulder plate, steel rods, riveted fist -->
+      <path d="M206 152 L224 190" fill="none" stroke-width="30"/>
+      <path d="M206 152 L224 190" fill="none" stroke="#4A4F56" stroke-width="22"/>
+      <path d="M222 184 L250 200 M218 194 L246 210" fill="none" stroke-width="9"/>
+      <path d="M222 184 L250 200 M218 194 L246 210" fill="none" stroke="#9AA1A9" stroke-width="4"/>
+      <path d="M244 188 Q270 186 274 206 Q272 226 248 226 Q236 216 238 200 Z" fill="#6E747C"/>
+      <path d="M260 192 L262 222 M268 196 L270 218" fill="none" stroke="#4A4F56" stroke-width="3"/>
+      <path d="M240 196 Q240 214 246 222" fill="none" stroke="#C9A24A" stroke-width="6"/>
+      <circle cx="206" cy="152" r="20" fill="#6E747C"/>
+      <path d="M194 144 Q202 136 212 138" fill="none" stroke="#9AA1A9" stroke-width="4"/>
+      <circle cx="206" cy="152" r="4" fill="#2A1B12" stroke="none"/>
+    </g>
+  </g>
+</svg>

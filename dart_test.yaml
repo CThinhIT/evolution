@@ -1,0 +1,6 @@
+tags:
+  # Balance reports (test/balance/*_report_test.dart, ability_potency_test.dart):
+  # long bot matches that print a report instead of checking anything.
+  # Run them on demand: flutter test --run-skipped --tags sim test/balance
+  sim:
+    skip: "Balance report. Run with: flutter test --run-skipped --tags sim test/balance"

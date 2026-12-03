@@ -39,6 +39,10 @@ abstract final class GamePalette {
 
   static const heal = Color(0xFF7BD66A);
   static const ward = Color(0xFF8FD8FF);
+
+  /// Ghost light of the underworld: soul drain, soul fire, ghost water.
+  static const soul = Color(0xFFB9A8E8);
+  static const soulLight = Color(0xFFE9E2FF);
   static const bronze = Color(0xFFD19A4A);
 
   static const disabled = Color(0xFFB9AE98);

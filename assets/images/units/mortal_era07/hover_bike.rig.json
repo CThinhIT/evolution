@@ -1,0 +1,123 @@
+{
+ "name": "hover_bike",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    220,
+    18
+   ],
+   "offset": [
+    50,
+    231
+   ]
+  },
+  {
+   "name": "jet",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    96,
+    204
+   ],
+   "rect": [
+    224,
+    2,
+    178,
+    15
+   ],
+   "offset": [
+    70,
+    200
+   ]
+  },
+  {
+   "name": "rider",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    150,
+    168
+   ],
+   "rect": [
+    404,
+    2,
+    72,
+    100
+   ],
+   "offset": [
+    124,
+    72
+   ]
+  },
+  {
+   "name": "scarf",
+   "parent": "rider",
+   "detached": false,
+   "pivot": [
+    152,
+    116
+   ],
+   "rect": [
+    478,
+    2,
+    52,
+    19
+   ],
+   "offset": [
+    102,
+    109
+   ]
+  },
+  {
+   "name": "hull",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    190
+   ],
+   "rect": [
+    532,
+    2,
+    266,
+    72
+   ],
+   "offset": [
+    38,
+    138
+   ]
+  },
+  {
+   "name": "lanceArm",
+   "parent": "rider",
+   "detached": false,
+   "pivot": [
+    168,
+    128
+   ],
+   "rect": [
+    800,
+    2,
+    156,
+    31
+   ],
+   "offset": [
+    160,
+    120
+   ]
+  }
+ ]
+}

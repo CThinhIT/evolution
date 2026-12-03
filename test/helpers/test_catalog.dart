@@ -33,8 +33,7 @@ const allConfigPaths = [
 /// Decoded copies of the shipped config files, keyed by asset path, for tests
 /// that edit one value and check how loading reacts.
 Map<String, Map<String, dynamic>> readShippedConfigs() => {
-  for (final path in allConfigPaths)
-    path: jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>,
+  for (final path in allConfigPaths) path: jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>,
 };
 
 /// In-memory [ConfigSource] backed by already-decoded JSON maps.

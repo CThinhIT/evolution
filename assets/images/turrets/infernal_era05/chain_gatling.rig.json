@@ -1,0 +1,52 @@
+{
+ "name": "chain_gatling",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   194,
+   84
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    152,
+    68
+   ],
+   "offset": [
+    6,
+    90
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    92
+   ],
+   "rect": [
+    156,
+    2,
+    163,
+    64
+   ],
+   "offset": [
+    34,
+    48
+   ]
+  }
+ ]
+}

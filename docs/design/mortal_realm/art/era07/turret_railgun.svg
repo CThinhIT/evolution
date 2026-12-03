@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="196 74">
+  <title>Railgun (Súng Ray) – turret – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (white turntable on a graphite plinth) + arm (twin magnetic rails around a violet core; recoils).
+       Muzzle = between the rail tips (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="#3B4250"/>
+      <path d="M54 146 L146 146" fill="none" stroke="#A77BFF" stroke-width="3"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="#E6EAEE"/>
+      <path d="M62 128 L84 128" fill="none" class="pe-team-s" stroke-width="5"/>
+      <path d="M84 122 L88 100 L112 100 L116 122 Z" fill="#262B35"/>
+    </g>
+    <g data-part="arm" data-pivot="100 100" data-parent="mount">
+      <path d="M50 78 L120 74 L122 108 L54 112 Z" fill="#E6EAEE"/>
+      <path d="M100 76 L120 74 L122 108 L100 110 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M50 78 L120 74 L122 108 L54 112 Z" fill="none"/>
+      <path d="M58 86 L58 104 M66 86 L66 104 M74 85 L74 103" fill="none" stroke="#3B4250" stroke-width="3"/>
+      <path d="M96.0 83.0 L103.8 87.5 L103.8 96.5 L96.0 101.0 L88.2 96.5 L88.2 87.5 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M118 66 L196 62 M118 86 L196 84" fill="none" stroke-width="12"/>
+      <path d="M118 66 L196 62 M118 86 L196 84" fill="none" stroke="#C9D3DC" stroke-width="7"/>
+      <path d="M120 76 L190 73" fill="none" stroke="#A77BFF" stroke-width="7"/>
+      <path d="M124 76 L186 73" fill="none" stroke="#F2ECFF" stroke-width="2.5"/>
+      <path d="M140 60 L140 92 M160 59 L160 91 M180 58 L180 90" fill="none" stroke="#3B4250" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

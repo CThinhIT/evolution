@@ -16,6 +16,9 @@ abstract interface class CombatTarget {
 
   int get defense;
 
+  /// K in the defense formula for this target (see DamageCalculator).
+  double get defenseScaling;
+
   /// Applies [amount] damage (already reduced by defense) and returns how
   /// much HP was actually lost. [ranged] marks projectile hits, which some
   /// unit skills block or reduce.
@@ -49,6 +52,9 @@ class GroundPoint implements CombatTarget {
 
   @override
   int get defense => 0;
+
+  @override
+  double get defenseScaling => 1;
 
   @override
   int receiveDamage(int amount, {bool ranged = false}) => 0;

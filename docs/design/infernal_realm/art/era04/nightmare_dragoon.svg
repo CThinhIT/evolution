@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Nightmare Dragoon (Kỵ Binh Ngựa Ác Mộng) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = cavalry_gun: black nightmare horse (flame tail, flame mane, burning hooves, bone horn),
+       demon rider in a tricorne and long coat; the pistol arm is "lanceArm"; the muzzle flash is hidden at rest. -->
+  <g data-part="shadow" data-pivot="156 240" data-parent="none">
+    <ellipse cx="156" cy="240" rx="106" ry="8" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="legFarRear" data-pivot="106 170" data-parent="horse">
+      <path d="M106 170 L96 232" fill="none" stroke-width="17"/>
+      <path d="M106 170 L96 232" fill="none" stroke="#302A37" stroke-width="11"/>
+      <!-- burning hoof -->
+      <path d="M84 236 Q78 226 80 214 Q86 222 90 222 Q88 212 94 204 Q98 214 102 216 Q104 210 108 208 Q112 222 108 236 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M88 234 Q86 228 88 222 Q92 226 95 225 Q95 218 98 214 Q100 222 104 224 Q106 230 104 234 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M87 238 L88 229 L105 229 L105 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="206 168" data-parent="horse">
+      <path d="M206 168 L222 230" fill="none" stroke-width="17"/>
+      <path d="M206 168 L222 230" fill="none" stroke="#302A37" stroke-width="11"/>
+      <path d="M211 236 Q205 226 207 214 Q213 222 217 222 Q215 212 221 204 Q225 214 229 216 Q231 210 235 208 Q239 222 235 236 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M215 234 Q213 228 215 222 Q219 226 222 225 Q222 218 225 214 Q227 222 231 224 Q233 230 231 234 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M214 237 L215 228 L232 229 L231 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="tail" data-pivot="84 140" data-parent="horse">
+      <!-- tail of fire -->
+      <path d="M88 130 Q60 128 48 152 Q56 148 60 150 Q46 164 46 186 Q54 176 62 174 Q58 188 64 200 Q72 184 76 172 Q80 160 90 150 Z" fill="#FF8A2B"/>
+      <path d="M84 136 Q66 138 60 154 Q66 152 70 154 Q62 168 64 182 Q70 172 74 166 Q76 156 86 148 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="horse" data-pivot="156 150">
+      <!-- black nightmare horse -->
+      <path d="M80 146 Q78 112 112 108 L196 106 Q228 108 230 140 Q228 178 196 182 L110 184 Q80 180 80 146 Z" fill="#463F4E"/>
+      <path d="M86 160 Q110 184 196 180 Q222 172 228 152 Q200 168 150 168 Q108 168 86 160 Z" fill="#302A37" stroke="none"/>
+      <path d="M80 146 Q78 112 112 108 L196 106 Q228 108 230 140 Q228 178 196 182 L110 184 Q80 180 80 146 Z" fill="none"/>
+      <!-- ember cracks on rump and chest -->
+      <path d="M88 152 L97 162 L92 174 M212 150 L220 160 L213 170" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <path d="M88 152 L97 162 M212 150 L220 160" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <!-- big team saddle cloth with a ragged hem and a bone skull -->
+      <path d="M114 102 L194 102 L198 150 L110 150 Z" class="pe-team"/>
+      <path d="M110 150 L198 150 L198 160 L190 168 L180 160 L170 168 L160 160 L150 168 L140 160 L130 168 L120 160 L110 166 Z" class="pe-team-d"/>
+      <path d="M174 126 Q174 114 184 114 Q194 114 194 126 Q194 132 190 134 L190 140 L178 140 L178 134 Q174 132 174 126 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="180" cy="125" r="2.8" fill="#2A1B12" stroke="none"/>
+      <circle cx="188" cy="125" r="2.8" fill="#2A1B12" stroke="none"/>
+      <path d="M182 136 L182 140 M186 136 L186 140" fill="none" stroke-width="1.5"/>
+      <!-- burnt-leather harness with brass studs -->
+      <path d="M196 116 Q214 120 228 134" fill="none" stroke="#5A4038" stroke-width="5"/>
+      <circle cx="208" cy="120" r="2.8" fill="#C9912C" stroke="none"/>
+      <circle cx="220" cy="127" r="2.8" fill="#C9912C" stroke="none"/>
+    </g>
+    <g data-part="legNearRear" data-pivot="118 174" data-parent="horse">
+      <path d="M118 174 Q122 206 112 232" fill="none" stroke-width="19"/>
+      <path d="M118 174 Q122 206 112 232" fill="none" stroke="#463F4E" stroke-width="13"/>
+      <path d="M100 236 Q94 226 96 214 Q102 222 106 222 Q104 212 110 204 Q114 214 118 216 Q120 210 124 208 Q128 222 124 236 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M104 234 Q102 228 104 222 Q108 226 111 225 Q111 218 114 214 Q116 222 120 224 Q122 230 120 234 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M103 238 L103 228 L122 228 L122 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="214 172" data-parent="horse">
+      <path d="M214 172 Q208 206 216 230" fill="none" stroke-width="19"/>
+      <path d="M214 172 Q208 206 216 230" fill="none" stroke="#463F4E" stroke-width="13"/>
+      <path d="M204 236 Q198 226 200 214 Q206 222 210 222 Q208 212 214 204 Q218 214 222 216 Q224 210 228 208 Q232 222 228 236 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M208 234 Q206 228 208 222 Q212 226 215 225 Q215 218 218 214 Q220 222 224 224 Q226 230 224 234 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M207 238 L207 228 L226 228 L226 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="horseHead" data-pivot="214 118" data-parent="horse">
+      <!-- neck -->
+      <path d="M202 122 Q212 86 240 66 L258 74 Q254 104 232 130 Z" fill="#463F4E"/>
+      <!-- mane of fire streaming back -->
+      <path d="M214 116 Q198 112 192 96 Q202 100 208 98 Q200 84 204 70 Q212 80 218 80 Q214 64 222 52 Q228 64 232 66 Q234 50 246 42 Q244 56 248 62 L240 74 Q228 88 222 104 Z" fill="#FF8A2B"/>
+      <path d="M216 110 Q206 106 204 98 Q210 100 214 96 Q210 86 214 78 Q218 86 224 86 Q224 74 230 66 Q232 74 238 72 L232 82 Q224 92 220 104 Z" fill="#FFD27A" stroke="none"/>
+      <!-- head -->
+      <path d="M238 66 Q248 52 266 58 Q280 64 282 82 Q284 98 270 102 Q256 102 250 92 Q240 84 238 66 Z" fill="#463F4E"/>
+      <path d="M268 86 Q284 84 284 94 Q282 102 270 102 Q262 98 268 86 Z" fill="#302A37" stroke="none"/>
+      <path d="M238 66 Q248 52 266 58 Q280 64 282 82 Q284 98 270 102 Q256 102 250 92 Q240 84 238 66 Z" fill="none"/>
+      <ellipse cx="277" cy="90" rx="2.8" ry="2.2" fill="#FF8A2B" stroke="none"/>
+      <!-- curved bone horns instead of ears -->
+      <path d="M246 64 Q240 46 226 40 Q234 52 236 70 Z" fill="#CDBB96"/>
+      <path d="M256 60 Q256 40 238 30 Q248 44 242 66 Z" fill="#F2E7CF"/>
+      <path d="M250 46 Q253 52 254 60" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <!-- burning eye under a hard brow -->
+      <path d="M246 76 Q253 70 261 75 Q255 80 248 79 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M244 70 L262 72" fill="none" stroke-width="3.5"/>
+      <!-- bridle -->
+      <path d="M248 92 L274 96 M274 96 L232 112" fill="none" stroke="#5A4038" stroke-width="3.5"/>
+      <circle cx="250" cy="92" r="3" fill="#C9912C" stroke-width="2"/>
+    </g>
+    <g data-part="rider" data-pivot="150 104" data-parent="horse">
+      <!-- arrow-tipped demon tail over the saddle -->
+      <path d="M134 100 Q118 104 120 120 Q122 132 116 138" fill="none" stroke-width="9"/>
+      <path d="M134 100 Q118 104 120 120 Q122 132 116 138" fill="none" stroke="#7C5E7A" stroke-width="4"/>
+      <path d="M110 130 L108 148 L124 140 Z" fill="#5A4258" stroke-width="3"/>
+      <!-- near leg: burnt-leather breeches, tall black boot -->
+      <path d="M144 100 L162 120 L158 152" fill="none" stroke-width="19"/>
+      <path d="M144 100 L162 120 L158 152" fill="none" stroke="#5A4038" stroke-width="12"/>
+      <path d="M152 124 L168 122 L166 156 L150 158 Z" fill="#28232C"/>
+      <path d="M150 120 L171 117 L171 128 L150 130 Z" fill="#3E3842"/>
+      <path d="M148 158 L172 158 L172 164 L146 164 Z" fill="#28232C"/>
+      <circle cx="146" cy="161" r="3" fill="#C9912C" stroke-width="2"/>
+      <!-- long black coat, sulfur waistcoat, bone crossbelt -->
+      <path d="M132 70 Q132 58 146 58 L158 58 Q168 60 168 70 L166 108 L132 108 Z" fill="#3E3842"/>
+      <path d="M133 66 Q134 60 140 59 L142 106 L133 106 Z" fill="#28232C" stroke="none"/>
+      <path d="M132 70 Q132 58 146 58 L158 58 Q168 60 168 70 L166 108 L132 108 Z" fill="none"/>
+      <path d="M146 60 L158 60 L160 104 L148 104 Z" fill="#E8D25A"/>
+      <circle cx="154" cy="74" r="2.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="154" cy="88" r="2.4" fill="#C9912C" stroke-width="2"/>
+      <path d="M134 64 L166 104" fill="none" stroke-width="8"/>
+      <path d="M134 64 L166 104" fill="none" stroke="#F2E7CF" stroke-width="4"/>
+      <!-- coat skirt with a tail swept back -->
+      <path d="M128 102 L170 102 L174 118 L132 120 L112 126 L122 108 Z" fill="#28232C"/>
+      <path d="M130 106 L170 106" fill="none" stroke="#C9912C" stroke-width="2.5"/>
+      <!-- team scarf: long tails streaming back -->
+      <path d="M138 60 Q120 56 106 68 Q118 70 122 74 Q112 80 108 92 Q126 86 140 68 Z" class="pe-team"/>
+      <path d="M122 74 Q112 80 108 92 Q122 86 132 76 Z" class="pe-team-d" stroke="none"/>
+      <path d="M138 60 Q120 56 106 68 Q118 70 122 74 Q112 80 108 92 Q126 86 140 68 Z" fill="none"/>
+      <!-- ash-violet demon head: pointed ear, burning eye, fanged grin -->
+      <path d="M142 42 L124 32 L138 54 Z" fill="#7C5E7A"/>
+      <path d="M138 42 L130 37 L137 48 Z" fill="#5A4258" stroke="none"/>
+      <path d="M138 44 Q138 30 152 28 Q166 28 168 40 Q172 52 164 58 Q156 64 150 62 Q138 58 138 44 Z" fill="#7C5E7A"/>
+      <path d="M167 42 Q177 46 169 53" fill="#7C5E7A"/>
+      <path d="M155 45 Q161 41 167 45 Q161 49 156 48 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M153 41 L168 44" fill="none" stroke-width="3.5"/>
+      <path d="M150 54 Q158 60 166 54" fill="none" stroke-width="3.5"/>
+      <path d="M159 57 L161 63 L164 56 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- scarf wrap at the throat -->
+      <path d="M136 58 Q152 66 168 58 L168 68 Q152 76 136 68 Z" class="pe-team"/>
+      <path d="M140 64 Q152 70 164 64" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- tricorne: big team plume, horns breaking through the crown, brass trim -->
+      <path d="M140 28 Q132 2 104 6 Q118 12 122 18 Q106 18 100 28 Q118 26 124 32 Q114 34 110 42 Q126 38 136 34 Z" class="pe-team"/>
+      <path d="M136 30 Q126 14 108 10 M130 32 Q118 28 104 28" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M134 34 Q136 14 154 12 Q172 14 172 32 Z" fill="#28232C"/>
+      <path d="M136 26 Q122 22 124 4 Q132 12 146 18 Z" fill="#CDBB96"/>
+      <path d="M170 22 Q184 18 184 4 Q176 10 160 16 Z" fill="#F2E7CF"/>
+      <path d="M172 16 Q178 14 180 9" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <path d="M124 34 Q152 20 182 32 L176 40 Q152 30 130 42 Z" fill="#3E3842"/>
+      <path d="M126 35 Q152 23 180 34" fill="none" stroke="#C9912C" stroke-width="2.5"/>
+    </g>
+    <g data-part="lanceArm" data-pivot="152 70" data-parent="rider">
+      <!-- horse pistol: burnt-wood grip, horn barrel with brass bands, flared brass muzzle -->
+      <path d="M170 80 L180 86 L172 100 L162 96 Z" fill="#5A4038"/>
+      <circle cx="166" cy="99" r="3.5" fill="#C9912C" stroke-width="2.5"/>
+      <path d="M175 79 L208 49 L216 59 L181 85 Z" fill="#F2E7CF"/>
+      <path d="M181 84 L178 82 L208 52" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M186 67 L194 77 M198 57 L206 67" fill="none" stroke-width="7"/>
+      <path d="M186 67 L194 77 M198 57 L206 67" fill="none" stroke="#C9912C" stroke-width="3.5"/>
+      <path d="M206 48 L218 34 L232 50 L218 60 Z" fill="#C9912C" stroke-width="3.5"/>
+      <path d="M220 38 L229 48 L225 51 L216 41 Z" fill="#2A1B12" stroke="none"/>
+      <!-- coat sleeve, team cuff, ash-violet fist -->
+      <path d="M152 70 L150 90 L172 84" fill="none" stroke-width="17"/>
+      <path d="M152 70 L150 90 L172 84" fill="none" stroke="#3E3842" stroke-width="10"/>
+      <path d="M163 82 L165 91" fill="none" stroke-width="11"/>
+      <path d="M163 82 L165 91" fill="none" class="pe-team-s" stroke-width="7"/>
+      <circle cx="174" cy="83" r="7.5" fill="#7C5E7A"/>
+    </g>
+    <g data-part="flash" data-pivot="228 42" data-parent="lanceArm" data-rest-alpha="0">
+      <path d="M226 44 L232 26 L240 36 L252 24 L248 40 L264 42 L248 50 L252 62 L238 52 L232 60 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="238" cy="42" r="6" fill="#FFF6DE" stroke="none"/>
+    </g>
+  </g>
+</svg>

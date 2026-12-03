@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Hellfire Fortress (Pháo Đài Hỏa Ngục) – base, ground level – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (behind the parapet): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Iron gate in the bastion under the ledge.
+       Keep: black-stone star fort (battered talus, bone cordon, pointed salient), parapet notches and gun ports glowing
+       with fire, horned skull over the iron gate, powder kegs, team banners with a brimstone flame. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- parapet with fire-lit notches -->
+    <path d="M22 160 L28 128 L338 128 L340 160 Z" fill="#4B4248"/>
+    <path d="M58 128 L61 141 L73 141 L76 128 Z M104 128 L107 141 L119 141 L122 128 Z M150 128 L153 141 L165 141 L168 128 Z M196 128 L199 141 L211 141 L214 128 Z M242 128 L245 141 L257 141 L260 128 Z M288 128 L291 141 L303 141 L306 128 Z" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M64 133 L70 133 M110 133 L116 133 M156 133 L162 133 M202 133 L208 133 M248 133 L254 133 M294 133 L300 133" fill="none" stroke="#FFD27A" stroke-width="3"/>
+    <!-- black stone keep with a battered talus -->
+    <path d="M6 404 L20 326 L20 170 L330 170 L330 404 Z" fill="#4B4248"/>
+    <path d="M22.5 172.5 L327.5 172.5 L327.5 186 L22.5 186 Z" fill="#2F282D" stroke="none"/>
+    <path d="M22 214 L328 214 M22 256 L328 256 M22 298 L328 298 M60 188 L60 212 M176 188 L176 212 M250 188 L250 212 M318 188 L318 212 M40 216 L40 254 M120 216 L120 254 M300 216 L300 254 M70 258 L70 296 M176 258 L176 296 M250 258 L250 296 M30 300 L30 314 M110 300 L110 314 M230 300 L230 314" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <path d="M15 356 L328 356 M11 380 L328 380 M60 332 L60 354 M280 332 L280 354 M40 358 L40 378 M300 358 L300 378" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <path d="M6 404 L20 326 L20 170 L330 170 L330 404 Z" fill="none"/>
+    <!-- black-iron cornice band (roof deck y=150 behind the parapet) -->
+    <rect x="12" y="158" width="334" height="14" fill="#3E3842"/>
+    <circle cx="26" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="48" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="70" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="92" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="114" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="136" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="158" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="180" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="202" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="224" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="246" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="268" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="290" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="312" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <circle cx="334" cy="165" r="2.4" fill="#C9912C" stroke="none"/>
+    <!-- gun ports glowing with fire, black-iron muzzles -->
+    <circle cx="143" cy="210" r="24" fill="#FF8A2B" opacity="0.28" stroke="none"/>
+    <rect x="128" y="196" width="30" height="28" rx="3" fill="#2F282D"/>
+    <rect x="134" y="202" width="18" height="16" rx="2" fill="#FF8A2B" stroke-width="3"/>
+    <rect x="137.5" y="205.5" width="11" height="9" fill="#FFD27A" stroke="none"/>
+    <path d="M142 211 L164 210" fill="none" stroke-width="13"/>
+    <path d="M142 211 L164 210" fill="none" stroke="#3E3842" stroke-width="8"/>
+    <circle cx="165" cy="210" r="3.2" fill="#2A1B12" stroke="none"/>
+    <circle cx="143" cy="274" r="24" fill="#FF8A2B" opacity="0.28" stroke="none"/>
+    <rect x="128" y="260" width="30" height="28" rx="3" fill="#2F282D"/>
+    <rect x="134" y="266" width="18" height="16" rx="2" fill="#FF8A2B" stroke-width="3"/>
+    <rect x="137.5" y="269.5" width="11" height="9" fill="#FFD27A" stroke="none"/>
+    <path d="M142 275 L164 274" fill="none" stroke-width="13"/>
+    <path d="M142 275 L164 274" fill="none" stroke="#3E3842" stroke-width="8"/>
+    <circle cx="165" cy="274" r="3.2" fill="#2A1B12" stroke="none"/>
+    <circle cx="271" cy="210" r="24" fill="#FF8A2B" opacity="0.28" stroke="none"/>
+    <rect x="256" y="196" width="30" height="28" rx="3" fill="#2F282D"/>
+    <rect x="262" y="202" width="18" height="16" rx="2" fill="#FF8A2B" stroke-width="3"/>
+    <rect x="265.5" y="205.5" width="11" height="9" fill="#FFD27A" stroke="none"/>
+    <path d="M270 211 L292 210" fill="none" stroke-width="13"/>
+    <path d="M270 211 L292 210" fill="none" stroke="#3E3842" stroke-width="8"/>
+    <circle cx="293" cy="210" r="3.2" fill="#2A1B12" stroke="none"/>
+    <circle cx="271" cy="274" r="24" fill="#FF8A2B" opacity="0.28" stroke="none"/>
+    <rect x="256" y="260" width="30" height="28" rx="3" fill="#2F282D"/>
+    <rect x="262" y="266" width="18" height="16" rx="2" fill="#FF8A2B" stroke-width="3"/>
+    <rect x="265.5" y="269.5" width="11" height="9" fill="#FFD27A" stroke="none"/>
+    <path d="M270 275 L292 274" fill="none" stroke-width="13"/>
+    <path d="M270 275 L292 274" fill="none" stroke="#3E3842" stroke-width="8"/>
+    <circle cx="293" cy="274" r="3.2" fill="#2A1B12" stroke="none"/>
+    <!-- team banners with a brimstone flame -->
+    <path d="M52 188 L104 188 L104 294 L78 280 L52 294 Z" class="pe-team"/>
+    <path d="M92.5 190.5 L101.5 190.5 L101.5 289.5 L92.5 284.6 Z" class="pe-team-d" stroke="none"/>
+    <path d="M52 188 L104 188 L104 294 L78 280 L52 294 Z" fill="none"/>
+    <path d="M57 202 L99 202 M57 268 L99 268" fill="none" stroke="#C9912C" stroke-width="3.5"/>
+    <path d="M78 258 Q64 256 64 242 Q64 230 72 222 Q71 232 77 234 Q75 220 85 210 Q84 226 90 232 Q93 238 92 246 Q90 258 78 258 Z" fill="#E8D25A" stroke-width="3"/>
+    <path d="M78 252 Q71 250 71 244 Q71 238 75 235 Q77 241 80 240 Q82 236 84 238 Q86 243 85 247 Q83 252 78 252 Z" fill="#FF8A2B" stroke="none"/>
+    <rect x="44" y="182" width="68" height="9" rx="4.5" fill="#3E3842"/>
+    <circle cx="44" cy="186.5" r="5.5" fill="#C9912C" stroke-width="3"/>
+    <circle cx="112" cy="186.5" r="5.5" fill="#C9912C" stroke-width="3"/>
+    <path d="M190 188 L242 188 L242 294 L216 280 L190 294 Z" class="pe-team"/>
+    <path d="M230.5 190.5 L239.5 190.5 L239.5 289.5 L230.5 284.6 Z" class="pe-team-d" stroke="none"/>
+    <path d="M190 188 L242 188 L242 294 L216 280 L190 294 Z" fill="none"/>
+    <path d="M195 202 L237 202 M195 268 L237 268" fill="none" stroke="#C9912C" stroke-width="3.5"/>
+    <path d="M216 258 Q202 256 202 242 Q202 230 210 222 Q209 232 215 234 Q213 220 223 210 Q222 226 228 232 Q231 238 230 246 Q228 258 216 258 Z" fill="#E8D25A" stroke-width="3"/>
+    <path d="M216 252 Q209 250 209 244 Q209 238 213 235 Q215 241 218 240 Q220 236 222 238 Q224 243 223 247 Q221 252 216 252 Z" fill="#FF8A2B" stroke="none"/>
+    <rect x="182" y="182" width="68" height="9" rx="4.5" fill="#3E3842"/>
+    <circle cx="182" cy="186.5" r="5.5" fill="#C9912C" stroke-width="3"/>
+    <circle cx="250" cy="186.5" r="5.5" fill="#C9912C" stroke-width="3"/>
+    <!-- bone cordon on top of the talus -->
+    <rect x="12" y="316" width="310" height="12" rx="6" fill="#F2E7CF"/>
+    <path d="M18 324.5 L316 324.5" fill="none" stroke="#CDBB96" stroke-width="3.5" stroke-linecap="butt"/>
+    <rect x="12" y="316" width="310" height="12" rx="6" fill="none"/>
+    <!-- dark stone plinth -->
+    <rect x="4" y="390" width="320" height="16" fill="#2F282D"/>
+    <!-- pointed salient of the star fort, with fire slits -->
+    <path d="M120 404 L132 330 L220 330 L232 404 Z" fill="#4B4248"/>
+    <path d="M176 332.5 L218 332.5 L229.2 401.5 L176 401.5 Z" fill="#2F282D" stroke="none"/>
+    <path d="M120 404 L132 330 L220 330 L232 404 Z" fill="none"/>
+    <path d="M176 330 L176 404" fill="none" stroke-width="3.5"/>
+    <path d="M148 378 L148 356 Q148 349 154 349 Q160 349 160 356 L160 378 Z M192 378 L192 356 Q192 349 198 349 Q204 349 204 356 L204 378 Z" fill="#FF8A2B" stroke-width="4"/>
+    <path d="M154 357 L154 372 M198 357 L198 372" fill="none" stroke="#FFD27A" stroke-width="3.5"/>
+    <!-- powder kegs: burnt staves, brass hoops, brimstone flame mark -->
+    <path d="M271 370 Q266 353 271 336 L295 336 Q300 353 295 370 Z" fill="#5A4038"/>
+    <path d="M288 338.5 L293.2 338.5 Q297.4 353 293.2 367.5 L288 367.5 Z" fill="#3C2A24" stroke="none"/>
+    <path d="M271 370 Q266 353 271 336 L295 336 Q300 353 295 370 Z" fill="none"/>
+    <path d="M269.5 343 L296.5 343 M269.5 363 L296.5 363" fill="none" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M270 343 L296 343 M270 363 L296 363" fill="none" stroke="#C9912C" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M255 404 Q250 387 255 370 L279 370 Q284 387 279 404 Z" fill="#5A4038"/>
+    <path d="M272 372.5 L277.2 372.5 Q281.4 387 277.2 401.5 L272 401.5 Z" fill="#3C2A24" stroke="none"/>
+    <path d="M255 404 Q250 387 255 370 L279 370 Q284 387 279 404 Z" fill="none"/>
+    <path d="M253.5 377 L280.5 377 M253.5 397 L280.5 397" fill="none" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M254 377 L280 377 M254 397 L280 397" fill="none" stroke="#C9912C" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M287 404 Q282 387 287 370 L311 370 Q316 387 311 404 Z" fill="#5A4038"/>
+    <path d="M304 372.5 L309.2 372.5 Q313.4 387 309.2 401.5 L304 401.5 Z" fill="#3C2A24" stroke="none"/>
+    <path d="M287 404 Q282 387 287 370 L311 370 Q316 387 311 404 Z" fill="none"/>
+    <path d="M285.5 377 L312.5 377 M285.5 397 L312.5 397" fill="none" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M286 377 L312 377 M286 397 L312 397" fill="none" stroke="#C9912C" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M267 393 Q261 391 262 385 Q264 388 266 387 Q265 382 269 378 Q270 384 273 386 Q274 392 267 393 Z" fill="#E8D25A" stroke-width="2.5"/>
+    <path d="M299 393 Q293 391 294 385 Q296 388 298 387 Q297 382 301 378 Q302 384 305 386 Q306 392 299 393 Z" fill="#E8D25A" stroke-width="2.5"/>
+    <path d="M283 359 Q277 357 278 351 Q280 354 282 353 Q281 348 285 344 Q286 350 289 352 Q290 358 283 359 Z" fill="#E8D25A" stroke-width="2.5"/>
+    <!-- bastion under the front ledge -->
+    <rect x="316" y="284" width="158" height="122" fill="#4B4248"/>
+    <path d="M318.5 289 L471.5 289 L471.5 300 L318.5 300 Z" fill="#2F282D" stroke="none"/>
+    <path d="M319 330 L344 330 M450 330 L471 330 M319 362 L344 362 M450 362 L471 362 M332 302 L332 328 M462 302 L462 328 M326 332 L326 360 M462 332 L462 360" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <rect x="316" y="284" width="158" height="122" fill="none"/>
+    <rect x="310" y="390" width="170" height="16" fill="#2F282D"/>
+    <!-- iron gate: dark stone arch, black-iron doors, fire grille -->
+    <path d="M344 404 L344 346 Q344 304 397 304 Q450 304 450 346 L450 404 Z" fill="#2F282D"/>
+    <path d="M356 316 L364 326 M438 316 L430 326 M344 346 L356 348 M450 346 L438 348 M344 378 L356 378 M450 378 L438 378" fill="none" stroke-width="3"/>
+    <path d="M356 404 L356 348 Q356 316 397 316 Q438 316 438 348 L438 404 Z" fill="#3E3842"/>
+    <path d="M397 318.5 Q435.5 318.5 435.5 348 L435.5 401.5 L397 401.5 Z" fill="#28232C" stroke="none"/>
+    <path d="M356 404 L356 348 Q356 316 397 316 Q438 316 438 348 L438 404 Z" fill="none"/>
+    <path d="M358 360 L436 360 M358 390 L436 390" fill="none" stroke-width="6"/>
+    <circle cx="366" cy="360" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="382" cy="360" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="412" cy="360" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="428" cy="360" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="366" cy="390" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="382" cy="390" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="412" cy="390" r="2.6" fill="#C9912C" stroke="none"/>
+    <circle cx="428" cy="390" r="2.6" fill="#C9912C" stroke="none"/>
+    <rect x="381" y="328" width="32" height="18" rx="2" fill="#FF8A2B" stroke-width="3.5"/>
+    <rect x="385" y="332" width="24" height="10" fill="#FFD27A" stroke="none"/>
+    <path d="M389 328 L389 346 M397 328 L397 346 M405 328 L405 346" fill="none" stroke-width="3.5"/>
+    <path d="M397 346 L397 404" fill="none" stroke-width="3.5"/>
+    <!-- front ledge deck, top y=266: black stone slab with a brass rim -->
+    <rect x="308" y="266" width="172" height="16" fill="#4B4248"/>
+    <path d="M310.5 276.5 L477.5 276.5" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="310" y="280" width="168" height="9" fill="#C9912C"/>
+    <circle cx="320" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="335" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="350" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="365" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="430" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="445" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="460" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <circle cx="470" cy="284.5" r="2.4" fill="#8E6420" stroke="none"/>
+    <!-- horned skull keystone over the gate, eyes burning -->
+    <path d="M386 298 Q368 298 362 282 Q376 289 388 288 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M408 298 Q426 298 432 282 Q418 289 406 288 Z" fill="#CDBB96" stroke-width="4"/>
+    <path d="M382 298 Q382 284 397 284 Q412 284 412 298 Q412 306 407 309 L407 316 L387 316 L387 309 Q382 306 382 298 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M403 286.8 Q409.5 289.5 409.5 298 Q409.5 305 404.5 307.6 L404.5 313.5 L400.5 313.5 Q405.5 302 403 286.8 Z" fill="#CDBB96" stroke="none"/>
+    <path d="M382 298 Q382 284 397 284 Q412 284 412 298 Q412 306 407 309 L407 316 L387 316 L387 309 Q382 306 382 298 Z" fill="none" stroke-width="4"/>
+    <ellipse cx="391" cy="298" rx="3.8" ry="4.4" fill="#2A1B12" stroke="none"/>
+    <ellipse cx="403" cy="298" rx="3.8" ry="4.4" fill="#2A1B12" stroke="none"/>
+    <circle cx="391" cy="298.5" r="2" fill="#FF8A2B" stroke="none"/>
+    <circle cx="403" cy="298.5" r="2" fill="#FF8A2B" stroke="none"/>
+    <path d="M397 303 L395 307 L399 307 Z" fill="#2A1B12" stroke-width="1.5"/>
+    <path d="M392 311 L392 316 M397 311 L397 316 M402 311 L402 316" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>

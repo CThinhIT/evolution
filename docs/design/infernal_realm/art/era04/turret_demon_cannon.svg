@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="194 80">
+  <title>Demon Cannon (Đại Bác Quỷ) – turret – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (stepped carriage of burnt timber, team band, black-iron truck wheels, iron breeching chain) +
+       arm (black-iron gun whose muzzle is cast as a brass demon head: horn swept back with a team paint stripe,
+       glowing eye, jaws open with fire in the throat; recoils around the trunnion). Muzzle = the open mouth (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- breeching chain -->
+      <path d="M44 120 Q30 131 16 120" fill="none" stroke-width="9"/>
+      <path d="M44 120 Q30 131 16 120" fill="none" stroke="#3E3842" stroke-width="4.5" stroke-dasharray="5 3.5" stroke-linecap="butt"/>
+      <circle cx="16" cy="120" r="4" fill="#C9912C" stroke-width="3"/>
+      <!-- stepped cheeks of burnt timber -->
+      <path d="M44 140 L44 112 L66 112 L66 98 L92 98 L92 88 L130 88 L134 140 Z" fill="#5A4038"/>
+      <path d="M46.5 129 L132.2 129 L131.6 137.5 L46.5 137.5 Z" fill="#3C2A24" stroke="none"/>
+      <path d="M70 104 L88 104 M96 94 L126 94" fill="none" stroke="#3C2A24" stroke-width="3"/>
+      <path d="M44 140 L44 112 L66 112 L66 98 L92 98 L92 88 L130 88 L134 140 Z" fill="none"/>
+      <!-- team band, brass bolts -->
+      <path d="M46 113 L132 113 L132.8 127 L46 127 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M48.5 122.5 L130.6 122.5 L130.8 124.8 L48.5 124.8 Z" class="pe-team-d" stroke="none"/>
+      <path d="M46 113 L132 113 L132.8 127 L46 127 Z" fill="none" stroke-width="3.5"/>
+      <circle cx="56" cy="120" r="3" fill="#C9912C" stroke-width="2"/>
+      <circle cx="122" cy="120" r="3" fill="#C9912C" stroke-width="2"/>
+      <!-- black-iron truck wheels -->
+      <circle cx="58" cy="145" r="11" fill="#3E3842"/>
+      <circle cx="58" cy="145" r="4" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="122" cy="145" r="11" fill="#3E3842"/>
+      <circle cx="122" cy="145" r="4" fill="#C9912C" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="110 88" data-parent="mount">
+      <!-- cascabel knob -->
+      <circle cx="46" cy="90" r="9" fill="#3E3842"/>
+      <circle cx="44" cy="88" r="2.4" fill="#C9912C" stroke="none"/>
+      <!-- black-iron barrel -->
+      <path d="M52 72 L144 66 L144 100 L52 108 Z" fill="#3E3842"/>
+      <path d="M54.5 98.5 L141.5 92 L141.5 97.7 L54.5 105.5 Z" fill="#28232C" stroke="none"/>
+      <path d="M52 72 L144 66 L144 100 L52 108 Z" fill="none"/>
+      <path d="M84 70 L86 106 M114 68 L116 103" fill="none" stroke-width="11"/>
+      <path d="M84 70 L86 106 M114 68 L116 103" fill="none" stroke="#C9912C" stroke-width="6"/>
+      <!-- bone horn swept back, team paint stripe -->
+      <path d="M144 58 Q126 46 102 30 Q144 30 168 53 Z" fill="#F2E7CF"/>
+      <path d="M136.6 53 L157.7 44.7 M113.6 37.8 L121.9 31.4" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M131.1 49.4 L129.6 48.4 L128.1 47.4 L126.6 46.4 L125.1 45.4 L123.5 44.3 L122 43.3 L135.5 34.5 L138 35.2 L140.4 36.1 L142.8 37 L145.1 37.9 L147.4 38.9 L149.6 40 Z" class="pe-team" stroke-width="3"/>
+      <!-- pointed ear -->
+      <path d="M142 74 L120 66 L136 86 Z" fill="#8E6420" stroke-width="3.5"/>
+      <!-- brass demon head -->
+      <path d="M130 64 Q144 50 166 52 L186 56 Q196 58 196 64 L172 80 L196 96 Q196 104 186 106 L162 108 Q142 110 130 100 Z" fill="#C9912C"/>
+      <path d="M133.5 99 Q144 107 162 105.5 L185.5 103.5 Q193 102 193.5 97.5 L174 86 Q164 96 148 97.5 Z" fill="#8E6420" stroke="none"/>
+      <path d="M130 64 Q144 50 166 52 L186 56 Q196 58 196 64 L172 80 L196 96 Q196 104 186 106 L162 108 Q142 110 130 100 Z" fill="none"/>
+      <path d="M140 66 L140 96" fill="none" stroke="#8E6420" stroke-width="4"/>
+      <!-- open mouth with fire in the throat -->
+      <path d="M196 64 L172 80 L196 96 Z" fill="#2A1B12" stroke-width="3"/>
+      <path d="M195 69 L180 80 L195 91 Z" fill="#FF8A2B" stroke="none"/>
+      <path d="M195 74 L187 80 L195 86 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M192 66.7 L190 74 L188 69.3 Z M183.5 72.3 L182 77 L180 75.3 Z M186 89.3 L188 83 L190 92 Z M180 84.7 L182 81 L183.5 87.7 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- brow, glowing eye, nostril -->
+      <path d="M156 66 L172 67 L168 73 L158 71 Z" fill="#FFD27A" stroke-width="3"/>
+      <path d="M163 68 L166 68.5 L165 71" fill="none" stroke="#FF8A2B" stroke-width="2.5"/>
+      <path d="M151 63 Q164 57 177 63" fill="none" stroke-width="5"/>
+      <circle cx="188" cy="62" r="2.2" fill="#2A1B12" stroke="none"/>
+      <!-- trunnion -->
+      <circle cx="110" cy="88" r="7" fill="#C9912C" stroke-width="3"/>
+      <circle cx="110" cy="88" r="2.4" fill="#8E6420" stroke="none"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Hall of the Judge (Điện Phán Quan) – base floor module, timber gallery – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200: the bracket feet sit on the ridge of the level below. Faces right.
+       Roof deck y=20 = top of this storey's ridge beam: next floor's bottom goes here, its left edge (x=0) at x=-50 (each storey steps back).
+       Front ledge deck y=176: the gallery deck runs out to a balcony, turret bottom-centre anchor (240,176).
+       Black-timber storey under a curved lacquer-red roof with bone ridge horns; gallery railing with gold post caps,
+       orange paper lanterns with team tassels under the eaves, team banner on the wall, team cloth over the railing. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- bone horns at the ridge ends -->
+    <path d="M48 24 Q26 26 22 4 Q32 16 46 14 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M176 24 Q198 26 202 4 Q192 16 178 14 Z" fill="#CDBB96" stroke-width="4"/>
+    <!-- black-timber storey -->
+    <rect x="40" y="40" width="148" height="140" fill="#4A4550"/>
+    <path d="M42.5 60 L185.5 60 L185.5 70 L42.5 70 Z" fill="#2E2A33" stroke="none"/>
+    <!-- glowing lattice window -->
+    <circle cx="148" cy="106" r="34" fill="#FF8A2B" opacity="0.2" stroke="none"/>
+    <rect x="126" y="80" width="44" height="52" fill="#FF8A2B" stroke-width="4"/>
+    <rect x="131" y="85" width="34" height="42" fill="#FFD27A" stroke="none"/>
+    <path d="M137 80 L137 132 M148 80 L148 132 M159 80 L159 132 M126 97 L170 97 M126 114 L170 114" fill="none" stroke-width="3"/>
+    <rect x="126" y="80" width="44" height="52" fill="none" stroke-width="4"/>
+    <!-- posts with gold capitals -->
+    <rect x="40" y="44" width="12" height="136" fill="#2E2A33"/>
+    <rect x="108" y="44" width="12" height="136" fill="#2E2A33"/>
+    <rect x="176" y="44" width="12" height="136" fill="#2E2A33"/>
+    <rect x="37" y="62" width="18" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="105" y="62" width="18" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="173" y="62" width="18" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <!-- team banner with the scale-of-justice emblem -->
+    <path d="M58 78 L102 78 L102 144 L80 132 L58 144 Z" class="pe-team"/>
+    <path d="M92 80.5 L99.5 80.5 L99.5 139.5 L92 135.5 Z" class="pe-team-d" stroke="none"/>
+    <path d="M58 78 L102 78 L102 144 L80 132 L58 144 Z" fill="none"/>
+    <path d="M63 89 L97 89 M63 124 L97 124" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M69 100 L64.5 109 M69 100 L73.5 109 M91 100 L86.5 109 M91 100 L95.5 109" fill="none" stroke-width="2"/>
+    <path d="M80 95 L80 116 M69 99 L91 99 M74 117 L86 117" fill="none" stroke-width="7"/>
+    <path d="M80 95 L80 116 M69 99 L91 99 M74 117 L86 117" fill="none" stroke="#F2E7CF" stroke-width="3.2"/>
+    <path d="M63.5 109 L74.5 109 Q74.5 114.5 69 114.5 Q63.5 114.5 63.5 109 Z M85.5 109 L96.5 109 Q96.5 114.5 91 114.5 Q85.5 114.5 85.5 109 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <rect x="52" y="72" width="56" height="8" rx="4" fill="#D9A441" stroke-width="3.5"/>
+    <circle cx="52" cy="76" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="108" cy="76" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <!-- curved roof, dark lacquer-red tiles -->
+    <path d="M40 24 L184 24 Q202 44 220 38 L216 50 Q204 60 184 60 L40 60 Q20 60 8 50 L4 38 Q22 44 40 24 Z" fill="#8A3A2E"/>
+    <path d="M16 42 L16 50 M32 35 L32 50 M48 28 L48 50 M64 28 L64 50 M80 28 L80 50 M96 28 L96 50 M112 28 L112 50 M128 28 L128 50 M144 28 L144 50 M160 28 L160 50 M176 28 L176 50 M192 35 L192 50 M208 42 L208 50" fill="none" stroke="#5E261E" stroke-width="3"/>
+    <path d="M10 51 L214 51 Q204 60 184 60 L40 60 Q20 60 10 51 Z" fill="#5E261E" stroke="none"/>
+    <path d="M12 51 L212 51" fill="none" stroke="#D9A441" stroke-width="3"/>
+    <path d="M40 24 L184 24 Q202 44 220 38 L216 50 Q204 60 184 60 L40 60 Q20 60 8 50 L4 38 Q22 44 40 24 Z" fill="none"/>
+    <!-- ridge beam (roof deck y=20) -->
+    <rect x="34" y="16" width="156" height="12" rx="4" fill="#5E261E"/>
+    <path d="M44 21 L180 21" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+    <!-- paper lanterns under the eaves, team tassels -->
+    <circle cx="24" cy="86" r="22" fill="#FF8A2B" opacity="0.22" stroke="none"/>
+    <path d="M24 60 L24 70" fill="none" stroke-width="3"/>
+    <rect x="16" y="67" width="16" height="6" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <ellipse cx="24" cy="86" rx="13" ry="14" fill="#FF8A2B"/>
+    <ellipse cx="24" cy="86" rx="6" ry="10" fill="#FFD27A" stroke="none"/>
+    <path d="M18 74 Q13 86 18 98 M30 74 Q35 86 30 98" fill="none" stroke-width="2.5"/>
+    <ellipse cx="24" cy="86" rx="13" ry="14" fill="none"/>
+    <rect x="16" y="99" width="16" height="6" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M24 105 L24 109" fill="none" stroke-width="6"/>
+    <path d="M18 108 L30 108 L32.5 125 L24 120 L15.5 125 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M24 111 L24 119" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    <circle cx="202" cy="86" r="22" fill="#FF8A2B" opacity="0.22" stroke="none"/>
+    <path d="M202 60 L202 70" fill="none" stroke-width="3"/>
+    <rect x="194" y="67" width="16" height="6" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <ellipse cx="202" cy="86" rx="13" ry="14" fill="#FF8A2B"/>
+    <ellipse cx="202" cy="86" rx="6" ry="10" fill="#FFD27A" stroke="none"/>
+    <path d="M196 74 Q191 86 196 98 M208 74 Q213 86 208 98" fill="none" stroke-width="2.5"/>
+    <ellipse cx="202" cy="86" rx="13" ry="14" fill="none"/>
+    <rect x="194" y="99" width="16" height="6" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M202 105 L202 109" fill="none" stroke-width="6"/>
+    <path d="M196 108 L208 108 L210.5 125 L202 120 L193.5 125 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M202 111 L202 119" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    <!-- bracket feet and the strut under the balcony -->
+    <rect x="86" y="188" width="14" height="16" fill="#2E2A33"/>
+    <rect x="114" y="188" width="14" height="16" fill="#2E2A33"/>
+    <rect x="142" y="188" width="14" height="16" fill="#2E2A33"/>
+    <rect x="170" y="188" width="14" height="16" fill="#2E2A33"/>
+    <path d="M190 192 L240 192 L198 204 Z" fill="#2E2A33"/>
+    <!-- gallery deck (front ledge deck y=176), gold fascia -->
+    <rect x="12" y="176" width="288" height="14" fill="#4A4550"/>
+    <path d="M38 178 L38 187 M64 178 L64 187 M90 178 L90 187 M116 178 L116 187 M142 178 L142 187 M168 178 L168 187 M194 178 L194 187 M220 178 L220 187 M246 178 L246 187 M272 178 L272 187" fill="none" stroke="#2E2A33" stroke-width="3"/>
+    <rect x="14" y="188" width="284" height="8" fill="#D9A441"/>
+    <circle cx="26" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="46" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="66" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="86" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="106" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="126" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="146" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="166" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="186" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="206" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="226" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="246" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="266" cy="192" r="2.2" fill="#9E7226" stroke="none"/><circle cx="286" cy="192" r="2.2" fill="#9E7226" stroke="none"/>
+    <!-- gallery railing with gold post caps -->
+    <rect x="12" y="148" width="180" height="7" rx="2" fill="#4A4550" stroke-width="4"/>
+    <rect x="12" y="163" width="180" height="6" rx="2" fill="#4A4550" stroke-width="4"/>
+    <rect x="14" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <rect x="52" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <rect x="90" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <rect x="128" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <rect x="166" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <rect x="186" y="146" width="8" height="30" fill="#2E2A33" stroke-width="4"/>
+    <circle cx="18" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="56" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="94" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="132" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="170" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="190" cy="144" r="4.5" fill="#D9A441" stroke-width="3"/>
+    <!-- team cloth over the railing -->
+    <path d="M98 150 Q132 160 166 150 L166 188 L155 182 L144 194 L132 184 L120 194 L109 182 L98 188 Z" class="pe-team"/>
+    <path d="M101 153.5 Q132 163 163 153.5 L163 161 Q132 170 101 161 Z" class="pe-team-d" stroke="none"/>
+    <path d="M98 150 Q132 160 166 150 L166 188 L155 182 L144 194 L132 184 L120 194 L109 182 L98 188 Z" fill="none"/>
+    <path d="M104 174 Q132 181 160 174" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+  </g>
+</svg>

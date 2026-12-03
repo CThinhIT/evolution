@@ -9,12 +9,16 @@ import 'rig.dart';
 ///
 /// One base clip plays at a time (idle, walk, attack, death); a short overlay
 /// clip (hurt) adds on top. Switching clips blends from the pose on screen
-/// into the new clip over a short time instead of snapping. The pose lives
-/// in typed arrays that are reused every frame, so animating does not
-/// allocate.
+/// into the new clip over a short time instead of snapping. On top of the
+/// clips, the set's [SecondaryMotion] adds life: springy parts (head, hair,
+/// cape, tail) lag behind and wobble when the figure turns, sets off, stops
+/// or is shoved, and the body slowly shifts its weight. The pose lives in
+/// typed arrays that are reused every frame, so animating does not allocate.
 class RigAnimator {
   RigAnimator({required this.rig, required this.image, required AnimationSet clips})
     : _clips = clips,
+      _secondary = clips.secondary,
+      _life = Float64List(rig.parts.length),
       _rotation = Float64List(rig.parts.length),
       _dx = Float64List(rig.parts.length),
       _dy = Float64List(rig.parts.length),
@@ -35,7 +39,39 @@ class RigAnimator {
   final Rig rig;
   final Image image;
   final AnimationSet _clips;
+  final SecondaryMotion _secondary;
   final Map<AnimationClip, _BoundClip> _bound = {};
+
+  /// 0..1: offsets this figure's weight shift, so a crowd does not rock
+  /// together.
+  double seed = 0;
+
+  /// Seconds the figure's forward speed is smoothed over before it drives
+  /// the springs, so a shove gives a short, bounded kick.
+  static const double _speedSmoothing = 0.05;
+
+  /// Longest step the springs are integrated over.
+  static const double _maxSpringStep = 1 / 120;
+
+  /// Rotation the procedural motion added to each part this frame (left out
+  /// of blend snapshots, since it is added again on top of the new clip).
+  final Float64List _life;
+
+  /// Rig part indices with a spring, parents before children, and their
+  /// specs and state: offset angle and its speed (radians), and the
+  /// parent's world angle and spin last frame.
+  late final List<int> _springs = _springOrder();
+  late final List<SpringSpec> _springSpecs = [for (final i in _springs) _secondary.parts[rig.parts[i].name]!];
+  late final Float64List _springAngle = Float64List(_springs.length);
+  late final Float64List _springSpeed = Float64List(_springs.length);
+  late final Float64List _parentAngle = Float64List(_springs.length);
+  late final Float64List _parentSpin = Float64List(_springs.length);
+  late final int _bodyIndex = _secondary.sway == 0 ? -1 : rig.indexOf('body');
+  bool _springsPrimed = false;
+  double _forwardSpeed = 0;
+  double _lastRootDx = 0;
+  double _lifeClock = 0;
+  double _swayWeight = 0;
 
   final Float64List _rotation;
   final Float64List _dx;
@@ -67,6 +103,9 @@ class RigAnimator {
 
   /// Current pose of a part, for tests and debugging: rotation in radians,
   /// offset in rig units, scale, alpha 0..1.
+  /// Rotation (radians) the procedural motion adds to [part] right now.
+  double lifeOf(String part) => _life[rig.indexOf(part)];
+
   ({double rotation, double dx, double dy, double scaleX, double scaleY, double alpha}) poseOf(String part) {
     final i = rig.indexOf(part);
     return (rotation: _rotation[i], dx: _dx[i], dy: _dy[i], scaleX: _sx[i], scaleY: _sy[i], alpha: _alpha[i]);
@@ -108,7 +147,7 @@ class RigAnimator {
     final n = rig.parts.length;
     for (var i = 0; i < n; i++) {
       final o = i * _channels;
-      _from[o] = _rotation[i];
+      _from[o] = _rotation[i] - _life[i];
       _from[o + 1] = _dx[i];
       _from[o + 2] = _dy[i];
       _from[o + 3] = _sx[i];
@@ -130,7 +169,10 @@ class RigAnimator {
     _overlayProgress = 0;
   }
 
-  void update(double dt) {
+  /// Advances the clips by [dt] seconds. [travel] is how far the figure
+  /// moved forward in the world since the last update (negative when pushed
+  /// back); it shakes the springy parts.
+  void update(double dt, {double travel = 0}) {
     final clip = _clip;
     if (clip != null) {
       _progress += dt * _speed / clip.duration;
@@ -147,6 +189,102 @@ class RigAnimator {
     }
     if (_blend < 1) _blend = _blendTime <= 0 ? 1 : math.min(1, _blend + dt / _blendTime);
     _pose();
+    _addLife(dt, travel);
+  }
+
+  List<int> _springOrder() {
+    int depth(int i) {
+      var d = 0;
+      for (var p = rig.parts[i].parentIndex; p >= 0; p = rig.parts[p].parentIndex) {
+        d++;
+      }
+      return d;
+    }
+
+    final springs = [
+      for (var i = 0; i < rig.parts.length; i++)
+        if ((_secondary.parts[rig.parts[i].name]?.max ?? 0) > 0) i,
+    ];
+    return springs..sort((a, b) => depth(a).compareTo(depth(b)));
+  }
+
+  /// World angle (radians) of the frame [index] hangs from: the root, if it
+  /// moves with it, and every ancestor.
+  double _parentWorldAngle(int index) {
+    final part = rig.parts[index];
+    var angle = part.detached ? 0.0 : _rootRotation;
+    for (var p = part.parentIndex; p >= 0; p = rig.parts[p].parentIndex) {
+      angle += _rotation[p];
+    }
+    return angle;
+  }
+
+  void _addLife(double dt, double travel) {
+    _life.fillRange(0, _life.length, 0);
+    final body = _bodyIndex;
+    if (body >= 0) {
+      _lifeClock += dt;
+      final target = (_clip?.loop ?? false) ? 1.0 : 0.0;
+      _swayWeight += (target - _swayWeight) * math.min(1, dt / 0.3);
+      final phase = _lifeClock / _secondary.swayPeriod + seed;
+      final wave = 0.62 * math.sin(2 * math.pi * phase) + 0.38 * math.sin(2 * math.pi * (phase * 1.73 + seed * 2.3));
+      final sway = _secondary.sway * _degrees * _swayWeight * wave;
+      _rotation[body] += sway;
+      _life[body] += sway;
+    }
+    if (_springs.isEmpty) return;
+
+    final step = dt > 0 && _springsPrimed;
+    // Forward acceleration of the whole figure (world units/s²), from its
+    // travel and the clip's own root motion, through a smoothed speed.
+    final rootShift = (_rootDx - _lastRootDx) * rig.scale;
+    _lastRootDx = _rootDx;
+    var acceleration = 0.0;
+    if (step) {
+      final speed = (travel + rootShift) / dt;
+      final smoothed = _forwardSpeed + (speed - _forwardSpeed) * (1 - math.exp(-dt / _speedSmoothing));
+      acceleration = (smoothed - _forwardSpeed) / dt;
+      _forwardSpeed = smoothed;
+    }
+    for (var s = 0; s < _springs.length; s++) {
+      final i = _springs[s];
+      final spec = _springSpecs[s];
+      final parent = _parentWorldAngle(i);
+      var spinAcceleration = 0.0;
+      if (step) {
+        final spin = (parent - _parentAngle[s]) / dt;
+        spinAcceleration = (spin - _parentSpin[s]) / dt;
+        _parentSpin[s] = spin;
+      }
+      _parentAngle[s] = parent;
+      if (step) _stepSpring(s, spec, dt, -spec.follow * spinAcceleration + spec.sway * _degrees * acceleration);
+      _rotation[i] += _springAngle[s];
+      _life[i] += _springAngle[s];
+    }
+    if (dt > 0) _springsPrimed = true;
+  }
+
+  /// Damped spring on the offset angle, pushed by [drive] (radians/s²).
+  void _stepSpring(int s, SpringSpec spec, double dt, double drive) {
+    final omega = 2 * math.pi * spec.frequency;
+    final limit = spec.max * _degrees;
+    var angle = _springAngle[s];
+    var speed = _springSpeed[s];
+    final steps = math.max(1, (dt / _maxSpringStep).ceil());
+    final h = dt / steps;
+    for (var n = 0; n < steps; n++) {
+      speed += (drive - omega * omega * angle - 2 * spec.damping * omega * speed) * h;
+      angle += speed * h;
+      if (angle > limit) {
+        angle = limit;
+        if (speed > 0) speed = 0;
+      } else if (angle < -limit) {
+        angle = -limit;
+        if (speed < 0) speed = 0;
+      }
+    }
+    _springAngle[s] = angle;
+    _springSpeed[s] = speed;
   }
 
   void _pose() {
@@ -155,7 +293,9 @@ class RigAnimator {
     _dy.fillRange(0, _dy.length, 0);
     _sx.fillRange(0, _sx.length, 1);
     _sy.fillRange(0, _sy.length, 1);
-    _alpha.fillRange(0, _alpha.length, 1);
+    for (var i = 0; i < _alpha.length; i++) {
+      _alpha[i] = rig.parts[i].restAlpha;
+    }
     _rootRotation = 0;
     _rootDx = 0;
     _rootDy = 0;
@@ -165,7 +305,7 @@ class RigAnimator {
     if (clip != null) _apply(_bind(clip), _progress);
     if (_blend < 1) _mixFromSnapshot(_blend * _blend * (3 - 2 * _blend));
     final overlay = _overlay;
-    if (overlay != null) _apply(_bind(overlay), _overlayProgress);
+    if (overlay != null) _apply(_bind(overlay), _overlayProgress, overlay: true);
     _posed = true;
   }
 
@@ -198,7 +338,10 @@ class RigAnimator {
     return _BoundClip(perPart, clip.tracks['root']);
   });
 
-  void _apply(_BoundClip bound, double t) {
+  /// Adds a clip's motion to the pose. The base clip's alpha keys set a
+  /// part's alpha (so a part hidden at rest can be shown); an overlay's
+  /// multiply it.
+  void _apply(_BoundClip bound, double t, {bool overlay = false}) {
     final root = bound.root;
     if (root != null) {
       _rootRotation += (root.rotate?.sample(t) ?? 0) * _degrees;
@@ -216,7 +359,7 @@ class RigAnimator {
       _sx[i] *= track.scaleX?.sample(t) ?? 1;
       _sy[i] *= track.scaleY?.sample(t) ?? 1;
       final alpha = track.alpha;
-      if (alpha != null) _alpha[i] *= alpha.sample(t);
+      if (alpha != null) _alpha[i] = overlay ? _alpha[i] * alpha.sample(t) : alpha.sample(t);
     }
   }
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Steelworks (Xưởng Thép) – base floor module, iron tier – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200 sits on the level below. Faces right.
+       Roof deck y=20 (behind the railing): next floor's bottom goes here, its left edge (x=0) at x=-50 (each tier steps back).
+       Front ledge deck y=176, turret bottom-centre anchor (240,176). -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M14 0 L14 22 M40 0 L40 22 M66 0 L66 22 M92 0 L92 22 M118 0 L118 22 M144 0 L144 22 M170 0 L170 22" fill="none" stroke="#24201F" stroke-width="5"/>
+    <path d="M8 0 L196 0 M8 11 L196 11" fill="none" stroke-width="8"/>
+    <path d="M8 0 L196 0 M8 11 L196 11" fill="none" stroke="#6E747C" stroke-width="4"/>
+    <path d="M4 38 L8 20 L196 20 L200 38 Z" fill="#4A4F56"/>
+    <path d="M60 202 L60 84 L10 84 L10 36 L194 36 L194 202 Z" fill="#6E747C"/>
+    <path d="M62 92 L62 200 M112 38 L112 200 M162 38 L162 200 M10 60 L194 60" fill="none" stroke="#4A4F56" stroke-width="3"/>
+    <path d="M112 48 L112 48 M112 64 L112 64 M112 80 L112 80 M112 96 L112 96 M112 112 L112 112 M112 128 L112 128 M112 144 L112 144 M112 160 L112 160 M112 176 L112 176 M112 192 L112 192 M162 48 L162 48 M162 64 L162 64 M162 80 L162 80 M162 96 L162 96 M162 112 L162 112 M162 128 L162 128 M162 144 L162 144 M162 160 L162 160 M162 176 L162 176 M162 192 L162 192" fill="none" stroke="#2A1B12" stroke-width="5"/>
+    <path d="M16 44 L188 44" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+    <path d="M60 202 L60 84 L10 84 L10 36 L194 36 L194 202 Z" fill="none"/>
+    <rect x="6" y="80" width="190" height="12" fill="#4A4F56"/>
+    <circle cx="88" cy="124" r="18" fill="#C9A24A"/>
+    <circle cx="88" cy="124" r="13" fill="#FFB45A" stroke-width="3"/>
+    <path d="M82 121 Q84 116 89 116" fill="none" stroke="#FFF1C4" stroke-width="3"/>
+    <circle cx="138" cy="124" r="18" fill="#C9A24A"/>
+    <circle cx="138" cy="124" r="13" fill="#FFB45A" stroke-width="3"/>
+    <path d="M132 121 Q134 116 139 116" fill="none" stroke="#FFF1C4" stroke-width="3"/>
+    <circle cx="138" cy="168" r="18" fill="#C9A24A"/>
+    <circle cx="138" cy="168" r="13" fill="#FFB45A" stroke-width="3"/>
+    <path d="M132 165 Q134 160 139 160" fill="none" stroke="#FFF1C4" stroke-width="3"/>
+    <path d="M104.0 168.0 L107.8 171.1 L107.0 174.2 L102.3 175.3 L100.9 177.4 L102.1 182.1 L99.8 184.2 L95.3 182.3 L92.9 183.2 L91.1 187.8 L88.0 188.0 L85.5 183.8 L83.1 183.2 L78.9 185.8 L76.2 184.2 L76.7 179.3 L75.1 177.4 L70.2 177.1 L69.0 174.2 L72.2 170.5 L72.0 168.0 L68.2 164.9 L69.0 161.8 L73.7 160.7 L75.1 158.6 L73.9 153.9 L76.2 151.8 L80.7 153.7 L83.1 152.8 L84.9 148.2 L88.0 148.0 L90.5 152.2 L92.9 152.8 L97.1 150.2 L99.8 151.8 L99.3 156.7 L100.9 158.6 L105.8 158.9 L107.0 161.8 L103.8 165.5 Z" fill="#C9A24A" stroke-width="3"/>
+    <circle cx="88" cy="168" r="10.0" class="pe-team" stroke-width="3"/>
+    <circle cx="88" cy="168" r="3.2" fill="#24201F" stroke="none"/>
+    <path d="M14 66 L190 66" fill="none" stroke-width="11"/>
+    <path d="M14 66 L190 66" fill="none" stroke="#C77B4A" stroke-width="6"/>
+    <path d="M40 60 L40 72 M150 60 L150 72" fill="none" stroke="#94532E" stroke-width="5"/>
+    <rect x="54" y="186" width="144" height="16" fill="#4A4F56"/>
+    <!-- steel catwalk (front ledge), deck y=176, on a riveted bracket -->
+    <path d="M184 190 L204 190 L196 202 L184 202 Z" fill="#4A4F56"/>
+    <rect x="180" y="176" width="118" height="18" fill="#4A4F56"/>
+    <path d="M194 179 L188 191 M206 179 L200 191 M218 179 L212 191 M230 179 L224 191 M242 179 L236 191 M254 179 L248 191 M266 179 L260 191 M278 179 L272 191 M290 179 L284 191" fill="none" stroke="#6E747C" stroke-width="3"/>
+    <rect x="182" y="187" width="114" height="9" fill="#C9A24A"/>
+    <path d="M192 191.5 L192 191.5 M207 191.5 L207 191.5 M222 191.5 L222 191.5 M237 191.5 L237 191.5 M252 191.5 L252 191.5 M267 191.5 L267 191.5 M282 191.5 L282 191.5" fill="none" stroke="#94722C" stroke-width="5"/>
+  </g>
+</svg>

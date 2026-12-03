@@ -14,6 +14,8 @@ import 'unit_registry.dart';
 /// Validates a summon against [SummonPolicy], charges the gold, starts the
 /// cooldown and spawns the unit at its base gate. Used by both the player
 /// (through the HUD) and the enemy AI, so both follow the same rules.
+/// [deploy] lands a free unit by parachute instead (airdrops), held only to
+/// the army size cap.
 class SummonSystem {
   SummonSystem({
     required UnitRegistry registry,
@@ -72,5 +74,27 @@ class SummonSystem {
     _registry.add(component);
     spawn(component);
     return SummonBlock.none;
+  }
+
+  /// Whether [side] fields as many units as it may.
+  bool armyFull(BattleSide side) => _registry.count(side) >= _policy.maxUnitsPerSide;
+
+  /// A free unit for [side] that floats down from [dropHeight] onto [x]: no
+  /// gold, no cooldown, not counted as summoned. Returns false when the
+  /// army is already full.
+  bool deploy(BattleSide side, UnitConfig unit, double x, {required double dropHeight}) {
+    if (armyFull(side)) return false;
+    final component = UnitComponent(
+      config: unit,
+      side: side,
+      stats: _statsResolver.resolve(unit, side),
+      animator: createAnimator(unit, side),
+      x: x,
+      skills: UnitSkills(skillsOf(unit)),
+      dropHeight: dropHeight,
+    );
+    _registry.add(component);
+    spawn(component);
+    return true;
   }
 }

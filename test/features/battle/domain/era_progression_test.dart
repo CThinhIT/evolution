@@ -37,8 +37,15 @@ void main() {
 
   test('stops at an era that is not designed yet and at the last era', () {
     expect(check(1, 99999), EvolveBlock.none, reason: 'era 03 is designed');
-    expect(check(2, 99999), EvolveBlock.nextNotDesigned);
+    expect(check(2, 99999), EvolveBlock.none, reason: 'era 04 is designed');
+    expect(check(3, 99999), EvolveBlock.none, reason: 'era 05 is designed');
+    expect(check(4, 99999), EvolveBlock.none, reason: 'era 06 is designed');
+    expect(check(5, 99999), EvolveBlock.none, reason: 'era 07 is designed');
     expect(check(eras.length - 1, 99999), EvolveBlock.finalEra);
+    expect(
+      progression.check(current: eras[5], next: eras[6], nextDesigned: false, xp: 99999),
+      EvolveBlock.nextNotDesigned,
+    );
   });
 
   test('keeps the share of base HP when the maximum grows', () {

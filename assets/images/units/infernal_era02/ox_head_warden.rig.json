@@ -1,0 +1,161 @@
+{
+ "name": "ox_head_warden",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    166,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    188,
+    18
+   ],
+   "offset": [
+    72,
+    295
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    124,
+    140
+   ],
+   "rect": [
+    192,
+    2,
+    102,
+    208
+   ],
+   "offset": [
+    36,
+    4
+   ]
+  },
+  {
+   "name": "cape",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    128
+   ],
+   "rect": [
+    296,
+    2,
+    69,
+    158
+   ],
+   "offset": [
+    83,
+    118
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    124,
+    236
+   ],
+   "rect": [
+    367,
+    2,
+    58,
+    89
+   ],
+   "offset": [
+    87,
+    215
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    176,
+    236
+   ],
+   "rect": [
+    427,
+    2,
+    65,
+    89
+   ],
+   "offset": [
+    155,
+    215
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    236
+   ],
+   "rect": [
+    494,
+    2,
+    124,
+    177
+   ],
+   "offset": [
+    96,
+    92
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    158,
+    130
+   ],
+   "rect": [
+    620,
+    2,
+    134,
+    132
+   ],
+   "offset": [
+    91,
+    4
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    196,
+    150
+   ],
+   "rect": [
+    756,
+    2,
+    110,
+    158
+   ],
+   "offset": [
+    150,
+    136
+   ]
+  }
+ ]
+}

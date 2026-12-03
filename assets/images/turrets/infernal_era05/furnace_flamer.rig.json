@@ -1,0 +1,52 @@
+{
+ "name": "furnace_flamer",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   198,
+   76
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    128,
+    118
+   ],
+   "offset": [
+    36,
+    42
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    112,
+    92
+   ],
+   "rect": [
+    132,
+    2,
+    113,
+    53
+   ],
+   "offset": [
+    87,
+    62
+   ]
+  }
+ ]
+}

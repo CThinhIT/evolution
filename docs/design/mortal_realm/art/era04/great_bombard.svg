@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Great Bombard (super unit) – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Parts: wheelBack, crewBack (rammer), carriage, barrel (recoils on its trunnion), flash (hidden at rest),
+       crewFront (linstock), banner, wheelFront. Muzzle = dragon's mouth (632,300). -->
+  <g data-part="shadow" data-pivot="360 496" data-parent="none">
+    <ellipse cx="360" cy="496" rx="250" ry="12" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="wheelBack" data-pivot="380 428" data-parent="carriage">
+      <circle cx="380" cy="428" r="60" fill="none" stroke-width="20"/>
+      <circle cx="380" cy="428" r="60" fill="none" stroke="#5A3A20" stroke-width="12"/>
+      <path d="M380 372 L380 484 M324 428 L436 428 M340 388 L420 468 M340 468 L420 388" fill="none" stroke="#5A3A20" stroke-width="7"/>
+    </g>
+    <g data-part="crewBack" data-pivot="146 494" data-parent="carriage">
+      <!-- rammer with a sponge head, held across the body -->
+      <path d="M96 470 L236 268" fill="none" stroke-width="11"/>
+      <path d="M96 470 L236 268" fill="none" stroke="#A06C3E" stroke-width="5"/>
+      <path d="M228 262 L246 268 L240 284 L222 278 Z" fill="#D9C7A3"/>
+      <!-- gunner -->
+      <path d="M136 494 L140 440 M156 494 L156 440" fill="none" stroke-width="20"/>
+      <path d="M136 494 L140 440 M156 494 L156 440" fill="none" stroke="#CFC2A2" stroke-width="13"/>
+      <path d="M124 494 L146 494 M148 494 L168 494" fill="none" stroke="#24201F" stroke-width="10"/>
+      <path d="M126 380 Q126 366 140 366 L160 366 Q172 368 172 382 L170 444 L128 444 Z" class="pe-team-d"/>
+      <path d="M128 344 Q128 326 146 324 Q164 324 166 340 Q170 354 162 362 Q154 368 146 368 Q130 364 128 344 Z" fill="#C47F55"/>
+      <path d="M124 334 Q126 312 148 310 Q168 312 170 332 Z" fill="#3A3533"/>
+      <path d="M154 344 L164 344" fill="none" stroke-width="3"/>
+      <circle cx="160" cy="406" r="9" fill="#C47F55"/>
+    </g>
+    <g data-part="carriage" data-pivot="380 470">
+      <!-- trail and cheeks of the carriage -->
+      <path d="M104 482 L128 462 L330 380 L436 360 L470 380 L472 424 L330 432 L134 490 Z" fill="#A06C3E"/>
+      <path d="M136 470 L332 404 L466 396" fill="none" stroke="#74492A" stroke-width="4"/>
+      <path d="M104 482 L128 462 L330 380 L436 360 L470 380 L472 424 L330 432 L134 490 Z" fill="none"/>
+      <path d="M210 444 L226 412 M286 418 L300 390" fill="none" stroke="#5E6670" stroke-width="10"/>
+      <path d="M330 386 L440 366 L446 382 L332 400 Z" class="pe-team"/>
+      <circle cx="372" cy="392" r="5" fill="#E9CD7E" stroke-width="2.5"/>
+      <circle cx="420" cy="384" r="5" fill="#E9CD7E" stroke-width="2.5"/>
+      <!-- trunnion cap -->
+      <path d="M386 330 L418 330 L420 352 L384 352 Z" fill="#5E6670"/>
+    </g>
+    <g data-part="barrel" data-pivot="400 336" data-parent="carriage">
+      <!-- bronze barrel with rings, cascabel, dragon-head muzzle -->
+      <circle cx="232" cy="330" r="12" fill="#C9A24A"/>
+      <path d="M246 306 L560 286 L562 318 L246 354 Z" fill="#C9A24A"/>
+      <path d="M252 314 L556 292" fill="none" stroke="#E9CD7E" stroke-width="6"/>
+      <path d="M248 346 L560 316" fill="none" stroke="#94722C" stroke-width="7"/>
+      <path d="M246 306 L560 286 L562 318 L246 354 Z" fill="none"/>
+      <path d="M300 302 L302 350 M380 296 L382 342 M470 290 L472 330" fill="none" stroke-width="13"/>
+      <path d="M300 302 L302 350 M380 296 L382 342 M470 290 L472 330" fill="none" stroke="#E9CD7E" stroke-width="7"/>
+      <circle cx="262" cy="310" r="4" fill="#2A1B12" stroke="none"/>
+      <!-- dragon head: upper jaw, horns, eye; lower jaw -->
+      <path d="M552 282 Q586 256 620 276 L636 290 L604 294 Q584 296 560 300 Z" fill="#C9A24A"/>
+      <path d="M568 270 L556 244 L582 264 M588 264 L590 238 L602 266" fill="#E9CD7E" stroke-width="3.5"/>
+      <circle cx="592" cy="278" r="6" fill="#FFFFFF" stroke-width="3"/>
+      <circle cx="594" cy="278" r="2.5" fill="#2A1B12" stroke="none"/>
+      <path d="M556 312 Q586 318 626 310 L610 326 Q580 332 558 326 Z" fill="#94722C"/>
+      <path d="M604 294 L612 300 L620 294 M600 312 L608 306 L616 312" fill="#F4F1EA" stroke-width="2"/>
+      <path d="M612 300 L632 300" fill="none" stroke="#2A1B12" stroke-width="10"/>
+    </g>
+    <g data-part="flash" data-pivot="632 300" data-parent="barrel" data-rest-alpha="0">
+      <path d="M628 300 L646 270 L656 290 L684 276 L668 300 L690 322 L658 316 L650 336 L640 312 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="4"/>
+      <circle cx="648" cy="300" r="11" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="crewFront" data-pivot="236 494" data-parent="carriage">
+      <!-- linstock with a smouldering match -->
+      <path d="M208 470 L262 318" fill="none" stroke-width="9"/>
+      <path d="M208 470 L262 318" fill="none" stroke="#A06C3E" stroke-width="4"/>
+      <path d="M258 322 L252 310 M264 322 L270 312" fill="none" stroke="#6A4124" stroke-width="4"/>
+      <circle cx="252" cy="306" r="4" fill="#FF8A3D" stroke="none"/>
+      <circle cx="270" cy="308" r="4" fill="#FF8A3D" stroke="none"/>
+      <!-- gunner in a team coat and cap -->
+      <path d="M226 494 L228 440 M246 494 L250 440" fill="none" stroke-width="22"/>
+      <path d="M226 494 L228 440 M246 494 L250 440" fill="none" stroke="#EFE6CF" stroke-width="14"/>
+      <path d="M212 494 L238 494 M240 494 L264 494" fill="none" stroke="#3A3533" stroke-width="11"/>
+      <path d="M214 380 Q214 364 230 364 L252 364 Q266 366 266 382 L262 446 L216 446 Z" class="pe-team"/>
+      <path d="M236 366 L250 366 L250 444 L236 444 Z" fill="#EFE6CF"/>
+      <path d="M216 340 Q216 320 236 318 Q256 318 258 336 Q262 350 254 358 Q246 366 236 366 Q218 362 216 340 Z" fill="#E7A374"/>
+      <path d="M242 340 L254 340" fill="none" stroke-width="3"/>
+      <circle cx="250" cy="344" r="2.2" fill="#2A1B12" stroke="none"/>
+      <path d="M212 328 Q214 302 238 300 Q260 302 262 324 Z" class="pe-team-d"/>
+      <path d="M208 328 L266 324" fill="none" stroke-width="6"/>
+      <path d="M216 392 Q206 420 214 440" fill="none" stroke-width="16"/>
+      <path d="M216 392 Q206 420 214 440" fill="none" class="pe-team-s" stroke-width="10"/>
+      <circle cx="236" cy="400" r="9" fill="#E7A374"/>
+    </g>
+    <g data-part="banner" data-pivot="180 452" data-parent="carriage">
+      <path d="M180 452 L180 160" fill="none" stroke-width="9"/>
+      <path d="M180 452 L180 160" fill="none" stroke="#74492A" stroke-width="4"/>
+      <path d="M182 168 L262 178 L246 196 L264 214 L182 212 Z" class="pe-team"/>
+      <path d="M182 202 L256 206 L264 214 L182 212 Z" class="pe-team-d" stroke="none"/>
+      <path d="M182 168 L262 178 L246 196 L264 214 L182 212 Z" fill="none"/>
+      <path d="M212 178 L215 188 L225 191 L215 194 L212 204 L209 194 L199 191 L209 188 Z" fill="#E9CD7E" stroke-width="2"/>
+      <circle cx="180" cy="156" r="7" fill="#C9A24A" stroke-width="3"/>
+    </g>
+    <g data-part="wheelFront" data-pivot="400 430" data-parent="carriage">
+      <circle cx="400" cy="430" r="62" fill="none" stroke-width="22"/>
+      <circle cx="400" cy="430" r="62" fill="none" stroke="#A06C3E" stroke-width="14"/>
+      <circle cx="400" cy="430" r="62" fill="none" stroke="#5E6670" stroke-width="4"/>
+      <path d="M400 372 L400 488 M342 430 L458 430 M359 389 L441 471 M359 471 L441 389" fill="none" stroke-width="11"/>
+      <path d="M400 372 L400 488 M342 430 L458 430 M359 389 L441 471 M359 471 L441 389" fill="none" stroke="#A06C3E" stroke-width="5"/>
+      <circle cx="400" cy="430" r="14" fill="#C9A24A"/>
+    </g>
+  </g>
+</svg>

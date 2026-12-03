@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="24 88">
+  <title>Skull Catapult (Máy Bắn Sọ) – turret – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (great-bone base beam on bone-rimmed wheels, rib A-frame, sinew torsion skein, team-padded stop beam) +
+       arm (femur throwing arm with a bronze cup holding a skull that burns with lavender ghost fire;
+       fires by swinging clockwise up against the padded stop). Muzzle = skull centre (rest pose, moves with the arm). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- rib A-frame -->
+      <path d="M122 120 Q124 88 138 64 M164 120 Q158 88 138 64" fill="none" stroke-width="16"/>
+      <path d="M122 120 Q124 88 138 64 M164 120 Q158 88 138 64" fill="none" stroke="#F2E7CF" stroke-width="9"/>
+      <path d="M126.5 112 Q127.5 92 136 74" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M130 100 L156 100" fill="none" stroke-width="11"/>
+      <path d="M130 100 L156 100" fill="none" stroke="#4B4248" stroke-width="5"/>
+      <!-- padded stop beam (team) -->
+      <rect x="122" y="50" width="32" height="22" rx="8" class="pe-team"/>
+      <path d="M127 61 L149 61" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M132 53 L132 69 M144 53 L144 69" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+      <!-- great-bone base beam -->
+      <path d="M33.8 117 L166.2 117 A10 10 0 1 1 184 125 A10 10 0 1 1 166.2 133 L33.8 133 A10 10 0 1 1 16 125 A10 10 0 1 1 33.8 117 Z" fill="#F2E7CF"/>
+      <path d="M36 129.5 L164 129.5" fill="none" stroke="#CDBB96" stroke-width="4" stroke-linecap="butt"/>
+      <path d="M30 120 L36 126 M164 120 L170 126" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <!-- sinew torsion skein in an oxidised-bronze housing -->
+      <rect x="68" y="100" width="32" height="34" rx="4" fill="#B08A4E"/>
+      <path d="M70.5 126 L97.5 126 L97.5 131.5 L70.5 131.5 Z" fill="#7E5E30" stroke="none"/>
+      <rect x="68" y="100" width="32" height="34" rx="4" fill="none"/>
+      <circle cx="84" cy="118" r="12" fill="#CDBB96"/>
+      <path d="M84 118 m-7 0 a7 7 0 1 1 7 7 M84 118 m-3 0 a3 3 0 1 1 3 3" fill="none" stroke="#7E5E30" stroke-width="2.5"/>
+      <circle cx="72.5" cy="104.5" r="2" fill="#7E5E30" stroke="none"/>
+      <circle cx="95.5" cy="104.5" r="2" fill="#7E5E30" stroke="none"/>
+      <!-- black wheels with bone rims -->
+      <circle cx="44" cy="142" r="14" fill="#CDBB96"/>
+      <circle cx="44" cy="142" r="8.5" fill="#4B4248" stroke-width="3"/>
+      <circle cx="44" cy="142" r="3.5" fill="#B08A4E" stroke-width="2.5"/>
+      <circle cx="156" cy="142" r="14" fill="#CDBB96"/>
+      <circle cx="156" cy="142" r="8.5" fill="#4B4248" stroke-width="3"/>
+      <circle cx="156" cy="142" r="3.5" fill="#B08A4E" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="84 118" data-parent="mount">
+      <!-- femur throwing arm -->
+      <path d="M92 122 L34 96" fill="none" stroke-width="19"/>
+      <circle cx="98" cy="120" r="7" fill="#F2E7CF" stroke-width="3.5"/>
+      <circle cx="94" cy="129" r="7" fill="#F2E7CF" stroke-width="3.5"/>
+      <path d="M95 124 L34 96" fill="none" stroke="#F2E7CF" stroke-width="12"/>
+      <path d="M88 116 L40 94.5" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M68 111 L61 107.9 M52 104 L45 100.9" fill="none" stroke-width="15" stroke-linecap="butt"/>
+      <path d="M68 111 L61 107.9 M52 104 L45 100.9" fill="none" stroke="#B08A4E" stroke-width="9" stroke-linecap="butt"/>
+      <path d="M58 106.5 L50 103" fill="none" stroke-width="16" stroke-linecap="butt"/>
+      <path d="M58 106.5 L50 103" fill="none" class="pe-team-s" stroke-width="10" stroke-linecap="butt"/>
+      <!-- ghost-fire glow -->
+      <circle cx="25" cy="76" r="22" fill="#E9E2FF" opacity="0.3" stroke="none"/>
+      <!-- lavender ghost flames -->
+      <path d="M12 82 Q5 70 12 60 Q15 67 19 67 Q17 55 26 46 Q28 56 32 58 Q36 52 36 47 Q45 62 37 82 Q26 88 12 82 Z" fill="#B9A8E8"/>
+      <path d="M17 80 Q13 71 18 65 Q20 70 23.5 70 Q23.5 61 28 56 Q31 64 33.5 66 Q36 73 32 80 Q25 84 17 80 Z" fill="#E9E2FF" stroke="none"/>
+      <!-- burning skull -->
+      <path d="M10 88 Q10 71 24 71 Q38 71 38 88 Q38 96 33 99 L33 104 L15 104 L15 99 Q10 96 10 88 Z" fill="#F2E7CF"/>
+      <path d="M30 73.5 Q35.5 77 35.5 88 Q35.5 95 30.5 97.5 L30.5 102 L26 102 Q32 92 32 84 Q32 77 30 73.5 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M10 88 Q10 71 24 71 Q38 71 38 88 Q38 96 33 99 L33 104 L15 104 L15 99 Q10 96 10 88 Z" fill="none"/>
+      <ellipse cx="18.5" cy="87" rx="4.2" ry="4.8" fill="#2A1B12" stroke="none"/>
+      <ellipse cx="29.5" cy="87" rx="4.2" ry="4.8" fill="#2A1B12" stroke="none"/>
+      <circle cx="18.5" cy="87.5" r="2.2" fill="#E9E2FF" stroke="none"/>
+      <circle cx="29.5" cy="87.5" r="2.2" fill="#E9E2FF" stroke="none"/>
+      <path d="M24 92.5 L22 96 L26 96 Z" fill="#2A1B12" stroke-width="1.5"/>
+      <path d="M20 100 L20 104 M24 100 L24 104 M28 100 L28 104" fill="none" stroke-width="2"/>
+      <!-- oxidised-bronze cup -->
+      <path d="M6 96 Q10 111 26 111 Q41 109 43 94 L37 96 Q35 104 24 105 Q13 104 11 96 Z" fill="#B08A4E"/>
+      <path d="M12 102 Q18 108 26 108 Q35 107 39 101" fill="none" stroke="#7E5E30" stroke-width="3"/>
+      <!-- axle cap -->
+      <circle cx="84" cy="118" r="6" fill="#B08A4E" stroke-width="3"/>
+      <circle cx="82.5" cy="116.5" r="1.8" fill="#F2E7CF" stroke="none"/>
+    </g>
+  </g>
+</svg>

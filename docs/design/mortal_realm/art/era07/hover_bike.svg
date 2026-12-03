@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Hover Bike – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       hoverbike rig: the hull floats about 18 world units up; jet glow flickers, rider leans,
+       the lance arm thrusts, the team scarf trails on a spring. -->
+  <g data-part="shadow" data-pivot="160 240" data-parent="none">
+    <ellipse cx="160" cy="240" rx="110" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="jet" data-pivot="96 204" data-parent="hull">
+      <!-- violet jet glow under the hull, flickers -->
+      <path d="M70 200 Q96 230 122 200 Z" fill="#A77BFF" stroke="none" opacity="0.75"/>
+      <path d="M82 202 Q96 220 110 202 Z" fill="#F2ECFF" stroke="none"/>
+      <path d="M196 200 Q222 230 248 200 Z" fill="#A77BFF" stroke="none" opacity="0.75"/>
+      <path d="M208 202 Q222 220 236 202 Z" fill="#F2ECFF" stroke="none"/>
+    </g>
+    <g data-part="rider" data-pivot="150 168" data-parent="hull">
+      <!-- rider crouched low: graphite suit, white helmet, team scarf -->
+      <path d="M126 170 L132 128 Q140 112 158 114 L170 118 Q178 124 174 138 L164 170 Z" fill="#3B4250"/>
+      <path d="M134 132 L170 128 L166 150 L132 152 Z" fill="#E6EAEE"/>
+      <path d="M150 98 Q150 76 170 74 Q190 76 190 96 Q188 110 170 112 Q152 110 150 98 Z" fill="#E6EAEE"/>
+      <path d="M168 88 L194 86 L192 100 L170 100 Z" fill="#2E2A4A"/>
+      <path d="M174 93 L190 92" fill="none" stroke="#A77BFF" stroke-width="3.5"/>
+      <path d="M154 84 Q168 74 186 78" fill="none" class="pe-team-s" stroke-width="5"/>
+    </g>
+    <g data-part="scarf" data-pivot="152 116" data-parent="rider">
+      <path d="M152 112 Q128 108 104 118 L108 126 Q130 120 150 122 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="hull" data-pivot="160 190">
+      <!-- sleek white hover bike with no wheels, graphite engine pods, team stripe and hexagon -->
+      <path d="M44 188 Q40 168 70 162 L150 156 Q210 150 266 164 Q300 172 302 186 Q298 200 262 202 L76 204 Q46 202 44 188 Z" fill="#E6EAEE"/>
+      <path d="M48 192 Q60 204 76 204 L262 202 Q294 200 300 188 Q260 194 160 194 Q90 194 48 192 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M44 188 Q40 168 70 162 L150 156 Q210 150 266 164 Q300 172 302 186 Q298 200 262 202 L76 204 Q46 202 44 188 Z" fill="none"/>
+      <path d="M64 178 L282 174" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M268.0 163.0 L275.8 167.5 L275.8 176.5 L268.0 181.0 L260.2 176.5 L260.2 167.5 Z" class="pe-team" stroke-width="2.5"/>
+      <path d="M66 196 L126 196 L124 208 L68 208 Z M192 194 L252 194 L250 206 L194 206 Z" fill="#3B4250"/>
+      <path d="M210 152 L232 140 L246 152" fill="#2E2A4A"/>
+      <path d="M58 170 L44 162 L40 176" fill="#3B4250" stroke-width="3"/>
+      <path d="M90 166 L140 162" fill="none" stroke="#F7F9FB" stroke-width="4"/>
+    </g>
+    <g data-part="lanceArm" data-pivot="168 128" data-parent="rider">
+      <!-- arm levelling an electro-lance -->
+      <path d="M168 128 L196 140" fill="none" stroke-width="15"/><path d="M168 128 L196 140" fill="none" stroke="#3B4250" stroke-width="9"/>
+      <path d="M180 146 L300 128" fill="none" stroke-width="9"/>
+      <path d="M180 146 L300 128" fill="none" stroke="#C9D3DC" stroke-width="5"/>
+      <path d="M292 124 L314 124 L300 136 Z" fill="#A77BFF" stroke-width="3"/>
+      <path d="M244 132 L250 144 M262 130 L268 142" fill="none" stroke="#A77BFF" stroke-width="3"/>
+      <circle cx="198" cy="141" r="7" fill="#262B35"/>
+    </g>
+  </g>
+</svg>

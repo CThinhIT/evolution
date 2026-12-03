@@ -29,10 +29,7 @@ void main() {
   });
 
   test('throws for an unknown stage', () {
-    expect(
-      () => prepareBattle(stageId: 'nowhere', difficultyId: 'normal'),
-      throwsA(isA<BattleSetupException>()),
-    );
+    expect(() => prepareBattle(stageId: 'nowhere', difficultyId: 'normal'), throwsA(isA<BattleSetupException>()));
   });
 
   test('throws for an unknown difficulty', () {

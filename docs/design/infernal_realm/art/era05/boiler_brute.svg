@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Boiler Brute (Quỷ Giáp Nồi Hơi) – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       Rig = biped_thrust (same parts as Hạ Giới steam_armor): huge ash-brown demon sealed in a riveted black-iron boiler
+       with a furnace door glowing in the belly and a brass tank on the back. Head = horned helmet with a smoking
+       stovepipe chimney, glowing visor slot and a tusked underbite. armFront = piston hammer that punches forward.
+       chimney = bent exhaust pipe off the back tank, puffing soul steam (sways on a spring). -->
+  <g data-part="shadow" data-pivot="164 304" data-parent="none">
+    <ellipse cx="164" cy="304" rx="100" ry="9" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="126 146" data-parent="body">
+      <!-- brawny ash-brown arm, iron bracer, iron gauntlet with a brass knuckle band -->
+      <path d="M126 146 Q104 164 110 200" fill="none" stroke-width="32"/>
+      <path d="M126 146 Q104 164 110 200" fill="none" stroke="#564A44" stroke-width="24"/>
+      <path d="M98 180 L122 180 L124 198 L96 198 Z" fill="#323036"/>
+      <circle cx="110" cy="210" r="15" fill="#323036"/>
+      <path d="M98 214 L122 214" fill="none" stroke="#8E6420" stroke-width="4"/>
+    </g>
+    <g data-part="chimney" data-pivot="112 112" data-parent="body">
+      <!-- bent exhaust pipe off the back tank: brass band, flared crown, ember lip, soul steam -->
+      <path d="M92 124 L70 124 Q60 124 60 114 L60 74" fill="none" stroke-width="22"/>
+      <path d="M92 124 L70 124 Q60 124 60 114 L60 74" fill="none" stroke="#323036" stroke-width="15"/>
+      <path d="M50 98 L70 98" fill="none" stroke-width="10"/>
+      <path d="M50 98 L70 98" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <path d="M44 76 L76 76 L72 62 L48 62 Z" fill="#4E4A52"/>
+      <path d="M45 71 L75 71" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <path d="M50 62 Q60 57 70 62" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M54 58 Q44 60 40 52 Q32 48 36 40 Q36 30 46 30 Q50 22 60 25 Q70 22 72 32 Q80 36 76 44 Q74 54 64 54 Q60 60 54 58 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M40 50 Q48 54 54 50 Q62 56 70 50 Q76 48 76 44 Q74 54 64 54 Q60 60 54 58 Q44 60 40 52 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M54 58 Q44 60 40 52 Q32 48 36 40 Q36 30 46 30 Q50 22 60 25 Q70 22 72 32 Q80 36 76 44 Q74 54 64 54 Q60 60 54 58 Z" fill="none" stroke-width="3"/>
+      <circle cx="30" cy="26" r="4.5" fill="#E9E2FF" stroke-width="2.5"/>
+    </g>
+    <g data-part="legBack" data-pivot="134 236">
+      <path d="M134 236 L126 284" fill="none" stroke-width="42"/>
+      <path d="M134 236 L126 284" fill="none" stroke="#323036" stroke-width="34"/>
+      <circle cx="130" cy="260" r="9" fill="#8E6420" stroke-width="3"/>
+      <path d="M100 304 Q96 282 118 280 L146 282 Q154 292 150 304 Z" fill="#232126"/>
+      <path d="M108 284 L146 286" fill="none" stroke="#8E6420" stroke-width="4"/>
+    </g>
+    <g data-part="legFront" data-pivot="184 236">
+      <path d="M184 236 L192 284" fill="none" stroke-width="42"/>
+      <path d="M184 236 L192 284" fill="none" stroke="#4E4A52" stroke-width="34"/>
+      <path d="M196 246 L202 278" fill="none" stroke="#323036" stroke-width="6"/>
+      <circle cx="188" cy="260" r="11" fill="#C9912C" stroke-width="3"/>
+      <circle cx="188" cy="260" r="3" fill="#2A1B12" stroke="none"/>
+      <path d="M170 304 Q168 282 190 280 L218 282 Q232 290 226 304 Z" fill="#323036"/>
+      <path d="M176 284 L216 285" fill="none" stroke="#C9912C" stroke-width="4"/>
+      <path d="M214 294 L214 294 M222 296 L222 296" fill="none" stroke="#C9912C" stroke-width="5"/>
+    </g>
+    <g data-part="body" data-pivot="160 240">
+      <!-- brass tank on the back, fed by a pipe to the helmet -->
+      <path d="M80 120 Q80 104 96 104 L120 104 L120 216 L96 216 Q80 216 80 200 Z" fill="#C9912C"/>
+      <path d="M82 116 Q84 106 92 105 L92 214 Q83 212 82 202 Z" fill="#8E6420" stroke="none"/>
+      <path d="M80 120 Q80 104 96 104 L120 104 L120 216 L96 216 Q80 216 80 200 Z" fill="none"/>
+      <path d="M81 138 L119 138 M81 186 L119 186" fill="none" stroke="#8E6420" stroke-width="5"/>
+      <!-- chubby riveted black-iron boiler torso -->
+      <path d="M104 156 Q102 108 160 106 Q218 108 218 156 L214 236 Q160 254 108 236 Z" fill="#4E4A52"/>
+      <path d="M190 110 Q218 116 218 156 L214 236 Q202 242 190 244 Z" fill="#323036" stroke="none"/>
+      <path d="M104 156 Q102 108 160 106 Q218 108 218 156 L214 236 Q160 254 108 236 Z" fill="none"/>
+      <path d="M114 134 Q122 118 142 114" fill="none" stroke="#7A7580" stroke-width="5"/>
+      <!-- wide team band across the chest -->
+      <path d="M103 158 L219 158 L218 184 L104 184 Z" class="pe-team"/>
+      <path d="M106 178 L216 178" fill="none" class="pe-team-ds" stroke-width="4"/>
+      <path d="M104 156 Q102 108 160 106 Q218 108 218 156 L214 236 Q160 254 108 236 Z" fill="none"/>
+      <!-- bone-white pressure gauge -->
+      <circle cx="132" cy="138" r="11" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M132 138 L138 132" fill="none" stroke-width="2.5"/>
+      <!-- furnace door glowing in the belly: brass ring, grate bars -->
+      <circle cx="160" cy="205" r="25" fill="#FF8A2B" opacity="0.3" stroke="none"/>
+      <circle cx="160" cy="205" r="18" fill="#C9912C"/>
+      <circle cx="160" cy="205" r="12" fill="#FF8A2B" stroke-width="3"/>
+      <circle cx="160" cy="206" r="6.5" fill="#FFD27A" stroke="none"/>
+      <path d="M154 194 L154 216 M160 193 L160 217 M166 194 L166 216" fill="none" stroke-width="2.5"/>
+      <path d="M160 187 L160 187 M178 205 L178 205 M142 205 L142 205" fill="none" stroke="#8E6420" stroke-width="4"/>
+      <!-- rivets -->
+      <path d="M124 196 L124 196 M122 216 L122 216 M200 196 L200 196 M198 216 L198 216 M178 122 L178 122 M200 134 L200 134" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <!-- team belt with a brass buckle -->
+      <path d="M106 224 L216 224 L216 242 L106 242 Z" class="pe-team"/>
+      <path d="M150 220 L172 220 L172 246 L150 246 Z" fill="#C9912C"/>
+      <path d="M156 226 L166 226 L166 240 L156 240 Z" fill="#8E6420" stroke-width="3"/>
+      <!-- black-iron hip plates -->
+      <path d="M106 242 L216 242 L222 266 L100 266 Z" fill="#323036"/>
+      <path d="M140 243 L138 266 M180 243 L182 266" fill="none" stroke-width="3"/>
+      <path d="M118 254 L118 254 M160 255 L160 255 M202 254 L202 254" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <!-- brass feed pipe to the helmet -->
+      <path d="M104 120 Q110 98 132 94" fill="none" stroke-width="10"/>
+      <path d="M104 120 Q110 98 132 94" fill="none" stroke="#C9912C" stroke-width="5"/>
+    </g>
+    <g data-part="head" data-pivot="162 116" data-parent="body">
+      <!-- far horn peeking from behind the helmet -->
+      <path d="M140 64 Q124 58 116 44 Q110 34 114 24 Q100 34 104 52 Q110 70 132 80 Z" fill="#CDBB96"/>
+      <!-- stovepipe chimney rising out of the helmet: team hat band, flared crown, soul steam -->
+      <path d="M150 70 L152 34 L176 34 L178 70 Z" fill="#4E4A52"/>
+      <path d="M168 36 L176 36 L178 68 L170 68 Z" fill="#323036" stroke="none"/>
+      <path d="M150 70 L152 34 L176 34 L178 70 Z" fill="none"/>
+      <path d="M151.8 37 L176.2 37 L176.9 51 L151.1 51 Z" class="pe-team"/>
+      <path d="M144 34 L184 34 L180 22 L148 22 Z" fill="#323036"/>
+      <path d="M146 29 L182 29" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <path d="M151 22 Q164 17 177 22" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M150 21 Q140 23 136 18 Q126 18 126 11 Q127 4 137 5 Q143 0 153 3 Q163 2 165 9 Q169 17 159 19 Q156 23 150 21 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M128 14 Q134 18 140 15 Q148 19 156 16 Q164 16 166 12 Q169 17 159 19 Q156 23 150 21 Q140 23 136 18 Q128 18 127 13 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M150 21 Q140 23 136 18 Q126 18 126 11 Q127 4 137 5 Q143 0 153 3 Q163 2 165 9 Q169 17 159 19 Q156 23 150 21 Z" fill="none" stroke-width="3"/>
+      <circle cx="117" cy="9" r="4" fill="#E9E2FF" stroke-width="2.5"/>
+      <!-- tusked ash-brown underbite below the helmet -->
+      <path d="M138 96 Q136 126 162 130 L184 130 Q208 126 206 96 Z" fill="#7A6A62"/>
+      <path d="M139 106 Q142 126 162 130 L154 130 Q138 126 139 106 Z" fill="#564A44" stroke="none"/>
+      <path d="M138 96 Q136 126 162 130 L184 130 Q208 126 206 96 Z" fill="none"/>
+      <path d="M160 118 Q182 122 202 112" fill="none" stroke-width="3.5"/>
+      <!-- riveted iron dome helmet with a brass rim -->
+      <path d="M124 100 Q122 54 164 52 Q206 54 206 100 Q186 108 164 108 Q142 108 124 100 Z" fill="#4E4A52"/>
+      <path d="M186 58 Q206 66 206 100 Q198 104 188 106 Z" fill="#323036" stroke="none"/>
+      <path d="M124 100 Q122 54 164 52 Q206 54 206 100 Q186 108 164 108 Q142 108 124 100 Z" fill="none"/>
+      <path d="M132 82 Q134 68 142 62" fill="none" stroke="#7A7580" stroke-width="4"/>
+      <path d="M124 100 Q142 108 164 108 Q186 108 206 100" fill="none" stroke-width="10"/>
+      <path d="M124 100 Q142 108 164 108 Q186 108 206 100" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <path d="M134 88 L134 88 M140 66 L140 66 M192 62 L192 62" fill="none" stroke="#2A1B12" stroke-width="5"/>
+      <!-- visor slot with burning eyes -->
+      <path d="M150 78 Q172 72 196 73 L196 89 Q172 88 152 94 Z" fill="#232126"/>
+      <circle cx="165" cy="85" r="9" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <circle cx="186" cy="82" r="9" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <path d="M158 87 Q165 81 172 84 Q166 90 160 90 Z" fill="#FFD27A" stroke-width="2"/>
+      <path d="M180 83 Q187 78 193 80 Q188 87 182 87 Z" fill="#FFD27A" stroke-width="2"/>
+      <!-- bone tusks over the brim -->
+      <path d="M170 122 L174 104 L180 121 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M190 118 L196 101 L200 115 Z" fill="#F2E7CF" stroke-width="3"/>
+      <!-- near horn sweeping forward and up -->
+      <path d="M198 70 Q214 64 222 52 Q228 42 226 30 Q240 42 236 60 Q228 80 206 90 Z" fill="#F2E7CF"/>
+      <path d="M206 86 Q226 74 234 58 L236 60 Q228 80 206 90 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M212 66 L218 72 M222 54 L229 58" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M198 70 Q214 64 222 52 Q228 42 226 30 Q240 42 236 60 Q228 80 206 90 Z" fill="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="206 152" data-parent="body">
+      <!-- ash-brown upper arm into an iron bracer and a brass piston that drives the hammer -->
+      <path d="M206 152 L220 190" fill="none" stroke-width="32"/>
+      <path d="M206 152 L220 190" fill="none" stroke="#7A6A62" stroke-width="24"/>
+      <path d="M216 188 L236 200" fill="none" stroke-width="30"/>
+      <path d="M216 188 L236 200" fill="none" stroke="#323036" stroke-width="22"/>
+      <path d="M238 197 L254 200 M234 207 L252 212" fill="none" stroke-width="9"/>
+      <path d="M238 197 L254 200 M234 207 L252 212" fill="none" stroke="#7A7580" stroke-width="4"/>
+      <path d="M226 194 L242 203" fill="none" stroke-width="26"/>
+      <path d="M226 194 L242 203" fill="none" stroke="#C9912C" stroke-width="19"/>
+      <path d="M235 189 L228 202 M244 195 L237 208" fill="none" stroke="#8E6420" stroke-width="3"/>
+      <!-- the hammer head: black-iron block with a brass band and studded face -->
+      <path d="M256 178 L278 178 Q287 178 287 187 L287 221 Q287 230 278 230 L256 230 Q247 230 247 221 L247 187 Q247 178 256 178 Z" fill="#4E4A52"/>
+      <path d="M274 179 L278 179 Q286 179 286 187 L286 221 Q286 229 278 229 L274 229 Z" fill="#323036" stroke="none"/>
+      <path d="M256 178 L278 178 Q287 178 287 187 L287 221 Q287 230 278 230 L256 230 Q247 230 247 221 L247 187 Q247 178 256 178 Z" fill="none"/>
+      <path d="M256 178 L266 178 L266 230 L256 230 Z" fill="#C9912C" stroke-width="3"/>
+      <path d="M279 190 L279 190 M279 204 L279 204 M279 218 L279 218" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <!-- a hiss of soul steam from the piston -->
+      <path d="M232 184 Q224 184 224 177 Q224 170 232 170 Q236 164 244 167 Q251 168 250 175 Q252 182 244 183 Q238 187 232 184 Z" fill="#E9E2FF" stroke-width="3"/>
+      <!-- riveted shoulder plate -->
+      <circle cx="206" cy="152" r="23" fill="#4E4A52"/>
+      <path d="M210 130 Q228 136 229 154 Q226 170 210 175 Q222 162 222 152 Q222 140 210 130 Z" fill="#323036" stroke="none"/>
+      <circle cx="206" cy="152" r="23" fill="none"/>
+      <circle cx="206" cy="152" r="14" fill="none" stroke="#323036" stroke-width="3"/>
+      <path d="M192 144 Q197 135 208 134" fill="none" stroke="#7A7580" stroke-width="4"/>
+      <circle cx="206" cy="152" r="5" fill="#C9912C" stroke-width="2.5"/>
+      <path d="M206 138 L206 138 M220 152 L220 152 M206 166 L206 166 M192 152 L192 152" fill="none" stroke="#2A1B12" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

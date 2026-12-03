@@ -1,0 +1,181 @@
+{
+ "name": "horned_buggy",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    268,
+    18
+   ],
+   "offset": [
+    26,
+    231
+   ]
+  },
+  {
+   "name": "antenna",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    44,
+    150
+   ],
+   "rect": [
+    272,
+    2,
+    47,
+    132
+   ],
+   "offset": [
+    19,
+    21
+   ]
+  },
+  {
+   "name": "driver",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    178,
+    150
+   ],
+   "rect": [
+    321,
+    2,
+    68,
+    104
+   ],
+   "offset": [
+    150,
+    48
+   ]
+  },
+  {
+   "name": "gunner",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    112,
+    150
+   ],
+   "rect": [
+    391,
+    2,
+    98,
+    136
+   ],
+   "offset": [
+    60,
+    18
+   ]
+  },
+  {
+   "name": "wheelBack",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    78,
+    210
+   ],
+   "rect": [
+    491,
+    2,
+    66,
+    66
+   ],
+   "offset": [
+    45,
+    177
+   ]
+  },
+  {
+   "name": "wheelFront",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    246,
+    210
+   ],
+   "rect": [
+    559,
+    2,
+    66,
+    66
+   ],
+   "offset": [
+    213,
+    177
+   ]
+  },
+  {
+   "name": "hull",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    200
+   ],
+   "rect": [
+    627,
+    2,
+    312,
+    113
+   ],
+   "offset": [
+    6,
+    99
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    126,
+    104
+   ],
+   "rect": [
+    2,
+    140,
+    141,
+    46
+   ],
+   "offset": [
+    108,
+    74
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "weapon",
+   "detached": false,
+   "pivot": [
+    250,
+    94
+   ],
+   "rect": [
+    145,
+    140,
+    32,
+    30
+   ],
+   "offset": [
+    246,
+    80
+   ],
+   "restAlpha": 0
+  }
+ ]
+}

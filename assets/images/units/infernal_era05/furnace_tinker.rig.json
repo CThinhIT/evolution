@@ -1,0 +1,200 @@
+{
+ "name": "furnace_tinker",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    112,
+    14
+   ],
+   "offset": [
+    72,
+    233
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    112,
+    110
+   ],
+   "rect": [
+    116,
+    2,
+    59,
+    80
+   ],
+   "offset": [
+    62,
+    82
+   ]
+  },
+  {
+   "name": "bag",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    100,
+    126
+   ],
+   "rect": [
+    177,
+    2,
+    36,
+    40
+   ],
+   "offset": [
+    83,
+    124
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    114,
+    170
+   ],
+   "rect": [
+    215,
+    2,
+    40,
+    80
+   ],
+   "offset": [
+    84,
+    160
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    138,
+    170
+   ],
+   "rect": [
+    257,
+    2,
+    46,
+    80
+   ],
+   "offset": [
+    128,
+    160
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    168
+   ],
+   "rect": [
+    305,
+    2,
+    66,
+    107
+   ],
+   "offset": [
+    96,
+    87
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    92
+   ],
+   "rect": [
+    373,
+    2,
+    81,
+    87
+   ],
+   "offset": [
+    89,
+    6
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    174,
+    104
+   ],
+   "rect": [
+    456,
+    2,
+    52,
+    61
+   ],
+   "offset": [
+    162,
+    61
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "weapon",
+   "detached": false,
+   "pivot": [
+    212,
+    98
+   ],
+   "rect": [
+    510,
+    2,
+    26,
+    26
+   ],
+   "offset": [
+    208,
+    86
+   ],
+   "restAlpha": 0
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    140,
+    106
+   ],
+   "rect": [
+    538,
+    2,
+    53,
+    27
+   ],
+   "offset": [
+    131,
+    95
+   ]
+  }
+ ]
+}

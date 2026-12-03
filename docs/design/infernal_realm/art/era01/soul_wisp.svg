@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Soul Wisp (Ma Trơi) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = drone: it floats (only the shadow touches the ground). tail (smoke trail, springy),
+       ring (ghost-fire ring under it), body (flame ghost), arm (bone lantern), flash (hidden at rest). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="40" ry="6" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="tail" data-pivot="110 158" data-parent="body">
+      <!-- smoky ghost tail trailing behind -->
+      <path d="M112 156 Q84 166 72 194 Q90 186 98 198 Q100 180 120 168 Z" fill="#B9A8E8"/>
+      <path d="M100 172 Q88 180 84 190 Q92 186 96 190 Q98 180 106 174 Z" fill="#E9E2FF" stroke="none"/>
+    </g>
+    <g data-part="ring" data-pivot="126 182" data-parent="body">
+      <!-- cold ghost-fire ring it floats on -->
+      <ellipse cx="126" cy="182" rx="36" ry="9" fill="none" stroke="#8E7BC9" stroke-width="10"/>
+      <ellipse cx="126" cy="182" rx="36" ry="9" fill="none" stroke="#E9E2FF" stroke-width="5"/>
+      <path d="M100 180 Q98 170 104 164 Q106 172 110 174 M146 178 Q146 168 152 164 Q152 172 156 176" fill="none" stroke="#B9A8E8" stroke-width="4"/>
+    </g>
+    <g data-part="body" data-pivot="126 150">
+      <!-- flame-shaped ghost, tip curling back -->
+      <path d="M96 146 Q94 114 114 98 Q120 86 110 66 Q134 74 142 92 Q162 106 160 140 Q160 170 128 172 Q98 170 96 146 Z" fill="#E9E2FF"/>
+      <path d="M98 152 Q106 170 128 172 Q156 170 160 148 Q146 162 128 162 Q110 162 98 152 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M110 66 Q122 76 124 92 Q116 84 112 94 Q114 80 110 66 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M96 146 Q94 114 114 98 Q120 86 110 66 Q134 74 142 92 Q162 106 160 140 Q160 170 128 172 Q98 170 96 146 Z" fill="none"/>
+      <!-- hollow eyes and a small round mouth -->
+      <ellipse cx="136" cy="124" rx="6" ry="8.5" fill="#2E2A4A"/>
+      <ellipse cx="152" cy="122" rx="6" ry="9" fill="#2E2A4A"/>
+      <circle cx="137" cy="121" r="2" fill="#FFFFFF" stroke="none"/>
+      <circle cx="153" cy="119" r="2" fill="#FFFFFF" stroke="none"/>
+      <ellipse cx="148" cy="144" rx="4.5" ry="5.5" fill="#2E2A4A" stroke-width="2.5"/>
+      <!-- team wisp-ribbon tied round its waist -->
+      <path d="M98 152 Q128 162 158 150 L157 158 Q128 170 100 160 Z" class="pe-team"/>
+      <path d="M102 156 Q92 166 86 172 L94 174 Q98 166 106 160 Z" class="pe-team-d" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="150 148" data-parent="body">
+      <!-- wispy arm holding a bone lantern -->
+      <path d="M150 148 Q166 152 176 146" fill="none" stroke-width="12"/>
+      <path d="M150 148 Q166 152 176 146" fill="none" stroke="#E9E2FF" stroke-width="7"/>
+      <circle cx="178" cy="146" r="6" fill="#E9E2FF"/>
+      <path d="M182 146 L184 156" fill="none" stroke-width="3"/>
+      <circle cx="186" cy="168" r="16" fill="#E9E2FF" opacity="0.35" stroke="none"/>
+      <path d="M176 156 L196 156 L198 160 L196 180 L176 180 L174 160 Z" fill="#C9912C"/>
+      <path d="M179 160 L193 160 L193 176 L179 176 Z" fill="#E9E2FF" stroke-width="2.5"/>
+      <path d="M186 162 Q182 168 186 174 Q190 168 186 162 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M174 156 L198 156 L194 150 L178 150 Z" class="pe-team-d" stroke-width="2.5"/>
+      <path d="M176 180 L196 180 L192 186 L180 186 Z" fill="#8E6420" stroke-width="2.5"/>
+      <path d="M194 158 Q206 162 204 176" fill="none" class="pe-team-s" stroke-width="4"/>
+    </g>
+    <g data-part="flash" data-pivot="206 168" data-parent="arm" data-rest-alpha="0">
+      <path d="M204 168 L212 158 L215 165 L225 160 L218 168 L226 175 L215 172 L212 179 L209 171 Z" fill="#F2ECFF" stroke="#8E7BC9" stroke-width="3"/>
+      <circle cx="213" cy="168" r="4" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

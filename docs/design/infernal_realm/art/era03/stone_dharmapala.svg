@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Stone Dharmapala (Hộ Pháp Đá) – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       Rig = biped_shield: armBack (stone pestle mace raised behind, the weapon that swings down),
+       cape (team scarf ends hanging at the back), chunky stone legs, pot-bellied stone body,
+       fierce temple-guardian head with fire-lit eyes, armFront (stone shield carved with a demon face). -->
+  <g data-part="shadow" data-pivot="166 304" data-parent="none">
+    <ellipse cx="166" cy="304" rx="96" ry="9" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="124 140" data-parent="body">
+      <!-- stone pestle mace held up behind -->
+      <path d="M100 128 L95 74" fill="none" stroke-width="14"/>
+      <path d="M100 128 L95 74" fill="none" stroke="#7E7970" stroke-width="7"/>
+      <path d="M77 44 Q76 16 96 15 Q116 16 115 44 L112 70 Q96 80 80 70 Z" fill="#A8A39A"/>
+      <path d="M104 18 Q115 22 115 44 L112 70 Q106 74 100 75 Q108 48 104 18 Z" fill="#7E7970" stroke="none"/>
+      <path d="M77 44 Q76 16 96 15 Q116 16 115 44 L112 70 Q96 80 80 70 Z" fill="none"/>
+      <path d="M78 36 Q96 42 115 36 M79 56 Q96 62 114 56" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <path d="M84 28 Q86 22 92 20" fill="none" stroke="#C9C4B8" stroke-width="4"/>
+      <path d="M92 30 L99 40 L94 48 L100 58" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <path d="M92 30 L99 40" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <!-- team ribbon tied under the head -->
+      <path d="M84 76 Q96 82 110 76 L110 84 Q96 90 84 84 Z" class="pe-team" stroke-width="3"/>
+      <path d="M90 84 Q82 96 72 98 Q80 90 84 82 Z" class="pe-team-d" stroke-width="3"/>
+      <!-- stone arm with a carved bracelet -->
+      <path d="M124 140 Q100 152 96 130" fill="none" stroke-width="30"/>
+      <path d="M124 140 Q100 152 96 130" fill="none" stroke="#7E7970" stroke-width="22"/>
+      <path d="M86 134 L110 138" fill="none" stroke="#5E5A54" stroke-width="5"/>
+      <circle cx="97" cy="124" r="13" fill="#7E7970"/>
+      <path d="M90 118 L102 115 M90 126 L104 123" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="cape" data-pivot="104 128" data-parent="body">
+      <!-- team scarf ends hanging down the back -->
+      <path d="M108 118 Q80 186 86 272 L100 258 L110 276 L122 260 L136 272 L150 136 Z" class="pe-team-d"/>
+      <path d="M100 160 Q92 210 98 254" fill="none" class="pe-team-s" stroke-width="5"/>
+    </g>
+    <!-- chunky stone legs and boots -->
+    <g data-part="legBack" data-pivot="124 236">
+      <path d="M124 236 L116 284" fill="none" stroke-width="42"/>
+      <path d="M124 236 L116 284" fill="none" stroke="#7E7970" stroke-width="34"/>
+      <path d="M98 262 L134 266" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <path d="M88 302 Q86 282 104 282 L132 284 Q146 292 140 302 Z" fill="#5E5A54"/>
+      <path d="M110 286 L111 296" fill="none" stroke="#2A1B12" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 236">
+      <path d="M176 236 L188 284" fill="none" stroke-width="42"/>
+      <path d="M176 236 L188 284" fill="none" stroke="#A8A39A" stroke-width="34"/>
+      <path d="M170 266 L206 260" fill="none" stroke="#7E7970" stroke-width="3"/>
+      <circle cx="183" cy="250" r="12" fill="#C9C4B8" stroke-width="3"/>
+      <path d="M179 250 Q183 245 187 250 Q183 255 180 252" fill="none" stroke="#5E5A54" stroke-width="2.5"/>
+      <path d="M166 302 Q164 282 186 282 L212 284 Q228 290 222 302 Z" fill="#7E7970"/>
+      <path d="M202 286 L203 296" fill="none" stroke="#2A1B12" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="160 236">
+      <!-- stone spikes on the back shoulder -->
+      <path d="M110 120 L104 102 L120 112 L122 94 L134 110" fill="#C9C4B8" stroke-width="3"/>
+      <!-- pot-bellied stone torso -->
+      <path d="M102 146 Q98 112 130 106 L188 106 Q218 112 216 144 L212 238 Q160 254 108 238 Z" fill="#A8A39A"/>
+      <path d="M106 200 Q160 214 214 198 L212 238 Q160 254 108 238 Z" fill="#7E7970" stroke="none"/>
+      <path d="M102 146 Q98 112 130 106 L188 106 Q218 112 216 144 L212 238 Q160 254 108 238 Z" fill="none"/>
+      <!-- carved chest plate, a glowing crack -->
+      <path d="M114 176 Q134 190 160 186" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <path d="M118 196 Q140 206 162 202" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <path d="M126 158 L134 168 L128 176 L136 184" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <path d="M126 158 L134 168" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <!-- team scarf knotted over the shoulders -->
+      <path d="M102 152 Q96 110 130 104 L190 104 Q212 108 216 130 Q190 150 160 154 Q134 156 116 150 Z" class="pe-team"/>
+      <path d="M104 132 Q146 146 214 124" fill="none" class="pe-team-ds" stroke-width="4"/>
+      <path d="M116 150 Q134 156 160 154 Q190 150 216 130 L216 138 Q190 160 160 162 Q132 162 114 156 Z" class="pe-team-d"/>
+      <circle cx="142" cy="152" r="9" class="pe-team-d"/>
+      <path d="M138 160 Q132 176 136 190 L144 180 L150 188 Q148 172 146 160 Z" class="pe-team"/>
+      <!-- carved stone kilt -->
+      <path d="M106 232 L214 232 L216 264 Q160 274 104 264 Z" fill="#8C877E"/>
+      <path d="M124 236 L122 266 M142 236 L141 268 M160 236 L160 269 M178 236 L179 268 M196 236 L198 266" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <!-- wide team belt with a carved stone boss -->
+      <rect x="102" y="210" width="116" height="24" rx="8" class="pe-team"/>
+      <path d="M110 222 L212 222" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <circle cx="150" cy="222" r="14" fill="#C9C4B8"/>
+      <circle cx="150" cy="222" r="6" fill="#7E7970" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="158 130" data-parent="body">
+      <!-- team helm ribbons streaming back -->
+      <path d="M132 70 Q102 72 86 98 Q102 92 112 94 Q100 108 100 126 Q118 104 134 88 Z" class="pe-team"/>
+      <path d="M128 76 Q108 82 96 96" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- stubby horns and a flame crest behind the helm -->
+      <path d="M142 52 Q128 40 132 22 Q144 36 156 44 Z" fill="#8C877E"/>
+      <path d="M158 44 Q154 26 164 14 Q166 26 172 28 Q172 12 183 6 Q180 26 186 42 Z" fill="#C9C4B8"/>
+      <path d="M192 48 Q198 26 218 18 Q212 36 206 54 Z" fill="#A8A39A"/>
+      <!-- stone helm dome -->
+      <path d="M128 90 Q122 44 168 40 Q214 42 216 88 Z" fill="#6F6A63"/>
+      <path d="M138 78 Q138 56 158 50" fill="none" stroke="#8C877E" stroke-width="5"/>
+      <!-- broad fierce face, turned three-quarters -->
+      <path d="M136 96 Q136 80 152 80 L200 80 Q216 82 216 100 Q220 124 208 136 Q194 146 176 146 Q150 146 142 130 Z" fill="#A8A39A"/>
+      <path d="M140 122 Q156 136 178 136 Q202 136 214 122 Q214 134 206 140 Q194 146 176 146 Q150 146 142 130 Z" fill="#7E7970" stroke="none"/>
+      <path d="M136 96 Q136 80 152 80 L200 80 Q216 82 216 100 Q220 124 208 136 Q194 146 176 146 Q150 146 142 130 Z" fill="none"/>
+      <!-- helm rim with a gold jewel -->
+      <path d="M128 88 Q172 74 217 84 L217 93 Q172 83 130 97 Z" fill="#5E5A54"/>
+      <circle cx="174" cy="66" r="7" fill="#D9A441" stroke-width="3"/>
+      <!-- long temple-statue ear lobe -->
+      <path d="M146 98 Q130 96 130 110 Q130 130 139 134 Q149 132 147 114 Z" fill="#A8A39A" stroke-width="3.5"/>
+      <path d="M140 104 Q137 114 140 124" fill="none" stroke="#7E7970" stroke-width="3"/>
+      <!-- curly stone beard -->
+      <path d="M146 130 Q148 148 158 150 Q162 157 170 155 Q176 161 184 157 Q192 161 198 155 Q206 155 208 147 Q214 140 212 130 Q200 146 182 148 Q160 148 146 130 Z" fill="#8C877E"/>
+      <path d="M160 146 Q163 142 166 146 M178 150 Q181 146 184 150 M196 148 Q199 144 202 148" fill="none" stroke="#5E5A54" stroke-width="2.5"/>
+      <!-- two fire-lit bulging eyes under angry brows -->
+      <circle cx="166" cy="105" r="12" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <circle cx="194" cy="103" r="13" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <circle cx="166" cy="105" r="8" fill="#FFD27A" stroke-width="3.5"/>
+      <circle cx="194" cy="103" r="9" fill="#FFD27A" stroke-width="3.5"/>
+      <circle cx="169" cy="106" r="3.4" fill="#2A1B12" stroke="none"/>
+      <circle cx="197" cy="104" r="3.6" fill="#2A1B12" stroke="none"/>
+      <path d="M150 95 Q160 86 179 99 L177 104 Q162 96 152 100 Z" fill="#7E7970" stroke-width="3.5"/>
+      <path d="M182 99 Q198 84 216 90 L214 97 Q198 92 184 104 Z" fill="#7E7970" stroke-width="3.5"/>
+      <!-- bulbous nose -->
+      <path d="M178 112 Q188 107 197 113 Q203 121 195 125 Q187 128 181 124 Q174 119 178 112 Z" fill="#A8A39A" stroke-width="3.5"/>
+      <circle cx="186" cy="122" r="2.2" fill="#2A1B12" stroke="none"/>
+      <circle cx="194" cy="121" r="2.2" fill="#2A1B12" stroke="none"/>
+      <!-- snarling mouth with tusks -->
+      <path d="M160 129 Q184 137 210 127 Q210 143 186 145 Q164 143 160 129 Z" fill="#2E2A33" stroke-width="3.5"/>
+      <path d="M164 131 L168 137 L173 132 L178 138 L183 133 L188 138 L193 132 L198 137 L203 131 L208 129" fill="#E6E1D4" stroke-width="2"/>
+      <path d="M166 143 L163 126 L173 141 Z M204 142 L209 124 L211 139 Z" fill="#E6E1D4" stroke-width="2.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="196 150" data-parent="body">
+      <!-- stone spikes along the shield edge -->
+      <path d="M257 160 L272 168 L257 176 M257 198 L272 206 L257 214 M257 236 L272 244 L257 252" fill="#C9C4B8" stroke-width="3"/>
+      <!-- stone shield: team bands, carved demon face with fire-lit eyes -->
+      <path d="M166 168 Q166 146 190 146 L234 146 Q258 146 258 168 L258 290 Q212 298 168 290 Z" fill="#A8A39A"/>
+      <path d="M240 148 Q258 150 258 168 L258 290 Q250 292 240 293 Z" fill="#7E7970" stroke="none"/>
+      <path d="M166 168 Q166 146 190 146 L234 146 Q258 146 258 168 L258 290 Q212 298 168 290 Z" fill="none"/>
+      <path d="M167 156 L257 156 L257 174 L167 174 Z" class="pe-team" stroke-width="3"/>
+      <path d="M167 264 L257 264 L257 282 L167 282 Z" class="pe-team" stroke-width="3"/>
+      <!-- demon face relief -->
+      <path d="M190 202 Q178 188 184 174 Q192 186 202 192 Z M238 202 Q250 188 244 174 Q236 186 226 192 Z" fill="#C9C4B8" stroke-width="3"/>
+      <path d="M186 218 Q186 188 214 188 Q242 188 242 218 Q242 254 214 258 Q186 254 186 218 Z" fill="#C9C4B8" stroke-width="3.5"/>
+      <path d="M190 232 Q214 246 238 232 Q236 254 214 258 Q192 254 190 232 Z" fill="#A8A39A" stroke="none"/>
+      <path d="M186 218 Q186 188 214 188 Q242 188 242 218 Q242 254 214 258 Q186 254 186 218 Z" fill="none" stroke-width="3.5"/>
+      <circle cx="203" cy="212" r="9" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <circle cx="226" cy="212" r="9" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <circle cx="203" cy="212" r="5.5" fill="#FFD27A" stroke-width="3"/>
+      <circle cx="226" cy="212" r="5.5" fill="#FFD27A" stroke-width="3"/>
+      <path d="M194 204 L210 208 M219 208 L235 204" fill="none" stroke-width="4.5"/>
+      <path d="M210 222 Q214 228 219 222" fill="none" stroke-width="3"/>
+      <path d="M196 234 Q214 242 232 234 Q230 250 214 251 Q198 250 196 234 Z" fill="#2E2A33" stroke-width="3"/>
+      <path d="M201 237 L204 244 L208 239 M220 239 L224 244 L227 237" fill="#E6E1D4" stroke-width="2"/>
+      <!-- stone studs and a chip -->
+      <circle cx="178" cy="186" r="4" fill="#7E7970" stroke-width="2.5"/>
+      <circle cx="250" cy="186" r="4" fill="#7E7970" stroke-width="2.5"/>
+      <circle cx="180" cy="254" r="4" fill="#7E7970" stroke-width="2.5"/>
+      <circle cx="248" cy="254" r="4" fill="#7E7970" stroke-width="2.5"/>
+      <path d="M249 218 L243 226 L249 234" fill="none" stroke="#5E5A54" stroke-width="3"/>
+      <!-- stone fist gripping the edge -->
+      <circle cx="170" cy="214" r="13" fill="#A8A39A"/>
+      <path d="M164 208 L176 208 M164 216 L177 216" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

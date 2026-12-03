@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Sapper – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_swing rig: the entrenching spade (weapon) rides on the near arm. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="56" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="112 110" data-parent="body">
+      <path d="M112 110 Q98 130 106 150" fill="none" stroke-width="18"/>
+      <path d="M112 110 Q98 130 106 150" fill="none" stroke="#8E7F55" stroke-width="11"/>
+      <path d="M99 134 L111 137" fill="none" class="pe-team-ds" stroke-width="6"/>
+      <circle cx="107" cy="154" r="8" fill="#C47F55"/>
+    </g>
+    <!-- khaki trousers, puttee wraps, hobnailed boots -->
+    <g data-part="legBack" data-pivot="116 170">
+      <path d="M116 170 L106 226" fill="none" stroke-width="20"/>
+      <path d="M116 170 L106 226" fill="none" stroke="#8E7F55" stroke-width="13"/>
+      <path d="M100 198 L115 200 L111 228 L98 226 Z" fill="#A99868"/>
+      <path d="M100 206 L114 209 M99 214 L113 217" fill="none" stroke="#8E7F55" stroke-width="2.5"/>
+      <path d="M88 238 Q88 228 100 228 L114 230 Q118 236 116 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 170">
+      <path d="M138 170 L148 226" fill="none" stroke-width="20"/>
+      <path d="M138 170 L148 226" fill="none" stroke="#B8A77A" stroke-width="13"/>
+      <path d="M140 198 L155 196 L158 226 L144 228 Z" fill="#CFC29A"/>
+      <path d="M141 206 L156 204 M142 214 L157 212" fill="none" stroke="#8E7F55" stroke-width="2.5"/>
+      <path d="M140 238 Q140 228 152 228 L166 230 Q172 236 168 238 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="128 168">
+      <!-- sandbag slung on the far hip -->
+      <path d="M92 148 Q90 136 102 136 L116 138 Q122 150 116 162 L98 162 Q90 158 92 148 Z" fill="#CDB98A"/>
+      <path d="M98 142 Q106 146 114 142" fill="none" stroke="#A99868" stroke-width="2.5"/>
+      <!-- khaki tunic with rolled sleeves and a chest pocket -->
+      <path d="M104 110 Q104 96 118 96 L140 96 Q152 98 152 112 L150 168 L106 168 Z" fill="#B8A77A"/>
+      <path d="M140 98 Q152 100 152 112 L150 168 L138 168 Z" fill="#8E7F55" stroke="none"/>
+      <path d="M104 110 Q104 96 118 96 L140 96 Q152 98 152 112 L150 168 L106 168 Z" fill="none"/>
+      <path d="M112 116 L126 116 L126 132 L112 132 Z" fill="#A99868" stroke-width="2.5"/>
+      <path d="M112 121 L126 121" fill="none" stroke-width="2.5"/>
+      <!-- leather webbing strap -->
+      <path d="M110 100 L148 156" fill="none" stroke-width="9"/>
+      <path d="M110 100 L148 156" fill="none" stroke="#8E5B34" stroke-width="5"/>
+      <!-- team neckerchief -->
+      <path d="M114 96 L146 96 L134 114 Z" class="pe-team"/>
+      <!-- belt with a brass cog buckle -->
+      <path d="M104 154 L152 154 L152 166 L104 166 Z" fill="#6A4124"/>
+      <circle cx="128" cy="160" r="8" fill="#C9A24A" stroke-width="2.5"/>
+      <path d="M128 149 L128 152 M128 168 L128 171 M117 160 L120 160 M136 160 L139 160 M120 152 L122 154 M134 166 L136 168 M136 152 L134 154 M122 166 L120 168" fill="none" stroke="#94722C" stroke-width="3"/>
+      <circle cx="128" cy="160" r="3" fill="#2A1B12" stroke="none"/>
+      <path d="M106 166 L150 166 L154 186 L102 186 Z" fill="#8E7F55"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- weathered face with stubble -->
+      <path d="M114 68 Q114 50 132 48 Q150 48 152 64 Q156 78 148 86 Q140 94 130 92 Q116 88 114 68 Z" fill="#E7A374"/>
+      <path d="M124 82 Q134 92 148 86 Q152 80 151 75 Q142 84 130 80 Z" fill="#C47F55" stroke="none"/>
+      <path d="M138 70 L150 70" fill="none" stroke-width="3.5"/>
+      <circle cx="146" cy="74" r="2.4" fill="#2A1B12" stroke="none"/>
+      <path d="M153 66 Q160 72 153 78" fill="#E7A374"/>
+      <path d="M140 84 L149 83" fill="none" stroke-width="2.5"/>
+      <!-- round steel helmet with a team band and a chin strap -->
+      <path d="M118 62 Q118 80 128 92" fill="none" stroke="#6A4124" stroke-width="3"/>
+      <path d="M104 58 Q108 30 134 28 Q160 30 164 56 Z" fill="#6E747C"/>
+      <path d="M96 58 Q132 50 172 58 Q172 64 162 64 L106 64 Q96 64 96 58 Z" fill="#4A4F56"/>
+      <path d="M110 52 Q134 46 158 52" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M120 38 Q130 34 140 35" fill="none" stroke="#9AA1A9" stroke-width="4"/>
+    </g>
+    <g data-part="weapon" data-pivot="152 150" data-parent="armFront">
+      <!-- entrenching spade: ash haft with a D-grip, broad iron blade -->
+      <path d="M146 162 L184 58" fill="none" stroke-width="11"/>
+      <path d="M146 162 L184 58" fill="none" stroke="#A06C3E" stroke-width="5.5"/>
+      <path d="M140 166 Q138 178 148 178 Q156 176 154 166" fill="none" stroke-width="5"/>
+      <path d="M170 60 L194 68 L210 24 Q204 10 196 10 Q188 12 186 16 Z" fill="#6E747C"/>
+      <path d="M184 58 L198 20" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+      <path d="M176 70 L190 75" fill="none" stroke="#4A4F56" stroke-width="7"/>
+    </g>
+    <g data-part="armFront" data-pivot="146 110" data-parent="body">
+      <path d="M146 110 Q160 128 154 148" fill="none" stroke-width="18"/>
+      <path d="M146 110 Q160 128 154 148" fill="none" stroke="#B8A77A" stroke-width="11"/>
+      <path d="M150 126 L162 129" fill="none" class="pe-team-s" stroke-width="6"/>
+      <circle cx="154" cy="150" r="8" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

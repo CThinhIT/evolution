@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Soul Foundry Works (Lò Luyện Hồn) – base, ground level – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (saw-tooth roof behind it): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Black-brick bastion with an iron coal door under it.
+       Keep: black brick, saw-tooth roof with lavender glazing, tall chimney breathing violet soul smoke,
+       glowing furnace door with a horned-skull keystone, bone cog wheel on the wall, team banners on brass rods. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- violet soul smoke billowing out of the chimney (behind the cap) -->
+    <path d="M14 40 Q4 40 5 30 Q2 20 10 15 Q10 4 23 5 Q30 -2 41 4 Q54 1 56 13 Q66 18 61 29 Q63 40 50 41 Q44 46 36 42 Q26 47 14 40 Z" fill="#E9E2FF"/>
+    <path d="M8.5 31 Q14 36 22 34 Q30 39 38 35 Q46 38 52 34 Q58 33 60 28.5 Q61 38.5 50 39 Q44 43.5 36 40 Q26 44.5 15 38 Q7.5 37.5 8.5 31 Z" fill="#B9A8E8" stroke="none"/>
+    <path d="M14 40 Q4 40 5 30 Q2 20 10 15 Q10 4 23 5 Q30 -2 41 4 Q54 1 56 13 Q66 18 61 29 Q63 40 50 41 Q44 46 36 42 Q26 47 14 40 Z" fill="none"/>
+    <path d="M18 22 Q22 15 29 19 M38 13 Q44 8 49 14" fill="none" stroke="#B9A8E8" stroke-width="3.5"/>
+    <path d="M58 21 Q55 9 67 8 Q73 0 83 5 Q94 6 91 17 Q92 27 81 26 Q73 31 65 26 Q57 28 58 21 Z" fill="#E9E2FF"/>
+    <path d="M59.5 22 Q66 25 72 23 Q78 27 84 23 Q89 23 90.5 19.5 Q90.5 25.5 81 24.5 Q73 29 65 24.5 Q59.5 25.5 59.5 22 Z" fill="#B9A8E8" stroke="none"/>
+    <path d="M58 21 Q55 9 67 8 Q73 0 83 5 Q94 6 91 17 Q92 27 81 26 Q73 31 65 26 Q57 28 58 21 Z" fill="none"/>
+    <path d="M70 14 Q75 9 80 13" fill="none" stroke="#B9A8E8" stroke-width="3"/>
+    <!-- tall black-brick chimney at the back (left), brass bands -->
+    <path d="M14 300 L18 48 L44 48 L48 300 Z" fill="#4E4A52"/>
+    <path d="M19 62 L43 62 M19 74 L43 74 M19 86 L43 86 M19 98 L43 98 M19 110 L43 110 M19 122 L43 122 M19 134 L43 134 M19 146 L43 146 M19 158 L43 158 M19 170 L43 170 M19 182 L43 182 M19 194 L43 194 M19 206 L43 206 M19 218 L43 218 M19 230 L43 230 M19 242 L43 242 M19 254 L43 254 M19 266 L43 266 M19 278 L43 278 M19 290 L43 290 M31 52 L31 60 M25 64 L25 72 M37 64 L37 72 M31 76 L31 84 M25 88 L25 96 M37 88 L37 96 M31 100 L31 108 M25 112 L25 120 M37 112 L37 120 M31 124 L31 132 M25 136 L25 144 M37 136 L37 144 M31 148 L31 156 M25 160 L25 168 M37 160 L37 168 M31 172 L31 180 M25 184 L25 192 M37 184 L37 192 M31 196 L31 204 M25 208 L25 216 M37 208 L37 216 M31 220 L31 228 M25 232 L25 240 M37 232 L37 240 M31 244 L31 252 M25 256 L25 264 M37 256 L37 264 M31 268 L31 276 M25 280 L25 288 M37 280 L37 288 M31 292 L31 296" fill="none" stroke="#323036" stroke-width="2.5"/>
+    <path d="M37 50.5 L41.6 50.5 L45.4 297.5 L40 297.5 Z" fill="#323036" stroke="none"/>
+    <path d="M14 300 L18 48 L44 48 L48 300 Z" fill="none"/>
+    <path d="M16 90 L46 90 M15 140 L47 140" fill="none" stroke-width="10"/>
+    <path d="M16 90 L46 90 M15 140 L47 140" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <path d="M9 50 L53 50 L49 37 L13 37 Z" fill="#323036"/>
+    <path d="M14 43.5 L48 43.5" fill="none" stroke="#4E4A52" stroke-width="3"/>
+    <!-- saw-tooth roof, lavender soul-light glazing on the steep faces (roof deck y=150) -->
+    <path d="M40 150 L82 108 L82 150 L124 108 L124 150 L166 108 L166 150 L208 108 L208 150 L250 108 L250 150 L292 108 L292 150 L334 108 L334 150 Z" fill="#4E4A52"/>
+    <path d="M48 147.5 L331.5 147.5 L331.5 141 L56 141 Z" fill="#323036" stroke="none"/>
+    <path d="M70 146 L70 124 L78 116 L78 146 Z M112 146 L112 124 L120 116 L120 146 Z M154 146 L154 124 L162 116 L162 146 Z M196 146 L196 124 L204 116 L204 146 Z M238 146 L238 124 L246 116 L246 146 Z M280 146 L280 124 L288 116 L288 146 Z M322 146 L322 124 L330 116 L330 146 Z" fill="#B9A8E8" stroke-width="3"/>
+    <path d="M74 125 L74 141 M116 125 L116 141 M158 125 L158 141 M200 125 L200 141 M242 125 L242 141 M284 125 L284 141 M326 125 L326 141" fill="none" stroke="#E9E2FF" stroke-width="2.5"/>
+    <path d="M40 150 L82 108 L82 150 L124 108 L124 150 L166 108 L166 150 L208 108 L208 150 L250 108 L250 150 L292 108 L292 150 L334 108 L334 150 Z" fill="none"/>
+    <!-- iron eave with brass rivets -->
+    <path d="M30 168 L34 148 L338 148 L342 168 Z" fill="#323036"/>
+    <path d="M48 158 L48 158 M72 158 L72 158 M96 158 L96 158 M120 158 L120 158 M144 158 L144 158 M168 158 L168 158 M192 158 L192 158 M216 158 L216 158 M240 158 L240 158 M264 158 L264 158 M288 158 L288 158 M312 158 L312 158" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <!-- foundry hall: black brick -->
+    <path d="M10 404 L22 330 L22 166 L336 166 L336 404 Z" fill="#4E4A52"/>
+    <path d="M24.5 168.5 L333.5 168.5 L333.5 182 L24.5 182 Z" fill="#323036" stroke="none"/>
+    <path d="M25 196 L333 196 M25 210 L333 210 M25 224 L333 224 M25 238 L333 238 M39 184 L39 194 M67 184 L67 194 M95 184 L95 194 M123 184 L123 194 M151 184 L151 194 M179 184 L179 194 M207 184 L207 194 M235 184 L235 194 M263 184 L263 194 M291 184 L291 194 M319 184 L319 194 M53 198 L53 208 M81 198 L81 208 M109 198 L109 208 M137 198 L137 208 M165 198 L165 208 M193 198 L193 208 M221 198 L221 208 M249 198 L249 208 M277 198 L277 208 M305 198 L305 208 M39 212 L39 222 M67 212 L67 222 M95 212 L95 222 M123 212 L123 222 M151 212 L151 222 M179 212 L179 222 M207 212 L207 222 M235 212 L235 222 M263 212 L263 222 M291 212 L291 222 M319 212 L319 222 M53 226 L53 236 M81 226 L81 236 M109 226 L109 236 M137 226 L137 236 M165 226 L165 236 M193 226 L193 236 M221 226 L221 236 M249 226 L249 236 M277 226 L277 236 M305 226 L305 236 M39 240 L39 250 M67 240 L67 250 M95 240 L95 250 M123 240 L123 250 M151 240 L151 250 M179 240 L179 250 M207 240 L207 250 M235 240 L235 250 M263 240 L263 250 M291 240 L291 250 M319 240 L319 250" fill="none" stroke="#323036" stroke-width="2.5"/>
+    <path d="M25 278 L333 278 M25 292 L333 292 M25 306 L333 306 M25 320 L333 320 M25 334 L333 334 M25 348 L333 348 M25 362 L333 362 M25 376 L333 376 M39 266 L39 276 M67 266 L67 276 M95 266 L95 276 M123 266 L123 276 M151 266 L151 276 M179 266 L179 276 M207 266 L207 276 M235 266 L235 276 M263 266 L263 276 M291 266 L291 276 M319 266 L319 276 M53 280 L53 290 M81 280 L81 290 M109 280 L109 290 M137 280 L137 290 M165 280 L165 290 M193 280 L193 290 M221 280 L221 290 M249 280 L249 290 M277 280 L277 290 M305 280 L305 290 M39 294 L39 304 M67 294 L67 304 M95 294 L95 304 M123 294 L123 304 M151 294 L151 304 M179 294 L179 304 M207 294 L207 304 M235 294 L235 304 M263 294 L263 304 M291 294 L291 304 M319 294 L319 304 M53 308 L53 318 M81 308 L81 318 M109 308 L109 318 M137 308 L137 318 M165 308 L165 318 M193 308 L193 318 M221 308 L221 318 M249 308 L249 318 M277 308 L277 318 M305 308 L305 318 M39 322 L39 332 M67 322 L67 332 M95 322 L95 332 M123 322 L123 332 M151 322 L151 332 M179 322 L179 332 M207 322 L207 332 M235 322 L235 332 M263 322 L263 332 M291 322 L291 332 M319 322 L319 332 M53 336 L53 346 M81 336 L81 346 M109 336 L109 346 M137 336 L137 346 M165 336 L165 346 M193 336 L193 346 M221 336 L221 346 M249 336 L249 346 M277 336 L277 346 M305 336 L305 346 M39 350 L39 360 M67 350 L67 360 M95 350 L95 360 M123 350 L123 360 M151 350 L151 360 M179 350 L179 360 M207 350 L207 360 M235 350 L235 360 M263 350 L263 360 M291 350 L291 360 M319 350 L319 360 M53 364 L53 374 M81 364 L81 374 M109 364 L109 374 M137 364 L137 374 M165 364 L165 374 M193 364 L193 374 M221 364 L221 374 M249 364 L249 374 M277 364 L277 374 M305 364 L305 374" fill="none" stroke="#323036" stroke-width="2.5"/>
+    <path d="M10 404 L22 330 L22 166 L336 166 L336 404 Z" fill="none"/>
+    <!-- iron string course between the storeys -->
+    <rect x="18" y="252" width="320" height="12" fill="#323036"/>
+    <path d="M36 258 L36 258 M66 258 L66 258 M96 258 L96 258 M126 258 L126 258 M156 258 L156 258 M186 258 L186 258 M216 258 L216 258 M246 258 L246 258 M276 258 L276 258 M306 258 L306 258" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <!-- brass steam pipe with a valve wheel along the upper storey -->
+    <path d="M24 236 L332 236" fill="none" stroke-width="13"/>
+    <path d="M24 236 L332 236" fill="none" stroke="#C9912C" stroke-width="7"/>
+    <path d="M24 238.5 L332 238.5" fill="none" stroke="#8E6420" stroke-width="2.5" stroke-linecap="butt"/>
+    <path d="M100 228 L100 244 M238 228 L238 244" fill="none" stroke-width="9"/>
+    <path d="M100 228 L100 244 M238 228 L238 244" fill="none" stroke="#8E6420" stroke-width="4"/>
+    <circle cx="128" cy="236" r="10" fill="none" stroke-width="7"/>
+    <circle cx="128" cy="236" r="10" fill="none" stroke="#C9912C" stroke-width="3.5"/>
+    <path d="M118 236 L138 236 M128 226 L128 246" fill="none" stroke="#8E6420" stroke-width="3"/>
+    <!-- bone cog wheel on the wall: dark iron web, bone spokes, brass hub -->
+    <path d="M213.5 206.8 L221.7 207.5 L221.7 216.5 L213.5 217.2 L211.3 223.9 L217.5 229.3 L212.2 236.6 L205.2 232.4 L199.5 236.5 L201.3 244.6 L192.7 247.4 L189.5 239.8 L182.5 239.8 L179.3 247.4 L170.7 244.6 L172.5 236.5 L166.8 232.4 L159.8 236.6 L154.5 229.3 L160.7 223.9 L158.5 217.2 L150.3 216.5 L150.3 207.5 L158.5 206.8 L160.7 200.1 L154.5 194.7 L159.8 187.4 L166.8 191.6 L172.5 187.5 L170.7 179.4 L179.3 176.6 L182.5 184.2 L189.5 184.2 L192.7 176.6 L201.3 179.4 L199.5 187.5 L205.2 191.6 L212.2 187.4 L217.5 194.7 L211.3 200.1 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M212.6 216.7 A27 27 0 0 1 162.6 225.5 L170.4 221 A18 18 0 0 0 203.7 215.1 Z" fill="#CDBB96" stroke="none"/>
+    <circle cx="186" cy="212" r="18" fill="#323036" stroke-width="3.5"/>
+    <path d="M186 196 L186 228 M170 212 L202 212" fill="none" stroke-width="9"/>
+    <path d="M186 196 L186 228 M170 212 L202 212" fill="none" stroke="#F2E7CF" stroke-width="4.5"/>
+    <circle cx="186" cy="212" r="7.5" fill="#C9912C" stroke-width="3"/>
+    <circle cx="186" cy="212" r="2.6" fill="#2A1B12" stroke="none"/>
+    <!-- team banners on brass rods, bone cog emblem -->
+    <path d="M34 184 L78 184 L78 268 L56 254 L34 268 Z" class="pe-team"/>
+    <path d="M68 186.5 L75.5 186.5 L75.5 263.5 L68 259 Z" class="pe-team-d" stroke="none"/>
+    <path d="M34 184 L78 184 L78 268 L56 254 L34 268 Z" fill="none"/>
+    <path d="M39 198 L73 198 M39 240 L73 240" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path transform="translate(56 219)" d="M6.3 -1.5 L8.9 -1.4 L8.9 1.4 L6.3 1.5 L5.5 3.4 L7.3 5.3 L5.3 7.3 L3.4 5.5 L1.5 6.3 L1.4 8.9 L-1.4 8.9 L-1.5 6.3 L-3.4 5.5 L-5.3 7.3 L-7.3 5.3 L-5.5 3.4 L-6.3 1.5 L-8.9 1.4 L-8.9 -1.4 L-6.3 -1.5 L-5.5 -3.4 L-7.3 -5.3 L-5.3 -7.3 L-3.4 -5.5 L-1.5 -6.3 L-1.4 -8.9 L1.4 -8.9 L1.5 -6.3 L3.4 -5.5 L5.3 -7.3 L7.3 -5.3 L5.5 -3.4 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <circle cx="56" cy="219" r="3" fill="#2A1B12" stroke="none"/>
+    <path d="M28 184 L84 184" fill="none" stroke-width="9"/>
+    <path d="M28 184 L84 184" fill="none" stroke="#C9912C" stroke-width="4.5"/>
+    <circle cx="27" cy="184" r="4.5" fill="#C9912C" stroke-width="3"/>
+    <circle cx="85" cy="184" r="4.5" fill="#C9912C" stroke-width="3"/>
+    <path d="M276 184 L320 184 L320 268 L298 254 L276 268 Z" class="pe-team"/>
+    <path d="M310 186.5 L317.5 186.5 L317.5 263.5 L310 259 Z" class="pe-team-d" stroke="none"/>
+    <path d="M276 184 L320 184 L320 268 L298 254 L276 268 Z" fill="none"/>
+    <path d="M281 198 L315 198 M281 240 L315 240" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path transform="translate(298 219)" d="M6.3 -1.5 L8.9 -1.4 L8.9 1.4 L6.3 1.5 L5.5 3.4 L7.3 5.3 L5.3 7.3 L3.4 5.5 L1.5 6.3 L1.4 8.9 L-1.4 8.9 L-1.5 6.3 L-3.4 5.5 L-5.3 7.3 L-7.3 5.3 L-5.5 3.4 L-6.3 1.5 L-8.9 1.4 L-8.9 -1.4 L-6.3 -1.5 L-5.5 -3.4 L-7.3 -5.3 L-5.3 -7.3 L-3.4 -5.5 L-1.5 -6.3 L-1.4 -8.9 L1.4 -8.9 L1.5 -6.3 L3.4 -5.5 L5.3 -7.3 L7.3 -5.3 L5.5 -3.4 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <circle cx="298" cy="219" r="3" fill="#2A1B12" stroke="none"/>
+    <path d="M270 184 L326 184" fill="none" stroke-width="9"/>
+    <path d="M270 184 L326 184" fill="none" stroke="#C9912C" stroke-width="4.5"/>
+    <circle cx="269" cy="184" r="4.5" fill="#C9912C" stroke-width="3"/>
+    <circle cx="327" cy="184" r="4.5" fill="#C9912C" stroke-width="3"/>
+    <!-- glowing furnace portholes -->
+    <circle cx="84" cy="318" r="19" fill="#C9912C"/>
+    <path d="M97.4 331.4 A19 19 0 0 1 70.6 331.4 L74.1 327.9 A14 14 0 0 0 93.9 327.9 Z" fill="#8E6420" stroke="none"/>
+    <circle cx="84" cy="318" r="13" fill="#FF8A2B" stroke-width="3.5"/>
+    <circle cx="84" cy="320" r="7" fill="#FFD27A" stroke="none"/>
+    <path d="M77 315 Q79 310 84 310" fill="none" stroke="#FFD27A" stroke-width="3"/>
+    <circle cx="282" cy="318" r="19" fill="#C9912C"/>
+    <path d="M295.4 331.4 A19 19 0 0 1 268.6 331.4 L272.1 327.9 A14 14 0 0 0 291.9 327.9 Z" fill="#8E6420" stroke="none"/>
+    <circle cx="282" cy="318" r="13" fill="#FF8A2B" stroke-width="3.5"/>
+    <circle cx="282" cy="320" r="7" fill="#FFD27A" stroke="none"/>
+    <path d="M275 315 Q277 310 282 310" fill="none" stroke="#FFD27A" stroke-width="3"/>
+    <!-- glowing furnace door: black-iron arch, ember glow, iron grate -->
+    <path d="M126 386 L126 318 Q126 274 180 274 Q234 274 234 318 L234 386 Z" fill="#323036"/>
+    <path d="M140 386 L140 322 Q140 290 180 290 Q220 290 220 322 L220 386 Z" fill="#FF8A2B"/>
+    <path d="M152 386 L152 330 Q152 304 180 304 Q208 304 208 330 L208 386 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M143 384 Q150 372 158 380 Q166 368 176 378 Q184 366 194 378 Q202 370 210 380 Q214 374 218 378 L218 386 L143 386 Z" fill="#FF8A2B" stroke="none"/>
+    <path d="M155 299 L155 384 M180 291 L180 384 M205 299 L205 384 M140 336 L220 336" fill="none" stroke-width="10"/>
+    <path d="M155 299 L155 384 M180 291 L180 384 M205 299 L205 384 M140 336 L220 336" fill="none" stroke="#4E4A52" stroke-width="5"/>
+    <path d="M140 386 L140 322 Q140 290 180 290 Q220 290 220 322 L220 386 Z" fill="none"/>
+    <path d="M131 324 L131 324 M131 352 L131 352 M229 324 L229 324 M229 352 L229 352 M133 298 L133 298 M227 298 L227 298" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <!-- horned skull keystone, ember eyes -->
+    <path d="M170 276 Q156 274 152 258 Q160 268 172 268 Z" fill="#CDBB96" stroke-width="3.5"/>
+    <path d="M190 276 Q204 274 208 258 Q200 268 188 268 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <path d="M167 284 Q166 266 180 266 Q194 266 193 284 Q192 290 187 291 L186 297 L174 297 L173 291 Q168 290 167 284 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <path d="M185 268.5 Q190.5 271 190.5 282 Q190 288 186 289 L185 294.5 L181 294.5 Q186 286 185 268.5 Z" fill="#CDBB96" stroke="none"/>
+    <path d="M167 284 Q166 266 180 266 Q194 266 193 284 Q192 290 187 291 L186 297 L174 297 L173 291 Q168 290 167 284 Z" fill="none" stroke-width="3.5"/>
+    <circle cx="174.5" cy="280" r="4" fill="#2A1B12" stroke="none"/>
+    <circle cx="185.5" cy="280" r="4" fill="#2A1B12" stroke="none"/>
+    <circle cx="174.5" cy="280" r="1.8" fill="#FF8A2B" stroke="none"/>
+    <circle cx="185.5" cy="280" r="1.8" fill="#FF8A2B" stroke="none"/>
+    <path d="M178 287 L180 284.5 L182 287 Z" fill="#2A1B12" stroke-width="1.5"/>
+    <path d="M177.5 292 L177.5 296 M182.5 292 L182.5 296" fill="none" stroke-width="2"/>
+    <!-- black iron plinth -->
+    <rect x="6" y="384" width="336" height="22" fill="#4E4A52"/>
+    <path d="M8.5 398 L339.5 398" fill="none" stroke="#323036" stroke-width="6" stroke-linecap="butt"/>
+    <!-- coal heap beside the door, embers -->
+    <path d="M90 387 Q91 375 99 373 Q103 364 112 366 Q118 359 124 367 Q129 374 128 387 Z" fill="#323036" stroke-width="4"/>
+    <path d="M100 379 L104 376 M113 372 L116 370 M120 378 L123 376" fill="none" stroke="#FF8A2B" stroke-width="3"/>
+    <!-- black-brick bastion under the front ledge: iron coal door with a team band, bone cog sign -->
+    <rect x="316" y="280" width="158" height="126" fill="#4E4A52"/>
+    <path d="M319 304 L471 304 M319 318 L471 318 M319 332 L471 332 M319 346 L471 346 M319 360 L471 360 M319 374 L471 374 M333 292 L333 302 M361 292 L361 302 M389 292 L389 302 M417 292 L417 302 M445 292 L445 302 M347 306 L347 316 M375 306 L375 316 M403 306 L403 316 M431 306 L431 316 M459 306 L459 316 M333 320 L333 330 M361 320 L361 330 M389 320 L389 330 M417 320 L417 330 M445 320 L445 330 M347 334 L347 344 M375 334 L375 344 M403 334 L403 344 M431 334 L431 344 M459 334 L459 344 M333 348 L333 358 M361 348 L361 358 M389 348 L389 358 M417 348 L417 358 M445 348 L445 358 M347 362 L347 372 M375 362 L375 372 M403 362 L403 372 M431 362 L431 372 M459 362 L459 372 M333 376 L333 382 M361 376 L361 382 M389 376 L389 382 M417 376 L417 382 M445 376 L445 382" fill="none" stroke="#323036" stroke-width="2.5"/>
+    <rect x="316" y="280" width="158" height="126" fill="none"/>
+    <rect x="310" y="384" width="170" height="22" fill="#4E4A52"/>
+    <path d="M312.5 398 L477.5 398" fill="none" stroke="#323036" stroke-width="6" stroke-linecap="butt"/>
+    <rect x="346" y="312" width="104" height="92" fill="#323036"/>
+    <path d="M352 318 L444 398 M444 318 L352 398" fill="none" stroke="#4E4A52" stroke-width="7"/>
+    <path d="M347 332 L449 332 L449 352 L347 352 Z" class="pe-team" stroke-width="4"/>
+    <path d="M349.5 345 L446.5 345 L446.5 349.5 L349.5 349.5 Z" class="pe-team-d" stroke="none"/>
+    <path d="M347 332 L449 332 L449 352 L347 352 Z" fill="none" stroke-width="4"/>
+    <path d="M354 320 L354 320 M370 320 L370 320 M386 320 L386 320 M410 320 L410 320 M426 320 L426 320 M442 320 L442 320 M354 396 L354 396 M370 396 L370 396 M386 396 L386 396 M410 396 L410 396 M426 396 L426 396 M442 396 L442 396" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <rect x="346" y="312" width="104" height="92" fill="none"/>
+    <path d="M338 306 L458 306" fill="none" stroke-width="10"/>
+    <path d="M338 306 L458 306" fill="none" stroke="#C9912C" stroke-width="5"/>
+    <path d="M406.8 295.9 L409.9 296.1 L409.9 299.9 L406.8 300.1 L405.7 302.7 L407.7 305.1 L405.1 307.7 L402.7 305.7 L400.1 306.8 L399.9 309.9 L396.1 309.9 L395.9 306.8 L393.3 305.7 L390.9 307.7 L388.3 305.1 L390.3 302.7 L389.2 300.1 L386.1 299.9 L386.1 296.1 L389.2 295.9 L390.3 293.3 L388.3 290.9 L390.9 288.3 L393.3 290.3 L395.9 289.2 L396.1 286.1 L399.9 286.1 L400.1 289.2 L402.7 290.3 L405.1 288.3 L407.7 290.9 L405.7 293.3 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <circle cx="398" cy="298" r="6" class="pe-team" stroke-width="2.5"/>
+    <circle cx="398" cy="298" r="2" fill="#2A1B12" stroke="none"/>
+    <!-- front ledge, top y=266: black-iron grate catwalk with a brass rim (turret stands here) -->
+    <rect x="308" y="266" width="172" height="18" fill="#323036"/>
+    <path d="M322 269 L316 281 M334 269 L328 281 M346 269 L340 281 M358 269 L352 281 M370 269 L364 281 M382 269 L376 281 M394 269 L388 281 M406 269 L400 281 M418 269 L412 281 M430 269 L424 281 M442 269 L436 281 M454 269 L448 281 M466 269 L460 281 M478 269 L472 281" fill="none" stroke="#4E4A52" stroke-width="3"/>
+    <rect x="310" y="280" width="168" height="9" fill="#C9912C"/>
+    <path d="M320 284.5 L320 284.5 M335 284.5 L335 284.5 M350 284.5 L350 284.5 M365 284.5 L365 284.5 M380 284.5 L380 284.5 M395 284.5 L395 284.5 M410 284.5 L410 284.5 M425 284.5 L425 284.5 M440 284.5 L440 284.5 M455 284.5 L455 284.5 M470 284.5 L470 284.5" fill="none" stroke="#8E6420" stroke-width="5"/>
+  </g>
+</svg>

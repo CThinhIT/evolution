@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Cannon Fort (Thành Pháo) – base floor module, brick tier – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200 sits on the level below. Faces right.
+       Roof deck y=20 (behind the parapet): next floor's bottom goes here, its left edge (x=0) at x=-50 (each tier steps back).
+       Front ledge deck y=176, turret bottom-centre anchor (240,176). -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 36 L10 0 L196 0 L198 36 Z" fill="#E3DCCB"/>
+    <path d="M34 0 L37 10 L45 10 L48 0 Z M74 0 L77 10 L85 10 L88 0 Z M114 0 L117 10 L125 10 L128 0 Z M154 0 L157 10 L165 10 L168 0 Z" fill="#BDB4A0" stroke-width="3"/>
+    <path d="M14 4 L188 4" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.5"/>
+    <path d="M60 202 L60 84 L10 84 L10 36 L194 36 L194 202 Z" fill="#B5523B"/>
+    <path d="M12 50 L192 50 M12 62 L192 62 M12 74 L192 74 M36 40 L36 48 M60 40 L60 48 M84 40 L84 48 M108 40 L108 48 M132 40 L132 48 M156 40 L156 48 M180 40 L180 48 M24 52 L24 60 M48 52 L48 60 M72 52 L72 60 M96 52 L96 60 M120 52 L120 60 M144 52 L144 60 M168 52 L168 60 M36 64 L36 72 M60 64 L60 72 M84 64 L84 72 M108 64 L108 72 M132 64 L132 72 M156 64 L156 72 M180 64 L180 72 M24 76 L24 82 M48 76 L48 82 M72 76 L72 82 M96 76 L96 82 M120 76 L120 82 M144 76 L144 82 M168 76 L168 82" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <path d="M62 108 L192 108 M62 120 L192 120 M62 132 L192 132 M62 144 L192 144 M62 156 L192 156 M62 168 L192 168 M62 180 L192 180 M86 98 L86 106 M110 98 L110 106 M134 98 L134 106 M158 98 L158 106 M182 98 L182 106 M74 110 L74 118 M98 110 L98 118 M122 110 L122 118 M146 110 L146 118 M170 110 L170 118 M86 122 L86 130 M110 122 L110 130 M134 122 L134 130 M158 122 L158 130 M182 122 L182 130 M74 134 L74 142 M98 134 L98 142 M122 134 L122 142 M146 134 L146 142 M170 134 L170 142 M86 146 L86 154 M110 146 L110 154 M134 146 L134 154 M158 146 L158 154 M182 146 L182 154 M74 158 L74 166 M98 158 L98 166 M122 158 L122 166 M146 158 L146 166 M170 158 L170 166 M86 170 L86 178 M110 170 L110 178 M134 170 L134 178 M158 170 L158 178 M182 170 L182 178 M74 182 L74 184 M98 182 L98 184 M122 182 L122 184 M146 182 L146 184 M170 182 L170 184" fill="none" stroke="#8A3A28" stroke-width="2"/>
+    <path d="M12.5 38 L191.5 38 L191.5 48 L12.5 48 Z" fill="#8A3A28" stroke="none"/>
+    <path d="M60 202 L60 84 L10 84 L10 36 L194 36 L194 202 Z" fill="none"/>
+    <rect x="6" y="80" width="190" height="12" fill="#E3DCCB"/>
+    <rect x="153" y="108" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="158" y="113" width="16" height="14" fill="#2A1B12"/>
+    <path d="M164 120 L184 119" fill="none" stroke-width="12"/>
+    <path d="M164 120 L184 119" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="185" cy="119" r="3" fill="#2A1B12" stroke="none"/>
+    <rect x="153" y="148" width="26" height="24" rx="2" fill="#E3DCCB"/>
+    <rect x="158" y="153" width="16" height="14" fill="#2A1B12"/>
+    <path d="M164 160 L184 159" fill="none" stroke-width="12"/>
+    <path d="M164 160 L184 159" fill="none" stroke="#3A3533" stroke-width="7"/>
+    <circle cx="185" cy="159" r="3" fill="#2A1B12" stroke="none"/>
+    <path d="M84 102 L132 102 L132 176 L108.0 162 L84 176 Z" class="pe-team"/>
+    <path d="M119.6 104.5 L129.5 104.5 L129.5 172 L119.6 160 Z" class="pe-team-d" stroke="none"/>
+    <path d="M84 102 L132 102 L132 176 L108.0 162 L84 176 Z" fill="none"/>
+    <path d="M89 114 L127 114 M89 152 L127 152" fill="none" stroke="#E9CD7E" stroke-width="3.5"/>
+    <path d="M108.0 119.0 L109.8 130.6 L114.2 128.8 L112.4 133.2 L124.0 135.0 L112.4 136.8 L114.2 141.2 L109.8 139.4 L108.0 151.0 L106.2 139.4 L101.8 141.2 L103.6 136.8 L92.0 135.0 L103.6 133.2 L101.8 128.8 L106.2 130.6 Z" fill="#E9CD7E" stroke-width="2.5"/>
+    <rect x="76" y="96" width="64" height="9" rx="4.5" fill="#C9A24A"/>
+    <circle cx="76" cy="100.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <circle cx="140" cy="100.5" r="5.5" fill="#E9CD7E" stroke-width="3"/>
+    <rect x="54" y="186" width="144" height="16" fill="#E3DCCB"/>
+    <path d="M100 188 L100 202 M150 188 L150 202" fill="none" stroke-width="3"/>
+    <!-- timber gun platform (front ledge), deck y=176, on a brass bracket -->
+    <path d="M184 190 L204 190 L196 202 L184 202 Z" fill="#94722C"/>
+    <rect x="180" y="176" width="118" height="18" fill="#A06C3E"/>
+    <path d="M202 178 L202 190 M228 178 L228 190 M254 178 L254 190 M280 178 L280 190" fill="none" stroke="#74492A" stroke-width="3"/>
+    <path d="M186 182 L215 182 M245 182 L288 182" fill="none" stroke="#C08A57" stroke-width="3"/>
+    <rect x="182" y="187" width="114" height="9" fill="#C9A24A"/>
+    <circle cx="192" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="207" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="222" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="237" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="252" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="267" cy="191.5" r="2.4" fill="#94722C" stroke="none"/><circle cx="282" cy="191.5" r="2.4" fill="#94722C" stroke="none"/>
+  </g>
+</svg>

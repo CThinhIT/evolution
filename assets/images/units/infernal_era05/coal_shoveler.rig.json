@@ -1,0 +1,161 @@
+{
+ "name": "coal_shoveler",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    116,
+    14
+   ],
+   "offset": [
+    70,
+    233
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    112,
+    110
+   ],
+   "rect": [
+    120,
+    2,
+    29,
+    65
+   ],
+   "offset": [
+    93,
+    100
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    116,
+    170
+   ],
+   "rect": [
+    151,
+    2,
+    42,
+    81
+   ],
+   "offset": [
+    85,
+    159
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    138,
+    170
+   ],
+   "rect": [
+    195,
+    2,
+    46,
+    81
+   ],
+   "offset": [
+    127,
+    159
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    128,
+    168
+   ],
+   "rect": [
+    243,
+    2,
+    75,
+    107
+   ],
+   "offset": [
+    84,
+    89
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    96
+   ],
+   "rect": [
+    320,
+    2,
+    88,
+    86
+   ],
+   "offset": [
+    89,
+    11
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    152,
+    150
+   ],
+   "rect": [
+    410,
+    2,
+    85,
+    173
+   ],
+   "offset": [
+    135,
+    9
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    146,
+    110
+   ],
+   "rect": [
+    497,
+    2,
+    32,
+    61
+   ],
+   "offset": [
+    136,
+    100
+   ]
+  }
+ ]
+}

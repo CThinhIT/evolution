@@ -45,6 +45,111 @@
       "id": "trebuchet", "eraId": "mortal_era03", "name": "Counterweight Trebuchet", "localName": "Máy Bắn Đối Trọng",
       "cost": 820, "damage": 160, "fireInterval": 5.0, "range": 760, "windup": 0.45,
       "mode": "splash", "splashRadius": 110, "projectile": "boulder", "animationSet": "turret_swing"
-    }
+    },
+    {
+      "id": "organ_gun", "eraId": "mortal_era04", "name": "Organ Gun", "localName": "Súng Bắn Loạt",
+      "cost": 700, "damage": 46, "fireInterval": 0.5, "range": 560, "windup": 0.05,
+      "mode": "single", "projectile": "bullet", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "naval_cannon", "eraId": "mortal_era04", "name": "Naval Cannon", "localName": "Đại Bác Hải Quân",
+      "cost": 1050, "damage": 190, "fireInterval": 3.0, "range": 700, "windup": 0.08,
+      "mode": "pierce", "pierceCount": 3, "projectile": "cannonball", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "mortar", "eraId": "mortal_era04", "name": "Mortar", "localName": "Súng Cối",
+      "cost": 1350, "damage": 250, "fireInterval": 5.5, "range": 840, "windup": 0.1,
+      "mode": "splash", "splashRadius": 130, "projectile": "bomb", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "gatling", "eraId": "mortal_era05", "name": "Gatling", "localName": "Súng Quay Tay",
+      "cost": 1150, "damage": 44, "fireInterval": 0.25, "range": 600, "windup": 0.03,
+      "mode": "single", "projectile": "bullet", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "flame_projector", "eraId": "mortal_era05", "name": "Flame Projector", "localName": "Súng Phun Lửa",
+      "cost": 1500, "damage": 150, "fireInterval": 0.2, "range": 420, "windup": 0.05,
+      "mode": "beam", "rampPerSecond": 0.25, "rampMax": 1.0, "projectile": "flame", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "howitzer", "eraId": "mortal_era05", "name": "Howitzer", "localName": "Lựu Pháo",
+      "cost": 1900, "damage": 360, "fireInterval": 5.0, "range": 920, "windup": 0.1,
+      "mode": "splash", "splashRadius": 140, "projectile": "shell", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "autocannon", "eraId": "mortal_era06", "name": "Autocannon", "localName": "Pháo Tự Động",
+      "cost": 1900, "damage": 80, "fireInterval": 0.3, "range": 650, "windup": 0.03,
+      "mode": "pierce", "pierceCount": 2, "projectile": "bullet", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "rocket_battery", "eraId": "mortal_era06", "name": "Rocket Battery", "localName": "Giàn Rốc-két",
+      "cost": 2500, "damage": 150, "fireInterval": 4.5, "range": 820, "windup": 0.1,
+      "mode": "salvo", "salvoCount": 4, "splashRadius": 55, "projectile": "missile", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "guided_missile", "eraId": "mortal_era06", "name": "Guided Missile", "localName": "Tên Lửa Chống Tăng",
+      "cost": 3100, "damage": 640, "fireInterval": 6.0, "range": 1000, "windup": 0.15,
+      "mode": "single", "armorPierce": true, "projectile": "missile", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "laser_turret", "eraId": "mortal_era07", "name": "Laser Turret", "localName": "Tháp Laser",
+      "cost": 3000, "damage": 260, "fireInterval": 0.2, "range": 560, "windup": 0.05,
+      "mode": "beam", "rampPerSecond": 0.3, "rampMax": 1.2, "projectile": "laser", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "tesla_coil", "eraId": "mortal_era07", "name": "Tesla Coil", "localName": "Cuộn Tesla",
+      "cost": 4000, "damage": 320, "fireInterval": 2.5, "range": 640, "windup": 0.1,
+      "mode": "chain", "chainCount": 3, "chainRange": 160, "chainFalloff": 0.7, "projectile": "laser", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "railgun", "eraId": "mortal_era07", "name": "Railgun", "localName": "Súng Ray",
+      "cost": 5000, "damage": 900, "fireInterval": 6.0, "range": 1100, "windup": 0.2,
+      "mode": "pierce", "pierceCount": 5, "armorPierce": true, "projectile": "rail", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "skull_spitter", "eraId": "infernal_era01", "name": "Skull Spitter", "localName": "Đầu Lâu Phun Lửa",
+      "cost": 100, "damage": 12, "fireInterval": 0.8, "range": 420, "windup": 0.2,
+      "mode": "single", "projectile": "fireball", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "brimstone_cauldron", "eraId": "infernal_era01", "name": "Brimstone Cauldron", "localName": "Vạc Lưu Huỳnh",
+      "cost": 180, "damage": 34, "fireInterval": 2.2, "range": 480, "windup": 0.3,
+      "mode": "splash", "splashRadius": 50, "projectile": "lavaBomb", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "lava_spout", "eraId": "infernal_era01", "name": "Lava Spout", "localName": "Miệng Phun Dung Nham",
+      "cost": 300, "damage": 60, "fireInterval": 3.5, "range": 560, "windup": 0.4,
+      "mode": "splash", "splashRadius": 80, "projectile": "lavaBomb", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "bone_ballista", "eraId": "infernal_era02", "name": "Ox-Skull Ballista", "localName": "Nỏ Sọ Trâu",
+      "cost": 260, "damage": 55, "fireInterval": 2.0, "range": 560, "windup": 0.08,
+      "mode": "pierce", "pierceCount": 2, "projectile": "bolt", "animationSet": "turret_recoil"
+    },
+    {
+      "id": "soul_lantern", "eraId": "infernal_era02", "name": "Soul Lantern", "localName": "Đèn Hồn",
+      "cost": 380, "damage": 30, "fireInterval": 0.2, "range": 440, "windup": 0.06,
+      "mode": "beam", "rampPerSecond": 0.15, "rampMax": 0.6, "projectile": "soulfire", "animationSet": "turret_tilt"
+    },
+    {
+      "id": "skull_catapult", "eraId": "infernal_era02", "name": "Skull Catapult", "localName": "Máy Bắn Sọ",
+      "cost": 520, "damage": 90, "fireInterval": 4.0, "range": 620, "windup": 0.4,
+      "mode": "splash", "splashRadius": 90, "projectile": "skull", "animationSet": "turret_swing"
+    },
+    {"id": "chain_crossbow", "eraId": "infernal_era03", "name": "Chain Crossbow", "localName": "Nỏ Xích", "cost": 420, "damage": 34, "fireInterval": 0.7, "range": 520, "windup": 0.06, "mode": "single", "projectile": "bolt", "animationSet": "turret_recoil"},
+    {"id": "judgment_spear", "eraId": "infernal_era03", "name": "Judgment Spear", "localName": "Thương Phán Quyết", "cost": 620, "damage": 110, "fireInterval": 2.6, "range": 640, "windup": 0.08, "mode": "pierce", "pierceCount": 3, "projectile": "heavyBolt", "animationSet": "turret_recoil"},
+    {"id": "oil_trebuchet", "eraId": "infernal_era03", "name": "Oil Trebuchet", "localName": "Máy Ném Vạc Dầu", "cost": 820, "damage": 160, "fireInterval": 5.0, "range": 760, "windup": 0.45, "mode": "splash", "splashRadius": 110, "projectile": "firePot", "animationSet": "turret_swing"},
+    {"id": "hellfire_volley_gun", "eraId": "infernal_era04", "name": "Hellfire Volley Gun", "localName": "Súng Loạt Hỏa Ngục", "cost": 700, "damage": 46, "fireInterval": 0.5, "range": 560, "windup": 0.05, "mode": "single", "projectile": "bullet", "animationSet": "turret_recoil"},
+    {"id": "demon_cannon", "eraId": "infernal_era04", "name": "Demon Cannon", "localName": "Đại Bác Quỷ", "cost": 1050, "damage": 190, "fireInterval": 3.0, "range": 700, "windup": 0.08, "mode": "pierce", "pierceCount": 3, "projectile": "cannonball", "animationSet": "turret_recoil"},
+    {"id": "brimstone_mortar", "eraId": "infernal_era04", "name": "Brimstone Mortar", "localName": "Cối Lưu Huỳnh", "cost": 1350, "damage": 250, "fireInterval": 5.5, "range": 840, "windup": 0.1, "mode": "splash", "splashRadius": 130, "projectile": "lavaBomb", "animationSet": "turret_recoil"},
+    {"id": "chain_gatling", "eraId": "infernal_era05", "name": "Chain Gatling", "localName": "Súng Quay Xích", "cost": 1150, "damage": 44, "fireInterval": 0.25, "range": 600, "windup": 0.03, "mode": "single", "projectile": "bullet", "animationSet": "turret_recoil"},
+    {"id": "furnace_flamer", "eraId": "infernal_era05", "name": "Furnace Flamer", "localName": "Vòi Phun Lửa Lò", "cost": 1500, "damage": 150, "fireInterval": 0.2, "range": 420, "windup": 0.05, "mode": "beam", "rampPerSecond": 0.25, "rampMax": 1.0, "projectile": "flame", "animationSet": "turret_tilt"},
+    {"id": "furnace_howitzer", "eraId": "infernal_era05", "name": "Furnace Howitzer", "localName": "Lựu Pháo Lò", "cost": 1900, "damage": 360, "fireInterval": 5.0, "range": 920, "windup": 0.1, "mode": "splash", "splashRadius": 140, "projectile": "shell", "animationSet": "turret_recoil"},
+    {"id": "horned_autocannon", "eraId": "infernal_era06", "name": "Horned Autocannon", "localName": "Pháo Tự Động Sừng", "cost": 1900, "damage": 80, "fireInterval": 0.3, "range": 650, "windup": 0.03, "mode": "pierce", "pierceCount": 2, "projectile": "bullet", "animationSet": "turret_recoil"},
+    {"id": "sulfur_rocket_rack", "eraId": "infernal_era06", "name": "Sulfur Rocket Rack", "localName": "Giàn Rốc-két Lưu Huỳnh", "cost": 2500, "damage": 150, "fireInterval": 4.5, "range": 820, "windup": 0.1, "mode": "salvo", "salvoCount": 4, "splashRadius": 55, "projectile": "missile", "animationSet": "turret_recoil"},
+    {"id": "soul_seeker", "eraId": "infernal_era06", "name": "Soul Seeker", "localName": "Tên Lửa Đoạt Hồn", "cost": 3100, "damage": 640, "fireInterval": 6.0, "range": 1000, "windup": 0.15, "mode": "single", "armorPierce": true, "projectile": "missile", "animationSet": "turret_tilt"},
+    {"id": "void_ray", "eraId": "infernal_era07", "name": "Void Ray", "localName": "Tia Hư Không", "cost": 3000, "damage": 260, "fireInterval": 0.2, "range": 560, "windup": 0.05, "mode": "beam", "rampPerSecond": 0.3, "rampMax": 1.2, "projectile": "laser", "animationSet": "turret_tilt"},
+    {"id": "void_coil", "eraId": "infernal_era07", "name": "Void Coil", "localName": "Cuộn Hư Không", "cost": 4000, "damage": 320, "fireInterval": 2.5, "range": 640, "windup": 0.1, "mode": "chain", "chainCount": 3, "chainRange": 160, "chainFalloff": 0.7, "projectile": "laser", "animationSet": "turret_recoil"},
+    {"id": "void_rail", "eraId": "infernal_era07", "name": "Void Rail", "localName": "Súng Ray Hư Không", "cost": 5000, "damage": 900, "fireInterval": 6.0, "range": 1100, "windup": 0.2, "mode": "pierce", "pierceCount": 5, "armorPierce": true, "projectile": "rail", "animationSet": "turret_recoil"}
   ]
 }

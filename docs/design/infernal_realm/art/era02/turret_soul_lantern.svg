@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="124 80">
+  <title>Soul Lantern (Đèn Hồn) – turret – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black stone slab + bone gallows: femur post, bone crossbeam, rib brace, team pennant, bronze hook) +
+       arm (stone lantern on a short chain, lavender ghost fire in its window, team tassel; tilts around the hook it hangs from).
+       Muzzle = centre of the lantern window, where the ghost beam starts (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- femur post -->
+      <path d="M81 148 L81 31.94 A8 8 0 1 0 76 18.71 A8 8 0 1 0 71 31.94 L71 148 Z" fill="#F2E7CF"/>
+      <path d="M77.5 34 L77.5 146" fill="none" stroke="#CDBB96" stroke-width="4" stroke-linecap="butt"/>
+      <path d="M81 148 L81 31.94 A8 8 0 1 0 76 18.71 A8 8 0 1 0 71 31.94 L71 148 Z" fill="none"/>
+      <!-- rib brace -->
+      <path d="M78 74 Q84 44 112 33" fill="none" stroke-width="11"/>
+      <path d="M78 74 Q84 44 112 33" fill="none" stroke="#CDBB96" stroke-width="5"/>
+      <!-- bone crossbeam, sinew lashing at the post -->
+      <path d="M63.98 26 L132.02 26 A6 6 0 1 1 141.97 30 A6 6 0 1 1 132.02 34 L63.98 34 A6 6 0 1 1 54.03 30 A6 6 0 1 1 63.98 26 Z" fill="#F2E7CF"/>
+      <path d="M66 32.5 L130 32.5" fill="none" stroke="#CDBB96" stroke-width="2.5" stroke-linecap="butt"/>
+      <path d="M70 24 L82 36 M82 24 L70 36" fill="none" stroke="#7E5E30" stroke-width="3.5"/>
+      <!-- team pennant on the crossbeam -->
+      <path d="M48 36 L68 36 L68 84 L58 76 L48 84 Z" class="pe-team"/>
+      <path d="M61.5 38.5 L65.5 38.5 L65.5 79 L61.5 76 Z" class="pe-team-d" stroke="none"/>
+      <path d="M48 36 L68 36 L68 84 L58 76 L48 84 Z" fill="none"/>
+      <path d="M52 50 Q58 60 64 50" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+      <!-- bronze hook under the crossbeam end -->
+      <path d="M124 33 L124 38" fill="none" stroke-width="7"/>
+      <path d="M124 33 L124 38" fill="none" stroke="#B08A4E" stroke-width="3"/>
+      <!-- team cloth tied round the post -->
+      <path d="M72 110 Q62 116 58 128 L66 125 L64 136 Q70 122 76 114 Z" class="pe-team-d"/>
+      <rect x="67" y="102" width="18" height="13" rx="3" class="pe-team"/>
+      <!-- black stone slab with an oxidised-bronze rim -->
+      <path d="M52 156 L56 146 L144 146 L148 156 Z" fill="#4B4248"/>
+      <path d="M118 148.5 L142.3 148.5 L144.5 153.5 L120 153.5 Z" fill="#2F282D" stroke="none"/>
+      <path d="M52 156 L56 146 L144 146 L148 156 Z" fill="none"/>
+      <rect x="54" y="141" width="92" height="7" rx="2" fill="#B08A4E"/>
+      <circle cx="62" cy="144.5" r="1.8" fill="#7E5E30" stroke="none"/>
+      <circle cx="100" cy="144.5" r="1.8" fill="#7E5E30" stroke="none"/>
+      <circle cx="138" cy="144.5" r="1.8" fill="#7E5E30" stroke="none"/>
+    </g>
+    <g data-part="arm" data-pivot="124 36" data-parent="mount">
+      <!-- ghost-light halo -->
+      <circle cx="124" cy="80" r="32" fill="#E9E2FF" opacity="0.3" stroke="none"/>
+      <!-- chain -->
+      <ellipse cx="124" cy="40" rx="3.5" ry="5" fill="none" stroke-width="6"/>
+      <ellipse cx="124" cy="40" rx="3.5" ry="5" fill="none" stroke="#B08A4E" stroke-width="2.5"/>
+      <ellipse cx="124" cy="48" rx="2.5" ry="4.5" fill="#B08A4E" stroke-width="3"/>
+      <!-- team tassel -->
+      <path d="M124 106 L124 113" fill="none" stroke-width="7"/>
+      <path d="M124 106 L124 113" fill="none" class="pe-team-s" stroke-width="3"/>
+      <path d="M116.5 132 L119 115 L129 115 L131.5 132 L127.8 128 L124 133 L120.2 128 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M124 119 L124 128" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+      <circle cx="124" cy="114" r="5" class="pe-team-d" stroke-width="3"/>
+      <!-- stone lantern box with the ghost-fire window -->
+      <rect x="106" y="60" width="36" height="40" fill="#6A5E66"/>
+      <path d="M135 62.5 L139.5 62.5 L139.5 97.5 L135 97.5 Z" fill="#4B4248" stroke="none"/>
+      <rect x="106" y="60" width="36" height="40" fill="none"/>
+      <rect x="112" y="66" width="24" height="28" rx="4" fill="#B9A8E8" stroke-width="3.5"/>
+      <path d="M116 91 Q113 81 118 74 Q120 79 122.5 78 Q121 70 126 64.5 Q131 73 130.5 81 Q131 87 128.5 91 Z" fill="#E9E2FF" stroke="none"/>
+      <!-- base plate + finial -->
+      <rect x="103" y="98" width="42" height="9" rx="3" fill="#6A5E66"/>
+      <!-- pagoda roof with bone eave tips -->
+      <path d="M101 63 Q95 62 93 54 Q99 58 106 58 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M147 63 Q153 62 155 54 Q149 58 142 58 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M98 64 Q110 60 114 50 L134 50 Q138 60 150 64 Z" fill="#6A5E66"/>
+      <path d="M126 52.5 L132.3 52.5 Q136 60.5 144 61.5 L126 61.5 Z" fill="#4B4248" stroke="none"/>
+      <path d="M98 64 Q110 60 114 50 L134 50 Q138 60 150 64 Z" fill="none"/>
+      <path d="M116 50 Q124 42 132 50 Z" fill="#6A5E66"/>
+      <!-- hook ring -->
+      <circle cx="124" cy="36" r="4" fill="#B08A4E" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

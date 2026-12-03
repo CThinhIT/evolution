@@ -1,7 +1,9 @@
 import '../../../../data/config/models/era_config.dart';
 
-/// Why a side cannot evolve right now; [none] means it can.
-enum EvolveBlock { none, notEnoughXp, finalEra, nextNotDesigned, unavailable }
+/// Why a side cannot evolve right now; [none] means it can. [aiLeadCapped]
+/// only applies to the AI: it is already as many eras ahead of the player as
+/// the difficulty allows.
+enum EvolveBlock { none, notEnoughXp, finalEra, nextNotDesigned, aiLeadCapped, unavailable }
 
 /// Rules for moving up the era chain. XP is spent on evolving: the
 /// threshold of the current era (`xpToEvolve`) is deducted, the rest

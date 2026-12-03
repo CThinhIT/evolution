@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="178 46">
+  <title>Howitzer (Lựu Pháo) – turret – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (steel carriage, spoked wheel, gun shield) + arm (short thick barrel raised high; recoils).
+       Muzzle = barrel mouth (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- trail -->
+      <path d="M96 132 L22 146" fill="none" stroke-width="12"/>
+      <path d="M96 132 L22 146" fill="none" stroke="#6E747C" stroke-width="6"/>
+      <path d="M18 148 L30 140 L34 150 Z" fill="#4A4F56"/>
+      <!-- gun shield with a team stripe and a cog -->
+      <path d="M108 70 L138 62 L142 132 L112 136 Z" fill="#6E747C"/>
+      <path d="M110 92 L140 86 L141 96 L111 102 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="126" cy="116" r="7" fill="#C9A24A" stroke-width="2.5"/>
+      <circle cx="126" cy="116" r="2.5" fill="#2A1B12" stroke="none"/>
+      <!-- spoked wheel -->
+      <circle cx="92" cy="128" r="26" fill="#3A3533"/>
+      <circle cx="92" cy="128" r="18" fill="none" stroke="#6E747C" stroke-width="5"/>
+      <path d="M92 108 L92 148 M72 128 L112 128 M78 114 L106 142 M78 142 L106 114" fill="none" stroke="#6E747C" stroke-width="4"/>
+      <circle cx="92" cy="128" r="6" fill="#C9A24A" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="104 98" data-parent="mount">
+      <!-- breech, recoil cylinder, barrel with brass bands -->
+      <path d="M76 98 L96 92 L102 112 L82 118 Z" fill="#4A4F56"/>
+      <path d="M100 108 L158 80" fill="none" stroke-width="14"/>
+      <path d="M100 108 L158 80" fill="none" stroke="#4A4F56" stroke-width="8"/>
+      <path d="M88 106 L170 52" fill="none" stroke-width="24"/>
+      <path d="M88 106 L170 52" fill="none" stroke="#6E747C" stroke-width="17"/>
+      <path d="M96 94 L162 52" fill="none" stroke="#9AA1A9" stroke-width="3.5"/>
+      <path d="M120 72 L130 88 M142 58 L152 74" fill="none" stroke="#C9A24A" stroke-width="6"/>
+      <circle cx="173" cy="50" r="11" fill="#3A3533"/>
+      <circle cx="173" cy="50" r="5" fill="#2A1B12" stroke="none"/>
+      <circle cx="104" cy="98" r="5" fill="#E9CD7E" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

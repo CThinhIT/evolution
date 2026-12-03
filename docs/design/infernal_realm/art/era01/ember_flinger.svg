@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Ember Flinger (Quỷ Ném Lửa) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_throw: bodyBack (coal sack), hair (flame tuft), arms, legs, body, head,
+       weapon (the fireball, held in the front hand), armBackHand. -->
+  <g data-part="shadow" data-pivot="130 240" data-parent="none">
+    <ellipse cx="130" cy="240" rx="54" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="130 158" data-parent="body">
+      <!-- leather sack of live coals on the back -->
+      <path d="M108 108 Q86 110 84 138 Q84 162 104 162 Q118 156 116 128 Z" fill="#74492A"/>
+      <path d="M90 150 Q96 160 104 162 Q116 156 116 140 Q106 152 90 150 Z" fill="#553420" stroke="none"/>
+      <path d="M108 108 Q86 110 84 138 Q84 162 104 162 Q118 156 116 128 Z" fill="none"/>
+      <circle cx="94" cy="110" r="7" fill="#FF8A2B" stroke-width="3"/>
+      <circle cx="106" cy="105" r="6" fill="#FFD27A" stroke-width="3"/>
+      <circle cx="98" cy="102" r="4" fill="#E2401E" stroke-width="2.5"/>
+    </g>
+    <g data-part="hair" data-pivot="134 50" data-parent="head">
+      <!-- a tuft of fire instead of hair -->
+      <path d="M118 52 Q114 30 128 20 Q126 34 138 32 Q136 20 148 12 Q154 34 148 52 Z" fill="#FF8A2B"/>
+      <path d="M126 50 Q124 38 132 30 Q134 40 142 38 Q144 46 140 52 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="armBack" data-pivot="118 106" data-parent="body">
+      <path d="M118 106 Q102 126 98 146" fill="none" stroke-width="16"/>
+      <path d="M118 106 Q102 126 98 146" fill="none" stroke="#674A63" stroke-width="9"/>
+    </g>
+    <g data-part="legBack" data-pivot="122 158">
+      <path d="M122 158 Q118 196 110 228" fill="none" stroke-width="18"/>
+      <path d="M122 158 Q118 196 110 228" fill="none" stroke="#674A63" stroke-width="11"/>
+      <path d="M94 238 Q94 228 106 228 L118 230 Q122 236 120 238 Z" fill="#674A63"/>
+      <path d="M94 238 L90 232 L98 234 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="140 158">
+      <path d="M140 158 Q152 194 156 228" fill="none" stroke-width="18"/>
+      <path d="M140 158 Q152 194 156 228" fill="none" stroke="#8C6A86" stroke-width="11"/>
+      <path d="M148 238 Q148 228 160 228 L172 230 Q178 236 174 238 Z" fill="#8C6A86"/>
+      <path d="M174 238 L180 232 L174 230 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="130 160">
+      <!-- lean, hunched torso -->
+      <path d="M112 112 Q110 96 124 94 L140 94 Q156 98 154 114 L148 158 Q130 166 114 158 Z" fill="#8C6A86"/>
+      <path d="M114 140 Q130 146 150 140 L148 158 Q130 166 114 158 Z" fill="#674A63" stroke="none"/>
+      <path d="M112 112 Q110 96 124 94 L140 94 Q156 98 154 114 L148 158 Q130 166 114 158 Z" fill="none"/>
+      <path d="M128 112 Q138 116 148 112 M128 122 Q138 126 148 122 M130 132 Q138 135 146 132" fill="none" stroke="#674A63" stroke-width="3"/>
+      <!-- team coal pouch and wrap -->
+      <rect x="110" y="148" width="44" height="9" rx="4" fill="#CDBB96"/>
+      <path d="M110 155 L154 155 L152 178 L142 170 L132 182 L122 170 L112 178 Z" class="pe-team"/>
+      <path d="M146 140 Q160 140 160 152 Q160 164 148 164 Q140 162 140 152 Z" class="pe-team-d"/>
+      <circle cx="150" cy="148" r="3.5" fill="#FF8A2B" stroke-width="2"/>
+    </g>
+    <g data-part="head" data-pivot="134 92" data-parent="body">
+      <!-- long back ear -->
+      <path d="M118 64 Q96 50 88 44 Q100 66 114 80 Z" fill="#674A63"/>
+      <!-- small horns -->
+      <path d="M124 46 Q118 30 124 18 Q132 30 134 44 Z" fill="#CDBB96"/>
+      <path d="M144 44 Q150 28 160 22 Q158 38 152 48 Z" fill="#F2E7CF"/>
+      <!-- head with long chin -->
+      <path d="M112 70 Q110 44 134 40 Q160 40 162 62 Q166 80 154 90 Q142 96 128 92 Q114 86 112 70 Z" fill="#8C6A86"/>
+      <path d="M114 78 Q126 92 144 92 Q158 88 162 76 Q150 86 134 84 Q122 84 114 78 Z" fill="#674A63" stroke="none"/>
+      <path d="M112 70 Q110 44 134 40 Q160 40 162 62 Q166 80 154 90 Q142 96 128 92 Q114 86 112 70 Z" fill="none"/>
+      <!-- team brow band -->
+      <path d="M112 56 Q136 46 162 56 L162 63 Q136 54 113 63 Z" class="pe-team"/>
+      <!-- eye, cackle, teeth -->
+      <ellipse cx="149" cy="70" rx="6.5" ry="5.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M149 66 L149 75" fill="none" stroke-width="2.5"/>
+      <path d="M160 70 Q170 74 162 80" fill="#8C6A86"/>
+      <path d="M134 80 Q148 90 162 80 Q150 84 134 80 Z" fill="#2A1B12" stroke-width="2.5"/>
+      <path d="M140 82 L142 86 L144 83 M150 84 L152 88 L154 84" fill="#F2E7CF" stroke-width="1.5"/>
+    </g>
+    <g data-part="weapon" data-pivot="178 100" data-parent="armFront">
+      <!-- the fireball, about to be thrown -->
+      <circle cx="180" cy="90" r="22" fill="#FF8A2B" opacity="0.3" stroke="none"/>
+      <path d="M166 82 Q160 70 166 60 Q172 72 178 74 Q176 64 184 58 Q186 70 192 78 Q196 92 186 100 Q172 104 168 94 Q164 88 166 82 Z" fill="#FF8A2B"/>
+      <path d="M172 88 Q172 78 180 74 Q182 82 188 86 Q190 96 180 98 Q174 96 172 88 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="armBackHand" data-pivot="98 148" data-parent="armBack">
+      <circle cx="98" cy="148" r="7" fill="#674A63"/>
+      <path d="M93 154 L92 159 M99 155 L99 160" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="146 106" data-parent="body">
+      <!-- long arm raised, palm up under the fireball -->
+      <path d="M146 106 Q170 118 178 102" fill="none" stroke-width="16"/>
+      <path d="M146 106 Q170 118 178 102" fill="none" stroke="#8C6A86" stroke-width="9"/>
+      <circle cx="178" cy="102" r="8" fill="#8C6A86"/>
+      <path d="M170 108 L184 109 L183 114 L169 113 Z" class="pe-team-d" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

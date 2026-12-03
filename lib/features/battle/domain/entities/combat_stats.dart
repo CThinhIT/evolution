@@ -5,6 +5,7 @@ class CombatStats {
     required this.maxHp,
     required this.damage,
     required this.defense,
+    required this.defenseScaling,
     required this.moveSpeed,
     required this.attackInterval,
     required this.attackRange,
@@ -14,6 +15,9 @@ class CombatStats {
   final int maxHp;
   final int damage;
   final int defense;
+
+  /// K for this unit in the defense formula: its era's `defenseScaling`.
+  final double defenseScaling;
 
   /// World pixels per second.
   final double moveSpeed;

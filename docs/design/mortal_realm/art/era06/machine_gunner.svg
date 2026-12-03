@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Machine Gunner – concept (Project Evolution, Mortal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_musket rig, hip-fired machine gun; the muzzle flash part is hidden at rest (data-rest-alpha="0"). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="60" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs set wide against the recoil -->
+    <g data-part="legBack" data-pivot="112 172">
+      <path d="M112 172 L94 228" fill="none" stroke-width="21"/>
+      <path d="M112 172 L94 228" fill="none" stroke="#5A6640" stroke-width="14"/>
+      <path d="M78 238 Q78 226 90 226 L104 228 Q108 234 106 238 Z" fill="#232527"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 172">
+      <path d="M138 172 L158 228" fill="none" stroke-width="21"/>
+      <path d="M138 172 L158 228" fill="none" stroke="#7C8A5A" stroke-width="14"/>
+      <path d="M144 200 L156 196" fill="none" stroke="#A39A6B" stroke-width="5"/>
+      <path d="M150 238 Q150 226 162 226 L176 228 Q182 234 178 238 Z" fill="#3A3D40"/>
+    </g>
+    <g data-part="body" data-pivot="126 170">
+      <!-- broad olive jacket with camo patches, a brass ammunition belt across the chest -->
+      <path d="M100 108 Q100 92 116 92 L138 92 Q152 94 152 110 L152 172 L100 172 Z" fill="#7C8A5A"/>
+      <path d="M138 94 Q152 96 152 110 L152 172 L138 172 Z" fill="#5A6640" stroke="none"/>
+      <path d="M108 122 Q114 116 120 124 Q114 130 108 122 Z M126 148 Q134 142 140 150 Q132 156 126 148 Z" fill="#A39A6B" stroke="none"/>
+      <path d="M100 108 Q100 92 116 92 L138 92 Q152 94 152 110 L152 172 L100 172 Z" fill="none"/>
+      <path d="M104 98 L148 152" fill="none" stroke-width="11"/>
+      <path d="M104 98 L148 152" fill="none" stroke="#C9A24A" stroke-width="7"/>
+      <path d="M108 106 L113 102 M115 114 L120 110 M122 122 L127 118 M129 130 L134 126 M136 138 L141 134 M143 146 L148 142" fill="none" stroke="#94722C" stroke-width="2.5"/>
+      <path d="M98 154 L154 154 L154 166 L98 166 Z" fill="#232527"/>
+      <path d="M98 166 L154 166 L160 196 L94 196 Z" fill="#7C8A5A"/>
+      <path d="M126 168 L126 196" fill="none" stroke-width="3"/>
+      <!-- team armband -->
+      <path d="M100 102 L114 100 L114 110 L100 112 Z" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="132 92" data-parent="body">
+      <path d="M116 68 Q116 50 134 48 Q152 48 154 64 Q158 78 150 86 Q142 92 132 90 Q118 86 116 68 Z" fill="#E7A374"/>
+      <path d="M141 70 L152 71" fill="none" stroke-width="3.5"/>
+      <path d="M146 80 Q150 82 153 80" fill="none" stroke-width="2.5"/>
+      <path d="M155 68 Q162 73 155 79" fill="#E7A374"/>
+      <path d="M120 74 Q124 86 136 88" fill="none" stroke="#C47F55" stroke-width="4"/>
+      <!-- helmet under a camo cover, team band, chin strap -->
+      <path d="M110 64 Q108 34 134 30 Q158 30 160 58 L160 62 L110 66 Z" fill="#5A6640"/>
+      <path d="M118 44 Q124 38 132 42 Q126 48 118 44 Z M142 36 Q150 36 152 44 Q146 46 142 36 Z M126 54 Q134 50 140 56 Q132 58 126 54 Z" fill="#A39A6B" stroke="none"/>
+      <path d="M112 58 Q134 52 158 54" fill="none" stroke-width="7"/>
+      <path d="M112 58 Q134 52 158 54" fill="none" class="pe-team-s" stroke-width="4"/>
+      <path d="M110 64 Q108 34 134 30 Q158 30 160 58 L160 62 L110 66 Z" fill="none"/>
+      <path d="M118 64 Q120 82 132 88" fill="none" stroke="#232527" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="146 108" data-parent="body">
+      <!-- far arm steadies the gun under the barrel -->
+      <path d="M146 108 Q168 118 182 116" fill="none" stroke-width="17"/>
+      <path d="M146 108 Q168 118 182 116" fill="none" stroke="#5A6640" stroke-width="10"/>
+      <circle cx="184" cy="116" r="7" fill="#C47F55"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 122" data-parent="armFront">
+      <!-- machine gun: polymer stock, receiver with feed cover, ammo box and belt -->
+      <path d="M96 118 L120 110 L122 128 L102 136 Z" fill="#3A3D40"/>
+      <path d="M118 104 L162 104 L162 126 L118 128 Z" fill="#4A4F56"/>
+      <path d="M120 104 L160 104 L160 110 L120 110 Z" fill="#6E747C" stroke-width="3"/>
+      <path d="M132 126 L138 126 L136 142 L130 142 Z" fill="#232527"/>
+      <path d="M140 98 Q150 92 160 98" fill="none" stroke-width="4"/>
+      <!-- ammunition box with a team stencil, belt feeding the gun -->
+      <path d="M112 128 L138 128 L138 150 L112 150 Z" fill="#5A6640"/>
+      <path d="M116 136 L134 136" fill="none" class="pe-team-s" stroke-width="5"/>
+      <path d="M126 128 Q128 118 122 110" fill="none" stroke="#C9A24A" stroke-width="6"/>
+      <!-- barrel in a perforated cooling jacket, folded bipod, flash hider -->
+      <path d="M160 114 L234 112" fill="none" stroke-width="10"/>
+      <path d="M160 114 L234 112" fill="none" stroke="#2F3338" stroke-width="5"/>
+      <path d="M162 114 L200 113" fill="none" stroke-width="16"/>
+      <path d="M162 114 L200 113" fill="none" stroke="#4A4F56" stroke-width="10"/>
+      <path d="M170 113 L170 113 M180 113 L180 113 M190 113 L190 113" fill="none" stroke="#232527" stroke-width="5"/>
+      <path d="M204 120 L176 126 M208 120 L182 128" fill="none" stroke="#3A3D40" stroke-width="3"/>
+      <path d="M226 106 L236 106 L236 118 L226 118 Z" fill="#232527" stroke-width="3"/>
+      <path d="M104 134 Q150 142 196 116" fill="none" class="pe-team-s" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="240 112" data-parent="weapon" data-rest-alpha="0">
+      <path d="M238 112 L248 100 L252 108 L264 102 L256 112 L266 120 L252 117 L248 126 L244 116 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="247" cy="112" r="5" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="122 106" data-parent="body">
+      <!-- near arm on the pistol grip -->
+      <path d="M122 106 Q116 126 134 132" fill="none" stroke-width="18"/>
+      <path d="M122 106 Q116 126 134 132" fill="none" stroke="#7C8A5A" stroke-width="11"/>
+      <circle cx="136" cy="132" r="7.5" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

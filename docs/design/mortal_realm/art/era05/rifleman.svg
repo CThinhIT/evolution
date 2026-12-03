@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Rifleman – concept (Project Evolution, Mortal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_musket rig; the muzzle flash part is hidden at rest (data-rest-alpha="0"). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs braced for the shot, khaki trousers, black boots -->
+    <g data-part="legBack" data-pivot="114 172">
+      <path d="M114 172 L98 228" fill="none" stroke-width="20"/>
+      <path d="M114 172 L98 228" fill="none" stroke="#8E7F55" stroke-width="13"/>
+      <path d="M92 208 L106 212 L100 230 L88 228 Z" fill="#24201F"/>
+      <path d="M82 238 Q82 228 94 228 L108 230 Q112 236 110 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 172">
+      <path d="M136 172 L154 228" fill="none" stroke-width="20"/>
+      <path d="M136 172 L154 228" fill="none" stroke="#B8A77A" stroke-width="13"/>
+      <path d="M146 208 L160 204 L166 226 L152 230 Z" fill="#3A3533"/>
+      <path d="M146 238 Q146 228 158 228 L172 230 Q178 236 174 238 Z" fill="#3A3533"/>
+    </g>
+    <g data-part="body" data-pivot="126 170">
+      <!-- long khaki greatcoat, brass buttons, ammunition pouches -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="#B8A77A"/>
+      <path d="M136 96 Q148 98 148 110 L148 172 L136 172 Z" fill="#8E7F55" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="none"/>
+      <circle cx="132" cy="112" r="2.6" fill="#E9CD7E" stroke-width="2"/>
+      <circle cx="132" cy="126" r="2.6" fill="#E9CD7E" stroke-width="2"/>
+      <circle cx="132" cy="140" r="2.6" fill="#E9CD7E" stroke-width="2"/>
+      <path d="M102 168 L150 168 L156 198 L98 198 Z" fill="#B8A77A"/>
+      <path d="M126 170 L126 198" fill="none" stroke-width="3"/>
+      <!-- belt, leather pouches -->
+      <path d="M102 150 L150 150 L150 162 L102 162 Z" fill="#6A4124"/>
+      <path d="M108 146 L122 146 L122 164 L108 164 Z M134 146 L148 146 L148 164 L134 164 Z" fill="#8E5B34" stroke-width="3"/>
+      <!-- team shoulder strap -->
+      <path d="M106 100 L124 98 L124 106 L106 108 Z" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- face sighting down the barrel -->
+      <path d="M116 68 Q116 50 134 48 Q152 48 154 64 Q158 78 150 86 Q142 94 132 92 Q118 88 116 68 Z" fill="#E7A374"/>
+      <path d="M140 72 L152 74" fill="none" stroke-width="3.5"/>
+      <path d="M144 76 L152 76" fill="none" stroke-width="2.5"/>
+      <path d="M155 70 Q162 75 155 81" fill="#E7A374"/>
+      <path d="M118 70 Q114 82 122 88" fill="none" stroke="#5A3A26" stroke-width="5"/>
+      <!-- kepi with a team band, a brass cog badge and a short visor -->
+      <path d="M114 58 L116 30 Q134 24 152 30 L154 58 Z" fill="#8E7F55"/>
+      <path d="M115 48 L153 48 L154 58 L114 58 Z" class="pe-team"/>
+      <path d="M150 56 Q166 56 172 62 L150 64 Z" fill="#24201F"/>
+      <circle cx="140" cy="38" r="5" fill="#C9A24A" stroke-width="2.5"/>
+      <circle cx="140" cy="38" r="1.8" fill="#2A1B12" stroke="none"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <!-- far arm supports the barrel -->
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke-width="17"/>
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke="#8E7F55" stroke-width="10"/>
+      <circle cx="186" cy="105" r="7" fill="#C47F55"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 110" data-parent="armFront">
+      <!-- breech-loading rifle: walnut stock, bolt, folded bayonet, team sling -->
+      <path d="M102 108 L150 100 L152 110 L110 124 Z" fill="#8E5B34"/>
+      <path d="M108 116 L148 106" fill="none" stroke="#6A4124" stroke-width="3"/>
+      <path d="M148 102 L232 96" fill="none" stroke-width="9"/>
+      <path d="M148 102 L232 96" fill="none" stroke="#4A4F56" stroke-width="4.5"/>
+      <path d="M150 108 L214 103" fill="none" stroke="#8E5B34" stroke-width="6"/>
+      <path d="M178 108 L222 106" fill="none" stroke="#9AA1A9" stroke-width="3"/>
+      <path d="M152 98 L150 90 L156 90" fill="none" stroke="#9AA1A9" stroke-width="3.5"/>
+      <path d="M120 118 Q160 126 196 106" fill="none" class="pe-team-s" stroke-width="3"/>
+      <path d="M226 96 L226 91" fill="none" stroke="#4A4F56" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="236 96" data-parent="weapon" data-rest-alpha="0">
+      <path d="M234 96 L244 84 L248 92 L260 86 L252 96 L262 104 L248 101 L244 110 L240 100 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="243" cy="96" r="5" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <!-- near arm on the trigger -->
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke-width="18"/>
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke="#B8A77A" stroke-width="11"/>
+      <circle cx="138" cy="114" r="7.5" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

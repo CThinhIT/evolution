@@ -48,6 +48,10 @@ class BattleSideState {
   List<TurretConfig> get turrets => _content.turrets;
   AbilityConfig? get ability => _content.ability;
 
+  /// XP one use of the era ability costs this side: the ability's cost,
+  /// scaled like this side's evolve threshold.
+  double get abilityXpCost => (ability?.xpCost ?? 0) * xpMultiplier;
+
   /// Moves to the next era. Summon cooldowns and the ability cooldown carry
   /// over, as in the design.
   void enterEra(EraContent next) => _content = next;

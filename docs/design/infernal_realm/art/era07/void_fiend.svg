@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Void Fiend (Quỷ Hư Không) – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_swing (same parts as Plasma Droid): shadow, armBack, legBack, legFront, body (spade tail inside),
+       head, weapon (violet void blade, rides on armFront), armFront.
+       Team: both shoulder bands, belt, a stripe on each horn. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="112 110" data-parent="body">
+      <!-- far arm: black-violet armour, clawed fist -->
+      <path d="M112 110 L100 146" fill="none" stroke-width="17"/><path d="M112 110 L100 146" fill="none" stroke="#241E2C" stroke-width="10"/>
+      <path d="M106 126 L101 140" fill="none" stroke="#5E3CB0" stroke-width="3"/>
+      <circle cx="99" cy="149" r="8" fill="#3A3046"/>
+    </g>
+    <g data-part="legBack" data-pivot="116 170">
+      <path d="M116 170 L104 230" fill="none" stroke-width="20"/><path d="M116 170 L104 230" fill="none" stroke="#241E2C" stroke-width="13"/>
+      <path d="M103 203 L117 201 L110 226 L96 228 Z" fill="#241E2C"/>
+      <path d="M108 207 L104 221" fill="none" stroke="#5E3CB0" stroke-width="3"/>
+      <circle cx="110" cy="201" r="6" fill="#56525E" stroke-width="3"/>
+      <path d="M90 238 Q90 226 102 226 L120 228 Q126 234 124 238 Z" fill="#241E2C"/>
+      <path d="M121 230 L129 236 L122 238 Z" fill="#CDBB96" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 170">
+      <path d="M138 170 L150 230" fill="none" stroke-width="20"/><path d="M138 170 L150 230" fill="none" stroke="#241E2C" stroke-width="13"/>
+      <path d="M137 203 L151 201 L156 226 L142 228 Z" fill="#3A3046"/>
+      <path d="M145 207 L149 221" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <circle cx="144" cy="201" r="6" fill="#7E7A88" stroke-width="3"/>
+      <path d="M136 238 Q136 226 148 226 L166 228 Q172 234 170 238 Z" fill="#3A3046"/>
+      <path d="M167 230 L176 236 L168 238 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="128 168">
+      <!-- spade-tipped tail, violet energy tip -->
+      <path d="M108 182 Q80 196 70 176 Q63 160 76 147" fill="none" stroke-width="12"/>
+      <path d="M108 182 Q80 196 70 176 Q63 160 76 147" fill="none" stroke="#241E2C" stroke-width="6"/>
+      <path d="M86 134 L80 153 L76 147 L69 142 Z" fill="#9A6CF0" stroke-width="3.5"/>
+      <path d="M83 139 L78 146" fill="none" stroke="#F2ECFF" stroke-width="2.5"/>
+      <!-- glossy black-violet breastplate with a void core and glowing veins -->
+      <path d="M102 110 Q102 94 120 92 L138 92 Q154 94 154 110 L150 160 L106 160 Z" fill="#3A3046"/>
+      <path d="M140 94 Q154 96 154 110 L150 160 L140 160 Z" fill="#241E2C" stroke="none"/>
+      <path d="M102 110 Q102 94 120 92 L138 92 Q154 94 154 110 L150 160 L106 160 Z" fill="none"/>
+      <path d="M118 122 L108 116 L107 106 M138 122 L147 116 M128 136 L123 147 L112 151 M128 136 L134 148 L145 151" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M128 109 L139 122 L128 137 L117 122 Z" fill="#9A6CF0" stroke-width="3"/>
+      <path d="M128 115 L133.5 122 L128 130 L122.5 122 Z" fill="#F2ECFF" stroke="none"/>
+      <path d="M110 100 Q118 95 128 95" fill="none" stroke="#5C4F70" stroke-width="3"/>
+      <!-- far shoulder guard with a broad team band -->
+      <path d="M94 110 Q94 92 110 90 Q124 92 124 108 Z" fill="#3A3046"/>
+      <path d="M100 98 Q106 93 113 93" fill="none" stroke="#5C4F70" stroke-width="3"/>
+      <path d="M92 108 L126 106 L124 118 L94 120 Z" class="pe-team"/>
+      <path d="M94 116 L124 114.5" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- armoured skirt -->
+      <path d="M104 172 L152 172 L156 194 L100 194 Z" fill="#241E2C"/>
+      <path d="M118 174 L116 194 M138 174 L140 194" fill="none" stroke-width="3"/>
+      <path d="M106 188 L113 188 M123 188 L132 188 M144 188 L152 188" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <!-- team belt, grey-metal buckle with a void gem -->
+      <path d="M104 156 L152 156 L151 173 L105 173 Z" class="pe-team"/>
+      <path d="M105 167 L151 167 L151 173 L105 173 Z" class="pe-team-d" stroke="none"/>
+      <path d="M104 156 L152 156 L151 173 L105 173 Z" fill="none"/>
+      <rect x="119" y="153" width="18" height="22" rx="5" fill="#7E7A88"/>
+      <circle cx="128" cy="164" r="4.5" fill="#9A6CF0" stroke-width="2.5"/>
+    </g>
+    <g data-part="head" data-pivot="130 94" data-parent="body">
+      <!-- glowing bone horns: team stripe, void-lit tips -->
+      <path d="M108.0 58.0 Q104.0 28.0 84.0 14.0 Q124.0 22.0 124.0 46.0 Z" fill="#CDBB96"/>
+      <path d="M104.2 41.4 Q102.2 35.9 99.5 31.1 L113.2 25.4 Q117.8 28.8 120.4 33.0 Z" class="pe-team-d" stroke-width="3"/>
+      <path d="M95.8 25.4 Q90.8 18.8 84.0 14.0 Q97.6 16.7 106.6 21.3 Z" fill="#5E3CB0" stroke-width="3"/>
+      <path d="M134.0 46.0 Q130.0 18.0 170.0 10.0 Q150.0 26.0 152.0 50.0 Z" fill="#F2E7CF"/>
+      <path d="M147 46 Q145 30 156 21" fill="none" stroke="#CDBB96" stroke-width="4"/>
+      <path d="M135.6 31.0 Q137.6 26.2 141.7 22.3 L155.9 27.2 Q153.8 31.6 152.8 36.3 Z" class="pe-team" stroke-width="3"/>
+      <path d="M147.9 17.8 Q156.4 12.7 170.0 10.0 Q163.2 15.4 158.9 21.8 Z" fill="#9A6CF0" stroke-width="3"/>
+      <path d="M154 15.5 L164 12" fill="none" stroke="#F2ECFF" stroke-width="2.5"/>
+      <!-- pointed back ear -->
+      <path d="M114 70 Q98 62 86 56 Q92 76 112 86 Z" fill="#241E2C"/>
+      <path d="M108 74 L96 66" fill="none" stroke="#5E3CB0" stroke-width="3"/>
+      <!-- round black-violet helm -->
+      <path d="M108 72 Q106 44 132 40 Q158 42 160 66 Q162 86 140 92 Q116 92 108 72 Z" fill="#3A3046"/>
+      <path d="M112 80 Q122 92 140 92 Q162 86 160 66 Q160 80 142 84 Q122 86 112 80 Z" fill="#241E2C" stroke="none"/>
+      <path d="M108 72 Q106 44 132 40 Q158 42 160 66 Q162 86 140 92 Q116 92 108 72 Z" fill="none"/>
+      <path d="M116 52 Q124 45 136 44" fill="none" stroke="#5C4F70" stroke-width="4"/>
+      <path d="M112 66 Q116 58 124 56 M116 78 L124 72" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <!-- heavy brow ridge, cold white eyes glowing straight out of the helm -->
+      <path d="M131 57 L145 63 L164 55" fill="none" stroke-width="5"/>
+      <path d="M133 62 L143 66 Q142 72 137.5 72 Q133 70 133 62 Z" fill="#C9B8F5" stroke-width="3"/>
+      <path d="M147 66 L163 60 Q164 72 155 74 Q147 74 147 66 Z" fill="#F2ECFF" stroke-width="3"/>
+      <!-- fanged grin -->
+      <path d="M138 79 Q150 85 161 78" fill="none" stroke-width="3.5"/>
+      <path d="M143 81.5 L145.5 87.5 L148.5 82.8 Z M153.5 82 L156.5 88 L158.5 80.5 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="weapon" data-pivot="154 150" data-parent="armFront">
+      <!-- void blade: grey-metal hilt, horned guard, violet energy blade with a white-hot core -->
+      <path d="M146 166 L158 136" fill="none" stroke-width="9"/>
+      <path d="M146 166 L158 136" fill="none" stroke="#56525E" stroke-width="5"/>
+      <circle cx="145" cy="168" r="4.5" fill="#9A6CF0" stroke-width="3"/>
+      <path d="M157 138 L172 97 L166 91 L178 82 L174 75 L186 63 Q192 40 198 32 Q206 26 210 34 Q206 92 168 143 Z" fill="#9A6CF0" stroke="#5E3CB0" stroke-width="3"/>
+      <path d="M164 136 Q186 96 202 38" fill="none" stroke="#F2ECFF" stroke-width="4"/>
+      <path d="M142 134 Q150 143 158 141 Q166 145 175 141 Q169 153 158 151 Q147 150 142 134 Z" fill="#7E7A88"/>
+      <circle cx="158" cy="146" r="3.5" fill="#9A6CF0" stroke-width="2"/>
+    </g>
+    <g data-part="armFront" data-pivot="146 110" data-parent="body">
+      <path d="M146 110 L154 148" fill="none" stroke-width="18"/><path d="M146 110 L154 148" fill="none" stroke="#241E2C" stroke-width="11"/>
+      <path d="M145 126 L159 124 L161 140 L148 142 Z" fill="#3A3046"/>
+      <path d="M150 129 L155 137" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <!-- near shoulder guard: bone spike, broad team band -->
+      <path d="M144 98 L150 80 L157 97 Z" fill="#F2E7CF"/>
+      <path d="M134 108 Q134 92 150 92 Q166 94 166 110 Z" fill="#3A3046"/>
+      <path d="M140 98 Q146 94 153 94" fill="none" stroke="#5C4F70" stroke-width="3"/>
+      <path d="M132 107 L168 109 L166 121 L135 121 Z" class="pe-team"/>
+      <path d="M135 118 L166 118" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <circle cx="154" cy="150" r="8.5" fill="#3A3046"/>
+    </g>
+  </g>
+</svg>

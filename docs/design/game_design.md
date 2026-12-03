@@ -35,14 +35,20 @@ Số thời mỗi realm và số nhân vật mỗi thời đọc từ cấu hìn
 | 01 | Nguyên Thủy | Đồ đá, bộ lạc, thú hoang, ma mút | Xong và đã vào game |
 | 02 | Cổ Đại | Đồng thau, chiến xa, tín ngưỡng mặt trời | Xong và đã vào game |
 | 03 | Trung Cổ | Thép, hiệp sĩ, pháo đài, huy hiệu chim ưng bạc | Xong và đã vào game (`mortal_realm/era03_medieval.md`) |
-| 04 | Thuốc Súng | Súng hỏa mai, đại bác, lính ngự lâm | Chưa |
-| 05 | Công Nghiệp | Máy hơi nước, xe bọc thép đời đầu | Chưa |
-| 06 | Hiện Đại | Bộ binh, xe tăng, trực thăng | Chưa |
-| 07 | Tương Lai | Robot, drone, vũ khí năng lượng | Chưa |
+| 04 | Thuốc Súng | Súng hỏa mai, đại bác, cảng biển, hoa gió la bàn | Xong và đã vào game (`mortal_realm/era04_gunpowder.md`) |
+| 05 | Công Nghiệp | Máy hơi nước, xe bọc thép đời đầu, nhà máy, bánh răng | Xong và đã vào game (`mortal_realm/era05_industrial.md`) |
+| 06 | Hiện Đại | Bộ binh, xe tăng, trực thăng, ngoại ô thành phố | Xong và đã vào game (`mortal_realm/era06_modern.md`) |
+| 07 | Tương Lai | Rô-bốt, drone, mech, vũ khí năng lượng, siêu đô thị | Xong và đã vào game (`mortal_realm/era07_future.md`) |
 
 ### Các realm sau này
 
-Thiên Giới, Địa Ngục và các bản đồ khác, mỗi bản đồ có chuỗi 7 thời và bộ nhân vật riêng hợp với chủ đề. Khi đó Hạ Giới chỉ là một lựa chọn trong màn hình chọn bản đồ.
+Thiên Giới, Địa Ngục và các bản đồ khác, mỗi bản đồ có chuỗi 7 thời và bộ nhân vật riêng hợp với chủ đề.
+
+**Bản đồ khu vực đã có trong game** (đảo nổi trên trời, xem `world/realm_map.md`):
+- Hạ Giới chơi được: đảo cỏ xanh ở giữa trời, trên đảo là con đường 7 thời từ lều da tới tháp tương lai.
+- Địa Ngục (đảo bazan đen ở thấp, điện đen, Quỷ Môn Quan, sông và thác dung nham, xích sắt) đã mở: Âm Phủ tiến hóa song song với loài người, mỗi thời ở Hạ Giới in một cái bóng xuống dưới. Cả 7 thời đã thiết kế và vào game: Hồng Hoang Ngục, Âm Phủ Cổ, Thập Điện, Hỏa Ngục, Lò Luyện Ngục, Ngục Thép, Vực Hư Không (trận chính "Bóng Lửa Bảy Thời" và 7 thử thời). Từ Thời 03, quân có chỉ số như thời Hạ Giới cùng số để trận giữ nhịp đã cân. Từ Thời 02 có hai chất riêng: hồi sinh (xương binh ráp xương đứng dậy một lần) và hút hồn (đòn đánh hồi máu cho kẻ đánh). Xem `infernal_realm/realm_overview.md`.
+- Thiên Giới (đảo cẩm thạch vân vàng trên mây cao, cung điện mái vàng, Thiên Môn, chùa tháp, đào tiên) đã hiện trên bản đồ nhưng bị khóa "Sắp ra mắt", chưa thiết kế thời nào.
+- Thêm realm mới chỉ cần sửa config (`realms.json`, các thời, lính, súng/pháo, một trận chính), không phải sửa code.
 
 Khối lượng nội dung cho mỗi realm: 42 nhân vật, khoảng 14 tháp, 7 căn cứ, 7 kỹ năng thời đại.
 
@@ -56,14 +62,14 @@ Khối lượng nội dung cho mỗi realm: 42 nhân vật, khoảng 14 tháp, 7
    - Lính, siêu lính, tháp và kỹ năng thời đại đổi sang bộ của thời mới.
    - Căn cứ đổi hình dạng, máu tối đa tăng, máu hiện tại tăng theo cùng tỷ lệ.
    - Lính và tháp đang có trên sân vẫn giữ nguyên tới khi chết hoặc bị bán.
-6. AI đối phương cũng kiếm XP và tự tiến hóa. **AI luôn lên đời trước người chơi:** khi thanh XP của người chơi đầy tới một mốc theo độ khó (Dễ 95%, Thường 85%, Khó 70%, Ác Mộng 50%) mà AI chưa ở thời cao hơn, AI lên thời ngay, không cần XP của nó. Người chơi luôn phải đánh một khoảng thời gian khi đối phương đã mạnh hơn một thời.
+6. AI đối phương cũng kiếm XP và tự tiến hóa. **AI luôn lên đời trước người chơi:** khi thanh XP của người chơi đầy tới một mốc theo độ khó (Dễ 95%, Thường 85%, Khó 70%, Ác Mộng 50%) mà AI chưa ở thời cao hơn, AI lên thời ngay, không cần XP của nó. Người chơi luôn phải đánh một khoảng thời gian khi đối phương đã mạnh hơn một thời. AI không bao giờ đi trước quá một thời (riêng Ác Mộng được hai).
 7. Phá hủy căn cứ đối phương thì thắng, căn cứ mình bị phá thì thua.
 
-### Nguồn vàng và XP (giá trị khởi điểm, sẽ cân bằng lại)
+### Nguồn vàng và XP (đã cân bằng qua trọn trận 7 thời, xem ARCHITECTURE.md mục 11)
 
 | Nguồn | Vàng | XP |
 |---|---|---|
-| Thu nhập thụ động | 3 mỗi giây | — |
+| Thu nhập thụ động | theo thời của phe: 3 · 7 · 12 · 20 · 34 · 55 · 89 mỗi giây (Thời 01 → 07) | — |
 | Hạ một lính địch | 60% giá triệu hồi của lính đó | 2 × giá triệu hồi của lính đó |
 | Gây sát thương lên căn cứ địch | — | 0,5 mỗi điểm sát thương |
 | Hạ siêu lính địch | 60% giá | 2 × giá |
@@ -71,6 +77,8 @@ Khối lượng nội dung cho mỗi realm: 42 nhân vật, khoảng 14 tháp, 7
 - Vàng khởi đầu: 175.
 - XP cần để lên thời (Thời 1→2 … 6→7): 1.000 · 2.500 · 5.000 · 9.000 · 15.000 · 24.000.
 - Máu căn cứ Thời 01: 1.000, mỗi thời sau +60%.
+- Phòng thủ: sát thương nhận = đòn × K / (K + phòng thủ), K theo thời của lính bị đánh (50, mỗi thời ×1,6), nên phòng thủ có cùng sức nặng ở mọi thời.
+- Nhịp trận chính ở độ khó Thường với người chơi chăm chú: mỗi thời khoảng 2–2,5 phút, vào Thời 07 ở phút 15–17, thắng ở phút 21–27.
 
 Tất cả con số nằm trong `assets/configs/`, domain service đọc từ đó, không nằm trong UI.
 
@@ -83,6 +91,7 @@ Tất cả con số nằm trong `assets/configs/`, domain service đọc từ đ
 - 1 loại mỗi thời, giá cao (khoảng 4–5 lần lính đắt nhất thời đó), thời gian hồi dài.
 - Mỗi phe chỉ có tối đa 1 siêu lính trên sân.
 - Có 2 kỹ năng riêng, thay đổi cục diện nhưng không tự thắng trận.
+- To lớn nhưng không chặn đường: lính thường cùng phe đi lọt qua chân siêu lính lên trước, siêu lính đỡ đòn và bắn từ phía sau.
 
 ### Nhà nhiều tầng và súng/pháo
 
@@ -96,6 +105,7 @@ Tất cả con số nằm trong `assets/configs/`, domain service đọc từ đ
 
 - 1 kỹ năng diện rộng mỗi thời, người chơi bấm để kích hoạt.
 - Mở sau 30 giây đầu trận, thời gian hồi khoảng 60–90 giây.
+- Mỗi lần dùng tốn một phần kinh nghiệm đang tích để lên thời sau, khoảng 20% thanh XP của thời (Thời 01: 200 KN, Thời 02: 500, Thời 03: 1.000, Thời 04: 1.800, Thời 05: 3.000, Thời 06: 4.800, Thời 07: 7.600). Chưa đủ KN thì không dùng được. Người chơi phải chọn giữa giải vây ngay hay để dành KN lên thời sớm hơn. AI theo cùng luật.
 - Tiến hóa thì đổi sang kỹ năng mới; thời gian hồi đang chạy được giữ nguyên.
 
 ### Căn cứ
@@ -104,7 +114,10 @@ Mỗi thời có hình dạng căn cứ riêng (ví dụ Thời 01 là trại g�
 
 ## 3. Màn chơi và độ khó
 
-- **Mỗi màn là một trận đầy đủ 7 thời.**
+- **Hai chế độ chơi:**
+  - **Trận đấu:** trận chính của realm, đầy đủ 7 thời, bắt đầu ở Thời 01. Đây là cách chơi chính.
+  - **Thử thời:** bắt đầu thẳng ở một thời tự chọn, để làm quen quân và công trình của thời đó. Vẫn tiến hóa tiếp được.
+- Sau này trận chính sẽ có nhiều màn (đổi AI, điều kiện đặc biệt, độ khó, số sao).
 - Các màn khác nhau ở: realm (bản đồ), kiểu AI (phòng thủ, cân bằng, hung hãn, ưu tiên tiến hóa) và điều kiện đặc biệt.
 - Ví dụ điều kiện đặc biệt: AI bắt đầu ở Thời 02; giới hạn thời gian; người chơi không được xây tháp; vàng khởi đầu thấp; một loại lính bị cấm.
 - Kết quả màn có số sao (ví dụ thắng, thắng trước X phút, căn cứ còn trên Y% máu).
@@ -150,12 +163,12 @@ Mỗi thời có hình dạng căn cứ riêng (ví dụ Thời 01 là trại g�
 |---|---|---|
 | 1. Nền tảng | Flutter + Flame, màn ngang, menu, điều hướng, chiến trường tạm | Xong (xem `docs/ARCHITECTURE.md`) |
 | 2. Chiến đấu cốt lõi | Lính, di chuyển, combat, căn cứ, thắng thua | Xong: animation cutout cho 12 nhân vật, nhịp đòn có vung tay, nhà xây tầng, 6 súng/pháo, AI địch cơ bản (ra quân và xây tháp). Kỹ năng riêng của 12 lính làm ở giai đoạn 3 |
-| 3. Vòng tiến hóa | XP, tiến hóa, căn cứ theo thời, tháp, kỹ năng thời đại, AI tiến hóa | Xong: XP từ hạ lính và đánh nhà, tiến hóa trong trận (đổi roster, nhà, súng/pháo, kỹ năng; giữ tỷ lệ máu), 2 kỹ năng thời đại, AI theo 4 profile biết tiến hóa, dùng kỹ năng và luôn lên đời trước người chơi; kỹ năng riêng của 12 lính (`skills.json`). Trận dừng ở thời cuối đã thiết kế (hiện là Thời 03) |
-| 4. Nội dung Hạ Giới | Thiết kế và vẽ Thời 03–07 | Đang làm: Thời 01–03 xong (6 nhân vật, nhà, 3 súng/pháo, kỹ năng thời đại, kỹ năng lính); Thời 04–07 chưa |
+| 3. Vòng tiến hóa | XP, tiến hóa, căn cứ theo thời, tháp, kỹ năng thời đại, AI tiến hóa | Xong: XP từ hạ lính và đánh nhà, tiến hóa trong trận (đổi roster, nhà, súng/pháo, kỹ năng; giữ tỷ lệ máu), 7 kỹ năng thời đại, AI theo 4 profile biết tiến hóa, dùng kỹ năng và luôn lên đời trước người chơi; kỹ năng riêng của 42 lính (`skills.json`). Trận chính đi đủ Thời 01 → 07 và dừng ở thời cuối |
+| 4. Nội dung Hạ Giới | Thiết kế và vẽ Thời 03–07 | Xong: đủ 7 thời (6 nhân vật, nhà, 3 súng/pháo, kỹ năng thời đại, kỹ năng lính, nền chiến trường riêng mỗi thời); trận chính 7 thời, chế độ Thử Thời và bản đồ khu vực |
 | 5. Tiến trình offline | Màn chơi, độ khó, kết quả, Drift | Chưa |
 | 6. Online | Đăng nhập Google, đồng bộ, website quản lý, xóa tài khoản | Chưa |
 | 7. Hoàn thiện | Animation, hiệu ứng, âm thanh, tối ưu, kiểm thử | Chưa |
-| Sau này | Realm mới: Thiên Giới, Địa Ngục… | — |
+| Sau này | Realm mới: Thiên Giới, Địa Ngục… | Địa Ngục xong đủ 7 thời (42 nhân vật, 7 nhà, 21 súng/pháo, 7 kỹ năng thời đại, 7 nền). Thiên Giới chưa làm |
 
 ## 6. Câu hỏi còn mở
 

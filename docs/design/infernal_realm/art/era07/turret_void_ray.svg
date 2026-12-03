@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="190 78">
+  <title>Void Ray (Tia Hư Không) – turret – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (obsidian plinth with a violet vein, cold-grey turntable with a team band, obsidian yoke) +
+       arm (obsidian eye-head with a team plate and a bone horn with a team band, cold-grey barrel with obsidian collars,
+       violet lens in an obsidian claw; tilts on firing).
+       Muzzle = lens tip (rest pose). The void beam itself is drawn by the game. -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="#3A3046"/>
+      <path d="M124 138 L151.2 138 L146.5 154 L124 154 Z" fill="#241E2C" stroke="none"/>
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="none"/>
+      <path d="M58 146 L74 142 L90 148 L106 143 L122 148 L140 144" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="#7E7A88"/>
+      <path d="M120 124 L136.7 124 L141 134 L120 134 Z" fill="#56525E" stroke="none"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="none"/>
+      <path d="M64 129 L104 129" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M86 122 L90 98 L110 98 L114 122 Z" fill="#241E2C"/>
+    </g>
+    <g data-part="arm" data-pivot="100 92" data-parent="mount">
+      <!-- bone horn sweeping back, team band -->
+      <path d="M90 62 Q78 52 66 38 Q92 36 108 58 Z" fill="#F2E7CF"/>
+      <path d="M88 58 Q77 49 69 40 Q84 44 94 54 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M90 62 Q78 52 66 38 Q92 36 108 58 Z" fill="none"/>
+      <path d="M97.5 47 L89.5 42 L78 51 L83 55.5 Z" class="pe-team" stroke-width="3"/>
+      <!-- lens glow -->
+      <circle cx="182" cy="78" r="18" fill="#9A6CF0" opacity="0.3" stroke="none"/>
+      <!-- cold-grey barrel with obsidian collars -->
+      <path d="M120 69 L168 68 L168 88 L120 87 Z" fill="#7E7A88"/>
+      <path d="M122 80 L166 80 L166 86 L122 85 Z" fill="#56525E" stroke="none"/>
+      <path d="M120 69 L168 68 L168 88 L120 87 Z" fill="none"/>
+      <rect x="136" y="64" width="9" height="28" rx="2" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M140.5 70 L140.5 86" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+      <rect x="152" y="64" width="9" height="28" rx="2" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M156.5 70 L156.5 86" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+      <!-- obsidian eye-head -->
+      <circle cx="100" cy="84" r="28" fill="#3A3046"/>
+      <path d="M100 56 A28 28 0 0 0 72 84 L82 84 A18 18 0 0 1 100 66 Z" fill="#56525E" stroke="none"/>
+      <path d="M128 84 A28 28 0 0 1 100 112 L100 102 A18 18 0 0 0 118 84 Z" fill="#241E2C" stroke="none"/>
+      <circle cx="100" cy="84" r="28" fill="none"/>
+      <path d="M110 60 L114 70 L108 76 L116 86" fill="none" stroke="#5E3CB0" stroke-width="6"/>
+      <path d="M110 60 L114 70 L108 76 L116 86" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+      <path d="M90 71 L103 84 L90 97 L77 84 Z" class="pe-team" stroke-width="3"/>
+      <path d="M96.5 77.5 L100 84 L90 94 Z" class="pe-team-d" stroke="none"/>
+      <path d="M90 71 L103 84 L90 97 L77 84 Z" fill="none" stroke-width="3"/>
+      <circle cx="90" cy="84" r="3.5" fill="#F2E7CF" stroke-width="2"/>
+      <!-- violet lens held in an obsidian claw -->
+      <path d="M166 66 L186 58 L178 70 Z" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M166 90 L186 98 L178 86 Z" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M164 64 L176 67 L176 89 L164 92 Z" fill="#3A3046"/>
+      <ellipse cx="182" cy="78" rx="8" ry="15" fill="#9A6CF0" stroke-width="3.5"/>
+      <path d="M185 66 A8 15 0 0 1 185 90 A5 12 0 0 0 185 66 Z" fill="#5E3CB0" stroke="none"/>
+      <ellipse cx="180" cy="72" rx="2.5" ry="4.5" fill="#F2ECFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

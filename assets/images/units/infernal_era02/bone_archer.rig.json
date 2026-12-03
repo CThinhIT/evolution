@@ -1,0 +1,237 @@
+{
+ "name": "bone_archer",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    132,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    112,
+    14
+   ],
+   "offset": [
+    76,
+    233
+   ]
+  },
+  {
+   "name": "bodyBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    152
+   ],
+   "rect": [
+    116,
+    2,
+    45,
+    113
+   ],
+   "offset": [
+    87,
+    55
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    118,
+    160
+   ],
+   "rect": [
+    163,
+    2,
+    41,
+    88
+   ],
+   "offset": [
+    85,
+    152
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    138,
+    160
+   ],
+   "rect": [
+    206,
+    2,
+    50,
+    88
+   ],
+   "offset": [
+    130,
+    152
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    130,
+    152
+   ],
+   "rect": [
+    258,
+    2,
+    60,
+    46
+   ],
+   "offset": [
+    100,
+    146
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    142,
+    104
+   ],
+   "rect": [
+    320,
+    2,
+    58,
+    18
+   ],
+   "offset": [
+    135,
+    97
+   ]
+  },
+  {
+   "name": "body_2",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    152
+   ],
+   "rect": [
+    380,
+    2,
+    50,
+    67
+   ],
+   "offset": [
+    105,
+    92
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    136,
+    92
+   ],
+   "rect": [
+    432,
+    2,
+    88,
+    70
+   ],
+   "offset": [
+    78,
+    32
+   ]
+  },
+  {
+   "name": "bow",
+   "parent": "armBack",
+   "detached": false,
+   "pivot": [
+    188,
+    108
+   ],
+   "rect": [
+    522,
+    2,
+    71,
+    132
+   ],
+   "offset": [
+    131,
+    42
+   ]
+  },
+  {
+   "name": "arrow",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    132,
+    99
+   ],
+   "rect": [
+    595,
+    2,
+    112,
+    17
+   ],
+   "offset": [
+    116,
+    93
+   ]
+  },
+  {
+   "name": "bowHand",
+   "parent": "armBack",
+   "detached": false,
+   "pivot": [
+    188,
+    108
+   ],
+   "rect": [
+    709,
+    2,
+    18,
+    18
+   ],
+   "offset": [
+    179,
+    99
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    122,
+    106
+   ],
+   "rect": [
+    729,
+    2,
+    48,
+    23
+   ],
+   "offset": [
+    93,
+    90
+   ]
+  }
+ ]
+}

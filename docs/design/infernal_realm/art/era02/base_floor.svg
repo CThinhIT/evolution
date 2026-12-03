@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Bone Citadel of Nai Ha (Thành Xương Nại Hà) – base floor module, stone deck – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200 sits on the level below. Faces right.
+       Roof deck y=20 (bone-capped stone deck behind the bone railing): next floor's bottom goes here,
+       its left edge (x=0) at x=-50 (each storey steps back).
+       Front ledge deck y=176, turret bottom-centre anchor (240,176).
+       Black stone storey: team banner on a bone pole, ghost-light window, lantern hanging from the deck with team ties. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- bone railing on the roof deck -->
+    <rect x="17" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="43" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="69" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="95" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="121" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="147" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <rect x="173" y="8" width="8" height="16" rx="3" fill="#CDBB96" stroke-width="3.5"/>
+    <path d="M14.9 6 L193.1 6 A5 5 0 1 1 201 9 A5 5 0 1 1 193.1 12 L14.9 12 A5 5 0 1 1 7 9 A5 5 0 1 1 14.9 6 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <!-- black stone storey -->
+    <path d="M8 204 L10 38 L204 38 L206 204 Z" fill="#4B4248"/>
+    <path d="M12.4 40.5 L201.5 40.5 L201.5 58 L12.2 58 Z" fill="#2F282D" stroke="none"/>
+    <path d="M11 82 L203 82 M10 122 L204 122 M9 160 L205 160 M60 60 L60 80 M120 60 L120 80 M180 60 L180 80 M36 85 L36 119 M150 85 L150 119 M196 85 L196 119 M70 125 L70 157 M120 125 L120 157 M170 125 L170 157" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <path d="M8 204 L10 38 L204 38 L206 204 Z" fill="none"/>
+    <!-- ghost-light window -->
+    <circle cx="94" cy="104" r="26" fill="#E9E2FF" opacity="0.25" stroke="none"/>
+    <path d="M78 130 L78 94 Q78 76 94 76 Q110 76 110 94 L110 130 Z" fill="#F2E7CF"/>
+    <path d="M84 128 L84 96 Q84 84 94 84 Q104 84 104 96 L104 128 Z" fill="#B9A8E8" stroke-width="3.5"/>
+    <path d="M87 126 Q85 116 90 109 Q92 114 94 113 Q93 105 97.5 99 Q102 108 101.5 116 Q101.5 123 99.5 126 Z" fill="#E9E2FF" stroke="none"/>
+    <path d="M94 77 L94 84 M80 90 L86 93 M108 90 L102 93" fill="none" stroke-width="3"/>
+    <!-- team banner on a bone pole -->
+    <path d="M22 62 L66 62 L66 146 L44 132 L22 146 Z" class="pe-team"/>
+    <path d="M56 64.5 L63.5 64.5 L63.5 141.5 L56 137 Z" class="pe-team-d" stroke="none"/>
+    <path d="M22 62 L66 62 L66 146 L44 132 L22 146 Z" fill="none"/>
+    <path d="M27 76 L61 76 M27 120 L61 120" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M29 85 Q31 106 44 106 Q57 106 59 85 Q52 99 44 99 Q36 99 29 85 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M37 101 Q37 94 44 94 Q51 94 51 101 L49 110 Q44 115 39 110 Z" fill="#F2E7CF" stroke-width="3"/>
+    <circle cx="41.5" cy="102" r="2" fill="#2A1B12" stroke="none"/>
+    <circle cx="46.5" cy="102" r="2" fill="#2A1B12" stroke="none"/>
+    <path d="M20.9 57 L67.1 57 A5 5 0 1 1 75 60 A5 5 0 1 1 67.1 63 L20.9 63 A5 5 0 1 1 13 60 A5 5 0 1 1 20.9 57 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <!-- dark stone sill -->
+    <path d="M6 184 L206 184 L208 204 L4 204 Z" fill="#2F282D"/>
+    <path d="M60 186 L60 202 M130 186 L130 202" fill="none" stroke-width="3"/>
+    <!-- bone deck cornice (roof deck y=20) with an oxidised-bronze band -->
+    <rect x="4" y="20" width="204" height="18" fill="#F2E7CF"/>
+    <path d="M6.5 32 L205.5 32" fill="none" stroke="#CDBB96" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="8" y="34" width="196" height="8" fill="#B08A4E"/>
+    <circle cx="20" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="40" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="60" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="80" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="100" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="120" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="160" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="180" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="196" cy="38" r="2.2" fill="#7E5E30" stroke="none"/>
+    <!-- team cloth tied over the railing -->
+    <path d="M160 6 Q178 14 196 6 L198 26 L189 21 L182 32 L174 22 L165 28 L162 14 Z" class="pe-team"/>
+    <path d="M164 10 Q178 17 193 10" fill="none" class="pe-team-ds" stroke-width="3.5"/>
+    <!-- lantern hanging from the deck, team ties -->
+    <circle cx="140" cy="80" r="26" fill="#E9E2FF" opacity="0.28" stroke="none"/>
+    <path d="M140 42 L140 54" fill="none" stroke-width="7"/>
+    <path d="M140 42 L140 54" fill="none" stroke="#B08A4E" stroke-width="3"/>
+    <circle cx="140" cy="44" r="4.5" fill="#B08A4E" stroke-width="3"/>
+    <path d="M140 102 L140 110" fill="none" stroke-width="7"/>
+    <path d="M140 102 L140 110" fill="none" class="pe-team-s" stroke-width="3"/>
+    <path d="M133 128 L135.5 112 L144.5 112 L147 128 L143.5 124.5 L140 129 L136.5 124.5 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M140 116 L140 125" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    <circle cx="140" cy="111" r="4.5" class="pe-team-d" stroke-width="3"/>
+    <rect x="128" y="64" width="24" height="34" fill="#6A5E66"/>
+    <path d="M144 66.5 L149.5 66.5 L149.5 95.5 L144 95.5 Z" fill="#4B4248" stroke="none"/>
+    <rect x="128" y="64" width="24" height="34" fill="none"/>
+    <rect x="133" y="70" width="14" height="22" rx="3" fill="#B9A8E8" stroke-width="3"/>
+    <path d="M135.5 90 Q133.5 83 137 78 Q138.5 82 140 81.5 Q139 76 142.5 72 Q145.5 78 145 84 Q145 88 143.5 90 Z" fill="#E9E2FF" stroke="none"/>
+    <path d="M124 66 Q130 62 132 54 L148 54 Q150 62 156 66 Z" fill="#6A5E66"/>
+    <rect x="126" y="96" width="28" height="8" rx="3" fill="#6A5E66"/>
+    <!-- front ledge, deck y=176: bone slab with an oxidised-bronze rim -->
+    <path d="M184 194 L200 194 L200 202 L184 202 Z" fill="#2F282D"/>
+    <rect x="180" y="176" width="118" height="14" fill="#F2E7CF"/>
+    <path d="M182.5 186 L295.5 186" fill="none" stroke="#CDBB96" stroke-width="4" stroke-linecap="butt"/>
+    <rect x="182" y="187" width="116" height="9" fill="#B08A4E"/>
+    <circle cx="192" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="206" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="220" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="234" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="248" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="262" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="276" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="290" cy="191.5" r="2.2" fill="#7E5E30" stroke="none"/>
+    <circle cx="298" cy="182" r="6" fill="#F2E7CF" stroke-width="3.5"/>
+  </g>
+</svg>

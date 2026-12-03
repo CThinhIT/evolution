@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Magma Golem (Quỷ Đá Dung Nham) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       Rig = biped_shield: armBack (rock fist raised behind, the weapon), cape (basalt crust on the back),
+       legs, body, head, armFront (obsidian slab held as a shield). -->
+  <g data-part="shadow" data-pivot="160 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="90" ry="9" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="122 138" data-parent="body">
+      <!-- stone arm raised behind, ending in a huge glowing fist -->
+      <path d="M122 138 Q96 118 90 86" fill="none" stroke-width="32"/>
+      <path d="M122 138 Q96 118 90 86" fill="none" stroke="#2F282D" stroke-width="24"/>
+      <circle cx="84" cy="56" r="40" fill="#FF8A2B" opacity="0.22" stroke="none"/>
+      <path d="M58 64 Q50 36 72 28 Q88 20 104 30 Q118 40 112 62 Q108 84 86 84 Q64 84 58 64 Z" fill="#4B4248"/>
+      <path d="M62 70 Q74 84 90 84 Q108 82 112 64 Q100 74 84 74 Q70 74 62 70 Z" fill="#2F282D" stroke="none"/>
+      <path d="M58 64 Q50 36 72 28 Q88 20 104 30 Q118 40 112 62 Q108 84 86 84 Q64 84 58 64 Z" fill="none"/>
+      <path d="M72 34 L74 48 M88 30 L90 46 M102 36 L102 50" fill="none" stroke-width="3"/>
+      <path d="M66 58 L80 64 L74 76 M96 56 L106 66" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M66 58 L80 64 M96 56 L104 64" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+    </g>
+    <g data-part="cape" data-pivot="104 128" data-parent="body">
+      <!-- jagged basalt crust down the back -->
+      <path d="M104 122 Q80 180 88 262 L102 248 L108 276 L122 254 L134 270 L146 150 Z" fill="#2F282D"/>
+      <path d="M96 170 L108 196 L100 222" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+    </g>
+    <g data-part="legBack" data-pivot="124 236">
+      <path d="M124 236 L116 284" fill="none" stroke-width="40"/>
+      <path d="M124 236 L116 284" fill="none" stroke="#2F282D" stroke-width="32"/>
+      <path d="M88 302 Q86 280 104 278 L132 280 Q144 292 138 302 Z" fill="#2F282D"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 236">
+      <path d="M176 236 L188 284" fill="none" stroke-width="40"/>
+      <path d="M176 236 L188 284" fill="none" stroke="#4B4248" stroke-width="32"/>
+      <path d="M170 302 Q168 280 186 278 L210 280 Q224 290 218 302 Z" fill="#4B4248"/>
+      <path d="M182 254 L192 266" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+    </g>
+    <g data-part="body" data-pivot="160 236">
+      <!-- blocky basalt torso, lava seam glowing in the chest -->
+      <path d="M100 142 Q96 116 124 110 L196 110 Q222 116 218 144 L208 240 Q160 254 112 240 Z" fill="#4B4248"/>
+      <path d="M108 202 Q160 216 212 202 L208 240 Q160 254 112 240 Z" fill="#2F282D" stroke="none"/>
+      <path d="M102 132 Q156 116 216 132" fill="none" stroke="#6A5E66" stroke-width="5"/>
+      <path d="M100 142 Q96 116 124 110 L196 110 Q222 116 218 144 L208 240 Q160 254 112 240 Z" fill="none"/>
+      <path d="M150 128 L162 150 L150 168 L166 190" fill="none" stroke="#E2401E" stroke-width="12" opacity="0.5"/>
+      <path d="M150 128 L162 150 L150 168 L166 190" fill="none" stroke="#FF8A2B" stroke-width="6"/>
+      <path d="M150 128 L162 150 L150 168 L166 190" fill="none" stroke="#FFD27A" stroke-width="2"/>
+      <path d="M124 150 L118 172 M196 156 L204 176" fill="none" stroke-width="3"/>
+      <!-- team belt with a bone buckle -->
+      <rect x="104" y="220" width="112" height="16" rx="6" class="pe-team-d"/>
+      <path d="M112 228 L208 228" fill="none" class="pe-team-s" stroke-width="4"/>
+      <circle cx="160" cy="228" r="9" fill="#F2E7CF"/>
+      <path d="M156 226 L156 230 M164 226 L164 230" fill="none" stroke-width="2.5"/>
+      <!-- team shoulder strap -->
+      <path d="M200 118 Q170 160 120 214" fill="none" stroke-width="16"/>
+      <path d="M200 118 Q170 160 120 214" fill="none" class="pe-team-s" stroke-width="10"/>
+    </g>
+    <g data-part="head" data-pivot="160 128" data-parent="body">
+      <!-- small horned head sunk between the shoulders -->
+      <path d="M140 86 Q132 70 136 56 Q146 68 150 80 Z" fill="#CDBB96"/>
+      <path d="M176 80 Q184 66 196 60 Q194 76 186 88 Z" fill="#F2E7CF"/>
+      <path d="M136 106 Q132 78 160 76 Q190 76 192 104 Q192 126 162 130 Q136 128 136 106 Z" fill="#6A5E66"/>
+      <path d="M138 112 Q148 128 164 128 Q186 126 190 110 Q176 120 162 120 Q148 120 138 112 Z" fill="#4B4248" stroke="none"/>
+      <path d="M136 106 Q132 78 160 76 Q190 76 192 104 Q192 126 162 130 Q136 128 136 106 Z" fill="none"/>
+      <path d="M154 90 Q172 80 192 92" fill="none" stroke-width="8"/>
+      <circle cx="176" cy="100" r="13" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <path d="M162 98 L182 95 L188 101 L166 105 Z" fill="#FFD27A" stroke-width="3"/>
+      <path d="M160 114 Q174 122 188 112 L186 118 Q174 126 162 120 Z" fill="#FF8A2B" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="196 150" data-parent="body">
+      <!-- obsidian slab held in front as a shield -->
+      <path d="M170 150 Q168 124 206 118 Q252 116 260 180 Q264 252 214 266 Q174 270 170 234 Z" fill="#3A2A44"/>
+      <path d="M214 120 Q252 118 260 180 Q264 252 214 266 Q236 220 230 170 Q226 136 214 120 Z" fill="#22162A" stroke="none"/>
+      <path d="M170 150 Q168 124 206 118 Q252 116 260 180 Q264 252 214 266 Q174 270 170 234 Z" fill="none"/>
+      <path d="M184 134 L196 128 M182 150 L190 146" fill="none" stroke="#8A6CA6" stroke-width="3.5"/>
+      <path d="M232 148 L222 176 L238 196 L226 228" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+      <path d="M232 148 L222 176 L238 196" fill="none" stroke="#FFD27A" stroke-width="1.8"/>
+      <!-- team rune -->
+      <circle cx="208" cy="196" r="19" class="pe-team"/>
+      <path d="M200 188 L208 204 L216 188 M202 196 L214 196" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+      <circle cx="176" cy="200" r="13" fill="#4B4248"/>
+    </g>
+  </g>
+</svg>

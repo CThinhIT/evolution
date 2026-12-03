@@ -88,10 +88,40 @@ class _BackdropPainter extends CustomPainter {
 
     _drawSun(canvas, size, t);
     _drawClouds(canvas, size, t);
-    _drawHills(canvas, size, groundY, t, height: size.height * 0.36, waves: 2.3, phase: 0.4, color: GamePalette.hillFar, drift: 0.004);
+    _drawHills(
+      canvas,
+      size,
+      groundY,
+      t,
+      height: size.height * 0.36,
+      waves: 2.3,
+      phase: 0.4,
+      color: GamePalette.hillFar,
+      drift: 0.004,
+    );
     _drawBirds(canvas, size, t);
-    _drawHills(canvas, size, groundY, t, height: size.height * 0.24, waves: 3.1, phase: 1.7, color: GamePalette.hillMid, drift: 0.008);
-    _drawHills(canvas, size, groundY, t, height: size.height * 0.13, waves: 4.2, phase: 2.9, color: GamePalette.hillNear, drift: 0.014);
+    _drawHills(
+      canvas,
+      size,
+      groundY,
+      t,
+      height: size.height * 0.24,
+      waves: 3.1,
+      phase: 1.7,
+      color: GamePalette.hillMid,
+      drift: 0.008,
+    );
+    _drawHills(
+      canvas,
+      size,
+      groundY,
+      t,
+      height: size.height * 0.13,
+      waves: 4.2,
+      phase: 2.9,
+      color: GamePalette.hillNear,
+      drift: 0.014,
+    );
 
     _fill.color = GamePalette.ground;
     canvas.drawRect(Rect.fromLTWH(0, groundY, size.width, size.height - groundY), _fill);
@@ -225,7 +255,11 @@ class _BackdropPainter extends CustomPainter {
         final a = bend + b * 0.32;
         final bx = x + b * step * 0.15;
         _stroke.color = b == 0 ? const Color(0xFF8DB04F) : const Color(0xFF6E8E3D);
-        canvas.drawLine(Offset(bx, groundY + 2), Offset(bx + math.sin(a) * len, groundY + 2 - math.cos(a) * len), _stroke);
+        canvas.drawLine(
+          Offset(bx, groundY + 2),
+          Offset(bx + math.sin(a) * len, groundY + 2 - math.cos(a) * len),
+          _stroke,
+        );
       }
     }
   }

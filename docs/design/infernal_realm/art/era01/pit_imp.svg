@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Pit Imp (Tiểu Quỷ Hầm Lửa) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_swing: shadow, tail, armBack, legBack, legFront, body, head, armFront (club). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="56" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="tail" data-pivot="100 170" data-parent="body">
+      <!-- arrow-tipped tail curling up behind -->
+      <path d="M100 170 Q70 174 64 150 Q60 128 76 116" fill="none" stroke-width="12"/>
+      <path d="M100 170 Q70 174 64 150 Q60 128 76 116" fill="none" stroke="#674A63" stroke-width="6"/>
+      <path d="M76 100 L88 116 L74 124 L64 112 Z" fill="#674A63"/>
+    </g>
+    <g data-part="armBack" data-pivot="102 126" data-parent="body">
+      <path d="M102 126 Q86 146 88 166" fill="none" stroke-width="18"/>
+      <path d="M102 126 Q86 146 88 166" fill="none" stroke="#674A63" stroke-width="11"/>
+      <circle cx="88" cy="170" r="8" fill="#674A63"/>
+      <path d="M82 176 L80 182 M88 178 L88 184 M94 176 L96 182" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="legBack" data-pivot="112 182">
+      <path d="M112 182 L106 222" fill="none" stroke-width="20"/>
+      <path d="M112 182 L106 222" fill="none" stroke="#674A63" stroke-width="13"/>
+      <path d="M90 238 Q90 224 104 224 L116 226 Q122 232 120 238 Z" fill="#674A63"/>
+      <path d="M90 238 L86 232 L94 234 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="140 182">
+      <path d="M140 182 L148 222" fill="none" stroke-width="20"/>
+      <path d="M140 182 L148 222" fill="none" stroke="#8C6A86" stroke-width="13"/>
+      <path d="M140 238 Q138 224 152 224 L162 226 Q172 232 170 238 Z" fill="#8C6A86"/>
+      <path d="M170 238 L176 232 L170 230 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="126 178">
+      <!-- pot-bellied torso -->
+      <path d="M100 124 Q96 108 112 106 L144 106 Q158 110 156 126 Q166 150 156 172 Q128 188 102 176 Q88 150 100 124 Z" fill="#8C6A86"/>
+      <path d="M96 156 Q128 168 162 154 Q162 166 156 172 Q128 188 102 176 Q96 168 96 156 Z" fill="#674A63" stroke="none"/>
+      <ellipse cx="138" cy="146" rx="16" ry="19" fill="#A88AA2" stroke="none"/>
+      <path d="M100 124 Q96 108 112 106 L144 106 Q158 110 156 126 Q166 150 156 172 Q128 188 102 176 Q88 150 100 124 Z" fill="none"/>
+      <path d="M130 132 Q138 136 146 132 M130 146 Q138 150 146 146" fill="none" stroke="#674A63" stroke-width="3"/>
+      <!-- bone belt and team loincloth -->
+      <path d="M96 170 L162 168 L164 182 L152 198 L142 188 L130 200 L118 188 L106 198 L94 184 Z" class="pe-team"/>
+      <rect x="94" y="164" width="72" height="10" rx="5" fill="#CDBB96"/>
+      <circle cx="146" cy="169" r="6" fill="#F2E7CF"/>
+      <path d="M143 167 L149 167 M146 165 L146 172" fill="none" stroke-width="2"/>
+    </g>
+    <g data-part="head" data-pivot="128 112" data-parent="body">
+      <!-- back ear -->
+      <path d="M108 80 Q86 62 76 56 Q90 78 104 94 Z" fill="#674A63"/>
+      <!-- horns: back one rises, front one curls forward; team stripe on the front horn -->
+      <path d="M112 60 Q100 40 104 20 Q116 34 126 54 Z" fill="#CDBB96"/>
+      <path d="M136 54 Q146 32 166 20 Q162 42 152 58 Z" fill="#F2E7CF"/>
+      <path d="M142 44 L156 36 L158 43 L146 50 Z" class="pe-team" stroke-width="2.5"/>
+      <!-- big round head -->
+      <path d="M102 86 Q100 56 132 52 Q164 52 168 82 Q170 108 144 114 Q118 118 108 104 Q102 96 102 86 Z" fill="#8C6A86"/>
+      <path d="M106 98 Q124 114 148 112 Q164 108 168 92 Q160 104 140 106 Q120 106 106 98 Z" fill="#674A63" stroke="none"/>
+      <path d="M102 86 Q100 56 132 52 Q164 52 168 82 Q170 108 144 114 Q118 118 108 104 Q102 96 102 86 Z" fill="none"/>
+      <!-- glowing eye and brow -->
+      <path d="M138 70 Q150 62 164 70" fill="none" stroke-width="5"/>
+      <ellipse cx="152" cy="80" rx="8" ry="6.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M152 75 L152 85" fill="none" stroke-width="3"/>
+      <!-- snout, grin, fang -->
+      <path d="M166 84 Q176 90 166 96" fill="#8C6A86"/>
+      <path d="M138 100 Q154 108 168 96" fill="none" stroke-width="3"/>
+      <path d="M150 103 L153 111 L157 103 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="armFront" data-pivot="152 122" data-parent="body">
+      <!-- red-hot stone club held up -->
+      <circle cx="192" cy="104" r="22" fill="#FF8A2B" opacity="0.28" stroke="none"/>
+      <path d="M152 122 Q168 140 172 156" fill="none" stroke-width="18"/>
+      <path d="M152 122 Q168 140 172 156" fill="none" stroke="#8C6A86" stroke-width="11"/>
+      <path d="M170 168 L186 112" fill="none" stroke-width="11"/>
+      <path d="M170 168 L186 112" fill="none" stroke="#CDBB96" stroke-width="5"/>
+      <path d="M176 114 Q170 94 186 88 Q204 86 208 102 Q210 120 192 124 Q180 124 176 114 Z" fill="#4B4248"/>
+      <path d="M186 116 Q200 116 206 106 Q208 118 192 124 Q180 124 186 116 Z" fill="#2F282D" stroke="none"/>
+      <path d="M183 98 L191 106 L187 115 M196 94 L200 106" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <path d="M183 98 L191 106 M196 94 L199 102" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <circle cx="172" cy="160" r="9" fill="#8C6A86"/>
+      <path d="M164 152 L180 154 L179 160 L163 158 Z" class="pe-team-d" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

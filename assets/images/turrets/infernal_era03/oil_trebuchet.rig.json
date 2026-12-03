@@ -1,0 +1,52 @@
+{
+ "name": "oil_trebuchet",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   22,
+   114
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    168,
+    144
+   ],
+   "offset": [
+    16,
+    14
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    110,
+    58
+   ],
+   "rect": [
+    172,
+    2,
+    166,
+    109
+   ],
+   "offset": [
+    4,
+    29
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="100 26">
+  <title>Void Coil (Cuộn Hư Không) – turret – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (obsidian plinth with a violet vein, cold-grey turntable with a team band, two bone fangs) +
+       arm (obsidian socket with a wide team band, twisted bone horn with a violet spark crawling up it,
+       obsidian crescent cradle, violet void orb floating above it with crackling sparks; rocks on firing).
+       Muzzle = the orb, where the lightning leaves. The bolts themselves are drawn by the game. -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="#3A3046"/>
+      <path d="M124 138 L151.2 138 L146.5 154 L124 154 Z" fill="#241E2C" stroke="none"/>
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="none"/>
+      <path d="M58 146 L74 142 L90 148 L106 143 L122 148 L140 144" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="#7E7A88"/>
+      <path d="M120 124 L136.7 124 L141 134 L120 134 Z" fill="#56525E" stroke="none"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="none"/>
+      <path d="M64 129 L104 129" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M64 122 L70 100 L80 122 Z M120 122 L130 100 L136 122 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M70 104 L76 122 L80 122 Z M130 104 L132.5 122 L136 122 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M64 122 L70 100 L80 122 Z M120 122 L130 100 L136 122 Z" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 120" data-parent="mount">
+      <!-- void glow -->
+      <circle cx="100" cy="28" r="23" fill="#9A6CF0" opacity="0.35" stroke="none"/>
+      <!-- twisted bone horn -->
+      <path d="M82 108 Q76 84 88 68 Q96 58 100 48 Q104 58 112 68 Q124 84 118 108 Z" fill="#F2E7CF"/>
+      <path d="M106 60 Q109 64 112 68 Q124 84 118 108 L109 108 Q117 86 106 60 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M81 104 Q100 108 119 96 M82 90 Q100 94 117 81 M86 77 Q100 80 112 68 M93 65 Q100 67 106 59" fill="none" stroke="#CDBB96" stroke-width="5"/>
+      <path d="M82 108 Q76 84 88 68 Q96 58 100 48 Q104 58 112 68 Q124 84 118 108 Z" fill="none"/>
+      <path d="M80 99 Q100 103 119 91 M80 85 Q100 89 115 76 M86 72 Q100 75 110 64 M93 61 Q100 62 104 56" fill="none" stroke-width="3"/>
+      <path d="M90 92 L98 86 L92 80 L102 72" fill="none" stroke-width="6"/>
+      <path d="M90 92 L98 86 L92 80 L102 72" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+      <!-- obsidian socket with a wide team band -->
+      <path d="M78 124 L82 102 L118 102 L122 124 Z" fill="#3A3046"/>
+      <path d="M108 104.5 L116.3 104.5 L119.6 121.5 L108 121.5 Z" fill="#241E2C" stroke="none"/>
+      <path d="M78 124 L82 102 L118 102 L122 124 Z" fill="none"/>
+      <path d="M81 106 L119 106 L120.8 118 L79.2 118 Z" class="pe-team" stroke-width="3"/>
+      <path d="M80.4 113.5 L120 113.5 L120.8 118 L79.2 118 Z" class="pe-team-d" stroke="none"/>
+      <path d="M81 106 L119 106 L120.8 118 L79.2 118 Z" fill="none" stroke-width="3"/>
+      <!-- obsidian crescent cradle -->
+      <path d="M88 58 Q68 46 74 16 Q80 40 96 52 Z" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M112 58 Q132 46 126 16 Q120 40 104 52 Z" fill="#3A3046" stroke-width="3.5"/>
+      <path d="M84 52 Q100 44 116 52 L112 58 Q100 52 88 58 Z" fill="#56525E" stroke-width="3.5"/>
+      <!-- void orb, floating -->
+      <circle cx="100" cy="28" r="14" fill="#9A6CF0"/>
+      <path d="M114 28 A14 14 0 0 1 100 42 L100 36 A8 8 0 0 0 108 28 Z" fill="#5E3CB0" stroke="none"/>
+      <circle cx="100" cy="28" r="14" fill="none"/>
+      <circle cx="95.5" cy="23.5" r="5" fill="#F2ECFF" stroke="none"/>
+      <!-- crackling sparks -->
+      <path d="M128 32 L138 26 L136 34 L146 30 M72 32 L62 26 L64 34 L54 30 M114 10 L120 4" fill="none" stroke-width="6"/>
+      <path d="M128 32 L138 26 L136 34 L146 30 M72 32 L62 26 L64 34 L54 30 M114 10 L120 4" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

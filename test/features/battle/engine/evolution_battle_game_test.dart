@@ -36,14 +36,13 @@ void main() {
 
   /// No images and no enemy AI unless a test asks for them, so every test
   /// controls exactly what is on the field.
-  EvolutionBattleGame createGame({bool enemyAi = false, void Function(BattleSummary)? onEnd}) =>
-      EvolutionBattleGame(
-        setup: setup,
-        loadArt: false,
-        enemyAiEnabled: enemyAi,
-        random: math.Random(7),
-        onBattleEnded: onEnd,
-      );
+  EvolutionBattleGame createGame({bool enemyAi = false, void Function(BattleSummary)? onEnd}) => EvolutionBattleGame(
+    setup: setup,
+    loadArt: false,
+    enemyAiEnabled: enemyAi,
+    random: math.Random(7),
+    onBattleEnded: onEnd,
+  );
 
   /// Advances the simulation by [seconds] of game time.
   void simulate(EvolutionBattleGame game, double seconds, {bool Function()? until}) {
@@ -107,6 +106,21 @@ void main() {
       expect(units, hasLength(1));
       expect(units.single.frontX, closeTo(game.layout.spawnX(BattleSide.player), _tolerance));
     });
+
+    testWithGame(
+      'a stage that opens in a later era gives both sides its own starting gold',
+      () => EvolutionBattleGame(
+        setup: PrepareBattle(catalog)(stageId: 'mortal_stage_era04_trial', difficultyId: 'normal'),
+        loadArt: false,
+        enemyAiEnabled: false,
+      ),
+      (game) async {
+        expect(game.playerState.wallet.gold, 1200);
+        expect(game.enemyState.wallet.gold, 1200);
+        expect(game.hud.gold.value, 1200);
+        expect(setup.startingGold, 175, reason: 'stage 1 keeps the battle rules amount');
+      },
+    );
 
     testWithGame('refuses a second summon during the cooldown', createGame, (game) async {
       game.summonForPlayer(warrior);
@@ -216,10 +230,7 @@ void main() {
       simulate(game, 20);
 
       expect(game.enemyState.unitsSummoned, greaterThan(0));
-      expect(
-        game.world.children.whereType<UnitComponent>().where((u) => u.side == BattleSide.enemy),
-        isNotEmpty,
-      );
+      expect(game.world.children.whereType<UnitComponent>().where((u) => u.side == BattleSide.enemy), isNotEmpty);
     });
   });
 }

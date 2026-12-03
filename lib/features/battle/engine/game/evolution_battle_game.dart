@@ -25,6 +25,7 @@ import '../components/base_component.dart';
 import '../components/battlefield_background.dart';
 import '../effects/impact_effect.dart';
 import '../effects/projectile_effect.dart';
+import '../effects/skill_effects.dart';
 import '../entities/combat_target.dart';
 import '../entities/turret_component.dart';
 import '../entities/unit_component.dart';
@@ -59,7 +60,7 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
   }) : layout = BattlefieldLayout(worldWidth: setup.battlefieldWidth),
        hud = BattleHudModel(
          roster: setup.playerRoster,
-         startingGold: setup.rules.startingGold,
+         startingGold: setup.startingGold,
          era: setup.playerEra,
          enemyEra: setup.enemyEra,
        ),
@@ -94,6 +95,9 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
   late final TurretSystem _turrets;
   late final BaseBuildSystem _builds;
   late final AbilitySystem _abilities;
+
+  /// The era abilities in play (mines on the field, riders on their way).
+  AbilitySystem get abilities => _abilities;
   late final SkillSystem skills;
   late final BattlefieldBackground background;
   EnemyCommander? commander;
@@ -117,13 +121,13 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
     playerState = BattleSideState(
       side: BattleSide.player,
       content: setup.contentOf(setup.playerEra),
-      startingGold: _economy.startingGold,
+      startingGold: setup.startingGold,
       incomeMultiplier: 1,
     );
     enemyState = BattleSideState(
       side: BattleSide.enemy,
       content: setup.contentOf(setup.enemyEra),
-      startingGold: _economy.startingGold,
+      startingGold: setup.startingGold,
       incomeMultiplier: setup.difficulty.aiIncomeMultiplier,
       xpMultiplier: setup.difficulty.aiEvolveXpMultiplier,
     );
@@ -151,22 +155,25 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
       registry: registry,
       policy: SummonPolicy(maxUnitsPerSide: setup.rules.maxUnitsPerSide),
       layout: layout,
-      statsResolver: CombatStatsResolver(setup.difficulty),
+      statsResolver: CombatStatsResolver(setup.difficulty, setup.eras),
       createAnimator: _unitAnimator,
       skillsOf: setup.skillsOf,
       spawn: world.add,
     );
     _combat = CombatSystem(registry: registry, bases: bases, strikes: strikes, skills: skills);
-    _turrets = TurretSystem(registry: registry, bases: bases, strikes: strikes);
+    _turrets = TurretSystem(registry: registry, bases: bases, strikes: strikes, spawn: world.add);
     _builds = BaseBuildSystem(rules: setup.rules, createTurret: _createTurret, spawn: world.add);
     _abilities = AbilitySystem(
       unlockSeconds: setup.rules.eraAbilityUnlockSeconds,
+      enemyDamageMultiplier: setup.difficulty.enemyDamageMultiplier,
       layout: layout,
       registry: registry,
       strikes: strikes,
       random: _random,
       spawn: world.add,
       riderAnimator: _riderAnimator,
+      deploy: _deploy,
+      armyFull: _summons.armyFull,
     );
     if (enemyAiEnabled) {
       commander = EnemyCommander(
@@ -229,6 +236,20 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
     return null;
   }
 
+  /// Lands an airdrop's paratrooper: a free [unitId] unit for [side] that
+  /// floats down from the transport plane onto [x].
+  bool _deploy(BattleSide side, String unitId, double x) {
+    if (isOver) return false;
+    for (final content in setup.content.values) {
+      for (final unit in content.roster) {
+        if (unit.id != unitId) continue;
+        final height = BattlefieldLayout.groundY - AbilitySystem.planeY - 30;
+        return _summons.deploy(side, unit, x, dropHeight: height);
+      }
+    }
+    return false;
+  }
+
   TurretComponent _createTurret(TurretConfig config, BaseComponent base, int level) {
     final clips = setup.animations[config.animationSet];
     final art = _art.turret(config, base.side);
@@ -264,6 +285,11 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
     if (!isLoaded || isOver) return EvolveBlock.unavailable;
     final state = _stateOf(side);
     final next = setup.nextEra(state.era);
+    if (side == BattleSide.enemy &&
+        next != null &&
+        state.era.order - playerState.era.order >= setup.difficulty.aiMaxEraLead) {
+      return EvolveBlock.aiLeadCapped;
+    }
     return _progression.check(
       current: state.era,
       next: next,
@@ -448,11 +474,15 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
   }
 
   void _tickSide(BattleSideState state, double step) {
-    state.wallet.earn(_economy.passiveIncome(step, multiplier: state.incomeMultiplier));
+    state.wallet.earn(_economy.passiveIncome(state.era, step, multiplier: state.incomeMultiplier));
     state.tickCooldowns(step);
   }
 
   double _onRelease(Strike strike) {
+    final style = strike.projectile ?? ProjectileStyle.rock;
+    if (isGunpowder(style)) {
+      world.add(SmokePuffEffect(at: strike.origin.muzzlePosition, puff: style == ProjectileStyle.bullet ? 0.7 : 1.3));
+    }
     final effect = ProjectileEffect(
       from: strike.origin.muzzlePosition,
       to: Vector2(strike.impactX, strike.impactY),
@@ -465,15 +495,28 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
 
   void _onImpact(Strike strike) {
     final splash = strike.mode == TurretMode.splash;
+    if (strike.projectile == ProjectileStyle.flashbang) {
+      world.add(
+        FlashBurstEffect(at: Vector2(strike.impactX, strike.impactY), radius: math.max(40, strike.splashRadius)),
+      );
+      return;
+    }
     world.add(
       ImpactEffect(
         at: Vector2(strike.impactX, strike.impactY),
         radius: splash ? strike.splashRadius : 18,
+        energy: isEnergy(strike.projectile),
         fiery:
             splash ||
             strike.projectile == ProjectileStyle.ember ||
             strike.projectile == ProjectileStyle.sunBolt ||
-            strike.projectile == ProjectileStyle.fireArrow,
+            strike.projectile == ProjectileStyle.fireArrow ||
+            strike.projectile == ProjectileStyle.cannonball ||
+            strike.projectile == ProjectileStyle.bomb ||
+            strike.projectile == ProjectileStyle.shell ||
+            strike.projectile == ProjectileStyle.missile ||
+            strike.projectile == ProjectileStyle.fireball ||
+            strike.projectile == ProjectileStyle.lavaBomb,
       ),
     );
   }
@@ -534,6 +577,7 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
       state.abilityCooldown,
       ability?.cooldown ?? 0,
       setup.rules.eraAbilityUnlockSeconds - _elapsed,
+      xpCost: state.abilityXpCost,
     );
   }
 
@@ -605,4 +649,7 @@ class _EnemyHooks implements EnemyCommandHooks {
 
   @override
   bool tryBuild() => _game._enemyTryBuild();
+
+  @override
+  int get armySize => _game.registry.count(BattleSide.enemy);
 }

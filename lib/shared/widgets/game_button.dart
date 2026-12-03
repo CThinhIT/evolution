@@ -126,6 +126,7 @@ class GameIconButton extends StatelessWidget {
     required this.tooltip,
     required this.onPressed,
     this.tone = GameButtonTone.neutral,
+    this.size = 52,
   });
 
   final IconData icon;
@@ -133,11 +134,14 @@ class GameIconButton extends StatelessWidget {
   final VoidCallback? onPressed;
   final GameButtonTone tone;
 
+  /// Diameter before UI scaling.
+  final double size;
+
   @override
   Widget build(BuildContext context) {
     final scale = context.uiScale;
     final colors = _ToneColors.of(tone, enabled: onPressed != null);
-    final diameter = 52 * scale;
+    final diameter = size * scale;
     return Tooltip(
       message: tooltip,
       child: Semantics(
@@ -159,7 +163,7 @@ class GameIconButton extends StatelessWidget {
               ),
               boxShadow: [BoxShadow(color: GamePalette.ink, offset: Offset(0, 4 * scale))],
             ),
-            child: Icon(icon, size: 26 * scale, color: colors.text),
+            child: Icon(icon, size: size / 2 * scale, color: colors.text),
           ),
         ),
       ),

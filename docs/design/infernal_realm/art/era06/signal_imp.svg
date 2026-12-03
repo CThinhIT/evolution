@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Signal Imp (Quỷ Liên Lạc) – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_musket (same parts as Radio Operator): the antenna on the radio pack is a bone horn with an ember tip
+       that sways on a spring; short stubby carbine; the muzzle flash part is hidden at rest (data-rest-alpha="0").
+       Team: neck scarf, upper-arm band, wide stripe on the radio, pennant on the horn, sling. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="124" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- horn antenna on the radio pack: team pennant, ember tip sending signal arcs -->
+    <g data-part="antenna" data-pivot="90 100" data-parent="body">
+      <path d="M84 20 L56 24 L64 30 L56 37 L84 36 Z" class="pe-team" stroke-width="3"/>
+      <path d="M83 100 Q60 54 84 14 Q76 56 97 100 Z" fill="#F2E7CF"/>
+      <path d="M90 100 Q72 54 84 14 Q76 56 97 100 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M83 100 Q60 54 84 14 Q76 56 97 100 Z" fill="none"/>
+      <path d="M75.5 80 Q82 83 88.5 79 M72.5 60 Q78 63 83.5 60 M74 40 Q77.5 42 81 40" fill="none" stroke-width="2.5"/>
+      <path d="M93 9 Q98 15 94 22 M99 3 Q107 15 100 27" fill="none" stroke-width="6.5"/>
+      <path d="M93 9 Q98 15 94 22 M99 3 Q107 15 100 27" fill="none" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="84" cy="14" r="4.5" fill="#FFD27A" stroke-width="2.5"/>
+      <circle cx="90" cy="100" r="6" fill="#2C2A30"/>
+    </g>
+    <g data-part="legBack" data-pivot="114 172">
+      <path d="M114 172 L98 228" fill="none" stroke-width="20"/>
+      <path d="M114 172 L98 228" fill="none" stroke="#4A463E" stroke-width="13"/>
+      <path d="M82 238 Q82 226 94 226 L108 228 Q112 234 110 238 Z" fill="#2C2A30"/>
+      <path d="M104 230 L105.5 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 172">
+      <path d="M136 172 L154 228" fill="none" stroke-width="20"/>
+      <path d="M136 172 L154 228" fill="none" stroke="#6A6458" stroke-width="13"/>
+      <path d="M146 238 Q146 226 158 226 L172 228 Q178 234 174 238 Z" fill="#45424A"/>
+      <path d="M167 229 L168.5 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="126 170">
+      <!-- little arrow-tipped tail curling out behind -->
+      <path d="M104 180 Q84 196 70 186 Q60 178 64 166" fill="none" stroke-width="11"/>
+      <path d="M104 180 Q84 196 70 186 Q60 178 64 166" fill="none" stroke="#54485A" stroke-width="5.5"/>
+      <path d="M67.5 155.6 L69.4 168.8 L64.8 163.6 L58 165.1 Z" fill="#54485A" stroke-width="3.5"/>
+      <!-- black steel radio pack: bone knobs, wide team stripe, ember wave display -->
+      <path d="M78 98 L106 96 L108 154 L80 156 Z" fill="#45424A"/>
+      <path d="M79.5 140 L107.5 139 L108 154 L80 156 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M78 98 L106 96 L108 154 L80 156 Z" fill="none"/>
+      <circle cx="87" cy="107" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="98" cy="106" r="3.5" fill="#2C2A30" stroke-width="2"/>
+      <path d="M79 115 L107 113 L107.5 127 L79.5 129 Z" class="pe-team" stroke-width="3"/>
+      <path d="M84 134 L103 133 L103 148 L84 149 Z" fill="#2C2A30" stroke-width="3"/>
+      <path d="M86.5 142 L89 138 L92 144 L95 137 L98 143 L100.5 140" fill="none" stroke="#FF8A2B" stroke-width="2.5"/>
+      <!-- grey fatigue jacket, shoulder strap -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="#6A6458"/>
+      <path d="M136 96 Q148 98 148 110 L148 172 L136 172 Z" fill="#4A463E" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="none"/>
+      <path d="M110 96 L116 158" fill="none" stroke="#45424A" stroke-width="6"/>
+      <path d="M128 120 L146 120 L146 136 L128 136 Z" fill="#4A463E" stroke-width="3"/>
+      <!-- handset clipped to the chest strap, coiled cord to the pack -->
+      <path d="M106 112 Q100 128 112 126 Q104 140 116 138" fill="none" stroke="#2C2A30" stroke-width="2.5"/>
+      <path d="M114 104 L122 102 L124 120 L116 122 Z" fill="#2C2A30" stroke-width="3"/>
+      <path d="M102 164 L150 164 L156 196 L98 196 Z" fill="#6A6458"/>
+      <path d="M140 164 L150 164 L156 196 L144 196 Z" fill="#4A463E" stroke="none"/>
+      <path d="M102 164 L150 164 L156 196 L98 196 Z" fill="none"/>
+      <path d="M126 166 L126 196" fill="none" stroke-width="3"/>
+      <path d="M102 152 L150 152 L150 164 L102 164 Z" fill="#2C2A30"/>
+      <rect x="120" y="151" width="12" height="14" rx="2.5" fill="#5E5E50" stroke-width="3"/>
+      <!-- team scarf: tail streaming back over the pack, knot round the neck -->
+      <path d="M114 92 Q98 84 78 86 L72 94 L80 97 Q96 97 114 103 Z" class="pe-team-d"/>
+      <path d="M108 92 Q96 89 82 90" fill="none" class="pe-team-s" stroke-width="3"/>
+      <path d="M108 90 Q128 98 148 90 L150 102 Q128 110 106 102 Z" class="pe-team"/>
+      <path d="M112 98 Q128 104 146 98" fill="none" class="pe-team-ds" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- big pointed imp ear -->
+      <path d="M118 66 Q98 52 82 48 Q88 74 114 84 Z" fill="#54485A"/>
+      <path d="M112 68 Q100 60 90 56 Q96 70 110 76" fill="none" stroke-width="2.5"/>
+      <!-- big round ash-violet head -->
+      <path d="M112 70 Q112 46 134 44 Q156 44 160 64 Q164 84 152 92 Q140 98 128 96 Q114 90 112 70 Z" fill="#76687C"/>
+      <path d="M114 80 Q124 96 138 96 Q156 94 162 78 Q158 92 140 92 Q122 92 114 80 Z" fill="#54485A" stroke="none"/>
+      <path d="M112 70 Q112 46 134 44 Q156 44 160 64 Q164 84 152 92 Q140 98 128 96 Q114 90 112 70 Z" fill="none"/>
+      <path d="M161 66 Q170 72 161 80" fill="#76687C"/>
+      <!-- big ember eye, cheeky fanged grin -->
+      <path d="M138 59 Q147 54 157 59" fill="none" stroke-width="4.5"/>
+      <ellipse cx="148" cy="68" rx="7" ry="6.5" fill="#FFD27A" stroke-width="3"/>
+      <path d="M148.5 64 L148.5 72" fill="none" stroke-width="3"/>
+      <path d="M136 82 Q148 90 160 82" fill="none" stroke-width="3"/>
+      <path d="M141 84.5 L143 91 L146 86.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <path d="M151.5 86.5 L154.5 92 L156.5 84.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- soft field cap with horn holes -->
+      <path d="M110 56 Q108 32 134 30 Q158 30 160 52 Q136 50 110 56 Z" fill="#6A6458"/>
+      <path d="M110 56 Q122 51 138 50 L136 44 Q120 46 110 50 Z" fill="#4A463E" stroke="none"/>
+      <path d="M110 56 Q108 32 134 30 Q158 30 160 52 Q136 50 110 56 Z" fill="none"/>
+      <path d="M150 52 Q166 49 174 55 L158 58 Q154 55 150 52 Z" fill="#4A463E"/>
+      <ellipse cx="121" cy="37" rx="7.5" ry="4" fill="#2C2A30" stroke-width="3"/>
+      <ellipse cx="146" cy="35" rx="7.5" ry="4" fill="#2C2A30" stroke-width="3"/>
+      <path d="M116 38 Q106 32 104 18 Q116 24 126 36 Z" fill="#CDBB96"/>
+      <path d="M141 35 Q148 22 162 18 Q160 30 152 36 Z" fill="#F2E7CF"/>
+      <!-- headset over the ear, mic boom to the mouth -->
+      <path d="M124 56 Q118 64 121 72" fill="none" stroke="#2C2A30" stroke-width="3.5"/>
+      <circle cx="121" cy="75" r="7" fill="#2C2A30" stroke-width="2.5"/>
+      <path d="M124 80 Q128 90 136 90" fill="none" stroke="#2C2A30" stroke-width="2.5"/>
+      <circle cx="137" cy="90" r="2.8" fill="#45424A" stroke-width="2"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <path d="M144 108 Q164 114 180 108" fill="none" stroke-width="17"/>
+      <path d="M144 108 Q164 114 180 108" fill="none" stroke="#4A463E" stroke-width="10"/>
+      <circle cx="182" cy="108" r="7" fill="#54485A"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 114" data-parent="armFront">
+      <!-- stubby carbine: wire stock, curved magazine, vented shroud, bone horn front sight -->
+      <path d="M100 114 L120 108 L120 118 L104 124 Z" fill="#2C2A30"/>
+      <path d="M100 114 L104 124" fill="none" stroke-width="5"/>
+      <path d="M118 104 L156 102 L156 116 L118 118 Z" fill="#45424A"/>
+      <path d="M120 104 L154 102.5" fill="none" stroke="#5E5E50" stroke-width="2.5"/>
+      <path d="M130 116 L140 116 Q142 128 136 136 L128 134 Q132 126 130 116 Z" fill="#2C2A30"/>
+      <path d="M154 104 L188 103 L188 114 L154 115 Z" fill="#2C2A30"/>
+      <path d="M162 109 L162 109 M171 108.8 L171 108.8 M180 108.6 L180 108.6" fill="none" stroke="#5E5E50" stroke-width="4"/>
+      <path d="M188 108.5 L208 107.6" fill="none" stroke-width="8"/>
+      <path d="M188 108.5 L208 107.6" fill="none" stroke="#45424A" stroke-width="4"/>
+      <path d="M205 103 L212 103 L212 112 L205 112 Z" fill="#2C2A30" stroke-width="3"/>
+      <path d="M192 104 Q193 96 199 93 Q198 99 197 104 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M126 102 L126 96 L142 96 L142 102" fill="#2C2A30" stroke-width="3"/>
+      <!-- team sling -->
+      <path d="M108 120 Q150 128 186 112" fill="none" stroke-width="7"/>
+      <path d="M108 120 Q150 128 186 112" fill="none" class="pe-team-s" stroke-width="3.5"/>
+    </g>
+    <g data-part="flash" data-pivot="214 107" data-parent="weapon" data-rest-alpha="0">
+      <path d="M212 107 L222 96 L226 104 L238 98 L230 107 L240 115 L226 112 L222 120 L218 111 Z" fill="#FF8A2B" stroke="#E2401E" stroke-width="2.5"/>
+      <circle cx="221" cy="107" r="4.5" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <!-- near arm on the grip, team band on the upper arm -->
+      <path d="M120 106 Q114 122 136 118" fill="none" stroke-width="18"/>
+      <path d="M120 106 Q114 122 136 118" fill="none" stroke="#6A6458" stroke-width="11"/>
+      <path d="M108.7 105.6 L128.7 105.6 L128.7 115.6 L108.7 115.6 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="138" cy="117" r="7.5" fill="#76687C"/>
+      <path d="M143 112 L147 110 M144.5 118 L149 117.5" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

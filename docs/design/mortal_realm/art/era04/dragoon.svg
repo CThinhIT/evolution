@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Dragoon – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       Uses the cavalry rig names: the gun arm is "lanceArm"; the muzzle flash is hidden at rest. -->
+  <g data-part="shadow" data-pivot="156 240" data-parent="none">
+    <ellipse cx="156" cy="240" rx="104" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="legFarRear" data-pivot="106 170" data-parent="horse">
+      <path d="M106 170 L96 232" fill="none" stroke-width="17"/>
+      <path d="M106 170 L96 232" fill="none" stroke="#7A4A2A" stroke-width="11"/>
+      <path d="M87 238 L87 229 L105 229 L105 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="206 168" data-parent="horse">
+      <path d="M206 168 L222 230" fill="none" stroke-width="17"/>
+      <path d="M206 168 L222 230" fill="none" stroke="#7A4A2A" stroke-width="11"/>
+      <path d="M214 237 L215 228 L232 229 L231 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="tail" data-pivot="84 140" data-parent="horse">
+      <path d="M86 132 Q60 140 54 182 Q70 170 88 150 Z" fill="#3A2418"/>
+    </g>
+    <g data-part="horse" data-pivot="156 150">
+      <!-- chestnut horse -->
+      <path d="M80 146 Q78 112 112 108 L196 106 Q228 108 230 140 Q228 178 196 182 L110 184 Q80 180 80 146 Z" fill="#A4673E"/>
+      <path d="M86 160 Q110 184 196 180 Q222 172 228 152 Q200 168 150 168 Q108 168 86 160 Z" fill="#7A4A2A" stroke="none"/>
+      <path d="M80 146 Q78 112 112 108 L196 106 Q228 108 230 140 Q228 178 196 182 L110 184 Q80 180 80 146 Z" fill="none"/>
+      <!-- team saddle cloth with a compass rose, brass-studded harness -->
+      <path d="M118 104 L190 104 L196 150 L112 150 Z" class="pe-team"/>
+      <path d="M112 150 L196 150 L194 158 L114 158 Z" class="pe-team-d"/>
+      <path d="M154 116 L157 126 L167 129 L157 132 L154 142 L151 132 L141 129 L151 126 Z" fill="#E9CD7E" stroke-width="2.5"/>
+      <path d="M196 116 Q214 120 228 134" fill="none" stroke="#6A4124" stroke-width="5"/>
+      <circle cx="208" cy="120" r="2.6" fill="#E9CD7E" stroke="none"/>
+      <circle cx="220" cy="127" r="2.6" fill="#E9CD7E" stroke="none"/>
+    </g>
+    <g data-part="legNearRear" data-pivot="118 174" data-parent="horse">
+      <path d="M118 174 Q122 206 112 232" fill="none" stroke-width="19"/>
+      <path d="M118 174 Q122 206 112 232" fill="none" stroke="#A4673E" stroke-width="13"/>
+      <path d="M110 216 L124 218" fill="none" stroke="#F4F1EA" stroke-width="6"/>
+      <path d="M103 238 L103 228 L122 228 L122 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="214 172" data-parent="horse">
+      <path d="M214 172 Q208 206 216 230" fill="none" stroke-width="19"/>
+      <path d="M214 172 Q208 206 216 230" fill="none" stroke="#A4673E" stroke-width="13"/>
+      <path d="M207 238 L207 228 L226 228 L226 238 Z" fill="#2A1B12"/>
+    </g>
+    <g data-part="horseHead" data-pivot="214 118" data-parent="horse">
+      <path d="M202 122 Q212 86 240 66 L258 74 Q254 104 232 130 Z" fill="#A4673E"/>
+      <path d="M208 114 Q210 84 238 60 L246 64 L238 72 L242 78 L232 84 L236 90 L226 96 L228 104 L216 108 Z" fill="#3A2418"/>
+      <path d="M238 66 Q248 52 266 58 Q280 64 282 82 Q284 98 270 102 Q256 102 250 92 Q240 84 238 66 Z" fill="#A4673E"/>
+      <path d="M268 86 Q284 84 284 94 Q282 102 270 102 Q262 98 268 86 Z" fill="#7A4A2A" stroke="none"/>
+      <path d="M258 62 L270 66 L264 92 L256 90 Z" fill="#F4F1EA" stroke="none"/>
+      <path d="M242 62 L240 44 L254 56 Z" fill="#A4673E"/>
+      <circle cx="252" cy="76" r="3" fill="#2A1B12" stroke="none"/>
+      <path d="M248 92 L274 96 M274 96 L232 112" fill="none" stroke="#6A4124" stroke-width="3.5"/>
+    </g>
+    <g data-part="rider" data-pivot="150 104" data-parent="horse">
+      <!-- near leg in a tall riding boot -->
+      <path d="M144 100 L162 120 L158 152" fill="none" stroke-width="19"/>
+      <path d="M144 100 L162 120 L158 152" fill="none" stroke="#EFE6CF" stroke-width="12"/>
+      <path d="M152 124 L168 122 L166 156 L150 158 Z" fill="#24201F"/>
+      <path d="M148 158 L172 158 L172 164 L146 164 Z" fill="#24201F"/>
+      <!-- team coat with cream lapels, white crossbelt -->
+      <path d="M132 70 Q132 58 146 58 L158 58 Q168 60 168 70 L166 108 L132 108 Z" class="pe-team"/>
+      <path d="M146 60 L158 60 L160 104 L148 104 Z" fill="#EFE6CF"/>
+      <circle cx="154" cy="72" r="2.4" fill="#C9A24A" stroke-width="2"/>
+      <circle cx="154" cy="86" r="2.4" fill="#C9A24A" stroke-width="2"/>
+      <path d="M134 64 L166 104" fill="none" stroke-width="8"/>
+      <path d="M134 64 L166 104" fill="none" stroke="#F4F1EA" stroke-width="4"/>
+      <path d="M128 104 L170 104 L174 118 L126 118 Z" class="pe-team-d"/>
+      <!-- head, tricorn with a team plume -->
+      <path d="M138 44 Q138 30 152 28 Q166 28 168 40 Q172 52 164 58 Q156 64 150 62 Q138 58 138 44 Z" fill="#E7A374"/>
+      <path d="M156 46 L166 45" fill="none" stroke-width="3"/>
+      <circle cx="162" cy="48" r="2" fill="#2A1B12" stroke="none"/>
+      <path d="M150 56 Q158 62 166 56" fill="none" stroke="#5A3A26" stroke-width="4"/>
+      <path d="M138 26 Q128 6 110 12 Q122 16 128 28 Z" class="pe-team"/>
+      <path d="M134 34 Q136 14 154 12 Q172 14 172 32 Z" fill="#3A3533"/>
+      <path d="M124 34 Q152 20 182 32 L176 40 Q152 30 130 42 Z" fill="#3A3533"/>
+      <path d="M126 35 Q152 23 180 34" fill="none" stroke="#EFE6CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="lanceArm" data-pivot="152 70" data-parent="rider">
+      <!-- blunderbuss: flared brass muzzle -->
+      <path d="M152 90 L176 76 L182 84 L160 98 Z" fill="#A06C3E"/>
+      <path d="M176 80 L216 52" fill="none" stroke-width="10"/>
+      <path d="M176 80 L216 52" fill="none" stroke="#C9A24A" stroke-width="5.5"/>
+      <path d="M208 46 L218 34 L232 52 L218 58 Z" fill="#E9CD7E" stroke-width="3.5"/>
+      <!-- arm -->
+      <path d="M152 70 L150 90 L172 84" fill="none" stroke-width="17"/>
+      <path d="M152 70 L150 90 L172 84" fill="none" class="pe-team-s" stroke-width="10"/>
+      <path d="M163 82 L165 90" fill="none" stroke="#EFE6CF" stroke-width="5"/>
+      <circle cx="174" cy="83" r="7.5" fill="#E7A374"/>
+    </g>
+    <g data-part="flash" data-pivot="228 42" data-parent="lanceArm" data-rest-alpha="0">
+      <path d="M226 44 L232 26 L240 36 L252 24 L248 40 L264 42 L248 50 L252 62 L238 52 L232 60 Z" fill="#FFE38A" stroke="#FF8A3D" stroke-width="3"/>
+      <circle cx="238" cy="42" r="6" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

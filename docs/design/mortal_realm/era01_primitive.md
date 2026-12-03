@@ -112,7 +112,7 @@ Concept: `art/era01/base_ground.svg`, `base_floor.svg`, `turret_*.svg`. Số li�
 | **Ná Đá** (Rock Sling) | Khung gỗ chạc trên chân ba, dải da căng giữ hòn đá. Bắn nhanh, một mục tiêu. | 100 vàng · 12 sát thương · 0,8 giây/phát · tầm 420 |
 | **Ụ Lao Lửa** (Fire Spear Nest) | Ụ đá với giá phóng nghiêng, lao tẩm lửa. Nổ lan nhỏ. | 180 vàng · 34 sát thương · 2,2 giây/phát · tầm 480 · nổ lan 50 |
 | **Cần Bật Đá** (Boulder Lever) | Cần gỗ bật tảng đá trong lưới thừng. Chậm, nổ lan rộng. | 300 vàng · 60 sát thương · 3,5 giây/phát · tầm 560 · nổ lan 80 |
-| Kỹ năng thời đại – **Mưa Đá Núi Lửa** | 12 tảng đá lửa rơi rải trên nửa sân địch trong 3 giây. | 40 sát thương mỗi tảng · bán kính 50 · hồi 75 giây |
+| Kỹ năng thời đại – **Mưa Đá Núi Lửa** | 18 tảng đá lửa rơi rải trên nửa sân địch trong 4,5 giây. | 60 sát thương mỗi tảng · bán kính 50 · hồi 75 giây · tốn 200 KN mỗi lần |
 
 ## 4. Đặc tả sprite sheet
 

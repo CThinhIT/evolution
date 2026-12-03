@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="180 45">
+  <title>Furnace Howitzer (Lựu Pháo Lò) – turret – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black-iron carriage, gun shield with a team plate, iron wheel with bone spokes) +
+       arm (long tapered black-iron barrel with brass bands, a team band and a brass muzzle brake; ember-lit breech
+       puffing violet soul smoke; recoils around the trunnion). Muzzle = muzzle-brake mouth (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- trail -->
+      <path d="M96 132 L22 146" fill="none" stroke-width="12"/>
+      <path d="M96 132 L22 146" fill="none" stroke="#4E4A52" stroke-width="6"/>
+      <path d="M18 148 L30 140 L34 150 Z" fill="#323036"/>
+      <!-- gun shield with a team plate -->
+      <path d="M108 70 L140 62 L144 134 L112 138 Z" fill="#4E4A52"/>
+      <path d="M133.5 66.2 L137.6 65.2 L141.4 131.6 L137.4 132.2 Z" fill="#323036" stroke="none"/>
+      <path d="M108 70 L140 62 L144 134 L112 138 Z" fill="none"/>
+      <path d="M118 111 L141 105.5 L141.7 122 L118.5 127 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M120.5 121.8 L139.5 117.6 L139.6 119.9 L120.6 124.2 Z" class="pe-team-d" stroke="none"/>
+      <path d="M118 111 L141 105.5 L141.7 122 L118.5 127 Z" fill="none" stroke-width="3.5"/>
+      <!-- black-iron wheel with bone spokes -->
+      <circle cx="92" cy="128" r="26" fill="#323036"/>
+      <circle cx="92" cy="128" r="18" fill="none" stroke="#4E4A52" stroke-width="5"/>
+      <path d="M92 108 L92 148 M72 128 L112 128 M78 114 L106 142 M78 142 L106 114" fill="none" stroke="#F2E7CF" stroke-width="4"/>
+      <circle cx="92" cy="128" r="6" fill="#C9912C" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="104 98" data-parent="mount">
+      <!-- violet soul smoke puffing from the breech -->
+      <path d="M33 88 Q28 80 36 77 Q40 70 47 76 Q54 78 50 86 Q46 92 38 90 Q34 92 33 88 Z" fill="#E9E2FF"/>
+      <path d="M34.5 87 Q39 89 44 87 Q48 87.5 50.5 84.5 Q50 89.5 46 90.5 Q42 92 38 89.5 Q34.5 90.5 34.5 87 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M33 88 Q28 80 36 77 Q40 70 47 76 Q54 78 50 86 Q46 92 38 90 Q34 92 33 88 Z" fill="none"/>
+      <path d="M46 126 Q35 125 37 114 Q32 104 42 100 Q43 89 55 91 Q62 83 71 91 Q80 94 77 104 Q84 112 76 120 Q74 130 62 128 Q55 134 46 126 Z" fill="#E9E2FF"/>
+      <path d="M38.5 116 Q44 121 52 119 Q60 124 68 119 Q74 120 78 115.5 Q78.5 118.5 75.5 120.5 Q73.5 128.5 62 126.5 Q55 132 47 124.5 Q37.5 124 38.5 116 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M46 126 Q35 125 37 114 Q32 104 42 100 Q43 89 55 91 Q62 83 71 91 Q80 94 77 104 Q84 112 76 120 Q74 130 62 128 Q55 134 46 126 Z" fill="none"/>
+      <path d="M45 108 Q48 101 55 104 M58 98 Q63 94 67 99" fill="none" stroke="#B9A8E8" stroke-width="3"/>
+      <!-- breech block with an ember slit -->
+      <path d="M62.9 106.9 L78.8 96.5 L92.5 117.3 L76.7 127.8 Z" fill="#4E4A52"/>
+      <path d="M75 121.7 L87.6 113.4 L89.8 116.8 L77.2 125 Z" fill="#323036" stroke="none"/>
+      <path d="M62.9 106.9 L78.8 96.5 L92.5 117.3 L76.7 127.8 Z" fill="none"/>
+      <path d="M74 107.4 L80.6 117.4" fill="none" stroke-width="8"/>
+      <path d="M74 107.4 L80.6 117.4" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M75.6 109.8 L79 115" fill="none" stroke="#FFD27A" stroke-width="1.8"/>
+      <!-- recoil cylinder -->
+      <path d="M100.1 114.2 L144.3 83.2" fill="none" stroke-width="14"/>
+      <path d="M100.1 114.2 L144.3 83.2" fill="none" stroke="#323036" stroke-width="8"/>
+      <!-- long tapered barrel -->
+      <path d="M78.5 99.6 L163.7 47.2 L171.4 58.8 L89.5 116.4 Z" fill="#4E4A52"/>
+      <path d="M88.1 110.7 L167.5 56.6 L168.6 58.3 L89.8 113.2 Z" fill="#323036" stroke="none"/>
+      <path d="M78.5 99.6 L163.7 47.2 L171.4 58.8 L89.5 116.4 Z" fill="none"/>
+      <!-- brass bands, team band -->
+      <path d="M92.7 88.5 L99.4 84.1 L112 103.3 L105.4 107.7 Z" fill="#C9912C" stroke-width="3.5"/>
+      <path d="M133.6 63.3 L140.3 58.9 L151.3 75.7 L144.6 80.1 Z" fill="#C9912C" stroke-width="3.5"/>
+      <path d="M109.7 77.9 L119.7 71.3 L131.8 89.7 L121.8 96.3 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M120.6 91.7 L128.1 86.8 L129.7 89.3 L122.2 94.2 Z" class="pe-team-d" stroke="none"/>
+      <path d="M109.7 77.9 L119.7 71.3 L131.8 89.7 L121.8 96.3 Z" fill="none" stroke-width="3.5"/>
+      <!-- brass muzzle brake -->
+      <path d="M159.2 44.1 L173.4 34.7 L186.6 54.8 L172.4 64.1 Z" fill="#C9912C"/>
+      <path d="M171 59.1 L182.6 51.4 L184.6 54.3 L172.9 62 Z" fill="#8E6420" stroke="none"/>
+      <path d="M159.2 44.1 L173.4 34.7 L186.6 54.8 L172.4 64.1 Z" fill="none"/>
+      <path d="M166.9 45.6 L174 56.5 M171.9 42.3 L179 53.2" fill="none" stroke-width="4"/>
+      <path d="M177.2 41.8 L178.7 40.9 L183.1 47.5 L181.6 48.5 Z" fill="#2A1B12" stroke-width="2.5"/>
+      <!-- trunnion -->
+      <circle cx="104" cy="98" r="5" fill="#C9912C" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

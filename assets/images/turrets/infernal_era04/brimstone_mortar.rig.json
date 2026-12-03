@@ -1,0 +1,52 @@
+{
+ "name": "brimstone_mortar",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   150,
+   42
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    148,
+    68
+   ],
+   "offset": [
+    44,
+    90
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    92
+   ],
+   "rect": [
+    152,
+    2,
+    122,
+    121
+   ],
+   "offset": [
+    60,
+    11
+   ]
+  }
+ ]
+}

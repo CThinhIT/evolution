@@ -47,9 +47,16 @@ void main() {
       economy = BattleEconomy(catalog.rules);
     });
 
-    test('pays passive gold per second, scaled by the multiplier', () {
-      expect(economy.passiveIncome(2), closeTo(6, 1e-9));
-      expect(economy.passiveIncome(2, multiplier: 1.5), closeTo(9, 1e-9));
+    test("pays the era's passive gold per second, scaled by the multiplier", () {
+      final era1 = catalog.findEra('mortal_era01')!;
+      final era7 = catalog.findEra('mortal_era07')!;
+      expect(economy.passiveIncome(era1, 2), closeTo(2 * era1.passiveGoldPerSecond, 1e-9));
+      expect(economy.passiveIncome(era1, 2, multiplier: 1.5), closeTo(3 * era1.passiveGoldPerSecond, 1e-9));
+      expect(
+        era7.passiveGoldPerSecond,
+        greaterThan(era1.passiveGoldPerSecond * 20),
+        reason: 'income grows with the era',
+      );
     });
 
     test('rewards 60% of the victim cost, rounded down, for a kill', () {

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="194 80">
+  <title>Horned Autocannon (Pháo Tự Động Sừng) – turret – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black concrete plinth, black-steel turntable with a team plate and bone studs, olive-steel yoke) +
+       arm (olive-steel receiver with a sulphur-capped ammunition drum, twin black-steel barrels, an angled shield with
+       a team panel and a pair of bone horns with team paint stripes; recoils around the trunnion).
+       Muzzle = upper barrel (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- black concrete plinth -->
+      <path d="M42 134 L158 134 L150 156 L50 156 Z" fill="#6A6870"/>
+      <path d="M122 136.5 L154.4 136.5 L148.3 153.5 L122 153.5 Z" fill="#504E56" stroke="none"/>
+      <path d="M42 134 L158 134 L150 156 L50 156 Z" fill="none"/>
+      <path d="M52 146 L114 146" fill="none" stroke="#504E56" stroke-width="3"/>
+      <!-- black-steel turntable, team plate, bone studs -->
+      <path d="M58 122 L142 122 L146 134 L54 134 Z" fill="#45424A"/>
+      <path d="M118 124.5 L140.2 124.5 L142.5 131.5 L118 131.5 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M58 122 L142 122 L146 134 L54 134 Z" fill="none"/>
+      <rect x="62" y="124" width="30" height="8" rx="1.5" class="pe-team" stroke-width="3"/>
+      <circle cx="104" cy="128" r="2.6" fill="#F2E7CF" stroke-width="2"/>
+      <circle cx="132" cy="128" r="2.6" fill="#F2E7CF" stroke-width="2"/>
+      <!-- yoke -->
+      <path d="M86 122 L90 94 L110 94 L114 122 Z" fill="#5E5E50"/>
+      <path d="M101 96.5 L107.8 96.5 L111.1 119.5 L101 119.5 Z" fill="#40403A" stroke="none"/>
+      <path d="M86 122 L90 94 L110 94 L114 122 Z" fill="none"/>
+    </g>
+    <g data-part="arm" data-pivot="100 94" data-parent="mount">
+      <!-- far horn (shade bone), team paint stripe -->
+      <path d="M112 62 Q102 26 140 12 Q124 22 128 60 Z" fill="#CDBB96"/>
+      <path d="M115.5 29.1 L123.5 20.8 L133 19.1 L129.7 26.7 Z" class="pe-team-d" stroke-width="3"/>
+      <!-- receiver and sulphur-capped ammunition drum -->
+      <path d="M58 72 L118 70 L120 106 L60 108 Z" fill="#5E5E50"/>
+      <path d="M100 71 L118 70 L120 106 L100 107 Z" fill="#40403A" stroke="none"/>
+      <path d="M58 72 L118 70 L120 106 L60 108 Z" fill="none"/>
+      <path d="M64 80 L92 79" fill="none" stroke="#40403A" stroke-width="3"/>
+      <circle cx="70" cy="98" r="16" fill="#45424A"/>
+      <path d="M62 112 A16 16 0 0 0 85.5 102" fill="none" stroke="#2C2A30" stroke-width="5" stroke-linecap="butt"/>
+      <circle cx="70" cy="98" r="16" fill="none"/>
+      <circle cx="70" cy="98" r="6.5" fill="#E8D25A" stroke-width="3"/>
+      <!-- twin barrels with cooling collars and muzzle brakes -->
+      <path d="M116 80 L188 78 M116 96 L188 94" fill="none" stroke-width="12"/>
+      <path d="M116 80 L188 78 M116 96 L188 94" fill="none" stroke="#45424A" stroke-width="6"/>
+      <path d="M150 72 L160 72 L160 86 L150 86 Z M150 88 L160 88 L160 102 L150 102 Z" fill="#5E5E50" stroke-width="3"/>
+      <path d="M182 71 L194 71 L194 85 L182 85 Z M182 87 L194 87 L194 101 L182 101 Z" fill="#45424A" stroke-width="3"/>
+      <path d="M187 74 L187 82 M187 90 L187 98" fill="none" stroke="#2C2A30" stroke-width="3"/>
+      <!-- near horn (bone), team paint stripe -->
+      <path d="M110 64 Q106 30 156 22 Q130 32 130 62 Z" fill="#F2E7CF"/>
+      <path d="M124.5 58 Q123.5 44 129 38" fill="none" stroke="#CDBB96" stroke-width="4"/>
+      <path d="M121.9 34.5 L133.7 27.9 L144.2 28.6 L137.9 35 Z" class="pe-team" stroke-width="3"/>
+      <!-- angled armour shield with a team panel -->
+      <path d="M110 54 L130 58 L130 114 L110 116 Z" fill="#5E5E50"/>
+      <path d="M124 59.2 L127.5 60 L127.5 111.7 L124 112 Z" fill="#40403A" stroke="none"/>
+      <path d="M110 54 L130 58 L130 114 L110 116 Z" fill="none"/>
+      <path d="M113.5 64 L124 66 L124 106 L113.5 107.5 Z" class="pe-team" stroke-width="3"/>
+      <path d="M120.5 66.5 L122 66.8 L122 105.6 L120.5 105.8 Z" class="pe-team-d" stroke="none"/>
+      <circle cx="100" cy="94" r="5" fill="#2A1B12" stroke="none"/>
+    </g>
+  </g>
+</svg>

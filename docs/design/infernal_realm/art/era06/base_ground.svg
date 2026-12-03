@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Horned Iron Prison (Ngục Thép Sừng) – base, ground level – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (behind the barbed wire and the horn mount): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Barred prison gate in the gate house under the ledge.
+       Keep: black concrete-and-steel cell block with barred windows glowing orange, watchtower with a searchlight at the
+       back, concertina wire on the roof and at the foot, a pair of bone-white steel horns on the roof (team paint stripes),
+       two team banners with a horned-helmet emblem, team lintel over the gate, sulphur hazard rim on the ledge. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- watchtower at the back (left) -->
+    <path d="M24 300 L30 96 M52 300 L46 96" fill="none" stroke-width="8"/>
+    <path d="M24 300 L30 96 M52 300 L46 96" fill="none" stroke="#5E5E50" stroke-width="4"/>
+    <path d="M51.8 292 L24.9 268 L50.4 244 L26.4 220 L48.9 196 L27.8 172 L47.5 148 L29.2 124 L46.2 104" fill="none" stroke="#2C2A30" stroke-width="3"/>
+    <rect x="10" y="92" width="56" height="8" rx="2" fill="#5E5E50" stroke-width="4"/>
+    <rect x="16" y="58" width="44" height="36" fill="#45424A"/>
+    <path d="M50 60.5 L57.5 60.5 L57.5 91.5 L50 91.5 Z" fill="#2C2A30" stroke="none"/>
+    <rect x="16" y="58" width="44" height="36" fill="none"/>
+    <rect x="22" y="66" width="24" height="16" fill="#FF8A2B" stroke-width="3.5"/>
+    <rect x="24" y="74" width="20" height="6" fill="#FFD27A" stroke="none"/>
+    <path d="M28 66 L28 82 M34 66 L34 82 M40 66 L40 82" fill="none" stroke-width="3.5"/>
+    <path d="M10 60 L38 40 L66 60 Z" fill="#5E5E50"/>
+    <path d="M40 44 L60 57.5 L40 57.5 Z" fill="#40403A" stroke="none"/>
+    <path d="M10 60 L38 40 L66 60 Z" fill="none"/>
+    <path d="M38 40 L38 29" fill="none" stroke-width="5"/>
+    <circle cx="38" cy="26" r="4.5" fill="#F2E7CF" stroke-width="3"/>
+    <!-- searchlight on its post -->
+    <circle cx="82" cy="66" r="17" fill="#FFD27A" opacity="0.3" stroke="none"/>
+    <path d="M66 92 L66 74" fill="none" stroke-width="7"/>
+    <path d="M66 92 L66 74" fill="none" stroke="#45424A" stroke-width="3"/>
+    <rect x="57" y="57" width="20" height="18" rx="3" fill="#45424A" stroke-width="4"/>
+    <path d="M61 57 L61 75" fill="none" stroke="#2C2A30" stroke-width="3"/>
+    <ellipse cx="78" cy="66" rx="5" ry="10" fill="#FFD27A" stroke-width="4"/>
+    <path d="M78 59 L78 73" fill="none" stroke="#FF8A2B" stroke-width="3"/>
+    <!-- roof lip (roof deck y=150) -->
+    <path d="M30 168 L36 148 L336 148 L340 168 Z" fill="#504E56"/>
+    <!-- concertina wire on posts along the roof -->
+    <path d="M56 150 L56 118 M116 150 L116 118 M254 150 L254 118 M314 150 L314 118" fill="none" stroke-width="8"/>
+    <path d="M56 150 L56 118 M116 150 L116 118 M254 150 L254 118 M314 150 L314 118" fill="none" stroke="#45424A" stroke-width="3.5"/>
+    <path d="M41 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M55 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M69 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M83 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M97 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M111 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M125 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M139 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M153 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M167 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M181 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M195 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M209 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M223 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M237 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M251 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M265 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M279 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M293 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M307 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0" fill="none" stroke-width="4"/>
+    <path d="M41 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M55 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M69 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M83 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M97 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M111 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M125 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M139 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M153 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M167 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M181 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M195 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M209 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M223 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M237 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M251 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M265 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M279 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M293 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0 M307 136 a9 12 0 1 0 18 0 a9 12 0 1 0 -18 0" fill="none" stroke="#8A8790" stroke-width="1.8"/>
+    <!-- pair of bone-white steel horns on the roof, team paint stripes, olive-steel collars, horned mount plate -->
+    <path d="M172 146 Q112 146 104 84 Q124 124 172 124 Z" fill="#F2E7CF"/>
+    <path d="M150 138 Q124 136 114 108" fill="none" stroke="#CDBB96" stroke-width="4"/>
+    <path d="M117.6 122.2 L110.8 110.2 L115.2 100.9 L123.2 108.6 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M198 146 Q258 146 266 84 Q246 124 198 124 Z" fill="#F2E7CF"/>
+    <path d="M220 138 Q246 136 256 108" fill="none" stroke="#CDBB96" stroke-width="4"/>
+    <path d="M252.4 122.2 L259.2 110.2 L254.8 100.9 L246.8 108.6 Z" class="pe-team" stroke-width="3.5"/>
+    <rect x="150" y="120" width="14" height="30" rx="2" fill="#5E5E50" stroke-width="4"/>
+    <rect x="206" y="120" width="14" height="30" rx="2" fill="#5E5E50" stroke-width="4"/>
+    <rect x="162" y="116" width="46" height="36" rx="4" fill="#45424A"/>
+    <path d="M196 118.5 L203.5 118.5 Q205.5 118.5 205.5 120.5 L205.5 149.5 L196 149.5 Z" fill="#2C2A30" stroke="none"/>
+    <rect x="162" y="116" width="46" height="36" rx="4" fill="none"/>
+    <path d="M170 128 L182 132 L170 135 Z M200 128 L188 132 L200 135 Z" fill="#FF8A2B" stroke-width="3"/>
+    <path d="M176 144 L194 144" fill="none" stroke="#2C2A30" stroke-width="4"/>
+    <!-- cell block, upper lift: black concrete, barred windows -->
+    <path d="M28 248 L40 166 L336 166 L336 248 Z" fill="#6A6870"/>
+    <path d="M42 170.5 L333.5 170.5 L333.5 182 L40.3 182 Z" fill="#504E56" stroke="none"/>
+    <path d="M37 206 L331 206 M34 230 L331 230" fill="none" stroke="#504E56" stroke-width="2.5"/>
+    <path d="M28 248 L40 166 L336 166 L336 248 Z" fill="none"/>
+    <rect x="53" y="187" width="48" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="58" y="192" width="38" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M60 220 L60 210 Q68 202 75 210 Q83 200 94 210 L94 220 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M67.5 192 L67.5 222 M77 192 L77 222 M86.5 192 L86.5 222" fill="none" stroke-width="4.5"/>
+    <rect x="121" y="187" width="48" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="126" y="192" width="38" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M128 220 L128 210 Q136 202 143 210 Q151 200 162 210 L162 220 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M135.5 192 L135.5 222 M145 192 L145 222 M154.5 192 L154.5 222" fill="none" stroke-width="4.5"/>
+    <rect x="189" y="187" width="48" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="194" y="192" width="38" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M196 220 L196 210 Q204 202 211 210 Q219 200 230 210 L230 220 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M203.5 192 L203.5 222 M213 192 L213 222 M222.5 192 L222.5 222" fill="none" stroke-width="4.5"/>
+    <rect x="257" y="187" width="48" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="262" y="192" width="38" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M264 220 L264 210 Q272 202 279 210 Q287 200 298 210 L298 220 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M271.5 192 L271.5 222 M281 192 L281 222 M290.5 192 L290.5 222" fill="none" stroke-width="4.5"/>
+    <!-- cell block, lower lift -->
+    <path d="M10 404 L22 330 L22 248 L336 248 L336 404 Z" fill="#6A6870"/>
+    <path d="M24.5 256 L333.5 256 L333.5 264 L24.5 264 Z" fill="#504E56" stroke="none"/>
+    <path d="M25 292 L331 292 M23 336 L331 336 M17 366 L331 366" fill="none" stroke="#504E56" stroke-width="2.5"/>
+    <path d="M10 404 L22 330 L22 248 L336 248 L336 404 Z" fill="none"/>
+    <!-- black-steel beam between the lifts, rivets -->
+    <rect x="16" y="243" width="324" height="12" fill="#45424A"/>
+    <path d="M34 249 L34 249 M56 249 L56 249 M78 249 L78 249 M100 249 L100 249 M122 249 L122 249 M144 249 L144 249 M166 249 L166 249 M188 249 L188 249 M210 249 L210 249 M232 249 L232 249 M254 249 L254 249 M276 249 L276 249 M298 249 L298 249 M320 249 L320 249" fill="none" stroke="#6A6870" stroke-width="4"/>
+    <!-- barred windows, lower lift -->
+    <rect x="101" y="275" width="54" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="106" y="280" width="44" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M108 308 L108 298 Q117 290 126 298 Q135 288 148 298 L148 308 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M117 280 L117 310 M128 280 L128 310 M139 280 L139 310" fill="none" stroke-width="4.5"/>
+    <rect x="177" y="275" width="54" height="40" rx="3" fill="#45424A" stroke-width="4"/>
+    <rect x="182" y="280" width="44" height="30" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M184 308 L184 298 Q193 290 202 298 Q211 288 224 298 L224 308 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M193 280 L193 310 M204 280 L204 310 M215 280 L215 310" fill="none" stroke-width="4.5"/>
+    <!-- team banners with a horned-helmet emblem -->
+    <rect x="28" y="254" width="60" height="8" rx="3" fill="#5E5E50" stroke-width="4"/>
+    <path d="M34 260 L82 260 L82 340 L58 326 L34 340 Z" class="pe-team"/>
+    <path d="M72 264.5 L79.5 264.5 L79.5 335.5 L72 331 Z" class="pe-team-d" stroke="none"/>
+    <path d="M34 260 L82 260 L82 340 L58 326 L34 340 Z" fill="none"/>
+    <path d="M39 276 Q41 302 58 302 Q75 302 77 276 Q68 293 58 293 Q48 293 39 276 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M47 305 Q47 289 58 289 Q69 289 69 305 Z" fill="#45424A" stroke-width="3"/>
+    <path d="M44 305 L72 305" fill="none" stroke-width="4.5"/>
+    <circle cx="53" cy="311" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <circle cx="63" cy="311" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <rect x="246" y="254" width="60" height="8" rx="3" fill="#5E5E50" stroke-width="4"/>
+    <path d="M252 260 L300 260 L300 340 L276 326 L252 340 Z" class="pe-team"/>
+    <path d="M290 264.5 L297.5 264.5 L297.5 335.5 L290 331 Z" class="pe-team-d" stroke="none"/>
+    <path d="M252 260 L300 260 L300 340 L276 326 L252 340 Z" fill="none"/>
+    <path d="M257 276 Q259 302 276 302 Q293 302 295 276 Q286 293 276 293 Q266 293 257 276 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M265 305 Q265 289 276 289 Q287 289 287 305 Z" fill="#45424A" stroke-width="3"/>
+    <path d="M262 305 L290 305" fill="none" stroke-width="4.5"/>
+    <circle cx="271" cy="311" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <circle cx="281" cy="311" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <!-- concrete plinth -->
+    <rect x="6" y="384" width="336" height="22" fill="#504E56"/>
+    <path d="M8.5 398 L339.5 398" fill="none" stroke="#2C2A30" stroke-width="6" stroke-linecap="butt"/>
+    <!-- concertina wire at the foot -->
+    <path d="M20 404 L20 362 M160 404 L160 362 M300 404 L300 362" fill="none" stroke-width="8"/>
+    <path d="M20 404 L20 362 M160 404 L160 362 M300 404 L300 362" fill="none" stroke="#45424A" stroke-width="3.5"/>
+    <path d="M16 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M31 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M46 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M61 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M76 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M91 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M106 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M121 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M136 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M151 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M166 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M181 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M196 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M211 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M226 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M241 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M256 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M271 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M286 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0" fill="none" stroke-width="4"/>
+    <path d="M16 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M31 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M46 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M61 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M76 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M91 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M106 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M121 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M136 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M151 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M166 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M181 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M196 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M211 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M226 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M241 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M256 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M271 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0 M286 384 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0" fill="none" stroke="#8A8790" stroke-width="1.8"/>
+    <!-- gate house: black steel, caged lamps, team lintel, barred prison gate -->
+    <rect x="316" y="284" width="158" height="122" fill="#45424A"/>
+    <path d="M318.5 290 L471.5 290 L471.5 300 L318.5 300 Z" fill="#2C2A30" stroke="none"/>
+    <path d="M324 312 L324 312 M324 350 L324 350 M466 312 L466 312 M466 350 L466 350" fill="none" stroke="#6A6870" stroke-width="5"/>
+    <rect x="316" y="284" width="158" height="122" fill="none"/>
+    <rect x="310" y="384" width="170" height="22" fill="#504E56"/>
+    <path d="M312.5 398 L477.5 398" fill="none" stroke="#2C2A30" stroke-width="6" stroke-linecap="butt"/>
+    <circle cx="331" cy="334" r="14" fill="#FFD27A" opacity="0.3" stroke="none"/>
+    <rect x="325" y="326" width="12" height="16" rx="3" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M331 326 L331 342" fill="none" stroke-width="2.5"/>
+    <rect x="323" y="321" width="16" height="6" rx="2" fill="#45424A" stroke-width="3"/>
+    <circle cx="462" cy="334" r="14" fill="#FFD27A" opacity="0.3" stroke="none"/>
+    <rect x="456" y="326" width="12" height="16" rx="3" fill="#FF8A2B" stroke-width="3.5"/>
+    <path d="M462 326 L462 342" fill="none" stroke-width="2.5"/>
+    <rect x="454" y="321" width="16" height="6" rx="2" fill="#45424A" stroke-width="3"/>
+    <rect x="346" y="312" width="104" height="94" fill="#2C2A30"/>
+    <path d="M348.5 404 L348.5 380 Q362 368 372 380 Q384 362 398 376 Q412 360 424 378 Q438 366 447.5 378 L447.5 404 Z" fill="#FF8A2B" stroke="none"/>
+    <path d="M352 404 L352 392 Q366 384 376 394 Q392 378 404 392 Q418 380 430 394 Q440 386 444 392 L444 404 Z" fill="#FFD27A" stroke="none"/>
+    <path d="M364 352 L372 350 M380 350 L388 352 M410 344 L418 342 M426 342 L434 344" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+    <path d="M361 312 L361 404 M376 312 L376 404 M391 312 L391 404 M405 312 L405 404 M420 312 L420 404 M435 312 L435 404" fill="none" stroke-width="9"/>
+    <path d="M361 314 L361 404 M376 314 L376 404 M391 314 L391 404 M405 314 L405 404 M420 314 L420 404 M435 314 L435 404" fill="none" stroke="#5E5E50" stroke-width="4"/>
+    <rect x="346" y="326" width="104" height="9" fill="#5E5E50" stroke-width="3.5"/>
+    <rect x="346" y="370" width="104" height="9" fill="#5E5E50" stroke-width="3.5"/>
+    <path d="M393 352 Q393 343 398 343 Q403 343 403 352" fill="none" stroke-width="7"/>
+    <path d="M393 352 Q393 343 398 343 Q403 343 403 352" fill="none" stroke="#8A8790" stroke-width="2.5"/>
+    <rect x="389" y="350" width="18" height="15" rx="3" fill="#E8D25A" stroke-width="3.5"/>
+    <path d="M398 355 L398 360" fill="none" stroke-width="3"/>
+    <rect x="346" y="312" width="104" height="94" fill="none"/>
+    <rect x="336" y="296" width="124" height="18" rx="2" class="pe-team"/>
+    <path d="M338.5 307.5 L457.5 307.5 L457.5 311.5 L338.5 311.5 Z" class="pe-team-d" stroke="none"/>
+    <rect x="336" y="296" width="124" height="18" rx="2" fill="none"/>
+    <circle cx="345" cy="305" r="3" fill="#F2E7CF" stroke-width="2"/>
+    <circle cx="451" cy="305" r="3" fill="#F2E7CF" stroke-width="2"/>
+    <!-- front ledge, top y=266: black-steel grating with a sulphur hazard rim (turret stands here) -->
+    <rect x="308" y="266" width="172" height="18" fill="#45424A"/>
+    <path d="M322 269 L316 281 M334 269 L328 281 M346 269 L340 281 M358 269 L352 281 M370 269 L364 281 M382 269 L376 281 M394 269 L388 281 M406 269 L400 281 M418 269 L412 281 M430 269 L424 281 M442 269 L436 281 M454 269 L448 281 M466 269 L460 281 M478 269 L472 281" fill="none" stroke="#5E5E50" stroke-width="3"/>
+    <rect x="310" y="280" width="168" height="9" fill="#E8D25A"/>
+    <path d="M312 288 L319 281 M326 288 L333 281 M340 288 L347 281 M354 288 L361 281 M368 288 L375 281 M382 288 L389 281 M396 288 L403 281 M410 288 L417 281 M424 288 L431 281 M438 288 L445 281 M452 288 L459 281 M466 288 L473 281" fill="none" stroke="#2C2A30" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="310" y="280" width="168" height="9" fill="none" stroke-width="3"/>
+  </g>
+</svg>

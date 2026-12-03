@@ -38,7 +38,7 @@ UnitComponent spawnUnit(EvolutionBattleGame game, BattleSide side, UnitConfig un
   final component = UnitComponent(
     config: unit,
     side: side,
-    stats: CombatStatsResolver(game.setup.difficulty).resolve(unit, side),
+    stats: CombatStatsResolver(game.setup.difficulty, game.setup.eras).resolve(unit, side),
     animator: null,
     x: x,
     skills: UnitSkills(game.setup.skillsOf(unit)),

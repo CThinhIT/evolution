@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Bone Chariot (Xe Xương Chó Kéo) – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = chariot: the horse* parts are the hellhound that pulls the cart; driver is a skeleton
+       swinging a bronze scythe (driverArmBack); cart is built from rib bones; wheel has bone spokes. -->
+  <g data-part="shadow" data-pivot="176 240" data-parent="none">
+    <ellipse cx="176" cy="240" rx="134" ry="8" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- far hound legs -->
+    <g data-part="legFarRear" data-pivot="198 168" data-parent="horse">
+      <path d="M198 168 L190 230" fill="none" stroke-width="22"/>
+      <path d="M198 168 L190 230" fill="none" stroke="#33292F" stroke-width="14"/>
+      <ellipse cx="190" cy="234" rx="12" ry="6" fill="#33292F"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="262 166" data-parent="horse">
+      <path d="M262 166 L280 228" fill="none" stroke-width="22"/>
+      <path d="M262 166 L280 228" fill="none" stroke="#33292F" stroke-width="14"/>
+      <ellipse cx="284" cy="233" rx="12" ry="6" fill="#33292F"/>
+    </g>
+    <g data-part="tail" data-pivot="182 146" data-parent="horse">
+      <!-- tail ending in a flame -->
+      <path d="M186 142 Q164 140 158 118" fill="none" stroke-width="15"/>
+      <path d="M186 142 Q164 140 158 118" fill="none" stroke="#4A3F46" stroke-width="8"/>
+      <path d="M158 124 Q142 114 146 92 Q152 104 158 102 Q156 88 166 78 Q168 96 172 106 Q172 122 158 124 Z" fill="#FF8A2B"/>
+      <path d="M159 117 Q152 110 155 100 Q159 108 164 108 Q166 116 159 117 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="pole" data-pivot="140 188">
+      <!-- long bone shaft hitching the cart to the hound -->
+      <path d="M140 188 L248 140" fill="none" stroke-width="11"/>
+      <path d="M140 188 L248 140" fill="none" stroke="#F2E7CF" stroke-width="5"/>
+      <circle cx="146" cy="185" r="6" fill="#F2E7CF" stroke-width="3"/>
+    </g>
+    <g data-part="horse" data-pivot="232 150">
+      <!-- ash-furred hound body -->
+      <path d="M180 152 Q178 120 208 116 L252 114 Q282 116 284 146 Q282 176 254 180 L206 182 Q180 178 180 152 Z" fill="#4A3F46"/>
+      <path d="M186 164 Q208 180 254 178 Q276 172 282 154 Q260 168 222 168 Q198 168 186 164 Z" fill="#33292F" stroke="none"/>
+      <path d="M180 152 Q178 120 208 116 L252 114 Q282 116 284 146 Q282 176 254 180 L206 182 Q180 178 180 152 Z" fill="none"/>
+      <!-- lava cracks on the haunch -->
+      <path d="M190 130 L198 144 L190 158" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M190 130 L198 144" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <path d="M264 150 L272 162" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <!-- team saddle cloth -->
+      <path d="M204 116 Q228 108 254 114 L252 156 Q228 166 206 160 Z" class="pe-team"/>
+      <path d="M206 160 L212 172 L218 162 L226 174 L232 163 L240 172 L246 160 L252 156" class="pe-team-d"/>
+      <circle cx="229" cy="134" r="7" fill="#F2E7CF"/>
+      <path d="M225.5 130.5 L232.5 137.5 M232.5 130.5 L225.5 137.5" fill="none" stroke-width="2"/>
+    </g>
+    <!-- near hound legs -->
+    <g data-part="legNearRear" data-pivot="210 172" data-parent="horse">
+      <path d="M210 172 Q220 204 206 230" fill="none" stroke-width="24"/>
+      <path d="M210 172 Q220 204 206 230" fill="none" stroke="#4A3F46" stroke-width="16"/>
+      <ellipse cx="208" cy="234" rx="13" ry="6.5" fill="#4A3F46"/>
+      <path d="M219 230 L226 234 L219 238 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="268 170" data-parent="horse">
+      <path d="M268 170 Q264 204 274 230" fill="none" stroke-width="24"/>
+      <path d="M268 170 Q264 204 274 230" fill="none" stroke="#4A3F46" stroke-width="16"/>
+      <ellipse cx="278" cy="234" rx="13" ry="6.5" fill="#4A3F46"/>
+      <path d="M289 230 L296 234 L289 238 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="horseHead" data-pivot="262 124" data-parent="horse">
+      <!-- burning mane along the neck -->
+      <path d="M238 128 Q232 102 244 86 Q248 100 256 98 Q252 76 266 60 Q270 80 278 84 Q278 68 292 60 Q292 84 290 104 Q268 130 238 128 Z" fill="#FF8A2B"/>
+      <path d="M250 122 Q248 106 256 98 Q260 108 268 106 Q268 92 278 84 Q282 96 284 106 Q268 124 250 122 Z" fill="#FFD27A" stroke="none"/>
+      <!-- neck -->
+      <path d="M250 132 Q254 106 272 94 L294 100 Q292 128 278 146 Z" fill="#4A3F46"/>
+      <!-- ear swept back -->
+      <path d="M272 82 L258 56 L288 72 Z" fill="#4A3F46"/>
+      <path d="M273 76 L265 64 L281 72 Z" fill="#FF8A2B" stroke="none"/>
+      <!-- long wolfish head -->
+      <path d="M268 96 Q266 74 284 70 Q296 70 300 80 L313 85 Q320 89 318 97 Q316 102 307 102 L288 107 Q270 108 268 96 Z" fill="#4A3F46"/>
+      <path d="M290 96 L318 95 Q316 102 307 102 L288 107 Z" fill="#33292F" stroke="none"/>
+      <path d="M268 96 Q266 74 284 70 Q296 70 300 80 L313 85 Q320 89 318 97 Q316 102 307 102 L288 107 Q270 108 268 96 Z" fill="none"/>
+      <path d="M312 85 Q320 87 318 94 Q312 95 310 90 Z" fill="#2A1B12"/>
+      <!-- burning eye -->
+      <path d="M277 77 L295 81" fill="none" stroke-width="4"/>
+      <path d="M280 87 Q286 81 294 85 Q289 91 283 90 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M287 83 L287 90" fill="none" stroke="#E2401E" stroke-width="2.5"/>
+      <!-- team collar with bone studs -->
+      <path d="M262 100 Q270 120 282 132" fill="none" stroke-width="13"/>
+      <path d="M262 100 Q270 120 282 132" fill="none" class="pe-team-ds" stroke-width="7"/>
+      <path d="M258 108 L252 106 L259 103 Z M266 124 L261 128 L264 121 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- open lower jaw, fangs, glow inside -->
+      <path d="M284 106 Q298 128 314 106 Z" fill="#4A3F46"/>
+      <path d="M290 107 Q299 119 309 107 Z" fill="#FF8A2B" stroke-width="2.5"/>
+      <path d="M296 104 L298 112 L301 103 Z M306 102 L307 109 L310 102 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <!-- skeleton driver -->
+    <g data-part="driverArmBack" data-pivot="88 108" data-parent="driver">
+      <!-- bronze scythe on a black shaft, raised behind -->
+      <path d="M70 108 L76 12" fill="none" stroke-width="10"/>
+      <path d="M70 108 L76 12" fill="none" stroke="#4B4248" stroke-width="5"/>
+      <path d="M72 10 Q112 -6 150 30 Q112 24 76 32 Z" fill="#B08A4E"/>
+      <path d="M78 26 Q112 18 146 28 Q112 26 80 32 Z" fill="#7E5E30" stroke="none"/>
+      <path d="M72 10 Q112 -6 150 30 Q112 24 76 32 Z" fill="none"/>
+      <path d="M90 8 Q118 4 136 16" fill="none" stroke="#F2E7CF" stroke-width="2.5"/>
+      <!-- bone arm -->
+      <path d="M88 108 Q76 92 74 70" fill="none" stroke-width="13"/>
+      <path d="M88 108 Q76 92 74 70" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <circle cx="80" cy="92" r="5" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="73" cy="68" r="8" fill="#F2E7CF"/>
+      <path d="M68 64 L79 64 M67 70 L79 70" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="driver" data-pivot="100 150">
+      <!-- rib-cage torso -->
+      <path d="M86 108 Q86 96 98 96 L110 96 Q120 98 119 110 L116 152 L88 152 Z" fill="#F2E7CF"/>
+      <path d="M86 108 Q86 96 94 96 L96 152 L88 152 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M86 108 Q86 96 98 96 L110 96 Q120 98 119 110 L116 152 L88 152 Z" fill="none"/>
+      <path d="M90 112 Q103 120 117 112 M90 124 Q103 132 117 124 M90 136 Q103 144 116 136" fill="none" stroke-width="3"/>
+      <!-- team scarf: knot at the neck, two tails streaming back -->
+      <path d="M96 98 Q78 92 54 98 L64 106 L52 116 Q78 118 98 108 Z" class="pe-team"/>
+      <path d="M58 112 Q78 112 96 104" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M86 92 Q104 102 124 90 L124 102 Q104 114 86 104 Z" class="pe-team"/>
+      <path d="M90 102 Q104 108 120 100" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- skull -->
+      <path d="M88 66 Q88 44 106 42 Q128 42 130 64 Q132 78 124 84 L120 92 L98 92 Q88 84 88 66 Z" fill="#F2E7CF"/>
+      <path d="M90 74 Q94 88 102 92 L98 92 Q88 84 88 66 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M88 66 Q88 44 106 42 Q128 42 130 64 Q132 78 124 84 L120 92 L98 92 Q88 84 88 66 Z" fill="none"/>
+      <!-- glowing eye socket, nose hole, teeth -->
+      <ellipse cx="116" cy="68" rx="8" ry="9" fill="#2A1B12"/>
+      <circle cx="117" cy="68" r="6" fill="#B9A8E8" stroke="none" opacity="0.55"/>
+      <circle cx="117" cy="68" r="3.2" fill="#E9E2FF" stroke="none"/>
+      <path d="M128 74 L131 80 L125 80 Z" fill="#2A1B12" stroke-width="2"/>
+      <path d="M106 86 L126 84 M111 82 L111 90 M117 82 L117 90 M122 81 L122 88" fill="none" stroke-width="2.5"/>
+      <!-- bronze cap -->
+      <path d="M85 62 Q82 34 107 32 Q132 32 133 58 Q120 50 106 50 Q93 52 85 62 Z" fill="#B08A4E"/>
+      <path d="M86 58 Q86 44 96 38 Q92 48 94 54 Z" fill="#7E5E30" stroke="none"/>
+      <path d="M85 62 Q82 34 107 32 Q132 32 133 58 Q120 50 106 50 Q93 52 85 62 Z" fill="none"/>
+      <circle cx="107" cy="30" r="5" fill="#7E5E30"/>
+    </g>
+    <g data-part="cart" data-pivot="100 196">
+      <!-- swallowtail team pennant on a bone mast at the rear -->
+      <path d="M56 152 L41 36" fill="none" stroke-width="10"/>
+      <path d="M56 152 L41 36" fill="none" stroke="#F2E7CF" stroke-width="5"/>
+      <path d="M42 40 L6 44 L18 56 L4 68 L45 70 Z" class="pe-team"/>
+      <path d="M43 58 L12 60" fill="none" class="pe-team-ds" stroke-width="4"/>
+      <circle cx="41" cy="33" r="6" fill="#F2E7CF"/>
+      <!-- black-wood side panel -->
+      <path d="M50 148 L146 148 L150 196 L54 196 Z" fill="#4B4248"/>
+      <path d="M52 172 L148 172 L150 196 L54 196 Z" fill="#2F282D" stroke="none"/>
+      <path d="M50 148 L146 148 L150 196 L54 196 Z" fill="none"/>
+      <!-- rib bones curving up the side -->
+      <path d="M64 194 Q54 172 66 150 M86 194 Q76 172 88 150 M108 194 Q98 172 110 150" fill="none" stroke-width="12"/>
+      <path d="M64 194 Q54 172 66 150 M86 194 Q76 172 88 150 M108 194 Q98 172 110 150" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <!-- curved bone prow -->
+      <path d="M122 148 Q156 146 154 198 L134 198 Q138 168 122 148 Z" fill="#F2E7CF"/>
+      <path d="M140 160 Q152 172 150 198 L142 198 Q144 176 140 160 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M122 148 Q156 146 154 198 L134 198 Q138 168 122 148 Z" fill="none"/>
+      <!-- spine along the floor -->
+      <path d="M50 196 L152 196" fill="none" stroke-width="12"/>
+      <path d="M50 196 L152 196" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <path d="M70 193 L70 199 M92 193 L92 199 M114 193 L114 199 M136 193 L136 199" fill="none" stroke-width="2.5"/>
+      <!-- team rail with bone knobs -->
+      <rect x="46" y="141" width="104" height="10" rx="4" class="pe-team-d"/>
+      <circle cx="46" cy="146" r="6" fill="#F2E7CF"/>
+      <circle cx="150" cy="146" r="6" fill="#F2E7CF"/>
+    </g>
+    <g data-part="driverArmFront" data-pivot="112 106" data-parent="driver">
+      <!-- near bone arm holding the reins -->
+      <path d="M112 106 Q122 120 130 124" fill="none" stroke-width="12"/>
+      <path d="M112 106 Q122 120 130 124" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <circle cx="121" cy="117" r="4.5" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="132" cy="125" r="7" fill="#F2E7CF"/>
+      <path d="M130 120 L130 130" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="reins" data-pivot="134 124" data-parent="driver">
+      <path d="M134 124 Q206 116 272 120" fill="none" stroke="#2A1B12" stroke-width="2.5"/>
+    </g>
+    <g data-part="wheel" data-pivot="100 200" data-parent="cart">
+      <!-- wheel: black-wood rim, bone spokes, bronze hub blade -->
+      <path d="M92 196 L54 204 L92 207 Z" fill="#B08A4E" stroke-width="3"/>
+      <circle cx="100" cy="200" r="37" fill="none" stroke-width="13"/>
+      <circle cx="100" cy="200" r="37" fill="none" stroke="#4B4248" stroke-width="7"/>
+      <path d="M100 166 L100 234 M71 183 L129 217 M71 217 L129 183" fill="none" stroke-width="9"/>
+      <path d="M100 166 L100 234 M71 183 L129 217 M71 217 L129 183" fill="none" stroke="#F2E7CF" stroke-width="4.5"/>
+      <circle cx="100" cy="171" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="100" cy="229" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="75" cy="185.5" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="125" cy="214.5" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="75" cy="214.5" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="125" cy="185.5" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- tiny skull hub -->
+      <circle cx="100" cy="200" r="10" fill="#F2E7CF"/>
+      <circle cx="96" cy="198" r="2.4" fill="#2A1B12" stroke="none"/>
+      <circle cx="104" cy="198" r="2.4" fill="#2A1B12" stroke="none"/>
+    </g>
+  </g>
+</svg>

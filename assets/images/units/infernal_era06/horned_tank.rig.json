@@ -1,0 +1,238 @@
+{
+ "name": "horned_tank",
+ "width": 320,
+ "height": 320,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    304
+   ],
+   "rect": [
+    2,
+    2,
+    276,
+    18
+   ],
+   "offset": [
+    22,
+    295
+   ]
+  },
+  {
+   "name": "antenna",
+   "parent": "turret",
+   "detached": false,
+   "pivot": [
+    112,
+    168
+   ],
+   "rect": [
+    280,
+    2,
+    47,
+    136
+   ],
+   "offset": [
+    83,
+    35
+   ]
+  },
+  {
+   "name": "wheel1",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    76,
+    272
+   ],
+   "rect": [
+    329,
+    2,
+    40,
+    40
+   ],
+   "offset": [
+    56,
+    252
+   ]
+  },
+  {
+   "name": "wheel2",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    118,
+    272
+   ],
+   "rect": [
+    371,
+    2,
+    40,
+    40
+   ],
+   "offset": [
+    98,
+    252
+   ]
+  },
+  {
+   "name": "wheel3",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    160,
+    272
+   ],
+   "rect": [
+    413,
+    2,
+    40,
+    40
+   ],
+   "offset": [
+    140,
+    252
+   ]
+  },
+  {
+   "name": "wheel4",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    202,
+    272
+   ],
+   "rect": [
+    455,
+    2,
+    40,
+    40
+   ],
+   "offset": [
+    182,
+    252
+   ]
+  },
+  {
+   "name": "wheel5",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    244,
+    272
+   ],
+   "rect": [
+    497,
+    2,
+    40,
+    40
+   ],
+   "offset": [
+    224,
+    252
+   ]
+  },
+  {
+   "name": "hull",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    270
+   ],
+   "rect": [
+    539,
+    2,
+    288,
+    125
+   ],
+   "offset": [
+    22,
+    180
+   ]
+  },
+  {
+   "name": "crew",
+   "parent": "turret",
+   "detached": false,
+   "pivot": [
+    148,
+    164
+   ],
+   "rect": [
+    829,
+    2,
+    68,
+    86
+   ],
+   "offset": [
+    114,
+    80
+   ]
+  },
+  {
+   "name": "turret",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    170,
+    200
+   ],
+   "rect": [
+    2,
+    140,
+    166,
+    100
+   ],
+   "offset": [
+    94,
+    104
+   ]
+  },
+  {
+   "name": "barrel",
+   "parent": "turret",
+   "detached": false,
+   "pivot": [
+    244,
+    178
+   ],
+   "rect": [
+    170,
+    140,
+    86,
+    25
+   ],
+   "offset": [
+    228,
+    163
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "barrel",
+   "detached": false,
+   "pivot": [
+    314,
+    174
+   ],
+   "rect": [
+    258,
+    140,
+    10,
+    38
+   ],
+   "offset": [
+    310,
+    156
+   ],
+   "restAlpha": 0
+  }
+ ]
+}

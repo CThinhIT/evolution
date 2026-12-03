@@ -1,0 +1,35 @@
+{
+ "name": "base_ground",
+ "width": 480,
+ "height": 400,
+ "scale": 0.5,
+ "meta": {
+  "stackTop": 150,
+  "stackX": 50,
+  "turretAnchor": [
+   396,
+   266
+  ]
+ },
+ "parts": [
+  {
+   "name": "all",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    240,
+    400
+   ],
+   "rect": [
+    2,
+    2,
+    479,
+    275
+   ],
+   "offset": [
+    1,
+    125
+   ]
+  }
+ ]
+}

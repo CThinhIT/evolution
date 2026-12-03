@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="22 114">
+  <title>Oil Trebuchet (Máy Ném Vạc Dầu) – turret – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black-timber wheeled base and A-frame, team cloth on the leg, team pennant at the apex) +
+       arm (black throwing beam with an iron band and a team band, counterweight box with a bronze demon mask,
+       iron oil pot hanging from the long end, burning; fires by swinging clockwise round the axle, the long end
+       flipping up and over). Muzzle = burning oil pot (rest pose, moves with the arm). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- far upright -->
+      <path d="M128 124 L110 58" fill="none" stroke-width="13"/>
+      <path d="M128 124 L110 58" fill="none" stroke="#2E2A33" stroke-width="7"/>
+      <!-- base beam -->
+      <rect x="18" y="118" width="164" height="16" rx="6" fill="#4A4550"/>
+      <path d="M28 128 L172 128" fill="none" stroke="#2E2A33" stroke-width="4"/>
+      <path d="M18 118 L32 118 L32 134 L18 134 Z M168 118 L182 118 L182 134 L168 134 Z" fill="#8E8A94"/>
+      <!-- near A-frame -->
+      <path d="M78 124 L110 58 M146 124 L110 58" fill="none" stroke-width="15"/>
+      <path d="M78 124 L110 58 M146 124 L110 58" fill="none" stroke="#4A4550" stroke-width="8"/>
+      <path d="M92 96 L128 96" fill="none" stroke-width="10"/>
+      <path d="M92 96 L128 96" fill="none" stroke="#2E2A33" stroke-width="4"/>
+      <!-- team cloth wound on the front leg -->
+      <path d="M83.6 112 L89 100.9" fill="none" stroke-width="18" stroke-linecap="butt"/>
+      <path d="M83.6 112 L89 100.9" fill="none" class="pe-team-s" stroke-width="11" stroke-linecap="butt"/>
+      <path d="M82 108 Q72 112 66 122 L74 121 L71 131 Q78 118 85 114 Z" class="pe-team-d" stroke-width="3"/>
+      <!-- team pennant at the apex -->
+      <path d="M110 54 L110 22" fill="none" stroke-width="5"/>
+      <path d="M110 24 L142 30 L126 37 L142 44 L110 48 Z" class="pe-team" stroke-width="3"/>
+      <path d="M112 41 L132 42.5 L110 48 Z" class="pe-team-d" stroke="none"/>
+      <path d="M110 24 L142 30 L126 37 L142 44 L110 48 Z" fill="none" stroke-width="3"/>
+      <circle cx="110" cy="20" r="4" fill="#D9A441" stroke-width="2.5"/>
+      <!-- wheels -->
+      <circle cx="44" cy="142" r="14" fill="#2E2A33"/>
+      <circle cx="44" cy="142" r="8.5" fill="#4A4550" stroke-width="3"/>
+      <circle cx="44" cy="142" r="3.5" fill="#D9A441" stroke-width="2.5"/>
+      <circle cx="156" cy="142" r="14" fill="#2E2A33"/>
+      <circle cx="156" cy="142" r="8.5" fill="#4A4550" stroke-width="3"/>
+      <circle cx="156" cy="142" r="3.5" fill="#D9A441" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="110 58" data-parent="mount">
+      <!-- iron link holding the oil pot to the long end -->
+      <ellipse cx="34" cy="101" rx="2.6" ry="4.2" fill="none" stroke-width="6"/>
+      <ellipse cx="34" cy="101" rx="2.6" ry="4.2" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <!-- throwing beam -->
+      <path d="M150 37 L34 97" fill="none" stroke-width="15"/>
+      <path d="M150 37 L34 97" fill="none" stroke="#4A4550" stroke-width="9"/>
+      <path d="M150 40.5 L38 98.5" fill="none" stroke="#2E2A33" stroke-width="2.5"/>
+      <path d="M70 78.4 L62 82.6" fill="none" stroke-width="12" stroke-linecap="butt"/>
+      <path d="M70 78.4 L62 82.6" fill="none" stroke="#8E8A94" stroke-width="7" stroke-linecap="butt"/>
+      <path d="M100 63 L92 67" fill="none" stroke-width="12" stroke-linecap="butt"/>
+      <path d="M100 63 L92 67" fill="none" class="pe-team-s" stroke-width="7" stroke-linecap="butt"/>
+      <circle cx="34" cy="97" r="4" fill="#8E8A94" stroke-width="3"/>
+      <!-- counterweight box with a bronze demon mask -->
+      <path d="M146 40 L146 48 M154 36 L154 48" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <path d="M132 48 L168 48 L166 80 L134 80 Z" fill="#4A4550"/>
+      <path d="M159 50.5 L165.3 50.5 L163.7 77.5 L158 77.5 Z" fill="#2E2A33" stroke="none"/>
+      <path d="M132 48 L168 48 L166 80 L134 80 Z" fill="none"/>
+      <path d="M133.5 74 L166.5 74" fill="none" stroke="#8E8A94" stroke-width="4"/>
+      <path d="M138 50 Q146 42 154 46 Q162 42 166 50 Z" fill="#8E8A94" stroke-width="3"/>
+      <path d="M144 61 Q138.5 55 141 48.5 Q144 55 147.5 58 Z M156 61 Q161.5 55 159 48.5 Q156 55 152.5 58 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="150" cy="64" r="8" fill="#D9A441" stroke-width="3"/>
+      <circle cx="147" cy="62.5" r="1.8" fill="#FF8A2B" stroke="none"/>
+      <circle cx="153" cy="62.5" r="1.8" fill="#FF8A2B" stroke="none"/>
+      <path d="M146 67.5 L148 70 L150 67.5 L152 70 L154 67.5" fill="none" stroke-width="2"/>
+      <!-- iron oil pot -->
+      <path d="M9 106 L35 106 Q37 122 22 125 Q7 122 9 106 Z" fill="#5E5A66"/>
+      <path d="M28.5 108.5 L32.5 108.5 Q33.5 119 25 122 Q30.5 116 28.5 108.5 Z" fill="#4A4550" stroke="none"/>
+      <path d="M9 106 L35 106 Q37 122 22 125 Q7 122 9 106 Z" fill="none"/>
+      <path d="M12 114 L32 114" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <rect x="6" y="102" width="32" height="6" rx="3" fill="#8E8A94"/>
+      <!-- burning oil -->
+      <path d="M10 103 Q6 94 12 88 Q12 94 15 94 Q13 85 20 78 Q23 87 22 92 Q26 89 27 84 Q34 94 31 103 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M14.5 103 Q12.5 97 16.5 93 Q17.5 97 19.5 96 Q19.5 90 22.5 86 Q26.5 94 24.5 103 Z" fill="#FFD27A" stroke="none"/>
+      <!-- dripping fire -->
+      <path d="M17 129 Q14 134 17 136 Q20 134 17 129 Z" fill="#FF8A2B" stroke-width="2.5"/>
+      <!-- axle cap -->
+      <circle cx="110" cy="58" r="7" fill="#D9A441" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

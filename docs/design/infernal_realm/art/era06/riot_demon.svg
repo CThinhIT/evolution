@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Riot Demon (Quỷ Khiên Chống Bạo) – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_shield (same parts as Shield Trooper): armBack (iron baton raised over the shoulder, swings forward),
+       legBack, legFront (cloven boots), body (arrow tail inside), head (steel helmet with horn holes, smoke visor),
+       armFront (smoke-glass riot shield, shoves). Team: neck scarf, upper-arm band, helmet band, two shield bands. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- baton arm behind the body, iron baton raised over the shoulder -->
+    <g data-part="armBack" data-pivot="132 110" data-parent="body">
+      <path d="M132 110 Q150 120 150 102" fill="none" stroke-width="17"/>
+      <path d="M132 110 Q150 120 150 102" fill="none" stroke="#4A463E" stroke-width="10"/>
+      <path d="M154 112 L140 46" fill="none" stroke-width="13"/>
+      <path d="M154 112 L140 46" fill="none" stroke="#45424A" stroke-width="8"/>
+      <path d="M140.6 63 L150.4 61 M137.9 75 L147.7 73" fill="none" stroke-width="3"/>
+      <circle cx="140" cy="46" r="7.5" fill="#45424A"/>
+      <circle cx="138" cy="44" r="2" fill="#5E5E50" stroke="none"/>
+      <path d="M150 96 L161 92" fill="none" stroke-width="6"/>
+      <path d="M150 96 L161 92" fill="none" stroke="#2C2A30" stroke-width="2.5"/>
+      <!-- clawed fist -->
+      <circle cx="150" cy="100" r="8" fill="#54485A"/>
+      <path d="M155 95 L159 93 M156.5 101 L161 100.5" fill="none" stroke-width="2.5"/>
+    </g>
+    <!-- legs: grey fatigues, black steel knee pads, cloven combat boots -->
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L100 228" fill="none" stroke-width="20"/>
+      <path d="M114 170 L100 228" fill="none" stroke="#4A463E" stroke-width="13"/>
+      <ellipse cx="106" cy="200" rx="7.5" ry="9" fill="#2C2A30" stroke-width="3"/>
+      <path d="M84 238 Q84 226 96 226 L110 228 Q114 234 112 238 Z" fill="#2C2A30"/>
+      <path d="M106 230 L107.5 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="134 170">
+      <path d="M134 170 L150 228" fill="none" stroke-width="20"/>
+      <path d="M134 170 L150 228" fill="none" stroke="#6A6458" stroke-width="13"/>
+      <ellipse cx="143" cy="200" rx="8" ry="9.5" fill="#45424A" stroke-width="3"/>
+      <path d="M142 238 Q142 226 154 226 L168 228 Q174 234 170 238 Z" fill="#45424A"/>
+      <path d="M163 229 L164.5 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="124 170">
+      <!-- arrow-tipped tail swinging out behind the hip -->
+      <path d="M104 178 Q80 190 74 170 Q68 152 82 140" fill="none" stroke-width="12"/>
+      <path d="M104 178 Q80 190 74 170 Q68 152 82 140" fill="none" stroke="#54485A" stroke-width="6"/>
+      <path d="M94.1 129.6 L89.5 144.1 L86.6 136.1 L79.1 131.9 Z" fill="#54485A" stroke-width="3.5"/>
+      <!-- team scarf tail flapping behind the neck -->
+      <path d="M114 96 Q98 98 86 112 L92 124 Q100 110 116 106 Z" class="pe-team-d"/>
+      <path d="M108 99 Q96 104 90 116" fill="none" class="pe-team-s" stroke-width="3"/>
+      <!-- grey fatigues under a black steel vest -->
+      <path d="M102 108 Q102 93 118 93 L134 93 Q148 95 148 110 L148 172 L102 172 Z" fill="#6A6458"/>
+      <path d="M106 104 L144 104 L146 160 L104 160 Z" fill="#45424A"/>
+      <path d="M134 104 L144 104 L146 160 L134 160 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M106 104 L144 104 L146 160 L104 160 Z" fill="none"/>
+      <path d="M108 118 L144 118 M108 130 L144 130" fill="none" stroke="#5E5E50" stroke-width="3"/>
+      <path d="M110 134 L124 134 L124 152 L110 152 Z" fill="#4A463E" stroke-width="3"/>
+      <circle cx="117" cy="140" r="2.2" fill="#5E5E50" stroke="none"/>
+      <path d="M102 158 L148 158 L148 170 L102 170 Z" fill="#2C2A30"/>
+      <rect x="118" y="157" width="12" height="14" rx="2.5" fill="#5E5E50" stroke-width="3"/>
+      <path d="M102 168 L150 168 L156 196 L98 196 Z" fill="#6A6458"/>
+      <path d="M140 170 L150 168 L156 196 L144 196 Z" fill="#4A463E" stroke="none"/>
+      <path d="M102 168 L150 168 L156 196 L98 196 Z" fill="none"/>
+      <path d="M126 170 L126 196" fill="none" stroke-width="3"/>
+      <!-- team scarf wrapped round the neck -->
+      <path d="M108 92 Q128 100 148 92 L150 104 Q128 112 106 104 Z" class="pe-team"/>
+      <path d="M112 100 Q128 106 146 100" fill="none" class="pe-team-ds" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="130 94" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M116 72 Q100 66 90 56 Q94 78 114 86 Z" fill="#54485A"/>
+      <!-- round ash-violet face -->
+      <path d="M114 70 Q114 52 132 50 Q150 50 154 66 Q158 82 148 90 Q138 96 128 94 Q116 90 114 70 Z" fill="#76687C"/>
+      <path d="M116 80 Q126 94 138 94 Q150 92 156 78 Q154 90 140 91 Q124 91 116 80 Z" fill="#54485A" stroke="none"/>
+      <path d="M114 70 Q114 52 132 50 Q150 50 154 66 Q158 82 148 90 Q138 96 128 94 Q116 90 114 70 Z" fill="none"/>
+      <path d="M155 70 Q164 76 155 83" fill="#76687C"/>
+      <path d="M139 86 Q148 91 155 85" fill="none" stroke-width="3"/>
+      <path d="M145 88.5 L147.5 95 L150.5 87.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <path d="M116 66 Q118 84 130 90" fill="none" stroke="#2C2A30" stroke-width="3"/>
+      <!-- steel helmet: horn holes, wide team band -->
+      <path d="M106 68 Q104 36 132 32 Q158 32 162 58 L162 64 L106 70 Z" fill="#5E5E50"/>
+      <path d="M150 35 Q162 43 162 58 L162 64 L153 65 Q157 48 150 35 Z" fill="#40403A" stroke="none"/>
+      <path d="M110 58 Q132 50 160 52" fill="none" stroke-width="12"/>
+      <path d="M110 58 Q132 50 160 52" fill="none" class="pe-team-s" stroke-width="7.5"/>
+      <path d="M106 68 Q104 36 132 32 Q158 32 162 58 L162 64 L106 70 Z" fill="none"/>
+      <ellipse cx="118" cy="42" rx="9" ry="4.5" fill="#2C2A30" stroke-width="3"/>
+      <ellipse cx="147" cy="39" rx="9" ry="4.5" fill="#2C2A30" stroke-width="3"/>
+      <!-- bone horns poking out through the holes, curving outward -->
+      <path d="M111 43 Q100 40 92 30 Q86 22 88 14 Q98 26 108 30 Q120 34 126 41 Z" fill="#CDBB96"/>
+      <path d="M140 40 Q144 28 156 24 Q168 20 172 10 Q180 26 168 34 Q160 38 155 42 Z" fill="#F2E7CF"/>
+      <path d="M155 42 Q160 36 168 34 Q178 28 176 18 Q180 28 170 37 Q163 41 155 42 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M140 40 Q144 28 156 24 Q168 20 172 10 Q180 26 168 34 Q160 38 155 42 Z" fill="none"/>
+      <path d="M150 28 Q153 33 158 34 M160 23 Q162 28 166 29" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <!-- smoke visor down over the face, the ember eye glowing through -->
+      <path d="M142 62 L166 62 Q170 76 162 88 L146 88 Z" fill="#B3A8BF" opacity="0.4" stroke="none"/>
+      <path d="M137 68 L154 70 L152 79 L139 78 Z" fill="#FFD27A" stroke-width="3"/>
+      <path d="M146 70.5 L145.5 77.5" fill="none" stroke-width="3"/>
+      <path d="M142 62 L166 62 Q170 76 162 88 L146 88 Z" fill="none" stroke-width="3"/>
+      <path d="M156 66 L163 66" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="138 110" data-parent="body">
+      <!-- near arm braced behind the shield, team band on the upper arm -->
+      <path d="M138 110 Q140 128 158 124" fill="none" stroke-width="18"/>
+      <path d="M138 110 Q140 128 158 124" fill="none" stroke="#6A6458" stroke-width="11"/>
+      <path d="M128.8 117.4 L146.8 108.8 L151.2 117.8 L133.2 126.4 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="160" cy="124" r="7.5" fill="#76687C"/>
+      <!-- smoke-glass riot shield: streaks, horn stencil, two team bands, steel bolts -->
+      <path d="M154 78 L192 82 L192 212 L154 216 Z" fill="#6E647A" opacity="0.62" stroke="none"/>
+      <path d="M182 81 L192 82 L192 212 L182 213 Z" fill="#3E3646" opacity="0.7" stroke="none"/>
+      <path d="M160 104 L178 86 M160 122 L184 98" fill="none" stroke="#FFFFFF" stroke-width="3.5" opacity="0.45"/>
+      <path d="M159 88 L159 210" fill="none" stroke="#B3A8BF" stroke-width="3"/>
+      <path d="M154 78 L192 82 L192 212 L154 216 Z" fill="none"/>
+      <path d="M166 120 Q160 110 165 98 Q170 108 172 118 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M180 120 Q186 110 181 98 Q176 108 174 118 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M155 130 L191 131 L191 154 L155 155 Z" class="pe-team" stroke-width="3"/>
+      <path d="M155 180 L191 180 L191 192 L155 193 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="160" cy="86" r="3" fill="#5E5E50" stroke-width="2"/>
+      <circle cx="186" cy="88" r="3" fill="#5E5E50" stroke-width="2"/>
+      <circle cx="160" cy="206" r="3" fill="#5E5E50" stroke-width="2"/>
+      <circle cx="186" cy="204" r="3" fill="#5E5E50" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

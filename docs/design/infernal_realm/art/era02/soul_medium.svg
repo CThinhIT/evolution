@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Soul Medium (Đồng Cốt Gọi Hồn) – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <defs>
+    <radialGradient id="peSoulMediumGlow">
+      <stop offset="0" stop-color="#F4F0FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#B9A8E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_cast (same parts as Sun Priest): shadow, glow (ghost light round the bell, dims on cast),
+       legBack, legFront, body (robe + team sash), head (paper mask, tall paper hat, team tassels),
+       armFront (sleeve, bronze bell with team ribbon, ghost smoke, tiny wisp). -->
+  <g data-part="shadow" data-pivot="134 240" data-parent="none">
+    <ellipse cx="134" cy="240" rx="56" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g data-part="glow" data-pivot="194 122" data-parent="armFront">
+    <circle cx="194" cy="122" r="42" fill="url(#peSoulMediumGlow)"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cloth shoes peeking out under the robe -->
+    <g data-part="legBack" data-pivot="116 230">
+      <ellipse cx="114" cy="236" rx="13" ry="5" fill="#AFA290"/>
+    </g>
+    <g data-part="legFront" data-pivot="150 230">
+      <ellipse cx="152" cy="236" rx="14" ry="5" fill="#D9CFC0"/>
+    </g>
+    <g data-part="body" data-pivot="130 210">
+      <!-- long loose robe over a hunched back -->
+      <path d="M114 94 Q134 88 154 98 Q161 106 162 120 L174 231 Q130 242 88 231 Q85 172 92 130 Q96 104 114 94 Z" fill="#6E5A62"/>
+      <path d="M89 220 Q130 230 173 220 L174 231 Q130 242 88 231 Z" fill="#4E3E45" stroke="none"/>
+      <path d="M92 130 Q85 172 88 231 L100 234 Q96 180 104 124 Q106 108 114 96 Q98 106 92 130 Z" fill="#4E3E45" stroke="none"/>
+      <path d="M124 172 L118 228 M146 172 L153 230" fill="none" stroke="#4E3E45" stroke-width="4"/>
+      <path d="M114 94 Q134 88 154 98 Q161 106 162 120 L174 231 Q130 242 88 231 Q85 172 92 130 Q96 104 114 94 Z" fill="none"/>
+      <!-- shroud-cloth crossed collar -->
+      <path d="M120 94 L131 91 L149 136 L139 140 Z" fill="#D9CFC0"/>
+      <!-- wide team sash with long hanging ends -->
+      <path d="M92 146 Q130 157 165 145 L167 162 Q130 174 91 163 Z" class="pe-team"/>
+      <path d="M93 152 Q130 163 166 151" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M146 160 L137 208 L149 203 L156 162 Z" class="pe-team"/>
+      <path d="M156 159 L167 202 L177 195 L163 156 Z" class="pe-team-d"/>
+      <circle cx="155" cy="158" r="7.5" class="pe-team-d"/>
+    </g>
+    <g data-part="head" data-pivot="134 94" data-parent="body">
+      <!-- grey hair in a low bun -->
+      <circle cx="116" cy="86" r="10" fill="#CFC8CC"/>
+      <path d="M118 74 Q116 50 140 48 Q162 48 166 70 Q168 90 148 98 Q124 100 118 74 Z" fill="#CFC8CC"/>
+      <path d="M120 84 Q128 98 148 98 Q160 94 164 84 Q150 92 136 92 Q126 90 120 84 Z" fill="#A69CA2" stroke="none"/>
+      <path d="M118 74 Q116 50 140 48 Q162 48 166 70 Q168 90 148 98 Q124 100 118 74 Z" fill="none"/>
+      <path d="M124 64 Q132 60 140 62 M122 74 Q130 70 138 72" fill="none" stroke="#A69CA2" stroke-width="3"/>
+      <!-- painted paper mask -->
+      <path d="M138 70 L124 66" fill="none" stroke-width="2.5"/>
+      <path d="M140 58 Q160 52 170 64 Q177 80 168 94 Q158 104 144 98 Q136 92 136 78 Q136 64 140 58 Z" fill="#F7F0E0"/>
+      <path d="M137 84 Q140 96 148 99 Q160 102 168 94 Q173 88 175 80 Q166 92 154 92 Q142 92 137 84 Z" fill="#E2D6BC" stroke="none"/>
+      <path d="M140 58 Q160 52 170 64 Q177 80 168 94 Q158 104 144 98 Q136 92 136 78 Q136 64 140 58 Z" fill="none"/>
+      <path d="M151 65 Q158 60 166 64" fill="none" stroke-width="3"/>
+      <ellipse cx="159" cy="73" rx="5.5" ry="4.5" fill="#2E2A4A" stroke-width="2.5"/>
+      <circle cx="160" cy="73" r="2.4" fill="#E9E2FF" stroke="none"/>
+      <circle cx="165" cy="85" r="4" fill="#B9A8E8" stroke="none"/>
+      <path d="M157 92 Q162 95 167 91" fill="none" stroke-width="2.5"/>
+      <!-- tall paper hat with an ink talisman -->
+      <path d="M118 60 L124 12 Q142 6 158 12 L166 56 Q142 48 118 60 Z" fill="#D9CFC0"/>
+      <path d="M118 60 L124 12 Q130 10 136 9 L133 52 Q124 54 118 60 Z" fill="#AFA290" stroke="none"/>
+      <path d="M118 60 L124 12 Q142 6 158 12 L166 56 Q142 48 118 60 Z" fill="none"/>
+      <path d="M144 18 L155 17 L158 44 L147 46 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M149 22 Q154 25 149 29 Q145 32 151 35 M152 39 L152 42" fill="none" stroke="#4E3E45" stroke-width="2.5"/>
+      <path d="M117 54 Q142 44 167 52 L166 59 Q142 50 118 61 Z" fill="#4E3E45"/>
+      <circle cx="141" cy="8" r="5" fill="#B08A4E" stroke-width="3"/>
+      <!-- team paper tassels hanging from the brim -->
+      <path d="M116 58 L108 100 L113 96 L117 102 L124 57 Z" class="pe-team"/>
+      <path d="M126 55 L122 92 L127 88 L131 94 L133 54 Z" class="pe-team-d"/>
+      <path d="M165 54 L171 80 L174 75 L179 79 L172 53 Z" class="pe-team"/>
+    </g>
+    <g data-part="armFront" data-pivot="152 112" data-parent="body">
+      <!-- wide hanging sleeve -->
+      <path d="M146 104 Q166 98 184 95 L189 110 Q183 112 178 114 Q176 134 162 138 Q148 136 146 122 Z" fill="#6E5A62"/>
+      <path d="M148 124 Q152 136 162 138 Q176 134 178 114 Q170 128 160 128 Q152 128 148 124 Z" fill="#4E3E45" stroke="none"/>
+      <path d="M146 104 Q166 98 184 95 L189 110 Q183 112 178 114 Q176 134 162 138 Q148 136 146 122 Z" fill="none"/>
+      <path d="M181 95 L188 110 L182 112 L175 97 Z" fill="#D9CFC0" stroke-width="3"/>
+      <!-- team ribbons tied to the bell -->
+      <path d="M188 106 Q175 110 165 126 L174 128 Q180 117 191 110 Z" class="pe-team"/>
+      <path d="M189 110 Q180 120 177 136 L185 134 Q186 122 193 112 Z" class="pe-team-d"/>
+      <!-- bronze hand bell -->
+      <path d="M193 86 L194 106" fill="none" stroke-width="9"/>
+      <path d="M193 86 L194 106" fill="none" stroke="#B08A4E" stroke-width="4"/>
+      <circle cx="193" cy="85" r="5" fill="#B08A4E" stroke-width="3"/>
+      <path d="M180 132 Q180 108 194 106 Q208 108 208 132 L212 136 L176 136 Z" fill="#B08A4E"/>
+      <path d="M200 109 Q206 114 207 132 L211 136 L199 136 Q203 122 200 109 Z" fill="#7E5E30" stroke="none"/>
+      <path d="M180 132 Q180 108 194 106 Q208 108 208 132 L212 136 L176 136 Z" fill="none"/>
+      <path d="M181 119 Q194 123 207 119" fill="none" stroke="#7E5E30" stroke-width="3"/>
+      <path d="M185 129 Q185 117 190 112" fill="none" stroke="#D6B983" stroke-width="3"/>
+      <circle cx="194" cy="141" r="4" fill="#7E5E30" stroke-width="3"/>
+      <ellipse cx="194" cy="136" rx="17" ry="4" fill="#E9E2FF" stroke-width="3"/>
+      <!-- bony hand on the handle -->
+      <circle cx="192" cy="99" r="8" fill="#F2E7CF"/>
+      <path d="M186 97 L197 96 M186 102 L197 101" fill="none" stroke-width="2.5"/>
+      <!-- ghost smoke rolling out of the bell (merged puffs) -->
+      <g stroke-width="7">
+        <circle cx="205" cy="146" r="6"/>
+        <circle cx="217" cy="140" r="8"/>
+        <circle cx="224" cy="126" r="7"/>
+        <circle cx="220" cy="113" r="5.5"/>
+        <circle cx="225" cy="102" r="4"/>
+      </g>
+      <g fill="#E9E2FF" stroke="none">
+        <circle cx="205" cy="146" r="6"/>
+        <circle cx="217" cy="140" r="8"/>
+        <circle cx="224" cy="126" r="7"/>
+        <circle cx="220" cy="113" r="5.5"/>
+        <circle cx="225" cy="102" r="4"/>
+      </g>
+      <path d="M211 145 Q219 147 223 141 M221 131 Q227 129 228 124" fill="none" stroke="#B9A8E8" stroke-width="3"/>
+      <!-- tiny wisp answering the bell -->
+      <circle cx="226" cy="72" r="15" fill="#E9E2FF" opacity="0.3" stroke="none"/>
+      <path d="M216 80 Q215 68 223 63 Q226 57 222 50 Q233 54 235 62 Q239 69 236 78 Q233 87 225 87 Q216 86 216 80 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M217 80 Q218 86 225 87 Q233 87 236 78 Q230 83 224 82 Q219 82 217 80 Z" fill="#B9A8E8" stroke="none"/>
+      <circle cx="227" cy="72" r="2.2" fill="#2E2A4A" stroke="none"/>
+      <circle cx="233" cy="71" r="2.2" fill="#2E2A4A" stroke="none"/>
+    </g>
+  </g>
+</svg>

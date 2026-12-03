@@ -5,6 +5,8 @@
       "name": "Hạ Giới",
       "order": 1,
       "playable": true,
+      "theme": "mortal",
+      "description": "Cõi của loài người. Từ bộ lạc đồ đá tới siêu đô thị của rô-bốt, bảy thời đại tiến hóa ngay trong một trận.",
       "eraIds": [
         "mortal_era01",
         "mortal_era02",
@@ -20,14 +22,26 @@
       "name": "Thiên Giới",
       "order": 2,
       "playable": false,
+      "theme": "celestial",
+      "description": "Cõi trời trên những tầng mây, nơi đền vàng và thiên binh canh giữ. Đang được thiết kế.",
       "eraIds": []
     },
     {
       "id": "infernal_realm",
       "name": "Địa Ngục",
       "order": 3,
-      "playable": false,
-      "eraIds": []
+      "playable": true,
+      "theme": "infernal",
+      "description": "Âm Phủ, cái bóng của loài người: mỗi thời ở Hạ Giới in một cái bóng xuống đây, với quỷ, xương và lửa. Bảy thời từ hầm lưu huỳnh hồng hoang tới vực hư không.",
+      "eraIds": [
+        "infernal_era01",
+        "infernal_era02",
+        "infernal_era03",
+        "infernal_era04",
+        "infernal_era05",
+        "infernal_era06",
+        "infernal_era07"
+      ]
     }
   ]
 }

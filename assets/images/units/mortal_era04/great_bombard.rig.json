@@ -1,0 +1,181 @@
+{
+ "name": "great_bombard",
+ "width": 640,
+ "height": 512,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    360,
+    496
+   ],
+   "rect": [
+    2,
+    2,
+    500,
+    24
+   ],
+   "offset": [
+    110,
+    484
+   ]
+  },
+  {
+   "name": "wheelBack",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    380,
+    428
+   ],
+   "rect": [
+    504,
+    2,
+    140,
+    140
+   ],
+   "offset": [
+    310,
+    358
+   ]
+  },
+  {
+   "name": "crewBack",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    146,
+    494
+   ],
+   "rect": [
+    646,
+    2,
+    159,
+    245
+   ],
+   "offset": [
+    90,
+    259
+   ]
+  },
+  {
+   "name": "carriage",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    380,
+    470
+   ],
+   "rect": [
+    2,
+    249,
+    374,
+    166
+   ],
+   "offset": [
+    101,
+    327
+   ]
+  },
+  {
+   "name": "barrel",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    400,
+    336
+   ],
+   "rect": [
+    378,
+    249,
+    422,
+    121
+   ],
+   "offset": [
+    217,
+    236
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "barrel",
+   "detached": false,
+   "pivot": [
+    632,
+    300
+   ],
+   "rect": [
+    802,
+    249,
+    14,
+    41
+   ],
+   "offset": [
+    626,
+    276
+   ],
+   "restAlpha": 0
+  },
+  {
+   "name": "crewFront",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    236,
+    494
+   ],
+   "rect": [
+    818,
+    249,
+    72,
+    208
+   ],
+   "offset": [
+    202,
+    297
+   ]
+  },
+  {
+   "name": "banner",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    180,
+    452
+   ],
+   "rect": [
+    892,
+    249,
+    96,
+    310
+   ],
+   "offset": [
+    171,
+    147
+   ]
+  },
+  {
+   "name": "wheelFront",
+   "parent": "carriage",
+   "detached": false,
+   "pivot": [
+    400,
+    430
+   ],
+   "rect": [
+    2,
+    561,
+    146,
+    146
+   ],
+   "offset": [
+    327,
+    357
+   ]
+  }
+ ]
+}

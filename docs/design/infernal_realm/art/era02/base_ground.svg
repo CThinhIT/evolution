@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Bone Citadel of Nai Ha (Thành Xương Nại Hà) – base, ground level – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (bone-capped cornice behind the merlons): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Black-stone bastion with a bone palisade under it.
+       Keep: black stone, arched bronze gate with an ox-skull keystone, two stone lanterns burning lavender ghost fire,
+       team banners hung from bone poles. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- merlons on the roof deck: black stone, bone caps -->
+    <rect x="45" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M60 135 L60 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="43" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="77" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M92 135 L92 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="75" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="109" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M124 135 L124 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="107" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="141" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M156 135 L156 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="139" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="173" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M188 135 L188 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="171" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="205" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M220 135 L220 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="203" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="237" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M252 135 L252 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="235" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="269" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M284 135 L284 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="267" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <rect x="301" y="130" width="20" height="22" fill="#4B4248"/>
+    <path d="M316 135 L316 150" fill="none" stroke="#2F282D" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="299" y="128" width="24" height="7" rx="2" fill="#F2E7CF" stroke-width="3.5"/>
+    <!-- black stone keep -->
+    <path d="M14 404 L20 168 L330 168 L330 404 Z" fill="#4B4248"/>
+    <path d="M22.4 170.5 L327.5 170.5 L327.5 188 L22 188 Z" fill="#2F282D" stroke="none"/>
+    <path d="M19 210 L327 210 M18 250 L327 250 M17 290 L327 290 M16 330 L327 330 M15 366 L327 366 M70 190 L70 210 M140 190 L140 210 M210 190 L210 210 M280 190 L280 210 M104 213 L104 247 M246 213 L246 247 M320 213 L320 247 M40 253 L40 287 M300 253 L300 287 M80 293 L80 327 M260 293 L260 327 M40 333 L40 363 M300 333 L300 363" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <path d="M14 404 L20 168 L330 168 L330 404 Z" fill="none"/>
+    <!-- lavender ghost-light slits above the gate -->
+    <path d="M150 230 L150 202 Q150 194 156 194 Q162 194 162 202 L162 230 Z" fill="#B9A8E8" stroke-width="4"/>
+    <path d="M156 202 L156 224" fill="none" stroke="#E9E2FF" stroke-width="3.5"/>
+    <path d="M182 230 L182 202 Q182 194 188 194 Q194 194 194 202 L194 230 Z" fill="#B9A8E8" stroke-width="4"/>
+    <path d="M188 202 L188 224" fill="none" stroke="#E9E2FF" stroke-width="3.5"/>
+    <!-- bone plinth -->
+    <rect x="8" y="386" width="330" height="20" fill="#F2E7CF"/>
+    <path d="M10.5 399 L335.5 399" fill="none" stroke="#CDBB96" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M80 388 L80 404 M150 388 L150 404 M220 388 L220 404 M290 388 L290 404" fill="none" stroke-width="3"/>
+    <!-- bone roof cornice (roof deck y=150) with an oxidised-bronze band -->
+    <rect x="10" y="150" width="330" height="18" fill="#F2E7CF"/>
+    <path d="M12.5 162 L337.5 162" fill="none" stroke="#CDBB96" stroke-width="5" stroke-linecap="butt"/>
+    <rect x="14" y="164" width="322" height="8" fill="#B08A4E"/>
+    <circle cx="26" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="46" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="66" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="86" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="106" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="126" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="146" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="166" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="186" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="206" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="226" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="246" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="266" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="286" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="306" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="326" cy="168" r="2.4" fill="#7E5E30" stroke="none"/>
+    <!-- team banners hung from bone poles, ox-skull emblem -->
+    <path d="M28 186 L72 186 L72 272 L50 258 L28 272 Z" class="pe-team"/>
+    <path d="M62 188.5 L69.5 188.5 L69.5 267.5 L62 263 Z" class="pe-team-d" stroke="none"/>
+    <path d="M28 186 L72 186 L72 272 L50 258 L28 272 Z" fill="none"/>
+    <path d="M33 200 L67 200 M33 246 L67 246" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M35 210 Q37 232 50 232 Q63 232 65 210 Q58 224 50 224 Q42 224 35 210 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M43 226 Q43 219 50 219 Q57 219 57 226 L55 236 Q50 241 45 236 Z" fill="#F2E7CF" stroke-width="3"/>
+    <circle cx="47.5" cy="227" r="2" fill="#2A1B12" stroke="none"/>
+    <circle cx="52.5" cy="227" r="2" fill="#2A1B12" stroke="none"/>
+    <path d="M26.9 181 L73.1 181 A5 5 0 1 1 81 184 A5 5 0 1 1 73.1 187 L26.9 187 A5 5 0 1 1 19 184 A5 5 0 1 1 26.9 181 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <path d="M270 186 L314 186 L314 272 L292 258 L270 272 Z" class="pe-team"/>
+    <path d="M304 188.5 L311.5 188.5 L311.5 267.5 L304 263 Z" class="pe-team-d" stroke="none"/>
+    <path d="M270 186 L314 186 L314 272 L292 258 L270 272 Z" fill="none"/>
+    <path d="M275 200 L309 200 M275 246 L309 246" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M277 210 Q279 232 292 232 Q305 232 307 210 Q300 224 292 224 Q284 224 277 210 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M285 226 Q285 219 292 219 Q299 219 299 226 L297 236 Q292 241 287 236 Z" fill="#F2E7CF" stroke-width="3"/>
+    <circle cx="289.5" cy="227" r="2" fill="#2A1B12" stroke="none"/>
+    <circle cx="294.5" cy="227" r="2" fill="#2A1B12" stroke="none"/>
+    <path d="M268.9 181 L315.1 181 A5 5 0 1 1 323 184 A5 5 0 1 1 315.1 187 L268.9 187 A5 5 0 1 1 261 184 A5 5 0 1 1 268.9 181 Z" fill="#F2E7CF" stroke-width="3.5"/>
+    <!-- arched gate: bone voussoir ring, oxidised-bronze doors -->
+    <path d="M128 404 L128 318 Q128 270 172 270 Q216 270 216 318 L216 404 Z" fill="#F2E7CF"/>
+    <path d="M139 282 L149.5 295 M205 282 L194.5 295 M128 318 L142 322 M216 318 L202 322 M128 360 L142 360 M216 360 L202 360" fill="none" stroke-width="3"/>
+    <path d="M142 404 L142 322 Q142 286 172 286 Q202 286 202 322 L202 404 Z" fill="#B08A4E"/>
+    <path d="M144.5 384 L199.5 384 L199.5 401.5 L144.5 401.5 Z M144.5 322 Q144.5 300 157 293 L157 401 L144.5 401 Z" fill="#7E5E30" stroke="none"/>
+    <path d="M142 404 L142 322 Q142 286 172 286 Q202 286 202 322 L202 404 Z" fill="none"/>
+    <path d="M172 287 L172 404" fill="none" stroke-width="3.5"/>
+    <path d="M144 326 L200 326 M144 368 L200 368" fill="none" stroke="#7E5E30" stroke-width="5"/>
+    <circle cx="151" cy="326" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="162" cy="326" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="182" cy="326" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="193" cy="326" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="151" cy="368" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="162" cy="368" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="182" cy="368" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="193" cy="368" r="2.6" fill="#F2E7CF" stroke="none"/>
+    <circle cx="165" cy="348" r="4.5" fill="none" stroke="#7E5E30" stroke-width="3"/>
+    <circle cx="179" cy="348" r="4.5" fill="none" stroke="#7E5E30" stroke-width="3"/>
+    <!-- ox-skull keystone with team-painted horns -->
+    <path d="M154 258 Q136 263 129 251 Q123 240 128 226 Q133 241 142 245 Q149 248 155 247 Z" fill="#CDBB96" stroke-width="4"/>
+    <path d="M190 258 Q208 263 215 251 Q221 240 216 226 Q211 241 202 245 Q195 248 189 247 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M125.6 236 L132.6 240.6 L130.6 246.5 L124.6 242 Z" class="pe-team" stroke-width="2.5"/>
+    <path d="M218.4 236 L211.4 240.6 L213.4 246.5 L219.4 242 Z" class="pe-team" stroke-width="2.5"/>
+    <path d="M152 256 Q152 245 172 245 Q192 245 192 256 L188 276 Q186 292 180 300 Q172 306 164 300 Q158 292 156 276 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M181 248.5 Q189.5 250 189.5 256 L185.6 276 Q184 291 178.5 298.5 Q175 302 171 303 Q181 290 182 272 Q183 258 181 248.5 Z" fill="#CDBB96" stroke="none"/>
+    <path d="M152 256 Q152 245 172 245 Q192 245 192 256 L188 276 Q186 292 180 300 Q172 306 164 300 Q158 292 156 276 Z" fill="none" stroke-width="4"/>
+    <path d="M155 266 Q161 259 168 265 Q162 273 155 266 Z M189 266 Q183 259 176 265 Q182 273 189 266 Z" fill="#2A1B12" stroke-width="2.5"/>
+    <circle cx="161.5" cy="266" r="2.6" fill="#E9E2FF" stroke="none"/>
+    <circle cx="182.5" cy="266" r="2.6" fill="#E9E2FF" stroke="none"/>
+    <path d="M166 290 Q168 296 170 291 M178 290 Q176 296 174 291" fill="none" stroke-width="3"/>
+    <path d="M164 252 L170 256 L176 252" fill="none" stroke="#CDBB96" stroke-width="3"/>
+    <!-- stone lantern pillars with lavender ghost fire -->
+    <circle cx="100" cy="288" r="30" fill="#E9E2FF" opacity="0.28" stroke="none"/>
+    <path d="M84 388 L86 368 L114 368 L116 388 Z" fill="#6A5E66"/>
+    <rect x="92" y="314" width="16" height="56" fill="#6A5E66"/>
+    <path d="M101 316.5 L105.5 316.5 L105.5 367.5 L101 367.5 Z" fill="#4B4248" stroke="none"/>
+    <rect x="92" y="314" width="16" height="56" fill="none"/>
+    <path d="M90 340 L110 340" fill="none" stroke-width="9"/>
+    <path d="M90 340 L110 340" fill="none" stroke="#B08A4E" stroke-width="4"/>
+    <rect x="82" y="304" width="36" height="13" rx="3" fill="#6A5E66"/>
+    <rect x="87" y="272" width="26" height="34" fill="#6A5E66"/>
+    <rect x="93" y="278" width="14" height="22" rx="3" fill="#B9A8E8" stroke-width="3"/>
+    <path d="M95.5 298 Q93.5 291 97 286 Q98.5 290 100 289.5 Q99 284 102.5 280 Q105.5 286 105 292 Q105 296 103.5 298 Z" fill="#E9E2FF" stroke="none"/>
+    <path d="M74 277 Q82 272 86 262 L114 262 Q118 272 126 277 Z" fill="#6A5E66"/>
+    <path d="M104 264.5 L112.4 264.5 Q116 272 120 274.5 L104 274.5 Z" fill="#4B4248" stroke="none"/>
+    <path d="M74 277 Q82 272 86 262 L114 262 Q118 272 126 277 Z" fill="none"/>
+    <path d="M89 262 Q100 248 111 262 Z" fill="#6A5E66"/>
+    <circle cx="100" cy="249" r="5" fill="#F2E7CF" stroke-width="3.5"/>
+    <circle cx="244" cy="288" r="30" fill="#E9E2FF" opacity="0.28" stroke="none"/>
+    <path d="M228 388 L230 368 L258 368 L260 388 Z" fill="#6A5E66"/>
+    <rect x="236" y="314" width="16" height="56" fill="#6A5E66"/>
+    <path d="M245 316.5 L249.5 316.5 L249.5 367.5 L245 367.5 Z" fill="#4B4248" stroke="none"/>
+    <rect x="236" y="314" width="16" height="56" fill="none"/>
+    <path d="M234 340 L254 340" fill="none" stroke-width="9"/>
+    <path d="M234 340 L254 340" fill="none" stroke="#B08A4E" stroke-width="4"/>
+    <rect x="226" y="304" width="36" height="13" rx="3" fill="#6A5E66"/>
+    <rect x="231" y="272" width="26" height="34" fill="#6A5E66"/>
+    <rect x="237" y="278" width="14" height="22" rx="3" fill="#B9A8E8" stroke-width="3"/>
+    <path d="M239.5 298 Q237.5 291 241 286 Q242.5 290 244 289.5 Q243 284 246.5 280 Q249.5 286 249 292 Q249 296 247.5 298 Z" fill="#E9E2FF" stroke="none"/>
+    <path d="M218 277 Q226 272 230 262 L258 262 Q262 272 270 277 Z" fill="#6A5E66"/>
+    <path d="M248 264.5 L256.4 264.5 Q260 272 264 274.5 L248 274.5 Z" fill="#4B4248" stroke="none"/>
+    <path d="M218 277 Q226 272 230 262 L258 262 Q262 272 270 277 Z" fill="none"/>
+    <path d="M233 262 Q244 248 255 262 Z" fill="#6A5E66"/>
+    <circle cx="244" cy="249" r="5" fill="#F2E7CF" stroke-width="3.5"/>
+    <!-- bone palisade at the foot of the keep -->
+    <path d="M14 404 Q12 356 24 328 Q34 356 32 404 Z" fill="#F2E7CF"/>
+    <path d="M36 404 Q34 350 46 318 Q57 350 54 404 Z" fill="#CDBB96"/>
+    <path d="M58 404 Q57 360 68 334 Q78 360 75 404 Z" fill="#F2E7CF"/>
+    <path d="M10 372 L80 368" fill="none" stroke-width="9"/>
+    <path d="M10 372 L80 368" fill="none" stroke="#7E5E30" stroke-width="4"/>
+    <!-- black stone bastion under the front ledge -->
+    <rect x="316" y="280" width="158" height="126" fill="#4B4248"/>
+    <path d="M318.5 286 L471.5 286 L471.5 300 L318.5 300 Z" fill="#2F282D" stroke="none"/>
+    <path d="M319 320 L471 320 M319 350 L471 350 M350 303 L350 317 M440 303 L440 317 M336 323 L336 347 M456 323 L456 347" fill="none" stroke="#2F282D" stroke-width="3"/>
+    <rect x="316" y="280" width="158" height="126" fill="none"/>
+    <rect x="310" y="386" width="170" height="20" fill="#F2E7CF"/>
+    <path d="M312.5 399 L477.5 399" fill="none" stroke="#CDBB96" stroke-width="8" stroke-linecap="butt"/>
+    <!-- ghost-light window in the bastion -->
+    <circle cx="396" cy="312" r="22" fill="#E9E2FF" opacity="0.25" stroke="none"/>
+    <path d="M384 330 L384 304 Q384 294 396 294 Q408 294 408 304 L408 330 Z" fill="#B9A8E8" stroke-width="4"/>
+    <path d="M389 328 Q387 318 392 312 Q394 317 396 316 Q395 309 399 304 Q404 312 403 320 Q403 326 401 328 Z" fill="#E9E2FF" stroke="none"/>
+    <!-- bone palisade in front of the bastion -->
+    <path d="M320 404 Q318 362 329 340 Q338 362 338 404 Z" fill="#F2E7CF"/>
+    <path d="M340 404 Q339 356 350 332 Q359 356 358 404 Z" fill="#CDBB96"/>
+    <path d="M360 404 Q358 364 369 342 Q378 364 377 404 Z" fill="#F2E7CF"/>
+    <path d="M379 404 Q378 356 389 334 Q398 356 397 404 Z" fill="#CDBB96"/>
+    <path d="M399 404 Q397 362 408 340 Q417 362 416 404 Z" fill="#F2E7CF"/>
+    <path d="M418 404 Q417 356 428 332 Q437 356 436 404 Z" fill="#CDBB96"/>
+    <path d="M438 404 Q436 364 447 342 Q456 364 455 404 Z" fill="#F2E7CF"/>
+    <path d="M457 404 Q456 358 467 336 Q476 358 475 404 Z" fill="#CDBB96"/>
+    <path d="M314 374 L478 374" fill="none" stroke-width="9"/>
+    <path d="M314 374 L478 374" fill="none" stroke="#7E5E30" stroke-width="4"/>
+    <!-- front ledge deck, top y=266: bone slab with an oxidised-bronze rim -->
+    <rect x="308" y="266" width="172" height="16" fill="#F2E7CF"/>
+    <path d="M310.5 277 L477.5 277" fill="none" stroke="#CDBB96" stroke-width="4" stroke-linecap="butt"/>
+    <rect x="310" y="280" width="168" height="9" fill="#B08A4E"/>
+    <circle cx="320" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="335" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="350" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="365" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="380" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="395" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="410" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="425" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="440" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="455" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+    <circle cx="470" cy="284.5" r="2.4" fill="#7E5E30" stroke="none"/>
+  </g>
+</svg>

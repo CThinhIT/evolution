@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Hall of the Judge (Điện Phán Quan) – base, ground level – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 = top of the upper ridge beam: next floor's bracket feet go here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Stone gate pier with a chained black door under it.
+       Two-tier black-timber hall with curved eaves and dark lacquer-red tiles on a stone podium with front steps;
+       bronze scale of justice and bone horns on the ridge (hidden once a floor is stacked), orange paper lanterns
+       with team tassels, team banners with the scale emblem. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- bone horns at the ridge ends -->
+    <path d="M128 152 Q102 154 98 124 Q110 140 126 142 Z" fill="#F2E7CF" stroke-width="4"/>
+    <path d="M220 152 Q246 154 250 124 Q238 140 222 142 Z" fill="#CDBB96" stroke-width="4"/>
+    <!-- upper tier: black timber, glowing lattice windows -->
+    <rect x="96" y="184" width="156" height="50" fill="#4A4550"/>
+    <path d="M98.5 192 L249.5 192 L249.5 200 L98.5 200 Z" fill="#2E2A33" stroke="none"/>
+    <rect x="114" y="198" width="48" height="24" fill="#FF8A2B" stroke-width="4"/>
+    <rect x="119" y="202" width="38" height="16" fill="#FFD27A" stroke="none"/>
+    <path d="M126 198 L126 222 M138 198 L138 222 M150 198 L150 222 M114 210 L162 210" fill="none" stroke-width="3"/>
+    <rect x="114" y="198" width="48" height="24" fill="none" stroke-width="4"/>
+    <rect x="186" y="198" width="48" height="24" fill="#FF8A2B" stroke-width="4"/>
+    <rect x="191" y="202" width="38" height="16" fill="#FFD27A" stroke="none"/>
+    <path d="M198 198 L198 222 M210 198 L210 222 M222 198 L222 222 M186 210 L234 210" fill="none" stroke-width="3"/>
+    <rect x="186" y="198" width="48" height="24" fill="none" stroke-width="4"/>
+    <rect x="96" y="184" width="12" height="50" fill="#2E2A33"/>
+    <rect x="168" y="184" width="12" height="50" fill="#2E2A33"/>
+    <rect x="240" y="184" width="12" height="50" fill="#2E2A33"/>
+    <!-- upper roof: curved eaves, dark lacquer-red tiles -->
+    <path d="M118 154 L230 154 Q256 172 302 170 L296 182 Q278 192 254 192 L94 192 Q70 192 52 182 L46 170 Q92 172 118 154 Z" fill="#8A3A2E"/>
+    <path d="M62 174 L62 181 M78 172 L78 182 M94 169 L94 183 M110 163 L110 183 M126 158 L126 183 M142 158 L142 183 M158 158 L158 183 M174 158 L174 183 M190 158 L190 183 M206 158 L206 183 M222 158 L222 183 M238 163 L238 183 M254 169 L254 183 M270 172 L270 182 M286 174 L286 181" fill="none" stroke="#5E261E" stroke-width="3"/>
+    <path d="M56 184 L292 184 Q278 192 254 192 L94 192 Q70 192 56 184 Z" fill="#5E261E" stroke="none"/>
+    <path d="M58 184 L290 184" fill="none" stroke="#D9A441" stroke-width="3"/>
+    <path d="M118 154 L230 154 Q256 172 302 170 L296 182 Q278 192 254 192 L94 192 Q70 192 52 182 L46 170 Q92 172 118 154 Z" fill="none"/>
+    <!-- ridge beam -->
+    <rect x="112" y="146" width="124" height="12" rx="4" fill="#5E261E"/>
+    <path d="M122 151 L226 151" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+    <!-- bronze scale of justice on the ridge -->
+    <path d="M174 142 L174 98" fill="none" stroke-width="9"/>
+    <path d="M174 142 L174 98" fill="none" stroke="#D9A441" stroke-width="4"/>
+    <path d="M146 108 L138 126 M146 108 L154 126 M202 108 L194 126 M202 108 L210 126" fill="none" stroke-width="2.5"/>
+    <path d="M144 106 L204 106" fill="none" stroke-width="9"/>
+    <path d="M144 106 L204 106" fill="none" stroke="#D9A441" stroke-width="4"/>
+    <path d="M140 125 Q138 118 143 113 Q144 117 146 116 Q146 111 150 107 Q155 115 152 121 Q151 124 150 125 Z" fill="#E9E2FF" stroke-width="2.5"/>
+    <path d="M134 126 L158 126 Q158 138 146 138 Q134 138 134 126 Z" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M190 126 L214 126 Q214 138 202 138 Q190 138 190 126 Z" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M148 128 L156 128 Q155 135 148 136 Z M204 128 L212 128 Q211 135 204 136 Z" fill="#9E7226" stroke="none"/>
+    <circle cx="144" cy="106" r="4" fill="#9E7226" stroke-width="3"/>
+    <circle cx="204" cy="106" r="4" fill="#9E7226" stroke-width="3"/>
+    <circle cx="174" cy="94" r="6" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M162 148 L186 148 L182 136 L166 136 Z" fill="#D9A441" stroke-width="4"/>
+    <!-- lower hall: black timber walls -->
+    <rect x="22" y="258" width="298" height="106" fill="#4A4550"/>
+    <path d="M24.5 266 L317.5 266 L317.5 278 L24.5 278 Z" fill="#2E2A33" stroke="none"/>
+    <path d="M38 300 L118 300 M38 342 L118 342 M230 300 L304 300 M230 342 L304 342" fill="none" stroke="#2E2A33" stroke-width="4"/>
+    <circle cx="126" cy="302" r="28" fill="#FF8A2B" opacity="0.22" stroke="none"/>
+    <circle cx="222" cy="302" r="28" fill="#FF8A2B" opacity="0.22" stroke="none"/>
+    <!-- posts with gold capitals and stone bases -->
+    <rect x="22" y="262" width="16" height="102" fill="#2E2A33"/>
+    <rect x="118" y="262" width="16" height="102" fill="#2E2A33"/>
+    <rect x="214" y="262" width="16" height="102" fill="#2E2A33"/>
+    <rect x="304" y="262" width="16" height="102" fill="#2E2A33"/>
+    <rect x="19" y="268" width="22" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="115" y="268" width="22" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="211" y="268" width="22" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="301" y="268" width="22" height="8" fill="#D9A441" stroke-width="3.5"/>
+    <rect x="17" y="350" width="26" height="12" rx="3" fill="#8E8A94" stroke-width="3.5"/>
+    <rect x="113" y="350" width="26" height="12" rx="3" fill="#8E8A94" stroke-width="3.5"/>
+    <rect x="209" y="350" width="26" height="12" rx="3" fill="#8E8A94" stroke-width="3.5"/>
+    <rect x="299" y="350" width="26" height="12" rx="3" fill="#8E8A94" stroke-width="3.5"/>
+    <!-- lower roof -->
+    <path d="M44 228 L304 228 Q322 252 344 238 L340 252 Q326 266 300 266 L48 266 Q22 266 8 252 L4 238 Q26 252 44 228 Z" fill="#8A3A2E"/>
+    <path d="M30 244 L30 254 M48 232 L48 254 M66 232 L66 254 M84 232 L84 254 M102 232 L102 254 M120 232 L120 254 M138 232 L138 254 M156 232 L156 254 M174 232 L174 254 M192 232 L192 254 M210 232 L210 254 M228 232 L228 254 M246 232 L246 254 M264 232 L264 254 M282 232 L282 254 M300 232 L300 254 M318 244 L318 254" fill="none" stroke="#5E261E" stroke-width="3"/>
+    <path d="M12 255 L336 255 Q324 266 300 266 L48 266 Q24 266 12 255 Z" fill="#5E261E" stroke="none"/>
+    <path d="M14 255 L334 255" fill="none" stroke="#D9A441" stroke-width="3"/>
+    <path d="M44 228 L304 228 Q322 252 344 238 L340 252 Q326 266 300 266 L48 266 Q22 266 8 252 L4 238 Q26 252 44 228 Z" fill="none"/>
+    <!-- court doors under a lacquer plaque -->
+    <rect x="144" y="296" width="60" height="68" fill="#D9A441"/>
+    <rect x="151" y="303" width="46" height="61" fill="#4A4550" stroke-width="3.5"/>
+    <path d="M162 305 L162 362 M186 305 L186 362" fill="none" stroke="#2E2A33" stroke-width="3"/>
+    <path d="M174 304 L174 363" fill="none" stroke-width="3"/>
+    <circle cx="157" cy="314" r="2.6" fill="#D9A441" stroke="none"/><circle cx="167" cy="314" r="2.6" fill="#D9A441" stroke="none"/><circle cx="181" cy="314" r="2.6" fill="#D9A441" stroke="none"/><circle cx="191" cy="314" r="2.6" fill="#D9A441" stroke="none"/>
+    <circle cx="157" cy="346" r="2.6" fill="#D9A441" stroke="none"/><circle cx="167" cy="346" r="2.6" fill="#D9A441" stroke="none"/><circle cx="181" cy="346" r="2.6" fill="#D9A441" stroke="none"/><circle cx="191" cy="346" r="2.6" fill="#D9A441" stroke="none"/>
+    <circle cx="167" cy="331" r="4.5" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+    <circle cx="181" cy="331" r="4.5" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+    <circle cx="167" cy="326.5" r="2" fill="#D9A441" stroke="none"/>
+    <circle cx="181" cy="326.5" r="2" fill="#D9A441" stroke="none"/>
+    <rect x="146" y="276" width="56" height="18" rx="3" fill="#8A3A2E" stroke-width="4"/>
+    <path d="M155 281 L165 281 M160 281 L160 290 M156 286 L164 286 M170 281 L178 281 L178 290 L170 290 Z M170 285.5 L178 285.5 M184 281 L192 290 M192 281 L184 290 M183 285.5 L193 285.5" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+    <!-- team banners with the scale-of-justice emblem -->
+    <path d="M54 274 L102 274 L102 352 L78 338 L54 352 Z" class="pe-team"/>
+    <path d="M92 276.5 L99.5 276.5 L99.5 347.5 L92 343 Z" class="pe-team-d" stroke="none"/>
+    <path d="M54 274 L102 274 L102 352 L78 338 L54 352 Z" fill="none"/>
+    <path d="M59 286 L97 286 M59 328 L97 328" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M66 299 L61 309 M66 299 L71 309 M90 299 L85 309 M90 299 L95 309" fill="none" stroke-width="2"/>
+    <path d="M78 294 L78 318 M66 298 L90 298 M71 319 L85 319" fill="none" stroke-width="7.5"/>
+    <path d="M78 294 L78 318 M66 298 L90 298 M71 319 L85 319" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M60 309 L72 309 Q72 315 66 315 Q60 315 60 309 Z M84 309 L96 309 Q96 315 90 315 Q84 315 84 309 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <rect x="48" y="268" width="60" height="8" rx="4" fill="#D9A441" stroke-width="3.5"/>
+    <circle cx="48" cy="272" r="5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="108" cy="272" r="5" fill="#D9A441" stroke-width="3"/>
+    <path d="M243 274 L291 274 L291 352 L267 338 L243 352 Z" class="pe-team"/>
+    <path d="M281 276.5 L288.5 276.5 L288.5 347.5 L281 343 Z" class="pe-team-d" stroke="none"/>
+    <path d="M243 274 L291 274 L291 352 L267 338 L243 352 Z" fill="none"/>
+    <path d="M248 286 L286 286 M248 328 L286 328" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M255 299 L250 309 M255 299 L260 309 M279 299 L274 309 M279 299 L284 309" fill="none" stroke-width="2"/>
+    <path d="M267 294 L267 318 M255 298 L279 298 M260 319 L274 319" fill="none" stroke-width="7.5"/>
+    <path d="M267 294 L267 318 M255 298 L279 298 M260 319 L274 319" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M249 309 L261 309 Q261 315 255 315 Q249 315 249 309 Z M273 309 L285 309 Q285 315 279 315 Q273 315 273 309 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    <rect x="237" y="268" width="60" height="8" rx="4" fill="#D9A441" stroke-width="3.5"/>
+    <circle cx="237" cy="272" r="5" fill="#D9A441" stroke-width="3"/>
+    <circle cx="297" cy="272" r="5" fill="#D9A441" stroke-width="3"/>
+    <!-- paper lanterns burning orange, team tassels -->
+    <path d="M126 266 L126 284 M222 266 L222 284" fill="none" stroke-width="3"/>
+    <rect x="117" y="280" width="18" height="7" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <ellipse cx="126" cy="301" rx="15" ry="16" fill="#FF8A2B"/>
+    <ellipse cx="126" cy="301" rx="7" ry="12" fill="#FFD27A" stroke="none"/>
+    <path d="M119 287 Q113 301 119 315 M133 287 Q139 301 133 315" fill="none" stroke-width="2.5"/>
+    <ellipse cx="126" cy="301" rx="15" ry="16" fill="none"/>
+    <rect x="117" y="315" width="18" height="7" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M126 322 L126 327" fill="none" stroke-width="6"/>
+    <path d="M119.5 326 L132.5 326 L135 345 L126 339.5 L117 345 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M126 329 L126 338" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    <rect x="213" y="280" width="18" height="7" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <ellipse cx="222" cy="301" rx="15" ry="16" fill="#FF8A2B"/>
+    <ellipse cx="222" cy="301" rx="7" ry="12" fill="#FFD27A" stroke="none"/>
+    <path d="M215 287 Q209 301 215 315 M229 287 Q235 301 229 315" fill="none" stroke-width="2.5"/>
+    <ellipse cx="222" cy="301" rx="15" ry="16" fill="none"/>
+    <rect x="213" y="315" width="18" height="7" rx="2" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M222 322 L222 327" fill="none" stroke-width="6"/>
+    <path d="M215.5 326 L228.5 326 L231 345 L222 339.5 L213 345 Z" class="pe-team" stroke-width="3.5"/>
+    <path d="M222 329 L222 338" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    <!-- stone podium with front steps -->
+    <rect x="4" y="362" width="320" height="44" fill="#8E8A94"/>
+    <path d="M6.5 396 L321.5 396" fill="none" stroke="#5E5A66" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M50 370 L50 390 M98 370 L98 390 M250 370 L250 390 M298 370 L298 390" fill="none" stroke="#5E5A66" stroke-width="3"/>
+    <rect x="4" y="362" width="320" height="44" fill="none"/>
+    <rect x="2" y="358" width="324" height="10" fill="#B3AEB8"/>
+    <rect x="140" y="368" width="68" height="12" fill="#B3AEB8"/>
+    <rect x="132" y="380" width="84" height="12" fill="#B3AEB8"/>
+    <rect x="124" y="392" width="100" height="14" fill="#B3AEB8"/>
+    <path d="M144 377 L204 377 M136 389 L212 389" fill="none" stroke="#8E8A94" stroke-width="3"/>
+    <!-- stone gate pier under the ledge -->
+    <rect x="320" y="282" width="154" height="124" fill="#8E8A94"/>
+    <path d="M322.5 396 L471.5 396" fill="none" stroke="#5E5A66" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M322 312 L350 312 M444 312 L472 312 M322 342 L350 342 M444 342 L472 342 M322 372 L350 372 M444 372 L472 372 M336 290 L336 310 M458 290 L458 310 M336 344 L336 370 M458 344 L458 370" fill="none" stroke="#5E5A66" stroke-width="3"/>
+    <rect x="320" y="282" width="154" height="124" fill="none"/>
+    <path d="M350 406 L350 338 Q350 306 397 306 Q444 306 444 338 L444 406 Z" fill="#B3AEB8"/>
+    <path d="M362 406 L362 340 Q362 318 397 318 Q432 318 432 340 L432 406 Z" fill="#4A4550"/>
+    <path d="M374 322 L374 404 M385 319 L385 404 M409 319 L409 404 M420 322 L420 404" fill="none" stroke="#2E2A33" stroke-width="3"/>
+    <path d="M397 318 L397 404" fill="none" stroke-width="3"/>
+    <circle cx="369" cy="372" r="2.6" fill="#D9A441" stroke="none"/><circle cx="380" cy="372" r="2.6" fill="#D9A441" stroke="none"/><circle cx="391" cy="372" r="2.6" fill="#D9A441" stroke="none"/><circle cx="403" cy="372" r="2.6" fill="#D9A441" stroke="none"/><circle cx="414" cy="372" r="2.6" fill="#D9A441" stroke="none"/><circle cx="425" cy="372" r="2.6" fill="#D9A441" stroke="none"/>
+    <!-- iron chain and lock across the gate -->
+    <ellipse cx="367.7" cy="338.0" rx="5.0" ry="3.1" transform="rotate(46 367.7 338.0)" fill="none" stroke-width="6"/>
+    <ellipse cx="367.7" cy="338.0" rx="5.0" ry="3.1" transform="rotate(46 367.7 338.0)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <path d="M371.2 341.7 L378.8 347.4" fill="none" stroke-width="6"/>
+    <path d="M371.2 341.7 L378.8 347.4" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <ellipse cx="382.3" cy="349.2" rx="5.0" ry="3.1" transform="rotate(27 382.3 349.2)" fill="none" stroke-width="6"/>
+    <ellipse cx="382.3" cy="349.2" rx="5.0" ry="3.1" transform="rotate(27 382.3 349.2)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <path d="M385.1 350.9 L394.3 353.2" fill="none" stroke-width="6"/>
+    <path d="M385.1 350.9 L394.3 353.2" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <path d="M399.7 353.2 L408.9 350.9" fill="none" stroke-width="6"/>
+    <path d="M399.7 353.2 L408.9 350.9" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <ellipse cx="411.7" cy="349.2" rx="5.0" ry="3.1" transform="rotate(-27 411.7 349.2)" fill="none" stroke-width="6"/>
+    <ellipse cx="411.7" cy="349.2" rx="5.0" ry="3.1" transform="rotate(-27 411.7 349.2)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <path d="M415.2 347.4 L422.8 341.7" fill="none" stroke-width="6"/>
+    <path d="M415.2 347.4 L422.8 341.7" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <ellipse cx="426.3" cy="338.0" rx="5.0" ry="3.1" transform="rotate(-46 426.3 338.0)" fill="none" stroke-width="6"/>
+    <ellipse cx="426.3" cy="338.0" rx="5.0" ry="3.1" transform="rotate(-46 426.3 338.0)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <path d="M391 354 Q391 346 397 346 Q403 346 403 354" fill="none" stroke-width="6"/>
+    <path d="M391 354 Q391 346 397 346 Q403 346 403 354" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+    <rect x="388" y="353" width="18" height="15" rx="3" fill="#D9A441" stroke-width="3.5"/>
+    <path d="M397 358 L397 363" fill="none" stroke-width="3"/>
+    <!-- horned demon-mask keystone -->
+    <path d="M386 304 Q379 294 383 286 Q387 296 393 300 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M408 304 Q415 294 411 286 Q407 296 401 300 Z" fill="#CDBB96" stroke-width="3"/>
+    <circle cx="397" cy="309" r="11" fill="#D9A441" stroke-width="3.5"/>
+    <circle cx="393" cy="308" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <circle cx="401" cy="308" r="2.4" fill="#FF8A2B" stroke="none"/>
+    <path d="M388.5 303.5 L395 306 M405.5 303.5 L399 306" fill="none" stroke-width="2.5"/>
+    <path d="M391.5 315 Q397 311.5 402.5 315" fill="none" stroke-width="2.5"/>
+    <path d="M393.2 313.4 L394.2 317 L395.6 312.8 Z M400.8 313.4 L399.8 317 L398.4 312.8 Z" fill="#F2E7CF" stroke-width="1.5"/>
+    <!-- steps up to the gate -->
+    <rect x="352" y="390" width="90" height="10" fill="#B3AEB8"/>
+    <rect x="342" y="398" width="110" height="10" fill="#B3AEB8"/>
+    <!-- front ledge deck, top y=266: black timber with a gold rim -->
+    <rect x="308" y="266" width="172" height="18" fill="#4A4550"/>
+    <path d="M330 268 L330 280 M356 268 L356 280 M382 268 L382 280 M408 268 L408 280 M434 268 L434 280 M460 268 L460 280" fill="none" stroke="#2E2A33" stroke-width="3"/>
+    <rect x="310" y="280" width="168" height="9" fill="#D9A441"/>
+    <circle cx="320" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="335" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="350" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="365" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="380" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="395" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="410" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="425" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="440" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="455" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/><circle cx="470" cy="284.5" r="2.4" fill="#9E7226" stroke="none"/>
+  </g>
+</svg>

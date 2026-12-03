@@ -5,9 +5,7 @@ class BattleRulesConfig {
   const BattleRulesConfig({
     required this.regularUnitsPerEra,
     required this.startingGold,
-    required this.passiveGoldPerSecond,
     required this.killGoldRatio,
-    required this.defenseScaling,
     required this.minimumDamage,
     required this.maxUnitsPerSide,
     required this.killXpRatio,
@@ -21,9 +19,7 @@ class BattleRulesConfig {
   factory BattleRulesConfig.fromJson(JsonReader json) => BattleRulesConfig(
     regularUnitsPerEra: json.integer('regularUnitsPerEra'),
     startingGold: json.integer('startingGold'),
-    passiveGoldPerSecond: json.number('passiveGoldPerSecond'),
     killGoldRatio: json.number('killGoldRatio'),
-    defenseScaling: json.number('defenseScaling'),
     minimumDamage: json.integer('minimumDamage'),
     maxUnitsPerSide: json.integer('maxUnitsPerSide'),
     killXpRatio: json.number('killXpRatio'),
@@ -36,14 +32,9 @@ class BattleRulesConfig {
 
   final int regularUnitsPerEra;
   final int startingGold;
-  final double passiveGoldPerSecond;
 
   /// Gold earned for a kill, as a fraction of the victim's summon cost.
   final double killGoldRatio;
-
-  /// Damage taken = attack × defenseScaling / (defenseScaling + defense).
-  /// Higher values make defense matter less.
-  final double defenseScaling;
 
   /// Every hit deals at least this much.
   final int minimumDamage;

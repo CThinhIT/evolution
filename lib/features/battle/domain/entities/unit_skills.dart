@@ -38,6 +38,12 @@ class StrikeBonus {
   UnitSizeClass? knockbackMaxSize;
   double burnDps = 0;
   double burnSeconds = 0;
+  double suppress = 0;
+  double suppressSeconds = 0;
+  double expose = 0;
+  double exposeSeconds = 0;
+  double jamSeconds = 0;
+  double lifesteal = 0;
   ProjectileStyle? projectile;
 
   /// The hit ignores the target's defense.
@@ -55,6 +61,12 @@ class StrikeBonus {
     knockbackMaxSize = null;
     burnDps = 0;
     burnSeconds = 0;
+    suppress = 0;
+    suppressSeconds = 0;
+    expose = 0;
+    exposeSeconds = 0;
+    jamSeconds = 0;
+    lifesteal = 0;
     projectile = null;
     armorPierce = false;
     triggered = false;
@@ -72,6 +84,12 @@ class StrikeBonus {
     }
     burnDps = math.max(burnDps, skill.burnDps);
     burnSeconds = math.max(burnSeconds, skill.burnSeconds);
+    suppress = math.max(suppress, skill.suppress);
+    suppressSeconds = math.max(suppressSeconds, skill.suppressSeconds);
+    expose = math.max(expose, skill.expose);
+    exposeSeconds = math.max(exposeSeconds, skill.exposeSeconds);
+    jamSeconds = math.max(jamSeconds, skill.jamSeconds);
+    lifesteal = math.max(lifesteal, skill.lifesteal);
     projectile = skill.projectile ?? projectile;
     armorPierce = armorPierce || skill.armorPierce;
   }
@@ -88,10 +106,14 @@ class UnitSkills {
 
   bool get isEmpty => states.isEmpty;
 
-  /// Passive defences from resilience and ranged block skills.
+  /// Passive defences from resilience, ranged block, plating and airborne
+  /// skills.
   StatusEffects createStatus() {
     var ccImmune = false;
     var rangedReduction = 0.0;
+    var plating = 0;
+    var airborne = false;
+    var meleeReduction = 0.0;
     double? blockInterval;
     for (final state in states) {
       final skill = state.config;
@@ -101,11 +123,23 @@ class UnitSkills {
           rangedReduction = math.max(rangedReduction, skill.rangedDamageReduction);
         case SkillKind.rangedBlock:
           blockInterval = blockInterval == null ? skill.cooldown : math.min(blockInterval, skill.cooldown);
+        case SkillKind.plating:
+          plating = math.max(plating, skill.amount.round());
+        case SkillKind.airborne:
+          airborne = true;
+          meleeReduction = math.max(meleeReduction, skill.damageReduction);
         default:
           break;
       }
     }
-    return StatusEffects(ccImmune: ccImmune, rangedReduction: rangedReduction, blockInterval: blockInterval);
+    return StatusEffects(
+      ccImmune: ccImmune,
+      rangedReduction: rangedReduction,
+      blockInterval: blockInterval,
+      plating: plating,
+      airborne: airborne,
+      meleeReduction: meleeReduction,
+    );
   }
 
   /// Counts the attack the unit starts now and fills [bonus] with what its
@@ -119,8 +153,7 @@ class UnitSkills {
       state.attacks += 1;
       final fires = switch (skill.trigger) {
         StrikeTrigger.every => skill.every > 0 && state.attacks % skill.every == 0,
-        StrikeTrigger.opening =>
-          !state.spent || (skill.rearmSeconds > 0 && state.sinceAttack >= skill.rearmSeconds),
+        StrikeTrigger.opening => !state.spent || (skill.rearmSeconds > 0 && state.sinceAttack >= skill.rearmSeconds),
       };
       if (skill.trigger == StrikeTrigger.opening) state.spent = true;
       state.sinceAttack = 0;
@@ -137,6 +170,15 @@ class UnitSkills {
     return reflect;
   }
 
+  /// Share of shot damage deflected back to the shooter (0 for most units).
+  double get rangedReflect {
+    var reflect = 0.0;
+    for (final state in states) {
+      if (state.config.kind == SkillKind.deflect) reflect = math.max(reflect, state.config.reflect);
+    }
+    return reflect;
+  }
+
   /// Damage factor for blows at a base (1 for most units).
   double get baseDamageMultiplier {
     var factor = 1.0;
@@ -144,6 +186,17 @@ class UnitSkills {
       if (state.config.kind == SkillKind.siege) factor *= state.config.baseDamageMultiplier;
     }
     return factor;
+  }
+
+  /// A reassemble skill not used yet, now used up; null when the unit has
+  /// none left, so this fall is its last.
+  SkillConfig? takeReassemble() {
+    for (final state in states) {
+      if (state.config.kind != SkillKind.reassemble || state.spent) continue;
+      state.spent = true;
+      return state.config;
+    }
+    return null;
   }
 
   /// The speed boost a kill grants, if any skill gives one.

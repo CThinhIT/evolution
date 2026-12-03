@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Yama King (Diêm Vương Hiện Thân, super unit) – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Rig = colossus (template: mortal era02 bronze_colossus): halo = ring of fire behind the head,
+       armBack = far sleeve holding the team command flag, legs in court trousers and thick-soled boots,
+       body = black dragon robe trimmed with gold, team sash belt and front panel, dragon-pearl roundel,
+       head = stern lacquer-dark face, black beard, flat-topped judge's crown with a team bead curtain
+       and team ribbons, weapon = the judgment seal held aloft, armFront = raised arm in a wide sleeve,
+       shoulderPlate = gold cloud collar, embers = the pearl glow and sparks (pulse in idle). -->
+  <g data-part="shadow" data-pivot="340 496" data-parent="none">
+    <ellipse cx="340" cy="496" rx="150" ry="13" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="halo" data-pivot="328 104" data-parent="head">
+      <!-- ring of fire: flame band with a hole, golden core ring -->
+      <path fill-rule="evenodd" fill="#FF8A2B" d="M328.0 22.0 Q330.5 10.0 367.0 16.3 Q370.9 24.9 369.0 33.0 Q377.1 23.9 405.7 47.6 Q404.7 57.0 399.0 63.0 Q410.6 59.1 423.5 94.0 Q418.0 101.6 410.0 104.0 Q422.0 106.5 415.7 143.0 Q407.1 146.9 399.0 145.0 Q408.1 153.1 384.4 181.7 Q375.0 180.7 369.0 175.0 Q372.9 186.6 338.0 199.5 Q330.4 194.0 328.0 186.0 Q325.5 198.0 289.0 191.7 Q285.1 183.1 287.0 175.0 Q278.9 184.1 250.3 160.4 Q251.3 151.0 257.0 145.0 Q245.4 148.9 232.5 114.0 Q238.0 106.4 246.0 104.0 Q234.0 101.5 240.3 65.0 Q248.9 61.1 257.0 63.0 Q247.9 54.9 271.6 26.3 Q281.0 27.3 287.0 33.0 Q283.1 21.4 318.0 8.5 Q325.6 14.0 328.0 22.0 Z M396.0 104.0 A68 68 0 1 0 260.0 104.0 A68 68 0 1 0 396.0 104.0 Z"/>
+      <path fill-rule="evenodd" fill="#FFD27A" stroke="none" d="M333.4 27.2 Q336.2 18.4 369.3 26.3 Q372.1 34.8 371.1 40.2 Q377.9 34.0 402.6 57.4 Q400.7 66.1 397.2 70.2 Q406.3 68.3 415.9 100.9 Q409.9 107.6 404.8 109.4 Q413.6 112.2 405.7 145.3 Q397.2 148.1 391.8 147.1 Q398.0 153.9 374.6 178.6 Q365.9 176.7 361.8 173.2 Q363.7 182.3 331.1 191.9 Q324.4 185.9 322.6 180.8 Q319.8 189.6 286.7 181.7 Q283.9 173.2 284.9 167.8 Q278.1 174.0 253.4 150.6 Q255.3 141.9 258.8 137.8 Q249.7 139.7 240.1 107.1 Q246.1 100.4 251.2 98.6 Q242.4 95.8 250.3 62.7 Q258.8 59.9 264.2 60.9 Q258.0 54.1 281.4 29.4 Q290.1 31.3 294.2 34.8 Q292.3 25.7 324.9 16.1 Q331.6 22.1 333.4 27.2 Z M400.0 104.0 A72 72 0 1 0 256.0 104.0 A72 72 0 1 0 400.0 104.0 Z"/>
+      <circle cx="328" cy="104" r="68" fill="none" stroke-width="4"/>
+    </g>
+    <g data-part="armBack" data-pivot="272 160" data-parent="body">
+      <!-- far wide sleeve -->
+      <path d="M262 148 Q228 190 218 248 L208 300 Q238 316 268 302 L272 252 Q280 200 292 158 Z" fill="#2E2A33"/>
+      <path d="M208 300 Q238 316 268 302 L268 290 Q238 304 210 289 Z" fill="#9E7226"/>
+      <!-- command flag on a lacquered staff -->
+      <path d="M248 352 L206 86" fill="none" stroke-width="14"/>
+      <path d="M248 352 L206 86" fill="none" stroke="#5E261E" stroke-width="7"/>
+      <path d="M208 96 L132 86 L150 110 L128 132 L150 154 L134 180 L220 178 Z" class="pe-team"/>
+      <path d="M210 108 L144 100 M216 166 L146 168" fill="none" class="pe-team-ds" stroke-width="5"/>
+      <circle cx="178" cy="134" r="17" fill="#D9A441" stroke-width="4"/>
+      <path d="M178 122 Q188 132 182 146 Q178 140 174 146 Q168 134 178 122 Z" fill="#5E261E" stroke-width="3"/>
+      <path d="M204 86 Q196 72 206 58 Q218 72 210 86 Z" fill="#D9A441" stroke-width="4"/>
+      <path d="M200 88 L216 86" fill="none" stroke-width="4"/>
+      <!-- far hand gripping the staff -->
+      <circle cx="240" cy="312" r="18" fill="#5E261E"/>
+      <path d="M228 306 L250 304 M228 316 L252 314" fill="none" stroke-width="3"/>
+    </g>
+    <g data-part="legBack" data-pivot="306 320">
+      <!-- far trouser leg and court boot -->
+      <path d="M284 320 L330 320 L318 408 L308 458 L264 458 L270 404 Z" fill="#2E2A33"/>
+      <path d="M262 448 L310 448 L308 462 L262 462 Z" fill="#9E7226"/>
+      <path d="M252 482 Q250 462 266 460 L306 460 Q320 466 318 482 Z" fill="#2E2A33"/>
+      <path d="M240 496 L240 482 L316 482 Q326 480 330 474 Q334 490 322 496 Z" fill="#CDBB96"/>
+    </g>
+    <g data-part="legFront" data-pivot="334 320">
+      <!-- near trouser leg and court boot -->
+      <path d="M310 322 L362 318 L394 400 L404 456 L358 458 L350 408 Z" fill="#4A4550"/>
+      <path d="M354 448 L406 446 L408 460 L356 462 Z" fill="#D9A441"/>
+      <path d="M350 482 Q348 462 366 460 L406 460 Q420 466 420 482 Z" fill="#2E2A33"/>
+      <path d="M392 466 Q404 470 412 480" fill="none" stroke="#D9A441" stroke-width="4"/>
+      <path d="M340 496 L340 482 L420 482 Q430 480 434 474 Q438 490 426 496 Z" fill="#F2E7CF"/>
+    </g>
+    <g data-part="body" data-pivot="330 300">
+      <!-- robe skirt with gold wave hem -->
+      <path d="M272 296 L394 296 L416 390 Q336 404 254 390 Z" fill="#2E2A33"/>
+      <path d="M254 390 Q336 404 416 390 L413 374 Q336 388 257 374 Z" fill="#D9A441"/>
+      <path d="M268 384 Q276 376 284 384 Q292 376 300 386 M372 386 Q380 377 388 384 Q396 376 404 382" fill="none" stroke="#9E7226" stroke-width="3"/>
+      <!-- team sash tail hanging at the back -->
+      <path d="M278 300 L258 372 L274 362 L282 380 L298 304 Z" class="pe-team-d"/>
+      <!-- torso: black dragon robe -->
+      <path d="M256 178 Q254 136 298 126 L362 126 Q404 136 402 182 L396 300 Q330 316 270 300 Z" fill="#4A4550"/>
+      <path d="M266 262 Q330 278 398 262 L396 300 Q330 316 270 300 Z" fill="#2E2A33" stroke="none"/>
+      <path d="M256 178 Q254 136 298 126 L362 126 Q404 136 402 182 L396 300 Q330 316 270 300 Z" fill="none"/>
+      <!-- gold collar -->
+      <path d="M296 128 Q312 176 334 196 Q356 176 368 128 L382 132 Q366 192 334 214 Q302 192 282 132 Z" fill="#D9A441"/>
+      <path d="M290 142 Q310 188 334 206 Q358 188 374 142" fill="none" stroke="#9E7226" stroke-width="3"/>
+      <!-- gold cloud curls on the robe -->
+      <path d="M272 214 Q266 230 282 234 Q292 230 286 222 M384 206 Q392 222 378 228 Q370 224 376 216" fill="none" stroke="#D9A441" stroke-width="5"/>
+      <!-- dragon roundel with the flaming pearl -->
+      <circle cx="330" cy="248" r="32" fill="#D9A441"/>
+      <circle cx="330" cy="248" r="23" fill="#2E2A33" stroke-width="3"/>
+      <path d="M312 262 Q306 240 320 230 Q338 222 348 236 M348 236 L356 230 M348 236 L356 242" fill="none" stroke="#D9A441" stroke-width="5"/>
+      <path d="M312 262 Q324 270 340 264 Q350 260 350 252" fill="none" stroke="#D9A441" stroke-width="5"/>
+      <circle cx="331" cy="248" r="9" fill="#FF8A2B" stroke-width="3"/>
+      <!-- team front panel -->
+      <path d="M304 304 L360 304 L366 412 L333 426 L300 412 Z" class="pe-team"/>
+      <path d="M333 312 L333 420" fill="none" class="pe-team-ds" stroke-width="5"/>
+      <path d="M302 396 L333 408 L364 396" fill="none" stroke="#D9A441" stroke-width="5"/>
+      <!-- team sash belt with gold plaques -->
+      <path d="M264 280 Q330 296 400 280 L400 310 Q330 326 264 310 Z" class="pe-team"/>
+      <path d="M268 304 Q330 318 396 304" fill="none" class="pe-team-ds" stroke-width="4"/>
+      <rect x="278" y="286" width="14" height="18" rx="3" fill="#D9A441" stroke-width="3"/>
+      <rect x="372" y="286" width="14" height="18" rx="3" fill="#D9A441" stroke-width="3"/>
+      <rect x="316" y="288" width="34" height="24" rx="6" fill="#D9A441" stroke-width="4"/>
+      <circle cx="333" cy="300" r="6" fill="#FF8A2B" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="332 158" data-parent="body">
+      <!-- back bead curtain (team beads) -->
+      <path d="M274 68 L274 100 M282 68 L282 104 M290 70 L290 100" fill="none" stroke-width="2.5"/>
+      <circle cx="274" cy="82" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="274" cy="98" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="282" cy="86" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="282" cy="102" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="290" cy="84" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="290" cy="99" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <!-- team crown ribbons hanging behind -->
+      <path d="M300 92 Q280 124 290 158 Q298 186 284 214 L296 208 L304 222 Q318 188 310 156 Q302 126 316 96 Z" class="pe-team-d"/>
+      <path d="M306 92 Q296 128 308 160 Q318 188 308 216 L320 208 L328 220 Q338 186 326 156 Q316 128 322 96 Z" class="pe-team"/>
+      <!-- ear -->
+      <path d="M310 112 Q292 106 290 124 Q294 140 312 136 Z" fill="#8A3A2E"/>
+      <path d="M304 116 Q296 118 298 126 Q302 132 308 130" fill="none" stroke="#5E261E" stroke-width="3"/>
+      <!-- stern face -->
+      <path d="M302 112 Q302 88 336 86 Q368 86 374 108 L382 124 Q386 134 376 140 Q372 160 340 162 Q308 160 302 132 Z" fill="#8A3A2E"/>
+      <path d="M306 134 Q318 152 340 154 Q364 154 374 140 Q372 160 340 162 Q308 160 302 132 Z" fill="#5E261E" stroke="none"/>
+      <path d="M302 112 Q302 88 336 86 Q368 86 374 108 L382 124 Q386 134 376 140 Q372 160 340 162 Q308 160 302 132 Z" fill="none"/>
+      <!-- angry brows and glowing eyes -->
+      <path d="M326 102 Q342 100 354 112 L350 117 Q340 110 328 110 Z" fill="#2E2A33" stroke-width="3"/>
+      <path d="M362 112 Q370 102 382 102 L382 108 Q372 108 366 116 Z" fill="#2E2A33" stroke-width="3"/>
+      <path d="M332 118 Q344 114 352 121 Q342 128 332 122 Z" fill="#FFD27A" stroke-width="3"/>
+      <circle cx="345" cy="121" r="3" fill="#2A1B12" stroke="none"/>
+      <path d="M362 121 Q370 115 378 117 Q374 126 364 125 Z" fill="#FFD27A" stroke-width="3"/>
+      <circle cx="371" cy="120" r="2.6" fill="#2A1B12" stroke="none"/>
+      <!-- nose -->
+      <path d="M370 122 Q390 120 390 134 Q388 144 372 140 Z" fill="#8A3A2E" stroke-width="4"/>
+      <!-- long black beard -->
+      <path d="M312 140 Q308 172 322 198 L332 218 L340 200 L350 226 L358 202 L370 220 L374 194 Q390 172 386 140 Q366 156 344 154 Q324 152 312 140 Z" fill="#2E2A33"/>
+      <path d="M330 168 Q332 186 340 196 M350 170 Q352 190 356 200 M368 168 Q370 182 368 192" fill="none" stroke="#5E5A66" stroke-width="3"/>
+      <!-- mustache -->
+      <path d="M380 140 Q366 150 346 148 Q334 146 332 136 Q344 144 358 138 Q370 134 380 140 Z" fill="#2E2A33" stroke-width="4"/>
+      <path d="M380 140 Q390 144 396 154 Q386 151 376 150 Z" fill="#2E2A33" stroke-width="4"/>
+      <!-- crown cap with gold band and fire jewel -->
+      <path d="M304 96 L308 70 L364 72 L368 98 Q336 104 304 96 Z" fill="#2E2A33"/>
+      <path d="M304 90 Q336 96 367 92 L368 100 Q336 106 303 98 Z" fill="#D9A441" stroke-width="4"/>
+      <path d="M352 86 Q352 76 360 72 Q368 78 366 88 Q360 92 352 86 Z" fill="#FF8A2B" stroke-width="3"/>
+      <!-- gold hairpin through the cap -->
+      <path d="M296 80 L376 82" fill="none" stroke-width="9"/>
+      <path d="M296 80 L376 82" fill="none" stroke="#D9A441" stroke-width="4"/>
+      <circle cx="296" cy="80" r="5" fill="#D9A441" stroke-width="3"/>
+      <!-- flat-topped crown board -->
+      <path d="M266 56 L394 62 L396 74 L268 68 Z" fill="#2E2A33"/>
+      <path d="M272 62 L390 68" fill="none" stroke="#D9A441" stroke-width="4"/>
+      <!-- front bead curtain (team beads) -->
+      <path d="M380 72 L380 104 M388 72 L388 110 M396 74 L396 104" fill="none" stroke-width="2.5"/>
+      <circle cx="380" cy="86" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="380" cy="102" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="388" cy="90" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="388" cy="107" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="396" cy="88" r="4.5" class="pe-team" stroke-width="2.5"/>
+      <circle cx="396" cy="103" r="4.5" class="pe-team" stroke-width="2.5"/>
+    </g>
+    <g data-part="weapon" data-pivot="466 136" data-parent="armFront">
+      <!-- fire licking off the seal -->
+      <path d="M440 70 Q428 48 444 30 Q446 46 458 50 Q456 30 470 14 Q474 34 486 40 Q490 26 500 22 Q510 44 500 70 Z" fill="#FF8A2B"/>
+      <path d="M452 66 Q446 52 452 42 Q458 54 466 56 Q466 42 472 32 Q478 48 488 52 Q494 60 488 66 Z" fill="#FFD27A" stroke="none"/>
+      <!-- judgment seal: gold block, beast knob, lacquer glyph plate -->
+      <path d="M436 72 L452 62 L506 62 L490 72 Z" fill="#D9A441"/>
+      <path d="M490 72 L506 62 L506 114 L490 124 Z" fill="#9E7226"/>
+      <path d="M436 72 L490 72 L490 124 L436 124 Z" fill="#D9A441"/>
+      <rect x="445" y="80" width="36" height="36" rx="3" fill="#8A3A2E" stroke-width="4"/>
+      <path d="M453 88 L473 88 L473 108 L457 108 L457 94 L467 94 L467 102" fill="none" stroke="#FFD27A" stroke-width="4"/>
+      <path d="M450 66 L446 54 L454 50 L450 38 L462 38 L466 28 L476 34 L486 28 L488 40 L498 44 L494 56 L498 66 Z" fill="#9E7226"/>
+      <path d="M456 66 Q454 44 472 42 Q490 44 490 66 Z" fill="#D9A441"/>
+      <path d="M460 50 L470 54 M486 50 L476 54" fill="none" stroke-width="3.5"/>
+      <circle cx="467" cy="56" r="2.6" fill="#2A1B12" stroke="none"/>
+      <circle cx="480" cy="56" r="2.6" fill="#2A1B12" stroke="none"/>
+      <path d="M468 62 L479 62" fill="none" stroke-width="3"/>
+      <!-- team tassel -->
+      <path d="M492 60 Q514 70 514 92" fill="none" stroke-width="7"/>
+      <path d="M492 60 Q514 70 514 92" fill="none" stroke="#D9A441" stroke-width="3"/>
+      <path d="M506 92 L522 92 L526 130 L502 130 Z" class="pe-team"/>
+      <rect x="504" y="86" width="20" height="10" rx="3" fill="#D9A441" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="398 178" data-parent="body">
+      <!-- wide sleeve draping under the raised forearm -->
+      <path d="M428 194 Q456 212 476 170 Q500 202 494 240 Q468 258 440 246 Q424 222 428 194 Z" fill="#2E2A33"/>
+      <path d="M442 240 Q468 250 492 234 L494 240 Q468 258 440 246 Z" class="pe-team-d" stroke="none"/>
+      <path d="M440 246 Q468 258 494 240 L492 228 Q468 246 442 236 Z" fill="#D9A441"/>
+      <!-- raised arm -->
+      <path d="M398 178 Q450 214 464 152" fill="none" stroke-width="50"/>
+      <path d="M398 178 Q450 214 464 152" fill="none" stroke="#4A4550" stroke-width="40"/>
+      <path d="M444 154 L482 160 L480 176 L442 170 Z" fill="#D9A441"/>
+      <!-- hand holding the seal up -->
+      <path d="M440 132 Q442 118 464 120 Q490 120 494 132 Q492 152 466 154 Q442 152 440 132 Z" fill="#8A3A2E"/>
+      <path d="M450 122 L450 132 M462 120 L462 132 M474 120 L474 132" fill="none" stroke-width="3"/>
+      <path d="M494 132 Q502 120 494 112 Q486 116 488 126" fill="#8A3A2E" stroke-width="4"/>
+    </g>
+    <g data-part="shoulderPlate" data-pivot="398 178" data-parent="body">
+      <!-- black lacquer cloud-collar pauldron with a gold scalloped hem -->
+      <path d="M380 170 Q386 146 412 144 Q438 146 446 168 L448 188 Q440 182 434 196 Q426 184 418 200 Q408 186 398 198 Q394 184 384 192 Q374 184 380 170 Z" fill="#D9A441"/>
+      <path d="M380 170 Q386 146 412 144 Q438 146 446 168 L447 178 Q412 168 381 180 Q378 176 380 170 Z" fill="#4A4550" stroke="none"/>
+      <path d="M380 170 Q386 146 412 144 Q438 146 446 168 L448 188 Q440 182 434 196 Q426 184 418 200 Q408 186 398 198 Q394 184 384 192 Q374 184 380 170 Z" fill="none"/>
+      <path d="M381 180 Q412 168 447 178" fill="none" stroke-width="3"/>
+      <path d="M400 166 Q398 156 408 154 Q418 154 418 162 Q416 168 410 166" fill="none" stroke="#D9A441" stroke-width="4"/>
+    </g>
+    <g data-part="embers" data-pivot="331 248" data-parent="body">
+      <!-- pearl glow + sparks -->
+      <circle cx="331" cy="248" r="5" fill="#FFD27A" stroke="none"/>
+      <circle cx="290" cy="258" r="4" fill="#FFD27A" stroke="none"/>
+      <circle cx="378" cy="236" r="4" fill="#FFD27A" stroke="none"/>
+      <circle cx="372" cy="270" r="3" fill="#FFD27A" stroke="none"/>
+      <path d="M286 218 L289 225 L296 228 L289 231 L286 238 L283 231 L276 228 L283 225 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+  </g>
+</svg>

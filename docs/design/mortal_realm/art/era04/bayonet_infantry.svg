@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Bayonet Infantry – concept (Project Evolution, Mortal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right. -->
+  <g data-part="shadow" data-pivot="130 240" data-parent="none">
+    <ellipse cx="130" cy="240" rx="62" ry="8" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cream breeches, black gaiters and shoes -->
+    <g data-part="legBack" data-pivot="114 176">
+      <path d="M114 176 L108 228" fill="none" stroke-width="22"/>
+      <path d="M114 176 L108 228" fill="none" stroke="#CFC2A2" stroke-width="14"/>
+      <path d="M100 202 L117 202 L115 228 L101 226 Z" fill="#24201F"/>
+      <path d="M92 238 Q92 228 104 228 L118 230 Q122 236 120 238 Z" fill="#24201F"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 176">
+      <path d="M138 176 L148 228" fill="none" stroke-width="22"/>
+      <path d="M138 176 L148 228" fill="none" stroke="#EFE6CF" stroke-width="14"/>
+      <path d="M139 202 L157 200 L159 226 L144 228 Z" fill="#3A3533"/>
+      <path d="M148 206 L156 205 M149 214 L157 213" fill="none" stroke="#C9A24A" stroke-width="2.5"/>
+      <path d="M138 238 Q138 228 150 228 L164 230 Q170 236 166 238 Z" fill="#3A3533"/>
+      <rect x="148" y="228" width="8" height="5" rx="1" fill="#E9CD7E" stroke-width="2"/>
+    </g>
+    <g data-part="body" data-pivot="126 172">
+      <!-- coat tails behind -->
+      <path d="M102 150 L94 198 L112 192 L120 158 Z" class="pe-team-d"/>
+      <path d="M100 176 L108 192" fill="none" stroke="#EFE6CF" stroke-width="4"/>
+      <!-- team coat, cream waistcoat, brass buttons, white cross belts -->
+      <path d="M100 110 Q100 94 116 94 L138 94 Q152 96 152 112 L150 160 L102 160 Z" class="pe-team"/>
+      <path d="M140 96 Q152 98 152 112 L150 160 L140 160 Z" class="pe-team-d" stroke="none"/>
+      <path d="M100 110 Q100 94 116 94 L138 94 Q152 96 152 112 L150 160 L102 160 Z" fill="none"/>
+      <path d="M120 98 L140 96 L142 156 L122 156 Z" fill="#EFE6CF"/>
+      <circle cx="132" cy="110" r="2.6" fill="#C9A24A" stroke-width="2"/>
+      <circle cx="132" cy="124" r="2.6" fill="#C9A24A" stroke-width="2"/>
+      <circle cx="132" cy="138" r="2.6" fill="#C9A24A" stroke-width="2"/>
+      <path d="M104 104 L148 156" fill="none" stroke-width="9"/>
+      <path d="M104 104 L148 156" fill="none" stroke="#F4F1EA" stroke-width="5"/>
+      <circle cx="126" cy="130" r="5" fill="#E9CD7E" stroke-width="2.5"/>
+      <!-- coat skirt with cream turnbacks -->
+      <path d="M100 156 L152 156 L158 190 L98 190 Z" class="pe-team"/>
+      <path d="M100 162 L110 188 L98 190 Z M152 162 L146 188 L158 190 Z" fill="#EFE6CF"/>
+      <rect x="98" y="150" width="56" height="9" rx="3" fill="#F4F1EA"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- queue of hair -->
+      <path d="M112 70 Q104 82 110 96 L116 94 Q112 84 118 74 Z" fill="#5A3A26"/>
+      <path d="M108 90 L118 88" fill="none" class="pe-team-s" stroke-width="4"/>
+      <!-- face -->
+      <path d="M114 68 Q114 50 132 48 Q150 48 154 62 Q158 76 150 86 Q142 94 132 92 Q116 88 114 68 Z" fill="#E7A374"/>
+      <path d="M140 70 L152 69" fill="none" stroke-width="3.5"/>
+      <ellipse cx="146" cy="74" rx="3.6" ry="4" fill="#FFFFFF" stroke-width="2.5"/>
+      <circle cx="148" cy="75" r="2" fill="#2A1B12" stroke="none"/>
+      <path d="M155 72 Q162 77 155 83" fill="#E7A374"/>
+      <path d="M142 84 Q148 88 154 84" fill="none" stroke-width="2.5"/>
+      <path d="M120 70 Q114 68 114 76 Q116 82 122 80" fill="#C47F55"/>
+      <!-- black tricorn with cream trim and team cockade -->
+      <path d="M110 58 Q112 32 134 30 Q156 32 156 56 Z" fill="#3A3533"/>
+      <path d="M94 58 Q130 36 168 56 L160 66 Q130 52 102 68 Z" fill="#3A3533"/>
+      <path d="M96 60 Q130 40 166 58" fill="none" stroke="#EFE6CF" stroke-width="3"/>
+      <circle cx="148" cy="50" r="7" class="pe-team" stroke-width="3"/>
+      <circle cx="148" cy="50" r="2.5" fill="#E9CD7E" stroke="none"/>
+    </g>
+    <g data-part="armBack" data-pivot="148 112" data-parent="body">
+      <!-- far arm steadies the barrel -->
+      <path d="M148 112 Q162 130 180 128" fill="none" stroke-width="18"/>
+      <path d="M148 112 Q162 130 180 128" fill="none" class="pe-team-ds" stroke-width="11"/>
+      <circle cx="182" cy="128" r="7" fill="#C47F55"/>
+    </g>
+    <g data-part="weapon" data-pivot="130 147" data-parent="armFront">
+      <!-- musket with a fixed bayonet -->
+      <path d="M94 164 L146 144 L150 152 L100 172 Z" fill="#A06C3E"/>
+      <path d="M100 168 L144 150" fill="none" stroke="#74492A" stroke-width="3"/>
+      <path d="M144 146 L222 118" fill="none" stroke-width="9"/>
+      <path d="M144 146 L222 118" fill="none" stroke="#8F98A3" stroke-width="4.5"/>
+      <path d="M160 140 L164 148 M196 127 L200 135" fill="none" stroke="#C9A24A" stroke-width="4"/>
+      <path d="M220 115 L252 104 L226 123 Z" fill="#D6DCE2" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 108" data-parent="body">
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke-width="20"/>
+      <path d="M116 108 Q110 132 128 146" fill="none" class="pe-team-s" stroke-width="13"/>
+      <path d="M118 136 L128 140" fill="none" stroke="#EFE6CF" stroke-width="6"/>
+      <circle cx="130" cy="147" r="8" fill="#E7A374"/>
+    </g>
+  </g>
+</svg>

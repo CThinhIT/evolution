@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" data-stack-top="150" data-stack-x="50" data-turret-anchor="396 266">
+  <title>Void Spire (Tháp Hư Không) – base, ground level – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x200). Stands on ground y=400, no shadow. Faces right.
+       Roof deck y=150 (behind the cornice and its obsidian crown): next floor's bottom goes here, its left edge (x=0) at x=50.
+       Front ledge deck y=266, turret bottom-centre anchor (396,266). Black-stone gatehouse under it.
+       Keep: black stone veined with violet, sharp obsidian spire with a violet core floating over its tip, floating rock shards,
+       eye-shaped gate (violet iris, slit pupil) crowned with bone horns, team banners on cold-grey spiked rods. -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- obsidian spire (back left) with the void core floating over its tip -->
+    <path d="M6 300 L18 116 L32 48 L46 116 L58 300 Z" fill="#3A3046"/>
+    <path d="M32 52 L44 116 L55.5 297.5 L32 297.5 Z" fill="#241E2C" stroke="none"/>
+    <path d="M6 300 L18 116 L32 48 L46 116 L58 300 Z" fill="none"/>
+    <path d="M30 66 L25 88 L32 106 L26 128" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M30 66 L25 88 L32 106 L26 128" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <circle cx="32" cy="21" r="19" fill="#9A6CF0" opacity="0.3" stroke="none"/>
+    <path d="M32 5 L42 21 L32 37 L22 21 Z" fill="#9A6CF0" stroke-width="4"/>
+    <path d="M32 9 L39.5 21 L32 33 Z" fill="#5E3CB0" stroke="none"/>
+    <path d="M32 5 L42 21 L32 37 L22 21 Z" fill="none" stroke-width="4"/>
+    <path d="M29 15 L32 21 L29 27 L26 21 Z" fill="#F2ECFF" stroke="none"/>
+    <circle cx="32" cy="43" r="2.2" fill="#9A6CF0" stroke="none"/>
+    <!-- floating rock shards -->
+    <path d="M2 76 L8 64 L17 68 L15 81 L6 84 Z" fill="#3A3046" stroke-width="3.5"/>
+    <path d="M11 67.5 L15 70 L13.5 79 L9 80 Z" fill="#241E2C" stroke="none"/>
+    <path d="M5 89 L13 87" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+    <path d="M56 52 L62 40 L72 44 L70 57 L61 59 Z" fill="#3A3046" stroke-width="3.5"/>
+    <path d="M66 43 L69.5 45 L68 55 L64 56 Z" fill="#241E2C" stroke="none"/>
+    <path d="M58 64 L68 62" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+    <path d="M60 96 L67 82 L80 86 L78 101 L67 105 Z" fill="#3A3046" stroke-width="3.5"/>
+    <path d="M72 85 L77 87 L75.5 99 L70 101 Z" fill="#241E2C" stroke="none"/>
+    <path d="M63 110 L76 107" fill="none" stroke="#9A6CF0" stroke-width="2.5"/>
+    <!-- obsidian crown on the roof (roof deck y=150 behind it) -->
+    <path d="M26 152 L30 136 L41 112 L54 136 L67 120 L80 136 L93 112 L106 136 L119 120 L132 136 L145 112 L158 136 L171 120 L184 136 L197 112 L210 136 L223 120 L236 136 L249 112 L262 136 L275 120 L288 136 L301 112 L314 136 L327 120 L338 136 L342 152 Z" fill="#3A3046"/>
+    <path d="M41 112 L54 136 L54 150 L41 150 Z M93 112 L106 136 L106 150 L93 150 Z M145 112 L158 136 L158 150 L145 150 Z M197 112 L210 136 L210 150 L197 150 Z M249 112 L262 136 L262 150 L249 150 Z M301 112 L314 136 L314 150 L301 150 Z" fill="#241E2C" stroke="none"/>
+    <path d="M67 120 L80 136 L80 150 L67 150 Z M119 120 L132 136 L132 150 L119 150 Z M171 120 L184 136 L184 150 L171 150 Z M223 120 L236 136 L236 150 L223 150 Z M275 120 L288 136 L288 150 L275 150 Z M327 120 L338 136 L340 150 L327 150 Z" fill="#241E2C" stroke="none"/>
+    <path d="M26 152 L30 136 L41 112 L54 136 L67 120 L80 136 L93 112 L106 136 L119 120 L132 136 L145 112 L158 136 L171 120 L184 136 L197 112 L210 136 L223 120 L236 136 L249 112 L262 136 L275 120 L288 136 L301 112 L314 136 L327 120 L338 136 L342 152 Z" fill="none"/>
+    <!-- black stone keep -->
+    <path d="M8 404 L18 330 L24 170 L336 170 L336 404 Z" fill="#3A3046"/>
+    <path d="M268 172.5 L333.5 172.5 L333.5 384 L284 384 Z" fill="#241E2C" stroke="none"/>
+    <path d="M23 214 L334 214 M22 262 L334 262 M20 310 L334 310 M19 356 L334 356 M86 173 L86 211 M196 173 L196 211 M140 217 L140 259 M250 217 L250 259 M58 265 L58 307 M110 313 L110 353 M256 313 L256 353" fill="none" stroke="#241E2C" stroke-width="3"/>
+    <path d="M8 404 L18 330 L24 170 L336 170 L336 404 Z" fill="none"/>
+    <!-- cold-grey cornice with a violet light seam (roof deck y=150) -->
+    <rect x="16" y="146" width="330" height="26" rx="3" fill="#7E7A88"/>
+    <path d="M18.5 166.5 L343.5 166.5" fill="none" stroke="#56525E" stroke-width="6" stroke-linecap="butt"/>
+    <rect x="16" y="146" width="330" height="26" rx="3" fill="none"/>
+    <path d="M30 157 L332 157" fill="none" stroke-width="9"/>
+    <path d="M30 157 L332 157" fill="none" stroke="#9A6CF0" stroke-width="5"/>
+    <!-- violet void veins in the stone -->
+    <path d="M150 172 L160 194 L151 214 L165 236 L160 252 M160 194 L176 204" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M150 172 L160 194 L151 214 L165 236 L160 252 M160 194 L176 204" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <path d="M226 172 L216 198 L226 220 L206 246 L204 262 M226 220 L242 232" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M226 172 L216 198 L226 220 L206 246 L204 262 M226 220 L242 232" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <path d="M32 384 L44 362 L38 340 L54 318 L50 298 M38 340 L24 330" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M32 384 L44 362 L38 340 L54 318 L50 298 M38 340 L24 330" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <path d="M300 384 L288 360 L298 336 L284 314 M298 336 L314 326" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M300 384 L288 360 L298 336 L284 314 M298 336 L314 326" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <!-- team banners on cold-grey spiked rods -->
+    <path d="M36 194 L90 194 L90 288 L63 306 L36 288 Z" class="pe-team"/>
+    <path d="M80 196.5 L87.5 196.5 L87.5 286.5 L80 291.5 Z" class="pe-team-d" stroke="none"/>
+    <path d="M36 194 L90 194 L90 288 L63 306 L36 288 Z" fill="none"/>
+    <path d="M41 206 L85 206 M41 278 L85 278" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M45 242 Q63 222 81 242 Q63 262 45 242 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M63 231 Q67.5 242 63 253 Q58.5 242 63 231 Z" fill="#2A1B12" stroke="none"/>
+    <path d="M24 190 L34 184 L92 184 L102 190 L92 196 L34 196 Z" fill="#7E7A88" stroke-width="3.5"/>
+    <path d="M36 192.5 L90 192.5" fill="none" stroke="#56525E" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M270 194 L324 194 L324 288 L297 306 L270 288 Z" class="pe-team"/>
+    <path d="M314 196.5 L321.5 196.5 L321.5 286.5 L314 291.5 Z" class="pe-team-d" stroke="none"/>
+    <path d="M270 194 L324 194 L324 288 L297 306 L270 288 Z" fill="none"/>
+    <path d="M275 206 L319 206 M275 278 L319 278" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <path d="M279 242 Q297 222 315 242 Q297 262 279 242 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M297 231 Q301.5 242 297 253 Q292.5 242 297 231 Z" fill="#2A1B12" stroke="none"/>
+    <path d="M258 190 L268 184 L326 184 L336 190 L326 196 L268 196 Z" fill="#7E7A88" stroke-width="3.5"/>
+    <path d="M270 192.5 L324 192.5" fill="none" stroke="#56525E" stroke-width="3" stroke-linecap="butt"/>
+    <!-- bone horns crowning the gate -->
+    <path d="M140 322 Q114 306 112 258 Q128 292 158 306 Z" fill="#F2E7CF"/>
+    <path d="M138 317 Q118 302 113.5 266 Q121 298 146 312 Z" fill="#CDBB96" stroke="none"/>
+    <path d="M140 322 Q114 306 112 258 Q128 292 158 306 Z" fill="none"/>
+    <path d="M220 322 Q246 306 248 258 Q232 292 202 306 Z" fill="#F2E7CF"/>
+    <path d="M222 317 Q242 302 246.5 266 Q239 298 214 312 Z" fill="#CDBB96" stroke="none"/>
+    <path d="M220 322 Q246 306 248 258 Q232 292 202 306 Z" fill="none"/>
+    <!-- eye-shaped gate: cold-grey lids, void opening, violet iris with a slit pupil -->
+    <path d="M106 350 Q180 234 254 350 Q180 446 106 350 Z" fill="#7E7A88"/>
+    <path d="M216 300 Q236 318 248 340 Q232 336 220 322 Z" fill="#56525E" stroke="none"/>
+    <path d="M106 350 Q180 234 254 350 Q180 446 106 350 Z" fill="none"/>
+    <path d="M124 350 Q180 256 236 350 Q180 432 124 350 Z" fill="#241E2C" stroke-width="4"/>
+    <circle cx="180" cy="346" r="31" fill="#5E3CB0" stroke-width="4"/>
+    <circle cx="180" cy="346" r="22" fill="#9A6CF0" stroke="none"/>
+    <path d="M180 318 Q190 346 180 374 Q170 346 180 318 Z" fill="#241E2C" stroke-width="3"/>
+    <circle cx="168" cy="333" r="5" fill="#F2ECFF" stroke="none"/>
+    <circle cx="191" cy="358" r="2.6" fill="#C9B8F5" stroke="none"/>
+    <!-- cold-grey plinth -->
+    <rect x="4" y="384" width="340" height="22" fill="#7E7A88"/>
+    <path d="M6.5 398 L341.5 398" fill="none" stroke="#56525E" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M70 386 L70 404 M140 386 L140 404 M220 386 L220 404 M290 386 L290 404" fill="none" stroke-width="3"/>
+    <rect x="4" y="384" width="340" height="22" fill="none"/>
+    <!-- black stone gatehouse under the front ledge, team banner hung from the deck -->
+    <rect x="316" y="284" width="158" height="122" fill="#3A3046"/>
+    <path d="M318.5 286.5 L471.5 286.5 L471.5 302 L318.5 302 Z" fill="#241E2C" stroke="none"/>
+    <path d="M319 330 L471 330 M319 360 L471 360 M346 333 L346 357 M452 333 L452 357 M336 363 L336 383" fill="none" stroke="#241E2C" stroke-width="3"/>
+    <rect x="316" y="284" width="158" height="122" fill="none"/>
+    <path d="M336 384 L346 364 L338 346 L352 326" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M336 384 L346 364 L338 346 L352 326" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <path d="M462 300 L452 322 L460 340" fill="none" stroke="#5E3CB0" stroke-width="7"/>
+    <path d="M462 300 L452 322 L460 340" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    <path d="M370 290 L422 290 L422 362 L396 376 L370 362 Z" class="pe-team"/>
+    <path d="M412 292.5 L419.5 292.5 L419.5 360.5 L412 364.5 Z" class="pe-team-d" stroke="none"/>
+    <path d="M370 290 L422 290 L422 362 L396 376 L370 362 Z" fill="none"/>
+    <path d="M379 326 Q396 308 413 326 Q396 344 379 326 Z" fill="#F2E7CF" stroke-width="3"/>
+    <path d="M396 316 Q400 326 396 336 Q392 326 396 316 Z" fill="#2A1B12" stroke="none"/>
+    <path d="M375 352 L417 352" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <rect x="310" y="384" width="170" height="22" fill="#7E7A88"/>
+    <path d="M312.5 398 L477.5 398" fill="none" stroke="#56525E" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M380 386 L380 404 M450 386 L450 404" fill="none" stroke-width="3"/>
+    <rect x="310" y="384" width="170" height="22" fill="none"/>
+    <!-- front ledge deck, top y=266 (turret stands here): cold-grey metal with a violet seam -->
+    <rect x="308" y="266" width="172" height="16" fill="#7E7A88"/>
+    <path d="M310.5 277 L477.5 277" fill="none" stroke="#56525E" stroke-width="4" stroke-linecap="butt"/>
+    <rect x="308" y="266" width="172" height="16" fill="none"/>
+    <rect x="310" y="280" width="168" height="9" fill="#241E2C"/>
+    <path d="M318 284.5 L470 284.5" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+  </g>
+</svg>

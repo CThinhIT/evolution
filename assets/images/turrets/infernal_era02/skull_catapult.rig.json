@@ -1,0 +1,52 @@
+{
+ "name": "skull_catapult",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   24,
+   88
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    177,
+    110
+   ],
+   "offset": [
+    11,
+    48
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    84,
+    118
+   ],
+   "rect": [
+    181,
+    2,
+    104,
+    94
+   ],
+   "offset": [
+    3,
+    44
+   ]
+  }
+ ]
+}

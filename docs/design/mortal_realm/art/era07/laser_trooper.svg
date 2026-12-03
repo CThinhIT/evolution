@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Laser Trooper – concept (Project Evolution, Mortal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       biped_musket rig; the violet muzzle flash part is hidden at rest (data-rest-alpha="0"). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="legBack" data-pivot="114 172">
+      <path d="M114 172 L98 228" fill="none" stroke-width="20"/><path d="M114 172 L98 228" fill="none" stroke="#3B4250" stroke-width="13"/>
+      <path d="M102 198 L114 200 L108 218 L98 216 Z" fill="#B4BDC6"/>
+      <path d="M82 238 Q82 226 94 226 L108 228 Q112 234 110 238 Z" fill="#262B35"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 172">
+      <path d="M136 172 L154 228" fill="none" stroke-width="20"/><path d="M136 172 L154 228" fill="none" stroke="#3B4250" stroke-width="13"/>
+      <path d="M140 196 L152 192 L160 212 L148 216 Z" fill="#E6EAEE"/>
+      <path d="M146 238 Q146 226 158 226 L172 228 Q178 234 174 238 Z" fill="#3B4250"/>
+    </g>
+    <g data-part="body" data-pivot="126 170">
+      <!-- white armour over a graphite suit, team hexagon on the shoulder -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="#3B4250"/>
+      <path d="M106 104 L146 104 L146 150 L106 150 Z" fill="#E6EAEE"/>
+      <path d="M136 104 L146 104 L146 150 L136 150 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M106 104 L146 104 L146 150 L106 150 Z" fill="none"/>
+      <path d="M112 116 L140 116 M112 128 L140 128" fill="none" stroke="#A77BFF" stroke-width="2.5"/>
+      <path d="M102 150 L150 150 L150 162 L102 162 Z" fill="#262B35"/>
+      <path d="M102 162 L150 162 L156 196 L98 196 Z" fill="#3B4250"/>
+      <path d="M126 164 L126 196" fill="none" stroke-width="3"/>
+      <path d="M112.0 95.0 L119.8 99.5 L119.8 108.5 L112.0 113.0 L104.2 108.5 L104.2 99.5 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- sealed helmet, violet visor, team stripe -->
+      <path d="M112 72 Q110 44 134 40 Q158 42 158 70 Q158 90 136 94 Q114 92 112 72 Z" fill="#E6EAEE"/>
+      <path d="M146 46 Q158 54 158 70 Q158 86 144 92 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M112 72 Q110 44 134 40 Q158 42 158 70 Q158 90 136 94 Q114 92 112 72 Z" fill="none"/>
+      <path d="M130 60 Q150 58 162 64 L160 80 Q146 82 130 78 Z" fill="#2E2A4A"/>
+      <path d="M136 66 Q148 64 158 68" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M116 52 Q132 42 150 46" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M116 82 L124 88" fill="none" stroke="#3B4250" stroke-width="6"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <path d="M144 108 L184 106" fill="none" stroke-width="17"/><path d="M144 108 L184 106" fill="none" stroke="#262B35" stroke-width="10"/>
+      <circle cx="186" cy="105" r="7" fill="#3B4250"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 110" data-parent="armFront">
+      <!-- laser rifle: white housing, glowing violet coil, team sling -->
+      <path d="M100 108 L122 102 L124 120 L104 124 Z" fill="#3B4250"/>
+      <path d="M118 100 L176 96 L178 114 L120 118 Z" fill="#E6EAEE"/>
+      <path d="M150 98 L176 96 L178 114 L150 116 Z" fill="#B4BDC6" stroke="none"/>
+      <path d="M118 100 L176 96 L178 114 L120 118 Z" fill="none"/>
+      <path d="M128 102 L128 116 M136 101 L136 115 M144 101 L144 115" fill="none" stroke="#A77BFF" stroke-width="4"/>
+      <path d="M176 102 L226 99" fill="none" stroke-width="9"/>
+      <path d="M176 102 L226 99" fill="none" stroke="#3B4250" stroke-width="5"/>
+      <path d="M220 94 L230 94 L230 104 L220 104 Z" fill="#A77BFF" stroke-width="3"/>
+      <path d="M140 96 L142 88 L160 88 L160 96" fill="#262B35" stroke-width="3"/>
+      <path d="M108 122 Q150 130 186 112" fill="none" class="pe-team-s" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="232 99" data-parent="weapon" data-rest-alpha="0">
+      <path d="M230.0 99.0 L240.0 87.0 L244.0 95.0 L256.0 89.0 L248.0 99.0 L258.0 107.0 L244.0 104.0 L240.0 113.0 L236.0 103.0 Z" fill="#F2ECFF" stroke="#6E46D9" stroke-width="3"/>
+      <circle cx="241.0" cy="99" r="5.0" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <path d="M120 106 L136 116" fill="none" stroke-width="18"/><path d="M120 106 L136 116" fill="none" stroke="#3B4250" stroke-width="11"/>
+      <path d="M112 100 Q120 94 128 102 L126 114 L114 114 Z" fill="#E6EAEE"/>
+      <circle cx="138" cy="115" r="7.5" fill="#262B35"/>
+    </g>
+  </g>
+</svg>

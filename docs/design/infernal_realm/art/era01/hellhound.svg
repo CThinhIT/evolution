@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <title>Hellhound (Chó Ngục) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = quadruped: shadow, tail (flame), far legs, body, near legs, head. -->
+  <g data-part="shadow" data-pivot="168 240" data-parent="none">
+    <ellipse cx="168" cy="240" rx="110" ry="8" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="tail" data-pivot="84 140" data-parent="body">
+      <!-- tail ending in a flame -->
+      <path d="M86 146 Q58 140 50 116" fill="none" stroke-width="16"/>
+      <path d="M86 146 Q58 140 50 116" fill="none" stroke="#4A3F46" stroke-width="9"/>
+      <path d="M50 120 Q34 108 40 86 Q46 98 52 96 Q50 82 60 72 Q62 90 66 100 Q66 116 50 120 Z" fill="#FF8A2B"/>
+      <path d="M52 112 Q46 104 50 94 Q54 102 58 102 Q60 110 52 112 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="legFarRear" data-pivot="104 186" data-parent="body">
+      <path d="M104 186 L98 232" fill="none" stroke-width="28"/>
+      <path d="M104 186 L98 232" fill="none" stroke="#33292F" stroke-width="20"/>
+      <ellipse cx="98" cy="236" rx="14" ry="7" fill="#33292F"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="206 186" data-parent="body">
+      <path d="M206 186 L208 232" fill="none" stroke-width="28"/>
+      <path d="M206 186 L208 232" fill="none" stroke="#33292F" stroke-width="20"/>
+      <ellipse cx="210" cy="236" rx="14" ry="7" fill="#33292F"/>
+    </g>
+    <g data-part="body" data-pivot="160 160">
+      <!-- lean ash-furred body with lava seams -->
+      <path d="M78 156 Q74 118 122 114 Q170 106 212 116 Q242 124 240 158 Q236 194 196 198 L114 198 Q80 194 78 156 Z" fill="#4A3F46"/>
+      <path d="M90 174 Q120 196 196 196 Q228 192 234 172 Q208 186 160 186 Q114 186 90 174 Z" fill="#33292F" stroke="none"/>
+      <path d="M78 156 Q74 118 122 114 Q170 106 212 116 Q242 124 240 158 Q236 194 196 198 L114 198 Q80 194 78 156 Z" fill="none"/>
+      <path d="M104 132 L112 146 L104 160 M128 126 L136 142 L128 156" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M104 132 L112 146 M128 126 L136 142" fill="none" stroke="#FFD27A" stroke-width="1.5"/>
+      <!-- team cloth over the back -->
+      <path d="M150 110 Q176 104 200 114 L196 152 Q174 162 154 154 Z" class="pe-team"/>
+      <path d="M154 154 L160 166 L166 156 L174 168 L180 156 L188 166 L196 152" class="pe-team-d"/>
+      <circle cx="176" cy="130" r="6" fill="#F2E7CF"/>
+      <path d="M173 127 L179 133 M179 127 L173 133" fill="none" stroke-width="2"/>
+      <!-- burning mane along the neck -->
+      <path d="M202 120 Q204 96 214 88 Q214 100 222 100 Q220 84 232 74 Q234 92 242 96 Q244 84 254 82 Q248 104 250 124 Q228 132 202 120 Z" fill="#FF8A2B"/>
+      <path d="M212 118 Q214 104 222 100 Q224 110 232 108 Q234 98 242 96 Q242 110 244 122 Q228 126 212 118 Z" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="legNearRear" data-pivot="128 186" data-parent="body">
+      <path d="M128 186 Q118 212 120 232" fill="none" stroke-width="28"/>
+      <path d="M128 186 Q118 212 120 232" fill="none" stroke="#4A3F46" stroke-width="20"/>
+      <ellipse cx="124" cy="236" rx="15" ry="7" fill="#4A3F46"/>
+      <path d="M136 231 L144 235 L136 239 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="226 184" data-parent="body">
+      <path d="M226 184 L232 232" fill="none" stroke-width="28"/>
+      <path d="M226 184 L232 232" fill="none" stroke="#4A3F46" stroke-width="20"/>
+      <ellipse cx="236" cy="236" rx="15" ry="7" fill="#4A3F46"/>
+      <path d="M248 231 L256 235 L248 239 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="head" data-pivot="226 140" data-parent="body">
+      <!-- pointed ears -->
+      <path d="M228 112 L222 82 L246 104 Z" fill="#4A3F46"/>
+      <path d="M230 106 L227 92 L238 102 Z" fill="#FF8A2B" stroke="none"/>
+      <!-- long wolfish head -->
+      <path d="M222 114 Q240 98 268 104 Q294 112 302 134 Q304 154 286 160 L240 164 Q218 156 216 138 Q216 124 222 114 Z" fill="#4A3F46"/>
+      <path d="M262 136 Q286 130 302 136 Q302 152 286 158 L262 158 Z" fill="#33292F" stroke="none"/>
+      <path d="M222 114 Q240 98 268 104 Q294 112 302 134 Q304 154 286 160 L240 164 Q218 156 216 138 Q216 124 222 114 Z" fill="none"/>
+      <path d="M294 126 Q304 128 302 136 Q296 138 292 132 Z" fill="#2A1B12"/>
+      <!-- burning eye -->
+      <path d="M248 112 L270 118" fill="none" stroke-width="5"/>
+      <path d="M252 122 Q260 116 270 122 Q264 128 256 127 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M261 119 L261 127" fill="none" stroke="#E2401E" stroke-width="2.5"/>
+      <!-- spiked team collar -->
+      <path d="M220 130 Q228 150 236 162" fill="none" stroke-width="14"/>
+      <path d="M220 130 Q228 150 236 162" fill="none" class="pe-team-ds" stroke-width="8"/>
+      <path d="M214 136 L208 132 L216 130 Z M222 152 L216 154 L222 146 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- open jaw with fangs and a glow inside -->
+      <path d="M244 156 Q266 180 292 160 Z" fill="#4A3F46"/>
+      <path d="M252 160 Q268 172 284 162 Z" fill="#FF8A2B" stroke-width="2.5"/>
+      <path d="M262 156 L266 168 L270 157 Z M278 155 L281 165 L285 154 Z" fill="#F2E7CF" stroke-width="2"/>
+      <path d="M264 150 Q278 156 292 152" fill="none" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
