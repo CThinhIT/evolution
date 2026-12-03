@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>War Drum Demon (Quỷ Trống Trận) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_drum (same parts as War Drummer): shadow, armBack, legBack, legFront, body (arrow tail inside),
+       drum (big hide drum worn on the belly), head, armFront (each arm holds a bone drumstick).
+       Team: drum strap, drum face, neck scarf. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="140 110" data-parent="body">
+      <!-- far arm reaching over the drum, bone stick raised -->
+      <path d="M140 110 Q162 112 174 124" fill="none" stroke-width="16"/>
+      <path d="M140 110 Q162 112 174 124" fill="none" stroke="#3E3842" stroke-width="10"/>
+      <path d="M169.5 110.9 L176.8 116.1 L168.1 128.3 L160.8 123.1 Z" fill="#E8D25A" stroke-width="3"/>
+      <path d="M176 126 L201 105" fill="none" stroke-width="7.5"/>
+      <path d="M176 126 L201 105" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <circle cx="199.8" cy="101.6" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="204.2" cy="107" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="176" cy="126" r="6.5" fill="#5A4258"/>
+    </g>
+    <!-- stubby legs on cloven hooves -->
+    <g data-part="legBack" data-pivot="116 176">
+      <path d="M116 176 L110 226" fill="none" stroke-width="24"/>
+      <path d="M116 176 L110 226" fill="none" stroke="#5A4258" stroke-width="16"/>
+      <path d="M94 238 Q94 225 107 224 L115 224 Q124 227 123 238 Z" fill="#28232C"/>
+      <path d="M116 230 L118 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 176">
+      <path d="M136 176 L144 226" fill="none" stroke-width="24"/>
+      <path d="M136 176 L144 226" fill="none" stroke="#7C5E7A" stroke-width="16"/>
+      <path d="M131 238 Q131 225 144 224 L152 224 Q162 227 161 238 Z" fill="#3E3842"/>
+      <path d="M154 230 L156 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="126 172">
+      <!-- arrow-tipped tail swinging out from under the coat -->
+      <path d="M98 184 Q70 192 64 170 Q60 152 74 142" fill="none" stroke-width="12"/>
+      <path d="M98 184 Q70 192 64 170 Q60 152 74 142" fill="none" stroke="#5A4258" stroke-width="6"/>
+      <path d="M87 132.7 L81.1 146.8 L78.9 138.5 L71.8 133.8 Z" fill="#5A4258" stroke-width="3.5"/>
+      <!-- long black coat over a big round belly -->
+      <path d="M96 140 L86 198 L112 192 L110 150 Z" fill="#28232C"/>
+      <path d="M91 184 L97 196" fill="none" stroke="#E8D25A" stroke-width="4"/>
+      <path d="M96 114 Q92 96 116 94 L138 94 Q160 96 160 116 Q170 150 158 182 L98 182 Q82 150 96 114 Z" fill="#3E3842"/>
+      <path d="M118 98 L140 98 Q160 128 152 178 L114 178 Q102 128 118 98 Z" fill="#7C5E7A"/>
+      <path d="M124 116 Q132 120 141 116" fill="none" stroke="#5A4258" stroke-width="3"/>
+      <!-- team drum strap over the shoulder -->
+      <path d="M108 96 L128.7 136.7" fill="none" stroke-width="15"/>
+      <path d="M108 96 L128.7 136.7" fill="none" class="pe-team-s" stroke-width="10"/>
+      <!-- coat skirt with a brimstone turnback -->
+      <path d="M98 178 L158 178 L162 198 L94 198 Z" fill="#3E3842"/>
+      <path d="M99 184 L107 196 L94 198 Z" fill="#E8D25A"/>
+      <!-- team neck scarf, knotted in front -->
+      <path d="M108 92 Q132 104 156 92 L156 104 Q132 116 106 104 Z" class="pe-team"/>
+      <path d="M127 109 L119 130 L131 125 Z" class="pe-team-d"/>
+      <path d="M135 109 L141 130 L148 121 Z" class="pe-team-d"/>
+      <circle cx="131" cy="108" r="6.5" class="pe-team"/>
+    </g>
+    <g data-part="drum" data-pivot="152 160" data-parent="body">
+      <!-- huge drum: burnt-wood shell and hoop, brass studs, team hide face, bone horned-skull emblem -->
+      <circle cx="159" cy="163" r="38" fill="#3C2A24"/>
+      <circle cx="152" cy="160" r="38" fill="#5A4038"/>
+      <circle cx="152" cy="160" r="28" class="pe-team" stroke-width="3"/>
+      <path d="M171.8 140.2 A28 28 0 0 1 132.2 179.8 A32 32 0 0 0 171.8 140.2 Z" class="pe-team-d" stroke="none"/>
+      <circle cx="152" cy="160" r="28" fill="none" stroke-width="3"/>
+      <g transform="translate(151 166) scale(1.15) translate(-150 -162)">
+        <path d="M141 157 Q132 151 135 140 Q140 149 146 153 Z" fill="#F2E7CF" stroke-width="2.5"/>
+        <path d="M159 157 Q168 151 165 140 Q160 149 154 153 Z" fill="#F2E7CF" stroke-width="2.5"/>
+        <path d="M140 162 Q140 151 150 151 Q160 151 160 162 Q160 168 156 170 L156 174 L144 174 L144 170 Q140 168 140 162 Z" fill="#F2E7CF" stroke-width="2.5"/>
+        <circle cx="145.5" cy="161" r="3" fill="#FF8A2B" stroke-width="1.5"/>
+        <circle cx="154.5" cy="161" r="3" fill="#FF8A2B" stroke-width="1.5"/>
+        <path d="M147.5 170 L147.5 174 M150 170 L150 174 M152.5 170 L152.5 174" fill="none" stroke-width="1.5"/>
+      </g>
+      <circle cx="185" cy="160" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="175.3" cy="183.3" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="152" cy="193" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="128.7" cy="183.3" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="119" cy="160" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="152" cy="127" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <circle cx="175.3" cy="136.7" r="3.4" fill="#C9912C" stroke-width="2"/>
+      <!-- strap end hooked on a brass ring -->
+      <path d="M121 121.6 L128.7 136.7" fill="none" stroke-width="15"/>
+      <path d="M121 121.6 L128.7 136.7" fill="none" class="pe-team-s" stroke-width="10"/>
+      <circle cx="128.7" cy="136.7" r="5.5" fill="#C9912C" stroke-width="2.5"/>
+    </g>
+    <g data-part="head" data-pivot="128 96" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M110 72 Q92 64 84 56 Q90 78 108 86 Z" fill="#5A4258"/>
+      <!-- small horns poking out through the hat crown -->
+      <path d="M111 46 Q94 38 95 20 Q104 32 120 38 Z" fill="#CDBB96"/>
+      <path d="M142 38 Q160 34 168 18 Q170 38 152 46 Z" fill="#F2E7CF"/>
+      <!-- fat round face with a double chin -->
+      <path d="M102 76 Q100 48 130 46 Q158 46 162 68 Q166 92 148 100 Q130 106 114 98 Q102 90 102 76 Z" fill="#7C5E7A"/>
+      <path d="M104 88 Q118 102 134 103 Q154 102 163 84 Q160 96 140 97 Q118 97 104 88 Z" fill="#5A4258" stroke="none"/>
+      <path d="M102 76 Q100 48 130 46 Q158 46 162 68 Q166 92 148 100 Q130 106 114 98 Q102 90 102 76 Z" fill="none"/>
+      <!-- raised brow, round ember eye, snout, big shouting grin with a fang -->
+      <path d="M136 62 Q146 56 157 61" fill="none" stroke-width="4.5"/>
+      <ellipse cx="147" cy="72" rx="6" ry="6.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M148 68 L148 76" fill="none" stroke-width="2.5"/>
+      <path d="M160 69 Q171 75 161 82" fill="#7C5E7A"/>
+      <path d="M135 84 Q149 99 163 84 Q149 89 135 84 Z" fill="#3C2A24" stroke-width="3"/>
+      <path d="M150 86.5 L152.5 92 L155 86.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- black tricorne, brass trim, ember badge -->
+      <path d="M106 60 Q108 32 132 30 Q156 32 156 58 Z" fill="#3E3842"/>
+      <path d="M90 60 Q128 38 168 58 L160 68 Q128 54 98 70 Z" fill="#3E3842"/>
+      <path d="M93 62 Q128 42 165 60" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <circle cx="146" cy="50" r="7" fill="#C9912C" stroke-width="3"/>
+      <path d="M146 44.5 Q150.5 50 148.5 54 Q146 56 143.5 54 Q141.5 50 146 44.5 Z" fill="#FF8A2B" stroke-width="1.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 110" data-parent="body">
+      <!-- near arm, bone stick down on the drum face -->
+      <path d="M116 110 Q108 130 126 140" fill="none" stroke-width="18"/>
+      <path d="M116 110 Q108 130 126 140" fill="none" stroke="#3E3842" stroke-width="11"/>
+      <path d="M109.6 137.2 L121.9 125.5 L128.1 132 L115.8 143.7 Z" fill="#E8D25A" stroke-width="3"/>
+      <path d="M128 140 L158 150" fill="none" stroke-width="7.5"/>
+      <path d="M128 140 L158 150" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <circle cx="159.1" cy="146.7" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="156.9" cy="153.3" r="4.5" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="128" cy="140" r="7" fill="#7C5E7A"/>
+    </g>
+  </g>
+</svg>

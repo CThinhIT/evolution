@@ -46,7 +46,8 @@ Thiên Giới, Địa Ngục và các bản đồ khác, mỗi bản đồ có c
 
 **Bản đồ khu vực đã có trong game** (đảo nổi trên trời, xem `world/realm_map.md`):
 - Hạ Giới chơi được: đảo cỏ xanh ở giữa trời, trên đảo là con đường 7 thời từ lều da tới tháp tương lai.
-- Thiên Giới (đảo cẩm thạch vân vàng trên mây cao, cung điện mái vàng, Thiên Môn, chùa tháp, đào tiên) và Địa Ngục (đảo bazan đen ở thấp, điện đen, Quỷ Môn Quan, sông và thác dung nham, xích sắt) đã hiện trên bản đồ nhưng bị khóa "Sắp ra mắt", chưa thiết kế thời nào.
+- Địa Ngục (đảo bazan đen ở thấp, điện đen, Quỷ Môn Quan, sông và thác dung nham, xích sắt) đã mở: Âm Phủ tiến hóa song song với loài người, mỗi thời ở Hạ Giới in một cái bóng xuống dưới. Cả 7 thời đã thiết kế và vào game: Hồng Hoang Ngục, Âm Phủ Cổ, Thập Điện, Hỏa Ngục, Lò Luyện Ngục, Ngục Thép, Vực Hư Không (trận chính "Bóng Lửa Bảy Thời" và 7 thử thời). Từ Thời 03, quân có chỉ số như thời Hạ Giới cùng số để trận giữ nhịp đã cân. Từ Thời 02 có hai chất riêng: hồi sinh (xương binh ráp xương đứng dậy một lần) và hút hồn (đòn đánh hồi máu cho kẻ đánh). Xem `infernal_realm/realm_overview.md`.
+- Thiên Giới (đảo cẩm thạch vân vàng trên mây cao, cung điện mái vàng, Thiên Môn, chùa tháp, đào tiên) đã hiện trên bản đồ nhưng bị khóa "Sắp ra mắt", chưa thiết kế thời nào.
 - Thêm realm mới chỉ cần sửa config (`realms.json`, các thời, lính, súng/pháo, một trận chính), không phải sửa code.
 
 Khối lượng nội dung cho mỗi realm: 42 nhân vật, khoảng 14 tháp, 7 căn cứ, 7 kỹ năng thời đại.
@@ -167,7 +168,7 @@ Mỗi thời có hình dạng căn cứ riêng (ví dụ Thời 01 là trại g�
 | 5. Tiến trình offline | Màn chơi, độ khó, kết quả, Drift | Chưa |
 | 6. Online | Đăng nhập Google, đồng bộ, website quản lý, xóa tài khoản | Chưa |
 | 7. Hoàn thiện | Animation, hiệu ứng, âm thanh, tối ưu, kiểm thử | Chưa |
-| Sau này | Realm mới: Thiên Giới, Địa Ngục… | — |
+| Sau này | Realm mới: Thiên Giới, Địa Ngục… | Địa Ngục xong đủ 7 thời (42 nhân vật, 7 nhà, 21 súng/pháo, 7 kỹ năng thời đại, 7 nền). Thiên Giới chưa làm |
 
 ## 6. Câu hỏi còn mở
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="195 71">
+  <title>Soul Seeker (Tên Lửa Đoạt Hồn) – turret – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black-steel tripod and olive traverse head on a black concrete block with a team plate) +
+       arm (long olive-steel launch tube with black-steel clamp rings, a team band, a flared blast cone at the back and
+       a bone horn-tipped missile in the mouth; under it the seeker: a black-steel brow housing with one glowing
+       demon eye, orange with a slit pupil; tilts on firing). The arm is drawn level and rotated as a whole.
+       Muzzle = missile tip at the tube mouth (rest pose, after the rotation). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- black concrete block with a team plate -->
+      <path d="M56 140 L144 140 L140 156 L60 156 Z" fill="#6A6870"/>
+      <path d="M116 142.5 L140.8 142.5 L138.4 153.5 L116 153.5 Z" fill="#504E56" stroke="none"/>
+      <path d="M56 140 L144 140 L140 156 L60 156 Z" fill="none"/>
+      <rect x="64" y="143" width="38" height="10" rx="1.5" class="pe-team" stroke-width="3"/>
+      <path d="M66.5 149 L99.5 149 L99.5 151 L66.5 151 Z" class="pe-team-d" stroke="none"/>
+      <!-- tripod legs and the traverse head -->
+      <path d="M100 104 L70 140 M100 104 L130 140 M100 104 L100 140" fill="none" stroke-width="9"/>
+      <path d="M100 104 L70 140 M100 104 L130 140 M100 104 L100 140" fill="none" stroke="#45424A" stroke-width="4"/>
+      <path d="M88 96 L112 96 L114 110 L86 110 Z" fill="#5E5E50"/>
+      <path d="M102 98.5 L110.2 98.5 L111.1 107.5 L102 107.5 Z" fill="#40403A" stroke="none"/>
+      <path d="M88 96 L112 96 L114 110 L86 110 Z" fill="none"/>
+    </g>
+    <g data-part="arm" data-pivot="100 94" data-parent="mount">
+      <g transform="rotate(-12 100 94)">
+        <!-- flared blast cone -->
+        <path d="M20 78 L34 83 L34 99 L20 104 Z" fill="#45424A"/>
+        <path d="M22.5 96 L31.5 94.5 L31.5 97.3 L22.5 100.8 Z" fill="#2C2A30" stroke="none"/>
+        <path d="M20 78 L34 83 L34 99 L20 104 Z" fill="none"/>
+        <!-- olive-steel launch tube -->
+        <rect x="30" y="80" width="152" height="22" rx="2" fill="#5E5E50"/>
+        <path d="M32.5 94.5 L179.5 94.5 L179.5 99.5 L32.5 99.5 Z" fill="#40403A" stroke="none"/>
+        <rect x="30" y="80" width="152" height="22" rx="2" fill="none"/>
+        <!-- team band -->
+        <rect x="110" y="81.5" width="32" height="19" class="pe-team" stroke-width="3"/>
+        <path d="M112 94.5 L140.5 94.5 L140.5 99 L112 99 Z" class="pe-team-d" stroke="none"/>
+        <rect x="110" y="81.5" width="32" height="19" fill="none" stroke-width="3"/>
+        <!-- black-steel clamp rings -->
+        <rect x="50" y="77" width="11" height="28" rx="2" fill="#45424A"/>
+        <rect x="150" y="77" width="11" height="28" rx="2" fill="#45424A"/>
+        <!-- bone horn-tipped missile in the tube mouth -->
+        <path d="M182 82.5 Q194 83 198 91 Q194 99 182 99.5 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M185 96 Q192 95 195 91" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+        <rect x="176" y="77" width="9" height="28" rx="2" fill="#45424A"/>
+        <!-- seeker head on top of the tube: black-steel brow housing, swept bone horns, one glowing demon eye -->
+        <path d="M78 62 Q70 48 52 42 Q76 38 90 57 Z" fill="#CDBB96" stroke-width="3.5"/>
+        <path d="M66 82 L70 62 Q88 50 112 58 L120 82 Z" fill="#45424A"/>
+        <path d="M108 61 L113.5 61.5 L117 79.5 L109 79.5 Z" fill="#2C2A30" stroke="none"/>
+        <path d="M66 82 L70 62 Q88 50 112 58 L120 82 Z" fill="none"/>
+        <path d="M90 57 Q82 42 64 34 Q90 32 104 55 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M84.3 48.6 L79 43.3 L86.2 37.8 L94.5 43.5 Z" class="pe-team" stroke-width="3"/>
+        <path d="M80 71.5 Q95 59 112 70 Q95 82 80 71.5 Z" fill="#FF8A2B" stroke-width="3.5"/>
+        <circle cx="96" cy="71" r="5.5" fill="#FFD27A" stroke="none"/>
+        <path d="M96 65.5 L96 76.5" fill="none" stroke-width="3.5"/>
+        <path d="M76 63 L104 60 L114 66" fill="none" stroke-width="5"/>
+        <circle cx="100" cy="94" r="5" fill="#2A1B12" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

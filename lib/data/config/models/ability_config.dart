@@ -1,4 +1,5 @@
 import '../json_reader.dart';
+import 'projectile_style.dart';
 
 /// meteorShower: burning rocks rain on the enemy half.
 /// charge: spectral riders sweep across the field.
@@ -10,7 +11,23 @@ import '../json_reader.dart';
 /// parachute just behind the caster's front line.
 /// orbitalBeam: a beam from the sky lands on the enemy front and sweeps
 /// back towards the enemy base, burning every enemy unit under it.
-enum AbilityKind { meteorShower, charge, falconDive, broadside, minefield, airdrop, orbitalBeam }
+/// eruption: columns of lava burst in a line from the enemy front backwards.
+/// tide: waves of ghost water roll from the caster's base across the field,
+/// hitting, pushing back and stunning every enemy unit they wash over.
+/// singularity: an orbital beam drawn as a black hole drifting back over
+/// the enemy line.
+enum AbilityKind {
+  meteorShower,
+  charge,
+  falconDive,
+  broadside,
+  minefield,
+  airdrop,
+  orbitalBeam,
+  eruption,
+  tide,
+  singularity,
+}
 
 /// An era ability: one per era, triggered by hand, long cooldown. Each use
 /// costs [xpCost] of the XP saved up towards the next era.
@@ -30,8 +47,11 @@ class AbilityConfig {
     this.knockback = 0,
     this.speed = 0,
     this.stunSeconds = 0,
+    this.burnDps = 0,
+    this.burnSeconds = 0,
     this.length = 0,
     this.unitId,
+    this.projectile,
   });
 
   factory AbilityConfig.fromJson(JsonReader json) => AbilityConfig(
@@ -49,8 +69,11 @@ class AbilityConfig {
     knockback: json.has('knockback') ? json.number('knockback') : 0,
     speed: json.has('speed') ? json.number('speed') : 0,
     stunSeconds: json.numberOr('stunSeconds', 0),
+    burnDps: json.numberOr('burnDps', 0),
+    burnSeconds: json.numberOr('burnSeconds', 0),
     length: json.numberOr('length', 0),
     unitId: json.optionalString('unitId'),
+    projectile: json.has('projectile') ? json.enumByName('projectile', ProjectileStyle.values) : null,
   );
 
   final String id;
@@ -86,14 +109,25 @@ class AbilityConfig {
   /// Charge push-back, world units.
   final double knockback;
 
-  /// Charge rider or transport plane speed, world units per second.
+  /// How the ability's shots look, instead of its kind's own: a falcon dive's
+  /// birds, a broadside's cannonballs, or (with [ProjectileStyle.chain]) a
+  /// minefield's mines drawn as chain snares.
+  final ProjectileStyle? projectile;
+
+  /// Charge rider, tide wave or transport plane speed, world units per
+  /// second.
   final double speed;
 
-  /// Stun applied by each hit (falcon dives).
+  /// Stun applied by each hit (falcon dives, tide waves).
   final double stunSeconds;
 
-  /// World units a broadside's line of hits (or a minefield, or an orbital
-  /// beam's sweep) covers.
+  /// Burn each hit sets on the units it strikes (eruption): damage per
+  /// second, and for how long.
+  final double burnDps;
+  final double burnSeconds;
+
+  /// World units a broadside's line of hits (or a minefield, an eruption's
+  /// line of geysers, or an orbital beam's sweep) covers.
   final double length;
 
   /// The unit an airdrop lands, one of the same era's regular units.

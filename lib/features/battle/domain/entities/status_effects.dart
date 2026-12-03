@@ -64,6 +64,9 @@ class StatusEffects {
   double _expose = 0;
   double _exposeTime = 0;
   double _jamTime = 0;
+  double _drain = 0;
+  double _drainTime = 0;
+  double _down = 0;
   double _sinceHit = double.infinity;
 
   /// Attack speed bonus from a frenzy skill, set every frame while HP is low.
@@ -75,7 +78,11 @@ class StatusEffects {
   /// Defense added by a formation skill, recomputed every frame.
   int formationDefense = 0;
 
-  bool get stunned => _stun > 0;
+  /// Stunned by a skill, or lying in pieces while it reassembles.
+  bool get stunned => _stun > 0 || _down > 0;
+
+  /// Fallen apart and pulling itself back together (see [collapse]).
+  bool get collapsed => _down > 0;
   bool get burning => _burnTime > 0;
   bool get guarded => _guardTime > 0;
   bool get empowered => _damageBonusTime > 0;
@@ -90,6 +97,12 @@ class StatusEffects {
 
   /// Hit by an EMP: the unit's skills stop working.
   bool get jammed => _jamTime > 0;
+
+  /// Soul drain from a pulse: its blows heal it for a while.
+  bool get draining => _drainTime > 0;
+
+  /// Share of the damage the unit's blows deal that heals it, from a pulse.
+  double get drainShare => draining ? _drain : 0;
 
   /// Seconds since the unit last took a hit (infinite before the first).
   double get sinceHit => _sinceHit;
@@ -157,6 +170,20 @@ class StatusEffects {
     return true;
   }
 
+  /// Soul drain for a while: blows heal by [share] of the damage they deal;
+  /// the larger share stays and the timer refreshes.
+  void drain(double share, double seconds) {
+    if (share <= 0 || seconds <= 0) return;
+    _drain = draining ? math.max(_drain, share) : share;
+    _drainTime = math.max(_drainTime, seconds);
+  }
+
+  /// The unit fell apart and lies still for [seconds] before it gets up
+  /// again. Unlike a stun, crowd-control immunity does not stop it.
+  void collapse(double seconds) {
+    if (seconds > 0) _down = math.max(_down, seconds);
+  }
+
   /// Inside a smoke screen: shots lose [share] of their damage for a while.
   void cover(double share, double seconds) {
     if (share <= 0 || seconds <= 0) return;
@@ -211,6 +238,8 @@ class StatusEffects {
     _coverTime = math.max(0, _coverTime - dt);
     _exposeTime = math.max(0, _exposeTime - dt);
     _jamTime = math.max(0, _jamTime - dt);
+    _drainTime = math.max(0, _drainTime - dt);
+    _down = math.max(0, _down - dt);
     _sinceHit += dt;
     if (regenerating) {
       final healing = math.min(dt, _regenTime);

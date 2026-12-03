@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="161 26">
+  <title>Sulfur Rocket Rack (Giàn Rốc-két Lưu Huỳnh) – turret – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (olive-steel base with a team band, black-steel outriggers, turntable, pivot post and an elevation ram) +
+       arm (an open cradle tilted up ~22 degrees holding four sulphur-yellow rockets with bone horn warheads, held by two
+       team-painted straps; kicks back around the pivot). The arm is drawn level and rotated as a whole.
+       Muzzle = front of the upper rockets (rest pose, after the rotation). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- outriggers with steel pads -->
+      <path d="M46 140 L20 154 M154 140 L180 154" fill="none" stroke-width="9"/>
+      <path d="M46 140 L20 154 M154 140 L180 154" fill="none" stroke="#45424A" stroke-width="4"/>
+      <path d="M12 151 L28 151 L28 156 L12 156 Z M172 151 L188 151 L188 156 L172 156 Z" fill="#2C2A30" stroke-width="3"/>
+      <!-- olive-steel base with a team band -->
+      <path d="M40 132 L160 132 L154 148 L46 148 Z" fill="#5E5E50"/>
+      <path d="M126 134.5 L156.4 134.5 L152.3 145.5 L126 145.5 Z" fill="#40403A" stroke="none"/>
+      <path d="M40 132 L160 132 L154 148 L46 148 Z" fill="none"/>
+      <rect x="56" y="135" width="56" height="10" rx="1.5" class="pe-team" stroke-width="3"/>
+      <path d="M58.5 141 L109.5 141 L109.5 143 L58.5 143 Z" class="pe-team-d" stroke="none"/>
+      <!-- black-steel turntable, pivot post, elevation ram -->
+      <path d="M62 120 L138 120 L142 132 L58 132 Z" fill="#45424A"/>
+      <path d="M116 122.5 L136.2 122.5 L138.6 129.5 L116 129.5 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M62 120 L138 120 L142 132 L58 132 Z" fill="none"/>
+      <path d="M90 120 L92 102 L108 102 L110 120 Z" fill="#5E5E50"/>
+      <path d="M122 120 L130 99" fill="none" stroke-width="10"/>
+      <path d="M122 120 L130 99" fill="none" stroke="#9A97A0" stroke-width="4"/>
+      <circle cx="122" cy="120" r="4" fill="#45424A" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 104" data-parent="mount">
+      <g transform="rotate(-22 100 104)">
+        <!-- four sulphur rockets, bone horn warheads, black-steel collars and nozzles -->
+        <rect x="42" y="52" width="10" height="8" fill="#2C2A30" stroke-width="3"/>
+        <rect x="50" y="49.5" width="108" height="13" fill="#E8D25A"/>
+        <path d="M52.5 57.5 L155.5 57.5 L155.5 60.5 L52.5 60.5 Z" fill="#B8A136" stroke="none"/>
+        <path d="M162 49.5 Q180 49 191 46 Q182 59 162 62.5 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M168 58.5 Q178 57.5 184 53" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+        <rect x="153" y="48.5" width="10" height="15" rx="1.5" fill="#45424A" stroke-width="3"/>
+        <rect x="42" y="65" width="10" height="8" fill="#2C2A30" stroke-width="3"/>
+        <rect x="50" y="62.5" width="108" height="13" fill="#E8D25A"/>
+        <path d="M52.5 70.5 L155.5 70.5 L155.5 73.5 L52.5 73.5 Z" fill="#B8A136" stroke="none"/>
+        <path d="M162 62.5 Q180 62 191 59 Q182 72 162 75.5 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M168 71.5 Q178 70.5 184 66" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+        <rect x="153" y="61.5" width="10" height="15" rx="1.5" fill="#45424A" stroke-width="3"/>
+        <rect x="42" y="78" width="10" height="8" fill="#2C2A30" stroke-width="3"/>
+        <rect x="50" y="75.5" width="108" height="13" fill="#E8D25A"/>
+        <path d="M52.5 83.5 L155.5 83.5 L155.5 86.5 L52.5 86.5 Z" fill="#B8A136" stroke="none"/>
+        <path d="M162 75.5 Q180 75 191 72 Q182 85 162 88.5 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M168 84.5 Q178 83.5 184 79" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+        <rect x="153" y="74.5" width="10" height="15" rx="1.5" fill="#45424A" stroke-width="3"/>
+        <rect x="42" y="91" width="10" height="8" fill="#2C2A30" stroke-width="3"/>
+        <rect x="50" y="88.5" width="108" height="13" fill="#E8D25A"/>
+        <path d="M52.5 96.5 L155.5 96.5 L155.5 99.5 L52.5 99.5 Z" fill="#B8A136" stroke="none"/>
+        <path d="M162 88.5 Q180 88 191 85 Q182 98 162 101.5 Z" fill="#F2E7CF" stroke-width="3.5"/>
+        <path d="M168 97.5 Q178 96.5 184 92" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+        <rect x="153" y="87.5" width="10" height="15" rx="1.5" fill="#45424A" stroke-width="3"/>
+        <!-- cradle: top bar, two team straps, olive-steel bottom beam -->
+        <rect x="68" y="43" width="72" height="7" rx="2" fill="#45424A" stroke-width="3.5"/>
+        <rect x="74" y="44" width="14" height="62" rx="2" class="pe-team"/>
+        <path d="M83 46.5 L85.5 46.5 L85.5 103.5 L83 103.5 Z" class="pe-team-d" stroke="none"/>
+        <rect x="74" y="44" width="14" height="62" rx="2" fill="none"/>
+        <rect x="124" y="44" width="14" height="62" rx="2" class="pe-team"/>
+        <path d="M133 46.5 L135.5 46.5 L135.5 103.5 L133 103.5 Z" class="pe-team-d" stroke="none"/>
+        <rect x="124" y="44" width="14" height="62" rx="2" fill="none"/>
+        <rect x="44" y="101" width="126" height="11" rx="2" fill="#5E5E50"/>
+        <path d="M46.5 107.5 L167.5 107.5 L167.5 109.5 L46.5 109.5 Z" fill="#40403A" stroke="none"/>
+        <rect x="44" y="101" width="126" height="11" rx="2" fill="none"/>
+        <circle cx="60" cy="106.5" r="2.2" fill="#F2E7CF" stroke="none"/>
+        <circle cx="156" cy="106.5" r="2.2" fill="#F2E7CF" stroke="none"/>
+        <!-- hinge -->
+        <circle cx="100" cy="104" r="7.5" fill="#45424A" stroke-width="3.5"/>
+        <circle cx="100" cy="104" r="3" fill="#2A1B12" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

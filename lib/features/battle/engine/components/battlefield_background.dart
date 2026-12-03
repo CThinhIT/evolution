@@ -70,6 +70,9 @@ class BattlefieldBackground extends PositionComponent {
   final _Flock _flock = _Flock();
 
   final ui.Paint _fill = ui.Paint();
+
+  /// Lantern glows, so they do not disturb the fill a landmark is drawn with.
+  final ui.Paint _glowFill = ui.Paint();
   final ui.Paint _stroke = ui.Paint()
     ..style = ui.PaintingStyle.stroke
     ..strokeCap = ui.StrokeCap.round;
@@ -203,15 +206,15 @@ class BattlefieldBackground extends PositionComponent {
 
     _renderSky(canvas, left, width, mix(from.skyTop, to.skyTop), mix(from.skyBottom, to.skyBottom));
     _renderSun(canvas, left, width, mix(from.sun, to.sun));
-    _renderClouds(canvas, left, width);
+    _renderClouds(canvas, left, width, mix(from.cloud, to.cloud));
     if (k < 1) _renderLandmarks(canvas, left, width, _previous, from, 1 - k);
     if (k > 0) _renderLandmarks(canvas, left, width, _style, to, k);
     _layer(canvas, left, _farDepth, _farHills, mix(from.hillFar, to.hillFar));
     _layer(canvas, left, _midDepth, _midHills, mix(from.hillMid, to.hillMid));
     _renderFlock(canvas, left, width);
     _layer(canvas, left, _nearDepth, _nearHills, mix(from.hillNear, to.hillNear));
-    _renderTrees(canvas, left, width, mix(from.foliage, to.foliage));
-    _renderGround(canvas, left, width);
+    _renderTrees(canvas, left, width, mix(from.foliage, to.foliage), mix(from.trunk, to.trunk));
+    _renderGround(canvas, left, width, from, to, k);
     _renderMotes(canvas, left, width, mix(from.mote, to.mote), from.moteRise + (to.moteRise - from.moteRise) * k);
   }
 
@@ -243,12 +246,12 @@ class BattlefieldBackground extends PositionComponent {
     canvas.drawCircle(center, 48, _fill);
   }
 
-  void _renderClouds(ui.Canvas canvas, double left, double width) {
+  void _renderClouds(ui.Canvas canvas, double left, double width, ui.Color color) {
     final shift = left * (1 - _cloudDepth);
     for (final cloud in _clouds) {
       final x = shift + cloud.x;
       if (x < left - 200 * cloud.scale || x > left + width + 200 * cloud.scale) continue;
-      _fill.color = const ui.Color(0xFFFFFFFF).withValues(alpha: 0.55 + 0.25 * (cloud.scale - 0.6));
+      _fill.color = color.withValues(alpha: 0.55 + 0.25 * (cloud.scale - 0.6));
       canvas
         ..save()
         ..translate(x, cloud.y + math.sin(_time * 0.3 + cloud.x * 0.01) * 3)
@@ -268,11 +271,15 @@ class BattlefieldBackground extends PositionComponent {
     BackdropTheme theme,
     double alpha,
   ) {
+    // The later underworld styles draw a Hạ Giới style's shapes in their own colours.
+    style = style.shape;
     if (style == BackdropStyle.plains) return;
     if (style == BackdropStyle.harbor) _sea(canvas, left, width, theme, alpha);
     if (style == BackdropStyle.foundry) _railway(canvas, left, width, theme, alpha);
     if (style == BackdropStyle.city) _skyline(canvas, left, width, theme, alpha);
     if (style == BackdropStyle.future) _megacity(canvas, left, width, theme, alpha);
+    if (style == BackdropStyle.brimstone) _lavaRiver(canvas, left, width, alpha);
+    if (style == BackdropStyle.netherRiver) _ghostRiver(canvas, left, width, alpha);
     final shift = left * (1 - _landmarkDepth);
     // The layer only needs to cover what this depth can ever show.
     final span = (size.x - width) * _landmarkDepth + width;
@@ -308,9 +315,163 @@ class BattlefieldBackground extends PositionComponent {
           } else {
             _spires(canvas, x, scale, theme, alpha, i);
           }
-        case BackdropStyle.plains:
+        case BackdropStyle.brimstone:
+          if (i == 1) {
+            _volcano(canvas, x, scale, theme, alpha, i);
+          } else {
+            _crag(canvas, x, scale, theme, alpha, i);
+          }
+        case BackdropStyle.netherRiver:
+          if (i == 1) {
+            _naiHaBridge(canvas, x, scale, theme, alpha);
+          } else {
+            _boneGate(canvas, x, scale, theme, alpha, i);
+          }
+        case BackdropStyle.plains ||
+            BackdropStyle.judgmentHalls ||
+            BackdropStyle.fireSea ||
+            BackdropStyle.soulFoundry ||
+            BackdropStyle.steelPrison ||
+            BackdropStyle.voidAbyss:
+          // Plains have no landmarks; the later underworld styles were mapped
+          // to their shapes above.
           break;
       }
+    }
+  }
+
+  /// A river of lava along the horizon, behind the hills, its surface
+  /// crawling with brighter streaks.
+  void _lavaRiver(ui.Canvas canvas, double left, double width, double alpha) {
+    const top = _groundY - 150;
+    _fill.color = const ui.Color(0xFFE2401E).withValues(alpha: alpha);
+    canvas.drawRect(ui.Rect.fromLTRB(left - 8, top, left + width + 8, _groundY - 40), _fill);
+    _fill.color = const ui.Color(0xFFFF8A2B).withValues(alpha: alpha * 0.8);
+    canvas.drawRect(ui.Rect.fromLTRB(left - 8, top, left + width + 8, top + 10), _fill);
+    _stroke.strokeWidth = 3;
+    for (var i = 0; i < 16; i++) {
+      final x = left + ((i * 0.37 % 1) * width + _time * 4 * (1 + i % 3)) % width;
+      final y = top + 14 + (i * 0.61 % 1) * 56;
+      final shine = 0.35 + 0.5 * math.max(0, math.sin(_time * 1.1 + i * 2.1));
+      _stroke.color = const ui.Color(0xFFFFD27A).withValues(alpha: alpha * shine);
+      canvas.drawLine(ui.Offset(x - 12, y), ui.Offset(x + 12, y), _stroke);
+    }
+  }
+
+  /// The river of oblivion along the horizon: pale ghost water with soul
+  /// lights drifting slowly downstream and ripples catching the light.
+  void _ghostRiver(ui.Canvas canvas, double left, double width, double alpha) {
+    const top = _groundY - 150;
+    _fill.color = const ui.Color(0xFF8E7CB8).withValues(alpha: alpha);
+    canvas.drawRect(ui.Rect.fromLTRB(left - 8, top, left + width + 8, _groundY - 40), _fill);
+    _fill.color = const ui.Color(0xFFB9A8E8).withValues(alpha: alpha * 0.8);
+    canvas.drawRect(ui.Rect.fromLTRB(left - 8, top, left + width + 8, top + 8), _fill);
+    _stroke.strokeWidth = 2.5;
+    for (var i = 0; i < 14; i++) {
+      final x = left + ((i * 0.41 % 1) * width + _time * 6 * (1 + i % 3)) % width;
+      final y = top + 16 + (i * 0.67 % 1) * 54;
+      final shine = 0.3 + 0.45 * math.max(0, math.sin(_time * 0.9 + i * 1.7));
+      _stroke.color = const ui.Color(0xFFE9E2FF).withValues(alpha: alpha * shine);
+      canvas.drawLine(ui.Offset(x - 14, y), ui.Offset(x + 14, y), _stroke);
+    }
+    for (var i = 0; i < 6; i++) {
+      final x = left + ((i * 0.29 % 1) * width + _time * 10) % width;
+      final y = top + 28 + (i * 0.53 % 1) * 40 + math.sin(_time * 1.3 + i) * 4;
+      final glow = 0.5 + 0.4 * math.sin(_time * 2 + i * 1.3);
+      _fill.color = const ui.Color(0xFFE9E2FF).withValues(alpha: alpha * 0.25 * glow);
+      canvas.drawCircle(ui.Offset(x, y), 12, _fill);
+      _fill.color = const ui.Color(0xFFF4F0FF).withValues(alpha: alpha * glow);
+      canvas.drawCircle(ui.Offset(x, y), 4, _fill);
+    }
+  }
+
+  /// The stone bridge of Nại Hà arching over the river, lanterns glowing
+  /// on its railing.
+  void _naiHaBridge(ui.Canvas canvas, double x, double s, BackdropTheme theme, double alpha) {
+    final base = _groundY - 100;
+    final half = 330 * s;
+    final rise = 120 * s;
+    final deck = ui.Path()
+      ..moveTo(x - half, base)
+      ..quadraticBezierTo(x, base - rise * 2, x + half, base)
+      ..lineTo(x + half - 30 * s, base)
+      ..quadraticBezierTo(x, base - rise * 1.55, x - half + 30 * s, base)
+      ..close();
+    _fill.color = theme.landmark.withValues(alpha: alpha);
+    canvas.drawPath(deck, _fill);
+    // Piers down into the water.
+    for (final dx in const [-0.62, 0.62]) {
+      canvas.drawRect(ui.Rect.fromLTWH(x + dx * half - 14 * s, base - 30 * s, 28 * s, 70 * s), _fill);
+    }
+    // Railing posts with lanterns along the arch.
+    for (var i = 1; i < 6; i++) {
+      final t = i / 6;
+      final px = x - half + 2 * half * t;
+      final py = base - rise * 2 * 2 * t * (1 - t) - 6 * s;
+      canvas.drawRect(ui.Rect.fromLTWH(px - 3 * s, py - 30 * s, 6 * s, 30 * s), _fill);
+      final glow = 0.6 + 0.3 * math.sin(_time * 2.2 + i);
+      _glowFill.color = theme.landmarkLight.withValues(alpha: alpha * 0.3 * glow);
+      canvas.drawCircle(ui.Offset(px, py - 36 * s), 14 * s, _glowFill);
+      _glowFill.color = const ui.Color(0xFFFFD27A).withValues(alpha: alpha * glow);
+      canvas.drawCircle(ui.Offset(px, py - 36 * s), 5 * s, _glowFill);
+    }
+  }
+
+  /// A three-roofed gate of black timber on bone pillars, its eaves
+  /// curling up, with a soul lantern under the middle roof.
+  void _boneGate(ui.Canvas canvas, double x, double s, BackdropTheme theme, double alpha, int seed) {
+    final base = _groundY - 110;
+    final tall = (seed.isEven ? 230 : 200) * s;
+    _fill.color = theme.landmark.withValues(alpha: alpha);
+    for (final dx in const [-70.0, -24.0, 24.0, 70.0]) {
+      final h = dx.abs() > 40 ? tall * 0.62 : tall * 0.82;
+      canvas.drawRect(ui.Rect.fromLTWH(x + dx * s - 7 * s, base - h, 14 * s, h), _fill);
+    }
+    void roof(double cx, double y, double halfWidth) {
+      final path = ui.Path()
+        ..moveTo(cx - halfWidth - 16 * s, y - 14 * s)
+        ..quadraticBezierTo(cx - halfWidth * 0.6, y, cx, y - 26 * s)
+        ..quadraticBezierTo(cx + halfWidth * 0.6, y, cx + halfWidth + 16 * s, y - 14 * s)
+        ..lineTo(cx + halfWidth, y + 8 * s)
+        ..lineTo(cx - halfWidth, y + 8 * s)
+        ..close();
+      canvas.drawPath(path, _fill);
+    }
+
+    roof(x, base - tall * 0.86, 56 * s);
+    roof(x - 60 * s, base - tall * 0.66, 34 * s);
+    roof(x + 60 * s, base - tall * 0.66, 34 * s);
+    final glow = 0.55 + 0.35 * math.sin(_time * 1.7 + seed);
+    _glowFill.color = theme.landmarkLight.withValues(alpha: alpha * 0.35 * glow);
+    canvas.drawCircle(ui.Offset(x, base - tall * 0.62), 20 * s, _glowFill);
+    _glowFill.color = theme.landmarkLight.withValues(alpha: alpha * glow);
+    canvas.drawCircle(ui.Offset(x, base - tall * 0.62), 7 * s, _glowFill);
+  }
+
+  /// A cluster of black rock needles with glowing cracks.
+  void _crag(ui.Canvas canvas, double x, double s, BackdropTheme theme, double alpha, int seed) {
+    final base = _groundY - 110;
+    final spires = [(-90.0, 150.0, 34.0), (-30.0, 240.0, 40.0), (40.0, 190.0, 36.0), (100.0, 120.0, 30.0)];
+    _fill.color = theme.landmark.withValues(alpha: alpha);
+    for (final (dx, h, w) in spires) {
+      final lean = seed.isEven ? 0.12 : -0.12;
+      final path = ui.Path()
+        ..moveTo(x + (dx - w) * s, base)
+        ..lineTo(x + (dx + lean * h) * s, base - h * s)
+        ..lineTo(x + (dx + w) * s, base)
+        ..close();
+      canvas.drawPath(path, _fill);
+    }
+    final glow = 0.5 + 0.35 * math.sin(_time * 1.8 + seed);
+    _stroke
+      ..strokeWidth = 3 * s
+      ..color = const ui.Color(0xFFFF8A2B).withValues(alpha: alpha * glow);
+    for (final (dx, h, _) in spires) {
+      canvas.drawLine(
+        ui.Offset(x + (dx - 6) * s, base - h * 0.2 * s),
+        ui.Offset(x + (dx + 4) * s, base - h * 0.55 * s),
+        _stroke,
+      );
     }
   }
 
@@ -872,9 +1033,8 @@ class BattlefieldBackground extends PositionComponent {
       ..restore();
   }
 
-  void _renderTrees(ui.Canvas canvas, double left, double width, ui.Color foliage) {
+  void _renderTrees(ui.Canvas canvas, double left, double width, ui.Color foliage, ui.Color trunk) {
     final shift = left * (1 - _nearDepth);
-    final trunk = GamePalette.woodDark;
     for (final tree in _trees) {
       final x = shift + tree.u;
       if (x < left - 80 || x > left + width + 80) continue;
@@ -907,17 +1067,21 @@ class BattlefieldBackground extends PositionComponent {
     }
   }
 
-  void _renderGround(ui.Canvas canvas, double left, double width) {
+  void _renderGround(ui.Canvas canvas, double left, double width, BackdropTheme a, BackdropTheme b, double k) {
+    ui.Color mix(ui.Color x, ui.Color y) => ui.Color.lerp(x, y, k)!;
+    final groundDark = mix(a.groundDark, b.groundDark);
+    final blade = mix(a.blade, b.blade);
+    final bladeDark = mix(a.bladeDark, b.bladeDark);
     final from = left - 8;
     final to = left + width + 8;
-    _fill.color = GamePalette.ground;
+    _fill.color = mix(a.ground, b.ground);
     canvas.drawRect(ui.Rect.fromLTRB(from, _groundY, to, size.y), _fill);
-    _fill.color = GamePalette.groundDark;
+    _fill.color = groundDark;
     canvas.drawRect(ui.Rect.fromLTRB(from, _groundY + 46, to, _groundY + 60), _fill);
-    _fill.color = GamePalette.grass;
+    _fill.color = mix(a.grass, b.grass);
     canvas.drawRect(ui.Rect.fromLTRB(from, _groundY, to, _groundY + 12), _fill);
     // Pebbles on the path.
-    _fill.color = GamePalette.groundDark;
+    _fill.color = groundDark;
     for (final x in _pebbles) {
       if (x < from || x > to) continue;
       final r = 2.5 + (x * 13 % 7) / 2;
@@ -937,7 +1101,7 @@ class BattlefieldBackground extends PositionComponent {
         final h = 8 + seed * 7 + (b == 0 ? 4 : 0);
         final a = bend + b * 0.32;
         final bx = x + b * 3 + seed * 6;
-        _stroke.color = b == 0 ? const ui.Color(0xFF8DB04F) : const ui.Color(0xFF6E8E3D);
+        _stroke.color = b == 0 ? blade : bladeDark;
         canvas.drawLine(
           ui.Offset(bx, _groundY + 3),
           ui.Offset(bx + math.sin(a) * h, _groundY + 3 - math.cos(a) * h),

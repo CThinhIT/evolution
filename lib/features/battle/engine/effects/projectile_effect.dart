@@ -31,6 +31,7 @@ class ProjectileEffect extends PositionComponent {
     ProjectileStyle.heavyBolt => 1000,
     ProjectileStyle.chime => 700,
     ProjectileStyle.falcon => 820,
+    ProjectileStyle.chain => 900,
     ProjectileStyle.bullet => 1700,
     ProjectileStyle.cannonball => 900,
     ProjectileStyle.bomb => 520,
@@ -46,6 +47,10 @@ class ProjectileEffect extends PositionComponent {
     ProjectileStyle.firePot => 500,
     ProjectileStyle.beam => 4000,
     ProjectileStyle.meteor => 620,
+    ProjectileStyle.fireball => 680,
+    ProjectileStyle.lavaBomb => 520,
+    ProjectileStyle.soulfire => 640,
+    ProjectileStyle.skull => 500,
   };
 
   /// Height of the arc as a share of the distance.
@@ -55,7 +60,7 @@ class ProjectileEffect extends PositionComponent {
     ProjectileStyle.arrow || ProjectileStyle.fireArrow || ProjectileStyle.fireSpear => 0.1,
     ProjectileStyle.ember || ProjectileStyle.chime => 0.06,
     ProjectileStyle.bolt || ProjectileStyle.heavyBolt || ProjectileStyle.sunBolt || ProjectileStyle.beam => 0.02,
-    ProjectileStyle.meteor || ProjectileStyle.falcon => 0,
+    ProjectileStyle.meteor || ProjectileStyle.falcon || ProjectileStyle.chain => 0,
     ProjectileStyle.bullet => 0.01,
     ProjectileStyle.cannonball => 0.12,
     ProjectileStyle.bomb => 0.45,
@@ -65,6 +70,10 @@ class ProjectileEffect extends PositionComponent {
     ProjectileStyle.flashbang => 0.5,
     ProjectileStyle.laser || ProjectileStyle.rail => 0,
     ProjectileStyle.plasma => 0.04,
+    ProjectileStyle.fireball => 0.08,
+    ProjectileStyle.lavaBomb => 0.32,
+    ProjectileStyle.soulfire => 0.05,
+    ProjectileStyle.skull => 0.32,
   };
 
   /// A missile drops a small puff of smoke this often, leaving a trail.
@@ -156,6 +165,27 @@ class ProjectileEffect extends PositionComponent {
     ..moveTo(-14, 4)
     ..lineTo(-19, 10)
     ..lineTo(-9, 4);
+  static final ui.Paint _basalt = ui.Paint()..color = const ui.Color(0xFF3B3238);
+  static final ui.Paint _lavaStroke = ui.Paint()
+    ..color = GamePalette.ember
+    ..strokeWidth = 2.5
+    ..strokeCap = ui.StrokeCap.round;
+  static final ui.Paint _ghostGlow = ui.Paint()..color = const ui.Color(0x99B9A8E8);
+  static final ui.Paint _ghost = ui.Paint()..color = const ui.Color(0xFFE9E2FF);
+  static final ui.Paint _bone = ui.Paint()..color = GamePalette.bone;
+  static final ui.Paint _chainLink = ui.Paint()
+    ..color = const ui.Color(0xFF8E8A94)
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 3.5;
+  static final ui.Paint _chainGlow = ui.Paint()
+    ..color = const ui.Color(0x66B9A8E8)
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 8;
+  static final ui.Paint _chainShackle = ui.Paint()
+    ..color = const ui.Color(0xFF5E5A66)
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 5
+    ..strokeCap = ui.StrokeCap.round;
   static final ui.Paint _steelLightStroke = ui.Paint()
     ..color = const ui.Color(0xFFD6DCE2)
     ..strokeWidth = 2.5
@@ -255,6 +285,18 @@ class ProjectileEffect extends PositionComponent {
           ..drawPath(_falconBody, _ink)
           ..drawCircle(const ui.Offset(-17, 0), 3.5, _team[side]!)
           ..drawCircle(const ui.Offset(18, 0), 2.5, _sun);
+      case ProjectileStyle.chain:
+        // Links trailing behind a heavy open shackle, glowing ghost-pale.
+        for (var i = 4; i >= 1; i--) {
+          final link = ui.Rect.fromCenter(center: ui.Offset(-11.0 * i, 0), width: 12, height: i.isEven ? 7 : 9);
+          canvas
+            ..drawOval(link, _chainGlow)
+            ..drawOval(link, _chainLink);
+        }
+        canvas
+          ..drawCircle(ui.Offset.zero, 13, _ghostGlow)
+          ..drawArc(const ui.Rect.fromLTRB(-4, -9, 14, 9), -2.2, 4.4, false, _chainShackle)
+          ..drawLine(const ui.Offset(-2, -7), const ui.Offset(-2, 7), _chainShackle);
       case ProjectileStyle.bullet:
         canvas
           ..drawLine(const ui.Offset(-16, 0), const ui.Offset(-3, 0), _smokeTrail)
@@ -358,6 +400,44 @@ class ProjectileEffect extends PositionComponent {
           ..drawLine(const ui.Offset(-90, 0), ui.Offset.zero, _violetStroke)
           ..drawLine(const ui.Offset(-80, 0), const ui.Offset(4, 0), _whiteStroke)
           ..drawCircle(ui.Offset.zero, 5, _whiteHot);
+      case ProjectileStyle.fireball:
+        final flicker = 0.85 + 0.15 * math.sin(_elapsed * 34);
+        canvas
+          ..drawCircle(const ui.Offset(-16, 0), 7 * flicker, _glow)
+          ..drawCircle(const ui.Offset(-8, 0), 9, _glow)
+          ..drawCircle(ui.Offset.zero, 13 * flicker, _glow)
+          ..drawCircle(ui.Offset.zero, 8, _fire)
+          ..drawCircle(const ui.Offset(2, -1), 4, _sun);
+      case ProjectileStyle.lavaBomb:
+        canvas
+          ..drawCircle(const ui.Offset(-12, 0), 9, _glow)
+          ..rotate(_elapsed * 6)
+          ..drawCircle(ui.Offset.zero, 11, _basalt)
+          ..drawLine(const ui.Offset(-6, -4), const ui.Offset(1, 1), _lavaStroke)
+          ..drawLine(const ui.Offset(1, 1), const ui.Offset(-2, 7), _lavaStroke)
+          ..drawLine(const ui.Offset(4, -7), const ui.Offset(6, 0), _lavaStroke)
+          ..drawCircle(ui.Offset.zero, 11, _ink);
+      case ProjectileStyle.soulfire:
+        final wave = math.sin(_elapsed * 26);
+        canvas
+          ..drawCircle(ui.Offset(-14, 3 * wave), 5, _ghostGlow)
+          ..drawCircle(ui.Offset.zero, 12, _ghostGlow)
+          ..drawCircle(ui.Offset.zero, 6, _ghost)
+          ..drawCircle(const ui.Offset(1.5, -1), 2.5, _whiteHot);
+      case ProjectileStyle.skull:
+        // Ghost fire streaming behind a tumbling skull.
+        final flicker = 0.85 + 0.15 * math.sin(_elapsed * 30);
+        canvas
+          ..drawCircle(const ui.Offset(-20, 0), 7 * flicker, _ghostGlow)
+          ..drawCircle(const ui.Offset(-11, 0), 11, _ghostGlow)
+          ..drawCircle(ui.Offset.zero, 16 * flicker, _ghostGlow)
+          ..rotate(math.sin(_elapsed * 9) * 0.5)
+          ..drawRRect(ui.RRect.fromLTRBR(-5, 4, 6, 11, const ui.Radius.circular(2)), _bone)
+          ..drawRRect(ui.RRect.fromLTRBR(-5, 4, 6, 11, const ui.Radius.circular(2)), _ink)
+          ..drawCircle(const ui.Offset(0, -1), 10, _bone)
+          ..drawCircle(const ui.Offset(0, -1), 10, _ink)
+          ..drawCircle(const ui.Offset(-3.5, -1), 3, _ghost)
+          ..drawCircle(const ui.Offset(4, -1), 3, _ghost);
       case ProjectileStyle.beam:
         break;
     }

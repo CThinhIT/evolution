@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Chain Bailiff (Quỷ Sứ Xích Sắt) – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_swing (same parts as Steel Swordsman): shadow, legBack, legFront (black greaves, clawed ash feet),
+       body (black breastplate, team shawl, wide team belt with hanging team flap), head (ash-green demon face,
+       tusks, horned black helmet with team tassel), armBack (far fist holding a hanging chain and open shackle),
+       weapon (spiked iron mace bound with chain), armFront (iron pauldron, ash arm, fist). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="60" ry="8" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- black armoured legs, iron greaves, bare clawed demon feet -->
+    <g data-part="legBack" data-pivot="112 176">
+      <path d="M112 176 L106 226" fill="none" stroke-width="24"/>
+      <path d="M112 176 L106 226" fill="none" stroke="#2E2A33" stroke-width="16"/>
+      <path d="M98 200 L116 202 L113 222 L97 220 Z" fill="#5E5A66" stroke-width="3"/>
+      <path d="M90 238 Q88 224 104 224 L116 226 Q122 232 120 238 Z" fill="#4E5856"/>
+      <path d="M86 238 L92 232 L94 238 Z" fill="#CDBB96" stroke-width="2"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 176">
+      <path d="M136 176 L146 226" fill="none" stroke-width="24"/>
+      <path d="M136 176 L146 226" fill="none" stroke="#4A4550" stroke-width="16"/>
+      <path d="M136 202 L154 198 L158 220 L140 224 Z" fill="#8E8A94" stroke-width="3"/>
+      <path d="M140 210 L156 207" fill="none" stroke="#5E5A66" stroke-width="2.5"/>
+      <circle cx="141" cy="192" r="8" fill="#8E8A94" stroke-width="3"/>
+      <path d="M134 238 Q132 224 150 224 L162 226 Q170 232 168 238 Z" fill="#6E7A78"/>
+      <path d="M166 238 L174 231 L174 238 Z M158 228 L164 221 L166 229 Z" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="body" data-pivot="124 172">
+      <!-- shawl ends flying out behind the shoulder -->
+      <path d="M100 96 Q78 100 66 128 L78 124 L78 138 Q90 116 106 108 Z" class="pe-team-d"/>
+      <path d="M100 100 Q84 112 80 146 L90 138 L96 148 Q98 122 108 110 Z" class="pe-team"/>
+      <!-- black lamellar skirt -->
+      <path d="M96 152 L152 152 L158 196 L90 196 Z" fill="#4A4550"/>
+      <path d="M148 154 L152 154 L158 196 L146 196 Z" fill="#2E2A33" stroke="none"/>
+      <path d="M94 168 L154 168 M92 182 L156 182" fill="none" stroke="#2E2A33" stroke-width="3"/>
+      <path d="M96 152 L152 152 L158 196 L90 196 Z" fill="none"/>
+      <!-- round black breastplate, darker far side, iron rivets -->
+      <path d="M94 110 Q94 92 114 92 L138 92 Q156 94 156 112 L152 156 L98 156 Z" fill="#4A4550"/>
+      <path d="M142 94 Q156 96 156 112 L152 156 L140 156 Q146 126 142 94 Z" fill="#2E2A33" stroke="none"/>
+      <path d="M94 110 Q94 92 114 92 L138 92 Q156 94 156 112 L152 156 L98 156 Z" fill="none"/>
+      <path d="M100 132 Q126 140 152 132" fill="none" stroke="#2E2A33" stroke-width="3"/>
+      <circle cx="146" cy="142" r="2.5" fill="#8E8A94" stroke="none"/>
+      <circle cx="104" cy="142" r="2.5" fill="#8E8A94" stroke="none"/>
+      <!-- team shawl wrapped round the shoulders, knotted in front, tails on the chest -->
+      <path d="M92 104 Q96 88 120 88 L140 88 Q158 90 158 106 Q150 116 132 116 L110 116 Q96 114 92 104 Z" class="pe-team"/>
+      <path d="M98 108 Q124 118 154 106" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M136 112 L130 148 L140 142 L146 152 L148 114 Z" class="pe-team"/>
+      <path d="M146 112 L152 144 L158 134 L154 110 Z" class="pe-team-d"/>
+      <circle cx="144" cy="112" r="7.5" class="pe-team-d"/>
+      <!-- wide team belt with a bone skull buckle and a long hanging team flap -->
+      <path d="M112 160 L140 160 L144 198 L134 192 L126 200 L118 192 L108 198 Z" class="pe-team"/>
+      <path d="M126 162 L126 196" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <rect x="94" y="144" width="62" height="18" rx="6" class="pe-team"/>
+      <path d="M98 153 L152 153" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <path d="M118 146 Q118 140 126 140 Q134 140 134 146 L134 156 Q130 162 126 162 Q122 162 118 156 Z" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="122.5" cy="149" r="2.4" fill="#2A1B12" stroke="none"/>
+      <circle cx="129.5" cy="149" r="2.4" fill="#2A1B12" stroke="none"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- black neck guard hanging behind the helmet -->
+      <path d="M104 62 Q94 80 98 102 L112 98 L116 70 Z" fill="#2E2A33"/>
+      <path d="M100 80 L112 78 M99 92 L112 90" fill="none" stroke="#4A4550" stroke-width="2.5"/>
+      <!-- pointed ear -->
+      <path d="M116 76 Q98 70 92 62 Q98 82 114 88 Z" fill="#4E5856"/>
+      <!-- ash-green demon face, heavy jaw -->
+      <path d="M114 72 Q114 54 134 52 Q154 52 160 66 Q166 80 162 92 Q156 104 138 104 Q118 102 114 86 Z" fill="#6E7A78"/>
+      <path d="M118 92 Q124 102 138 104 Q156 104 162 92 Q164 86 164 80 Q156 96 138 96 Q124 96 118 92 Z" fill="#4E5856" stroke="none"/>
+      <path d="M114 72 Q114 54 134 52 Q154 52 160 66 Q166 80 162 92 Q156 104 138 104 Q118 102 114 86 Z" fill="none"/>
+      <!-- angry brow and burning eye -->
+      <circle cx="148" cy="72" r="10" fill="#FF8A2B" opacity="0.3" stroke="none"/>
+      <path d="M136 62 Q148 60 160 68" fill="none" stroke-width="6"/>
+      <ellipse cx="149" cy="73" rx="6.5" ry="5.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M150 69 L150 77" fill="none" stroke-width="3"/>
+      <!-- snub nose -->
+      <path d="M161 74 Q170 78 163 86" fill="#6E7A78"/>
+      <!-- underbite grin with bone tusks -->
+      <path d="M140 94 Q152 98 162 90" fill="none" stroke-width="3"/>
+      <path d="M143 95 L142 85 L149 94 Z M155 93 L158 83 L161 91 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- team tassel on the helmet spike -->
+      <path d="M132 26 Q118 12 100 18 Q108 22 106 30 Q96 32 94 42 Q112 38 128 34 Z" class="pe-team"/>
+      <path d="M128 28 Q116 22 104 24 M126 32 Q112 34 100 38" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- far horn -->
+      <path d="M110 52 Q96 50 88 34 Q86 50 100 62 Z" fill="#CDBB96"/>
+      <!-- round black helmet with iron rim -->
+      <path d="M106 66 Q104 32 134 30 Q164 32 164 64 Q150 58 134 58 Q118 58 106 66 Z" fill="#4A4550"/>
+      <path d="M148 34 Q164 42 164 64 Q158 61 152 60 Q154 44 148 34 Z" fill="#2E2A33" stroke="none"/>
+      <path d="M106 66 Q104 32 134 30 Q164 32 164 64 Q150 58 134 58 Q118 58 106 66 Z" fill="none"/>
+      <path d="M116 50 Q120 38 134 35" fill="none" stroke="#6E6A76" stroke-width="4"/>
+      <path d="M104 62 Q134 50 166 58 L166 66 Q134 58 104 70 Z" fill="#8E8A94"/>
+      <circle cx="134" cy="27" r="5" fill="#8E8A94" stroke-width="3"/>
+      <!-- near horn sweeping up and forward -->
+      <path d="M150 46 Q158 30 170 22 Q178 16 176 6 Q188 22 176 36 Q168 44 162 54 Z" fill="#F2E7CF"/>
+      <path d="M162 50 Q168 40 176 36 Q186 26 184 16 Q186 32 176 40 Q170 46 164 54 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M150 46 Q158 30 170 22 Q178 16 176 6 Q188 22 176 36 Q168 44 162 54 Z" fill="none"/>
+    </g>
+    <g data-part="armBack" data-pivot="150 112" data-parent="body">
+      <!-- far arm holding a hanging chain with an open iron shackle -->
+      <path d="M150 112 Q166 124 172 140" fill="none" stroke-width="20"/>
+      <path d="M150 112 Q166 124 172 140" fill="none" stroke="#4E5856" stroke-width="13"/>
+      <path d="M176 150 L178 162 M179 170 L181 180" fill="none" stroke-width="9"/>
+      <path d="M176 150 L178 162 M179 170 L181 180" fill="none" stroke="#5E5A66" stroke-width="4"/>
+      <ellipse cx="177" cy="156" rx="4" ry="7" fill="none" stroke-width="7"/>
+      <ellipse cx="177" cy="156" rx="4" ry="7" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <ellipse cx="180" cy="175" rx="4" ry="7" fill="none" stroke-width="7"/>
+      <ellipse cx="180" cy="175" rx="4" ry="7" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <path d="M172 186 Q166 202 180 208 Q196 210 196 194 Q194 184 186 184" fill="none" stroke-width="12"/>
+      <path d="M172 186 Q166 202 180 208 Q196 210 196 194 Q194 184 186 184" fill="none" stroke="#8E8A94" stroke-width="6"/>
+      <circle cx="179" cy="186" r="5" fill="#5E5A66" stroke-width="3"/>
+      <circle cx="173" cy="143" r="10" fill="#4E5856"/>
+      <path d="M166 140 L178 136" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="weapon" data-pivot="130 147" data-parent="armFront">
+      <!-- spiked iron mace: black haft wound with chain, chain end dangling from the pommel -->
+      <path d="M124 156 L166 84" fill="none" stroke-width="11"/>
+      <path d="M124 156 L166 84" fill="none" stroke="#2E2A33" stroke-width="6"/>
+      <path d="M140 122 L150 128 M146 112 L156 118 M152 102 L162 108" fill="none" stroke-width="7"/>
+      <path d="M140 122 L150 128 M146 112 L156 118 M152 102 L162 108" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <circle cx="122" cy="159" r="6" fill="#8E8A94" stroke-width="3"/>
+      <ellipse cx="118" cy="170" rx="3.5" ry="6" fill="none" stroke-width="6"/>
+      <ellipse cx="118" cy="170" rx="3.5" ry="6" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <ellipse cx="116" cy="182" rx="6" ry="3.5" fill="none" stroke-width="6"/>
+      <ellipse cx="116" cy="182" rx="6" ry="3.5" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <!-- spikes behind the ball -->
+      <path d="M156 66 L146 54 L162 58 Z M174 54 L178 38 L184 54 Z M190 64 L206 60 L194 74 Z M192 86 L206 94 L190 96 Z M176 102 L176 116 L166 102 Z M154 88 L142 92 L152 80 Z" fill="#8E8A94" stroke-width="3"/>
+      <circle cx="172" cy="78" r="21" fill="#5E5A66"/>
+      <path d="M156 84 Q160 96 172 99 Q186 98 192 84 Q184 92 172 92 Q162 92 156 84 Z" fill="#4A4550" stroke="none"/>
+      <circle cx="172" cy="78" r="21" fill="none"/>
+      <path d="M160 70 Q164 62 174 60" fill="none" stroke="#B8B4BE" stroke-width="4"/>
+      <circle cx="172" cy="78" r="4" fill="#8E8A94" stroke-width="2.5"/>
+      <circle cx="160" cy="80" r="3" fill="#8E8A94" stroke-width="2"/>
+      <circle cx="182" cy="70" r="3" fill="#8E8A94" stroke-width="2"/>
+      <circle cx="180" cy="90" r="3" fill="#8E8A94" stroke-width="2"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 108" data-parent="body">
+      <!-- near arm: black iron pauldron, ash-green arm, iron bracer, big fist -->
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke-width="20"/>
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke="#6E7A78" stroke-width="13"/>
+      <path d="M110 128 L124 124 L128 138 L114 142 Z" fill="#8E8A94" stroke-width="3"/>
+      <path d="M100 112 Q98 94 116 94 Q132 96 132 112 Q124 120 116 120 Q106 120 100 112 Z" fill="#4A4550"/>
+      <path d="M102 112 Q116 104 130 112" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <circle cx="130" cy="147" r="10" fill="#6E7A78"/>
+      <path d="M124 142 L136 140 M124 148 L137 147" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,659 @@
+<meta charset="utf-8">
+<title>Nhân Vật Địa Ngục</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a field-guide sheet per era. Era tabs on top, then a true-scale lineup stage, style rules, one plate per character, the era kit and the sprite spec. */
+:root {
+  --bg: #F0E9E7;
+  --surface: #FBF7F5;
+  --ink: #261B1F;
+  --muted: #6B5A60;
+  --line: #E0D3D0;
+  --accent: #B2371F;
+  --accent-soft: #F6DDD3;
+  --team: #2FB5A8;
+  --team-dark: #1D7F77;
+  --sky-top: #E7C3B6;
+  --sky-bottom: #F5E2CB;
+  --ground: #4B4248;
+  --ground-top: #C2552A;
+  --ground-ink: #FBEDE2;
+  --bar-track: #E9DDD9;
+  --font-display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161012; --surface: #201719; --ink: #EFE6E8; --muted: #B4A3A8; --line: #3A2B2F;
+    --accent: #FF8A4C; --accent-soft: #42231B; --sky-top: #4A2228; --sky-bottom: #7A3C2C;
+    --ground: #3A3136; --ground-top: #A8452A; --ground-ink: #F6E7DC; --bar-track: #33262A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161012; --surface: #201719; --ink: #EFE6E8; --muted: #B4A3A8; --line: #3A2B2F;
+  --accent: #FF8A4C; --accent-soft: #42231B; --sky-top: #4A2228; --sky-bottom: #7A3C2C;
+  --ground: #3A3136; --ground-top: #A8452A; --ground-ink: #F6E7DC; --bar-track: #33262A;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 36px 72px;
+  display: grid; gap: 56px;
+}
+h1, h2, h3, .name { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(44px, 7vw, 76px); line-height: 0.95; font-weight: 800; letter-spacing: -0.01em; }
+h2 { font-size: 30px; font-weight: 700; line-height: 1.1; }
+h3 { font-size: 20px; font-weight: 700; line-height: 1.2; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* header */
+header { display: grid; gap: 18px; }
+.lead { max-width: 64ch; font-size: 17px; color: var(--muted); }
+.era-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.era-tab {
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  display: grid; gap: 2px; padding: 10px 12px; min-height: 56px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+}
+.era-tab .n { font: 800 13px var(--font-display); letter-spacing: 0.06em; color: var(--muted); }
+.era-tab .t { font-weight: 600; font-size: 14px; line-height: 1.25; }
+.era-tab .soon { font-size: 11px; color: var(--muted); }
+.era-tab[aria-current="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.era-tab[aria-current="true"] .n { color: var(--bg); opacity: 0.7; }
+.era-tab:disabled { cursor: default; opacity: 0.55; }
+.era-tab:focus-visible, .seg button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.seg { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); gap: 4px; }
+.seg button {
+  font: 600 14px var(--font-body); color: var(--ink); background: transparent; border: 0; border-radius: 999px;
+  padding: 8px 16px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; min-height: 40px;
+}
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; border: 2px solid rgba(0,0,0,0.25); }
+.controls .hint { font-size: 13px; color: var(--muted); }
+
+/* era intro */
+.era-intro { display: grid; gap: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+.era-intro h2 { font-size: clamp(34px, 5vw, 52px); font-weight: 800; line-height: 1; }
+.era-intro h2 small { font-size: 0.5em; font-weight: 700; color: var(--muted); margin-left: 10px; }
+
+/* lineup */
+.section-head { display: grid; gap: 6px; margin-bottom: 18px; }
+.stage { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: linear-gradient(var(--sky-top), var(--sky-bottom)); }
+.stage-scroll { overflow-x: auto; }
+.stage svg.lineup { display: block; width: 100%; min-width: 880px; height: auto; }
+.stage figcaption { padding: 12px 16px; font-size: 13px; color: var(--muted); background: var(--surface); border-top: 1px solid var(--line); }
+.ruler-line { stroke: var(--ink); stroke-opacity: 0.28; stroke-dasharray: 10 10; stroke-width: 2; }
+.ruler-label { fill: var(--ink); fill-opacity: 0.6; font: 600 22px var(--font-body); }
+.lineup-name { fill: var(--ground-ink); font: 700 24px var(--font-display); }
+
+/* rules */
+.rules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.rule { display: grid; gap: 8px; align-content: start; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.rule p { font-size: 14px; color: var(--muted); }
+.palette { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.swatch { display: grid; gap: 6px; font-size: 13px; }
+.chip { height: 44px; border-radius: 10px; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--line); }
+.swatch code { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* era kit */
+.kit { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.kit-art { height: 150px; display: flex; align-items: flex-end; justify-content: center; border-radius: 10px; background: linear-gradient(var(--sky-top), var(--sky-bottom)); padding: 8px; }
+.kit-art img { max-height: 100%; max-width: 100%; display: block; }
+.side-enemy .kit-art img { transform: scaleX(-1); }
+
+/* plates */
+.plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.plate { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; min-width: 0; }
+.plate.super { grid-column: 1 / -1; }
+.art-box {
+  height: 250px; display: flex; align-items: flex-end; justify-content: center; padding-top: 12px;
+  background: linear-gradient(var(--sky-top), var(--sky-bottom));
+  border-bottom: 1px solid var(--line);
+}
+.plate.super .art-box { height: 360px; }
+.art-box > img, .art-box > svg { height: 100%; width: auto; max-width: 100%; display: block; transition: transform 0.35s ease; }
+.side-enemy .art-box > img, .side-enemy .art-box > svg { transform: scaleX(-1); }
+.plate-body { display: grid; gap: 18px; padding: 20px; align-content: start; }
+.plate.super .plate-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 32px; }
+.col { display: grid; gap: 14px; align-content: start; }
+.title-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; }
+.name { font-size: 30px; font-weight: 800; line-height: 1; }
+.vi { font-size: 14px; color: var(--muted); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.tag.cost { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.stats { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px 12px; align-items: center; margin: 0; font-size: 13px; }
+.stats dt { color: var(--muted); }
+.stats dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stats dd.bar-cell { text-align: left; }
+.bar { height: 8px; border-radius: 999px; background: var(--bar-track); overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; background: var(--accent); }
+.bar.over span { background: repeating-linear-gradient(90deg, var(--accent) 0 10px, var(--ink) 10px 13px); }
+.skill { display: grid; gap: 4px; padding: 14px 16px; border-radius: 12px; background: var(--bg); }
+.skill .k { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.skill strong { font-size: 15px; }
+.skill p { font-size: 14px; color: var(--muted); }
+.notes { display: grid; gap: 10px; }
+.notes div { display: grid; gap: 2px; }
+.notes b { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.notes p { font-size: 14px; }
+
+/* spec */
+.spec { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; }
+.table-box { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 460px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.super-row td { color: var(--muted); }
+footer { font-size: 13px; color: var(--muted); max-width: 70ch; display: grid; gap: 6px; }
+
+@media (max-width: 960px) {
+  .era-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .spec { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .plates { grid-template-columns: minmax(0, 1fr); }
+  .plate.super .plate-body { grid-template-columns: minmax(0, 1fr); }
+  .plate.super .art-box { height: 260px; }
+}
+@media (max-width: 520px) {
+  .era-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rules { grid-template-columns: minmax(0, 1fr); }
+  .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .art-box { height: 210px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art-box > img, .art-box > svg { transition: none; }
+}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Project Evolution · Realm 03</span>
+    <h1>Địa Ngục</h1>
+    <p class="lead">Âm Phủ tiến hóa song song với loài người: mỗi thời ở Hạ Giới in một cái bóng xuống dưới, với quỷ, xương và lửa. Mỗi thời có năm binh chủng và một siêu lính. Thời 01 đã thiết kế và có trong game, sáu thời sau còn là dàn ý.</p>
+    <nav class="era-tabs" id="era-tabs" aria-label="Chọn thời"></nav>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Màu phe">
+        <button type="button" id="side-player" aria-pressed="true"><span class="dot" style="background:#2FB5A8"></span>Phe người chơi</button>
+        <button type="button" id="side-enemy" aria-pressed="false"><span class="dot" style="background:#D9483B"></span>Phe đối phương</button>
+      </div>
+      <span class="hint">Đổi phe sẽ tô lại lớp màu phe và lật nhân vật quay sang trái.</span>
+    </div>
+  </header>
+
+  <section class="era-intro" aria-live="polite">
+    <span class="eyebrow" id="era-eyebrow"></span>
+    <h2 id="era-title"></h2>
+    <p class="lead" id="era-lead"></p>
+  </section>
+
+  <section aria-labelledby="lineup-h">
+    <div class="section-head">
+      <span class="eyebrow">Đúng tỷ lệ trong game</span>
+      <h2 id="lineup-h">Đội hình</h2>
+    </div>
+    <figure class="stage">
+      <div class="stage-scroll">
+        <svg class="lineup" id="lineup" viewBox="0 0 2260 600" role="img" aria-label="Sáu nhân vật của thời đang chọn, đứng cạnh nhau theo đúng tỷ lệ"></svg>
+      </div>
+      <figcaption>Vạch kẻ là chiều cao tính bằng pixel thế giới game (chiến trường cao 720 px). Bản concept vẽ ở tỷ lệ 2×, nên một khung 128×128 trong game là 256×256 ở đây.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="rules-h">
+    <div class="section-head">
+      <span class="eyebrow">Quy tắc phong cách chung của Địa Ngục</span>
+      <h2 id="rules-h">Quỷ tròn trịa, chỉ lửa và hồn ma phát sáng</h2>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>Hình khối</h3><p>Giữ thân tròn, tay chân mập của Hạ Giới. Sừng là nét nhận diện chung của quân Địa Ngục; góc nhọn dành cho sừng, nanh, gai và vũ khí.</p></div>
+      <div class="rule"><h3>Chất liệu và ánh sáng</h3><p>Đá bazan, da quỷ tro tím, xương ngà, viền nâu đen 4 px như Hạ Giới. Chỉ lửa, dung nham (cam vàng) và hồn ma (oải hương nhạt) phát sáng. Không dùng đỏ tươi cho thân vì đỏ là màu phe đối phương.</p></div>
+      <div class="rule"><h3>Lớp màu phe</h3><p>Khố, đai, cờ, dây buộc đèn lồng và vạch sơn trên sừng nằm trên lớp mask riêng. Mảng màu phe phải to, vì trên nền cam lửa màu đỏ son của đối phương khó nhìn hơn.</p></div>
+      <div class="rule"><h3>Đọc được ở 64 px</h3><p id="era-silhouette"></p></div>
+    </div>
+    <div class="palette" id="palette"></div>
+  </section>
+
+  <section aria-labelledby="plates-h">
+    <div class="section-head">
+      <span class="eyebrow">Hồ sơ nhân vật</span>
+      <h2 id="plates-h">Năm binh chủng và siêu lính</h2>
+      <p class="muted">Chỉ số là giá trị khởi điểm để cân bằng, đơn vị khoảng cách là pixel thế giới. Thanh chỉ số đo theo thang của từng thời; thanh sọc nghĩa là vượt thang của lính thường.</p>
+    </div>
+    <div class="plates" id="plates"></div>
+  </section>
+
+  <section aria-labelledby="kit-h">
+    <div class="section-head">
+      <span class="eyebrow">Nhà nhiều tầng · 3 súng/pháo mỗi thời</span>
+      <h2 id="kit-h">Nhà, súng/pháo và kỹ năng thời đại</h2>
+    </div>
+    <div class="kit" id="kit"></div>
+  </section>
+
+  <section aria-labelledby="spec-h">
+    <div class="section-head">
+      <span class="eyebrow">Đặc tả sprite sheet</span>
+      <h2 id="spec-h">Animation và khung hình</h2>
+    </div>
+    <div class="spec">
+      <div class="table-box">
+        <table>
+          <thead><tr><th>Trạng thái</th><th>Frame</th><th>FPS</th><th>Lặp</th><th>Ghi chú</th></tr></thead>
+          <tbody id="anim-rows"></tbody>
+        </table>
+      </div>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>Lớp</th><th>Khung</th><th>Đơn vị</th></tr></thead>
+          <tbody id="frame-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Điểm neo đặt ở giữa đáy khung, chân cách đáy 8 px. Mọi nhân vật được vẽ quay mặt sang phải; phe đối phương lật ngang khi chạy game.</p>
+    <p>Đây là concept vector để chốt hình khối, màu và tỷ lệ, chưa phải sprite cuối cùng. Chỉ số sẽ được cân bằng qua thử nghiệm và chuyển vào assets/configs/.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var SIDES = {
+    player: { team: '#2FB5A8', dark: '#1D7F77' },
+    enemy: { team: '#D9483B', dark: '#9C2B22' }
+  };
+  var TEAM_SWATCHES = [['Phe người chơi', '#2FB5A8', '#1D7F77'], ['Phe đối phương', '#D9483B', '#9C2B22']];
+  var BASE_ANIMS = [
+    ['Idle', 4, 8, 'Có', 'Thở, nhún vai nhẹ, vải và lông lay theo.'],
+    ['Walk', 8, 12, 'Có', null],
+    ['Attack', 6, 12, 'Không', 'Frame 4 là frame trúng đòn, sự kiện gây sát thương phát ra đúng frame này.'],
+    ['Hurt', 2, 12, 'Không', 'Chớp trắng 1 frame, lùi 2 px.'],
+    ['Death', 6, 10, 'Không', 'Giữ frame cuối 0,5 giây rồi mờ dần trong 0,4 giây.']
+  ];
+
+  var ERAS = [
+    {
+      id: 'era01', num: '01', name: 'Hồng Hoang Ngục', en: 'Primordial Pit', ready: true, art: 'art/era01/',
+      lead: 'Âm Phủ thuở hồng hoang, cái bóng của Thời Nguyên Thủy: hầm lưu huỳnh dưới lòng đất, chưa có điện đài hay xiềng xích, chỉ có đá đen, dung nham và những con quỷ đầu tiên. Quỷ dùng chùy đá và cục than hồng như người tiền sử dùng rìu đá.',
+      silhouette: 'Mỗi binh chủng có một hình dạng nhận ra ngay khi thu nhỏ: chùy đá nóng đỏ, cục lửa giơ cao, chó bốn chân bờm lửa, ngọn lửa ma hình giọt nước, khối đá vai rộng che khiên đá, lưng gù mọc ba ụ núi lửa.',
+      max: { hp: 600, dmg: 30, def: 25, spd: 100, aps: 1.5, rng: 200 },
+      palette: [
+        ['Da tiểu quỷ', '#8C6A86', '#674A63'], ['Bazan, hắc diện thạch', '#4B4248', '#2F282D'], ['Lông chó ngục', '#4A3F46', '#33292F'],
+        ['Xương, sừng, nanh', '#F2E7CF', '#CDBB96'], ['Lửa, dung nham', '#FF8A2B', '#E2401E'], ['Lõi lửa', '#FFD27A', '#FF8A2B'],
+        ['Hồn ma trơi', '#E9E2FF', '#B9A8E8'], ['Đồng thau đèn lồng', '#C9912C', '#8E6420']
+      ],
+      units: [
+        { id: 'pit_imp', w: 256, h: 256, name: 'Pit Imp', vi: 'Tiểu Quỷ Hầm Lửa', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 50,
+          s: { hp: 140, dmg: 17, def: 7, spd: 54, aps: 1.1, rng: 28 },
+          skills: [{ n: 'Chùy Nung · Searing Club', t: 'Mỗi đòn thứ 3 làm mục tiêu bỏng 4 sát thương/giây trong 3 giây.' }],
+          persona: 'Lít nhít, hỗn, chạy nhanh hơn chiến binh người một chút. Đông và rẻ.',
+          read: 'Thân lùn bụng tròn, hai sừng cong, tai nhọn, đuôi có mũi tên, chùy đá nóng đỏ ở đầu.' },
+        { id: 'ember_flinger', w: 256, h: 256, name: 'Ember Flinger', vi: 'Quỷ Ném Lửa', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 70,
+          s: { hp: 80, dmg: 13, def: 3, spd: 50, aps: 0.8, rng: 175 },
+          skills: [{ n: 'Cầu Lửa Nổ · Bursting Fireball', t: 'Mỗi lần ném thứ 3 nổ lan 55 quanh mục tiêu.' }],
+          persona: 'Gầy, lưng gù, cười khục khặc mỗi lần ném.',
+          read: 'Tay dài, túi da đựng than hồng đeo hông, một cục lửa cháy trong bàn tay giơ cao.' },
+        { id: 'hellhound', w: 320, h: 256, name: 'Hellhound', vi: 'Chó Ngục', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 90,
+          s: { hp: 125, dmg: 24, def: 5, spd: 96, aps: 1.4, rng: 26 },
+          skills: [{ n: 'Nanh Lửa · Fire Fang', t: 'Đòn đầu tiên lao vào +70% sát thương và làm bỏng 5 sát thương/giây trong 3 giây. Hạ gục mục tiêu thì +20% tốc chạy trong 3 giây.' }],
+          persona: 'Đói, lao thẳng vào hàng sau của địch.',
+          read: 'Chó bốn chân lông tro, bờm lửa trên gáy, mắt cam, khe dung nham dọc sườn, đuôi lửa.' },
+        { id: 'soul_wisp', w: 256, h: 256, name: 'Soul Wisp', vi: 'Ma Trơi', role: 'Hỗ trợ · phép tầm trung', size: 'Nhỏ (bay) · 128×128', cost: 110,
+          s: { hp: 90, dmg: 10, def: 4, spd: 44, aps: 0.7, rng: 150 },
+          skills: [{ n: 'Ánh Ma Trơi · Ghost Light', t: 'Khi xuất hiện và mỗi 5 giây, mọi đồng minh bị thương trong bán kính 130 hồi 4 HP mỗi giây trong 3 giây. Bắn ngọn lửa ma.' }],
+          persona: 'Linh hồn lửa lạnh trôi lơ lửng, cầm đèn lồng xương.',
+          read: 'Ngọn lửa ma hình giọt nước, mắt rỗng, đuôi khói, vòng lửa ma dưới thân, một tay cầm đèn lồng.' },
+        { id: 'magma_golem', w: 320, h: 320, name: 'Magma Golem', vi: 'Quỷ Đá Dung Nham', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 180,
+          s: { hp: 540, dmg: 21, def: 22, spd: 30, aps: 0.6, rng: 34 },
+          skills: [{ n: 'Da Dung Nham · Magma Hide', t: 'Phản 30% sát thương cận chiến nhận vào lên kẻ đánh, bỏ qua phòng thủ.' }],
+          persona: 'Chậm, nặng, không biết đau.',
+          read: 'Khối đá bazan vai rộng, khe dung nham sáng trên ngực, cánh tay sau là khối đá lớn che thân như khiên, đầu nhỏ có hai sừng ngắn và một con mắt lửa.' },
+        { id: 'lava_behemoth', w: 640, h: 512, super: true, name: 'Lava Behemoth', vi: 'Cự Thú Dung Nham', role: 'Siêu lính Thời 01', size: 'Siêu lính · 320×256', cost: 800, note: 'Hồi 45 giây · tối đa 1 trên sân',
+          s: { hp: 1450, dmg: 58, def: 20, spd: 22, aps: 0.4, rng: 60 },
+          skills: [
+            { n: 'Dậm Núi Lửa · Volcanic Stomp', t: 'Mỗi đòn thứ 3 nổ lan 120 phía trước và làm bỏng 6 sát thương/giây trong 3 giây.' },
+            { n: 'Hơi Thở Lưu Huỳnh · Brimstone Breath', t: 'Mỗi 8 giây, khi có địch trong 180 phía trước, phun lửa: mọi lính địch trong vùng đó nhận 40 sát thương và bỏng 8 sát thương/giây trong 3 giây.' }
+          ],
+          persona: 'Quái thú bốn chân to như đồi, lưng mọc núi lửa nhỏ, một tiểu quỷ ngồi trên lưng cầm cờ.',
+          read: 'Lưng gù có ba ụ núi lửa phun khói, sừng cong lớn, hàm dưới có nanh, chân cột đá, khe dung nham khắp thân.' }
+      ],
+      kit: [
+        ['Hang Quỷ Hồng Hoang', 'Nhà. Gò đá đen có miệng hang đỏ rực làm cổng, hai nanh đá cong, hàng rào xương, cột sọ cắm cờ màu phe, vũng dung nham. Máu 1.000. Xây thêm 2 tầng gờ đá có gai và chậu lửa (200 và 500 vàng), mỗi tầng lắp một súng/pháo.', 'base_ground'],
+        ['Đầu Lâu Phun Lửa', '100 vàng. 12 sát thương, 0,8 giây một phát, tầm 420. Phun cầu lửa nhanh vào một mục tiêu.', 'turret_skull_spitter'],
+        ['Vạc Lưu Huỳnh', '180 vàng. 34 sát thương, 2,2 giây một phát, tầm 480, nổ lan 50. Hắt cục lưu huỳnh sôi bay vòng.', 'turret_brimstone_cauldron'],
+        ['Miệng Phun Dung Nham', '300 vàng. 60 sát thương, 3,5 giây một phát, tầm 560, nổ lan 80. Bom dung nham bay vòng cao, chậm nhất, mạnh nhất.', 'turret_lava_spout'],
+        ['Mạch Dung Nham Phun Trào', 'Kỹ năng thời đại. Mặt đất nứt, 8 cột dung nham phun lần lượt trong 2,5 giây thành dải dài 520 từ lính địch đầu hàng lùi về nhà địch. Mỗi cột 65 sát thương, nổ lan 65, hất lùi 20 và làm bỏng 6/giây trong 3 giây. Hồi 75 giây, mỗi lần dùng tốn 200 KN.', null]
+      ],
+      walkNote: 'Đơn vị lớn bước nặng. Hellhound dùng nhịp phi 6 frame; Soul Wisp trôi lơ lửng, không bước.',
+      superAnims: [
+        ['Stomp (siêu lính)', 8, 10, 'Không', 'Frame 6 nổ lan 120 phía trước, làm bỏng và rung màn hình.'],
+        ['Breath (siêu lính)', 8, 10, 'Không', 'Há hàm phun lửa lưu huỳnh 180 phía trước. Hàm dùng track vòi của bộ mammoth.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Pit Imp, Ember Flinger'],
+        ['Nhỏ (bay)', '128×128', 'Soul Wisp'],
+        ['Vừa', '160×128', 'Hellhound'],
+        ['Lớn', '160×160', 'Magma Golem'],
+        ['Siêu lính', '320×256', 'Lava Behemoth']
+      ]
+    },
+    {
+      id: 'era02', num: '02', name: 'Âm Phủ Cổ', en: 'Ancient Netherworld', ready: true, art: 'art/era02/',
+      lead: 'Âm Phủ đã thành một vương quốc, cái bóng của Thời Cổ Đại: thành xương, bến đò và đạo quân xương binh cầm giáo đồng. Giữa cõi là sông Vong Xuyên nước nhạt màu hồn ma, cầu Nại Hà bằng đá vắt ngang. Từ thời này có hai chất riêng: hồi sinh và hút hồn.',
+      silhouette: 'Mỗi binh chủng có một hình dạng nhận ra ngay khi thu nhỏ: giáo dài chĩa ngang qua khiên xương, cung xương kéo căng, chó kéo xe nan xương, mũ giấy cao và chuông đồng, đầu trâu sừng cong sau khiên cửa ngục, con đò dài trên hai xoáy nước.',
+      max: { hp: 1000, dmg: 50, def: 40, spd: 120, aps: 1.5, rng: 220 },
+      palette: [
+        ['Xương', '#F2E7CF', '#CDBB96'], ['Đồng rỉ', '#B08A4E', '#7E5E30'], ['Đá đen, gỗ đen', '#4B4248', '#2F282D'],
+        ['Vải liệm', '#D9CFC0', '#AFA290'], ['Hồn ma, nước Vong Xuyên', '#E9E2FF', '#B9A8E8'], ['Lửa đèn lồng', '#FF8A2B', '#E2401E'],
+        ['Da Ngưu Đầu', '#6E5A62', '#4E3E45'], ['Lõi lửa', '#FFD27A', '#FF8A2B']
+      ],
+      units: [
+        { id: 'bone_spearman', w: 256, h: 256, name: 'Bone Spearman', vi: 'Xương Binh Giáo Đồng', role: 'Cận chiến tiền tuyến', size: 'Nhỏ · 128×128', cost: 120,
+          s: { hp: 220, dmg: 30, def: 13, spd: 48, aps: 1.0, rng: 40 },
+          skills: [{ n: 'Hồi Cốt · Reassemble', t: 'Lần đầu bị hạ, bộ xương đổ sụp rồi ráp lại sau 1,5 giây với 40% máu. Trong lúc ráp xương không nhận sát thương.' }],
+          persona: 'Không biết sợ vì đã chết một lần. Đi thành hàng, xương khua lách cách.',
+          read: 'Bộ xương cầm giáo đồng dài chĩa ngang, mũ đồng rỉ có mào, khiên tròn viền xương chậu, hốc mắt có đốm hồn sáng.' },
+        { id: 'bone_archer', w: 256, h: 256, name: 'Bone Archer', vi: 'Cung Thủ Xương', role: 'Đánh xa', size: 'Nhỏ · 128×128', cost: 160,
+          s: { hp: 140, dmg: 24, def: 5, spd: 50, aps: 0.9, rng: 190 },
+          skills: [{ n: 'Tên Đoạt Hồn · Soulmark Arrow', t: 'Mỗi phát thứ 4 là mũi tên lửa ma: mục tiêu nhận thêm 25% sát thương từ mọi nguồn trong 4 giây.' }],
+          persona: 'Gầy trơ xương, nhắm bằng hốc mắt trống, không bao giờ run tay.',
+          read: 'Khăn liệm quấn đầu có hai đuôi bay, cung xương cong, ống tên bằng đốt sống sau lưng.' },
+        { id: 'bone_chariot', w: 320, h: 256, name: 'Bone Chariot', vi: 'Xe Xương Chó Kéo', role: 'Đột kích tốc độ', size: 'Vừa · 160×128', cost: 220,
+          s: { hp: 290, dmg: 38, def: 12, spd: 108, aps: 1.0, rng: 30 },
+          skills: [{ n: 'Xung Phong Hút Hồn · Soul Charge', t: 'Đòn va chạm đầu tiên gây gấp đôi sát thương, hất lùi lính cỡ nhỏ và hồi cho xe 50% sát thương của đòn đó.' }],
+          persona: 'Chó ngục kéo chiếc xe đóng bằng xương sườn, xương binh lái xe vung lưỡi hái.',
+          read: 'Chó ngục bốn chân phía trước, xe hai bánh nan xương, người lái cầm lưỡi hái cong.' },
+        { id: 'soul_medium', w: 256, h: 256, name: 'Soul Medium', vi: 'Đồng Cốt Gọi Hồn', role: 'Hỗ trợ · phép tầm trung', size: 'Nhỏ · 128×128', cost: 240,
+          s: { hp: 160, dmg: 16, def: 6, spd: 42, aps: 0.7, rng: 150 },
+          skills: [{ n: 'Gọi Hồn · Soul Call', t: 'Khi xuất hiện và mỗi 6 giây, đồng minh trong bán kính 160 được hút hồn 30% trong 4 giây: đòn đánh trúng lính hồi máu bằng 30% sát thương gây ra.' }],
+          persona: 'Bà đồng già đeo mặt nạ giấy, lắc chuông đồng gọi hồn về nhập vào quân mình.',
+          read: 'Áo dài thụng, mũ giấy cao có bùa và tua, chuông đồng tỏa khói hồn, ma trơi nhỏ bay bên cạnh.' },
+        { id: 'ox_head_warden', w: 320, h: 320, name: 'Ox-Head Warden', vi: 'Ngưu Đầu Canh Ngục', role: 'Đỡ đòn hạng nặng', size: 'Lớn · 160×160', cost: 380,
+          s: { hp: 880, dmg: 34, def: 34, spd: 30, aps: 0.6, rng: 42 },
+          skills: [{ n: 'Nuốt Hồn · Devour Soul', t: 'Mỗi đòn đánh trúng lính hồi máu bằng 40% sát thương gây ra.' }],
+          persona: 'Cai ngục đầu trâu của Âm Phủ, to, chậm, đói hồn.',
+          read: 'Đầu trâu sừng cong lớn, vai u, khiên cửa ngục gỗ đen đóng đinh, đinh ba đồng.' },
+        { id: 'nai_ha_ferry', w: 640, h: 512, super: true, name: 'Nai Ha Ferry', vi: 'Đò Nại Hà', role: 'Siêu lính Thời 02', size: 'Siêu lính · 320×256', cost: 1600, note: 'Hồi 50 giây · tối đa 1 trên sân',
+          s: { hp: 2600, dmg: 95, def: 32, spd: 18, aps: 0.35, rng: 70 },
+          skills: [
+            { n: 'Húc Mũi Rồng · Dragon Prow', t: 'Mỗi đòn thứ 3 nổ lan 120 phía trước và hất lùi 50.' },
+            { n: 'Đèn Dẫn Hồn · Guiding Lanterns', t: 'Mỗi 7 giây phóng 4 ngọn lửa ma vào tối đa 4 lính địch trong 320 phía trước, mỗi ngọn 70 sát thương.' }
+          ],
+          persona: 'Con đò khổng lồ chở hồn qua sông Vong Xuyên, trôi trên hai xoáy nước ma. Lái đò là bộ xương đội nón lá.',
+          read: 'Thân đò dài cong, mui bằng xương sườn, đèn lồng treo, mũi đò đầu rồng xương, hồn ma ngồi trong khoang.' }
+      ],
+      kit: [
+        ['Thành Xương Nại Hà', 'Nhà. Tường đá đen, hàng rào xương, cổng vòm có sọ trâu, hai cột đèn đá cháy lửa ma, cờ màu phe trên cột xương. Máu 1.600. Xây thêm 2 tầng sàn đá có lan can xương và đèn lồng (200 và 500 vàng).', 'base_ground'],
+        ['Nỏ Sọ Trâu', '260 vàng. 55 sát thương, 2 giây một phát, tầm 560. Mũi tên xuyên 2 mục tiêu.', 'turret_bone_ballista'],
+        ['Đèn Hồn', '380 vàng. Luồng sáng hồn ma 30 sát thương/giây, giữ trên một mục tiêu thì mạnh thêm 15% mỗi giây, tối đa +60%. Tầm 440.', 'turret_soul_lantern'],
+        ['Máy Bắn Sọ', '520 vàng. 90 sát thương, 4 giây một phát, tầm 620, nổ lan 90. Sọ cháy lửa ma bay vòng cao.', 'turret_skull_catapult'],
+        ['Sóng Vong Xuyên', 'Kỹ năng thời đại. Hai con sóng nước ma cuốn từ nhà mình sang, cách nhau 2 giây. Mỗi sóng 260 sát thương, đẩy lùi 50 và choáng 0,8 giây mọi lính địch nó cuốn qua. Hồi 80 giây, mỗi lần dùng tốn 500 KN.', null]
+      ],
+      walkNote: 'Đơn vị lớn bước nặng. Xe Xương dùng nhịp phi 6 frame; Đò Nại Hà lướt trên xoáy nước, không bước.',
+      superAnims: [
+        ['Ram (siêu lính)', 8, 10, 'Không', 'Mũi rồng húc tới; mỗi đòn thứ 3 nổ lan 120 và hất lùi.'],
+        ['Volley (siêu lính)', 6, 12, 'Không', 'Đèn lồng phóng 4 ngọn lửa ma, mỗi ngọn cách nhau 0,12 giây.']
+      ],
+      frames: [
+        ['Nhỏ', '128×128', 'Bone Spearman, Bone Archer, Soul Medium'],
+        ['Vừa', '160×128', 'Bone Chariot'],
+        ['Lớn', '160×160', 'Ox-Head Warden'],
+        ['Siêu lính', '320×256', 'Nai Ha Ferry']
+      ]
+    },
+    {
+      id: 'era03', num: '03', name: "Thập Điện", en: "Ten Courts", ready: true, art: 'art/era03/',
+      lead: "Âm Phủ có triều đình: mười điện xét xử trên vách đá đen, mái cong lợp ngói đỏ sẫm, đèn lồng đỏ, cân công lý và gông xiềng. Quân là quỷ sứ khoác giáp đen như hiệp sĩ trần gian, Mã Diện bắn cung, Phán Quan cầm sổ sinh tử. Diêm Vương hiện thân làm siêu lính.",
+      silhouette: "Mỗi binh chủng giữ dáng của lính Hạ Giới cùng vai trò trong thời này, khoác chất liệu Âm Phủ: sừng, xương, lửa và hồn ma.",
+      max: {"hp": 1800, "dmg": 69, "def": 58, "spd": 120, "rng": 280, "aps": 1.2},
+      palette: [["Giáp đen sắt rèn", "#4A4550", "#2E2A33"], ["Sắt xích, sắt gông", "#8E8A94", "#5E5A66"], ["Ngói, sơn son điện", "#8A3A2E", "#5E261E"], ["Vàng triều phục", "#D9A441", "#9E7226"], ["Da quỷ sứ (xanh tro)", "#6E7A78", "#4E5856"], ["Xương, sừng", "#F2E7CF", "#CDBB96"], ["Hồn ma", "#E9E2FF", "#B9A8E8"], ["Lửa", "#FF8A2B", "#E2401E"]],
+      units: [{"id": "chain_bailiff", "w": 256, "h": 256, "name": "Chain Bailiff", "vi": "Quỷ Sứ Xích Sắt", "role": "Cận chiến tiền tuyến", "size": "Nhỏ · 128×128", "cost": 200, "s": {"hp": 440, "dmg": 50, "def": 24, "spd": 46, "aps": 1.0, "rng": 34}, "skills": [{"n": "Gông Xiềng · Shackle Blow", "t": "Mỗi đòn thứ 3 bỏ qua phòng thủ của mục tiêu."}], "persona": "Quỷ sứ da xanh tro, mũ trụ đen có sừng, giáp đen, một tay vung chùy gai buộc xích. Màu phe: khăn choàng, đai, tua mũ.", "read": "Bộ animation biped_swing, dựng theo steel_swordsman của Hạ Giới."}, {"id": "horse_face_archer", "w": 256, "h": 256, "name": "Horse-Face Archer", "vi": "Mã Diện Cung Thủ", "role": "Đánh xa", "size": "Nhỏ · 128×128", "cost": 260, "s": {"hp": 230, "dmg": 38, "def": 8, "spd": 50, "aps": 0.8, "rng": 240}, "skills": [{"n": "Tên Lửa Ma · Ghostfire Volley", "t": "Mỗi phát thứ 3 là mũi tên lửa ma, nổ lan 50 quanh mục tiêu."}], "persona": "Đầu ngựa xương, áo giáp lá, cung dài sừng. Màu phe: khăn, vạt áo, quấn cung.", "read": "Bộ animation biped_bow, dựng theo longbowman của Hạ Giới."}, {"id": "bone_steed_knight", "w": 320, "h": 256, "name": "Bone Steed Knight", "vi": "Kỵ Sĩ Ngựa Xương", "role": "Đột kích tốc độ", "size": "Vừa · 160×128", "cost": 360, "s": {"hp": 520, "dmg": 60, "def": 22, "spd": 100, "aps": 0.9, "rng": 44}, "skills": [{"n": "Thương Câu Hồn · Soul Hook Lance", "t": "Đòn đâm đầu tiên gây 220% sát thương, choáng 1 giây và hồi cho kỵ sĩ 30% sát thương đòn đó. Nạp lại sau 3 giây không đánh."}], "persona": "Quỷ sứ giáp đen cưỡi ngựa xương có bờm lửa ma, cầm thương móc. Màu phe: vải khoác ngựa, cờ đuôi nheo, chùm lông mũ.", "read": "Bộ animation cavalry, dựng theo lance_knight của Hạ Giới."}, {"id": "judge_scribe", "w": 256, "h": 256, "name": "Judge Scribe", "vi": "Phán Quan", "role": "Hỗ trợ", "size": "Nhỏ · 128×128", "cost": 300, "s": {"hp": 260, "dmg": 22, "def": 10, "spd": 42, "aps": 0.7, "rng": 150}, "skills": [{"n": "Sổ Sinh Tử · Book of Life and Death", "t": "Mỗi 5 giây hồi 18 máu và gỡ choáng, cháy cho mọi đồng minh trong bán kính 150."}], "persona": "Quan âm phủ mặt đỏ sẫm, mũ cánh chuồn, tay cầm bút lông và sổ sinh tử phát sáng. Màu phe: đai, dải mũ, bìa sổ.", "read": "Bộ animation biped_cast, dựng theo bell_monk của Hạ Giới."}, {"id": "stone_dharmapala", "w": 320, "h": 320, "name": "Stone Dharmapala", "vi": "Hộ Pháp Đá", "role": "Đỡ đòn hạng nặng", "size": "Lớn · 160×160", "cost": 560, "s": {"hp": 1500, "dmg": 52, "def": 50, "spd": 30, "aps": 0.6, "rng": 44}, "skills": [{"n": "Giáp Đá Gai · Spiked Stone", "t": "Phản 30% sát thương cận chiến nhận vào lên kẻ đánh, bỏ qua phòng thủ."}], "persona": "Tượng hộ pháp đá xám sống dậy, mặt dữ, khiên đá chạm mặt quỷ, chày đá. Màu phe: khăn quàng, đai, dải trên khiên.", "read": "Bộ animation biped_shield, dựng theo bulwark_knight của Hạ Giới."}, {"id": "yama_king", "w": 640, "h": 512, "name": "Yama King", "vi": "Diêm Vương Hiện Thân", "role": "Siêu lính Thời 03", "size": "Siêu lính · 320×256", "cost": 2600, "s": {"hp": 4200, "dmg": 150, "def": 46, "spd": 16, "aps": 0.3, "rng": 70}, "skills": [{"n": "Ấn Phán Quyết · Seal of Judgment", "t": "Đòn đánh vào căn cứ gây gấp đôi sát thương."}, {"n": "Hỏa Lệnh · Fire Writ", "t": "Mỗi 3 giây phóng 3 ngọn lửa ma vào tối đa 3 lính địch trong 340 phía trước, mỗi ngọn 36 sát thương."}], "persona": "Diêm Vương khổng lồ mặc long bào đen viền vàng, mũ miện có rèm ngọc, vầng lửa sau đầu, tay cầm ấn phán quyết. Màu phe: dải đai, rèm mũ, cờ lệnh.", "read": "Bộ animation colossus, dựng theo bronze_colossus (Thời 02) của Hạ Giới.", "super": true, "note": "Hồi 55 giây · tối đa 1 trên sân"}],
+      kit: [["Điện Phán Quan", "Nhà. Điện gỗ đen mái cong hai tầng, ngói đỏ sẫm, bậc đá, cân công lý bằng đồng trên nóc, đèn lồng, cột cờ màu phe. Tầng thêm: hành lang gỗ có lan can và đèn lồng. Máu 2.560.", "base_ground"], ["Nỏ Xích", "420 vàng · 34 · 0,7 giây · tầm 520. Nỏ liên hoàn bằng gỗ đen gắn đầu quỷ, bắn nhanh.", "turret_chain_crossbow"], ["Thương Phán Quyết", "620 vàng · 110 · 2,6 giây · tầm 640 · xuyên 3. Nỏ lớn bắn thương có xích, xuyên 3.", "turret_judgment_spear"], ["Máy Ném Vạc Dầu", "820 vàng · 160 · 5 giây · tầm 760 · nổ lan 110. Máy bắn đối trọng ném vạc dầu cháy.", "turret_oil_trebuchet"], ["Xích Phán Quyết", "Kỹ năng thời đại. Mười hai sợi xích sắt từ trời giáng xuống những lính địch đầu hàng: mỗi sợi 340 sát thương và trói (choáng) 1 giây. Hồi 85 giây · tốn 1.000 KN.", null]],
+      walkNote: 'Bước đi và nhịp đánh dùng lại bộ animation của lính Hạ Giới cùng vai trò.',
+      superAnims: [],
+      frames: [["Nhỏ", "128×128", "Chain Bailiff, Horse-Face Archer, Judge Scribe"], ["Vừa", "160×128", "Bone Steed Knight"], ["Lớn", "160×160", "Stone Dharmapala"], ["Siêu lính", "320×256", "Yama King"]]
+    },
+    {
+      id: 'era04', num: '04', name: "Hỏa Ngục", en: "Hellfire", ready: true, art: 'art/era04/',
+      lead: "Thuốc súng xuống Âm Phủ thành lưu huỳnh: biển dung nham, thuyền ma buồm rách, pháo đài đá đen có lỗ châu mai đỏ lửa. Quỷ mặc áo khoác dài, đội mũ ba góc, cầm súng hỏa mai nòng sừng.",
+      silhouette: "Mỗi binh chủng giữ dáng của lính Hạ Giới cùng vai trò trong thời này, khoác chất liệu Âm Phủ: sừng, xương, lửa và hồn ma.",
+      max: {"hp": 3000, "dmg": 130, "def": 83, "spd": 120, "rng": 320, "aps": 1.2},
+      palette: [["Da quỷ (tím tro)", "#7C5E7A", "#5A4258"], ["Áo khoác đen", "#3E3842", "#28232C"], ["Đồng thau súng", "#C9912C", "#8E6420"], ["Gỗ cháy", "#5A4038", "#3C2A24"], ["Lưu huỳnh", "#E8D25A", "#B49A2E"], ["Xương, sừng", "#F2E7CF", "#CDBB96"], ["Lửa, dung nham", "#FF8A2B", "#E2401E"]],
+      units: [{"id": "pitchfork_devil", "w": 256, "h": 256, "name": "Pitchfork Devil", "vi": "Quỷ Chĩa Ba", "role": "Cận chiến tiền tuyến", "size": "Nhỏ · 128×128", "cost": 340, "s": {"hp": 750, "dmg": 84, "def": 36, "spd": 48, "aps": 1.0, "rng": 42}, "skills": [{"n": "Cuồng Nộ · Hellish Fury", "t": "Máu dưới 40% thì đánh nhanh hơn 50%."}], "persona": "Quỷ nhỏ mũ ba góc, áo khoác, đuôi mũi tên, đâm chĩa ba đồng. Màu phe: dải chéo, nơ mũ, cổ tay áo.", "read": "Bộ animation biped_thrust, dựng theo bayonet_infantry của Hạ Giới."}, {"id": "brimstone_musketeer", "w": 256, "h": 256, "name": "Brimstone Musketeer", "vi": "Quỷ Súng Hỏa Mai", "role": "Đánh xa", "size": "Nhỏ · 128×128", "cost": 440, "s": {"hp": 390, "dmg": 105, "def": 12, "spd": 46, "aps": 0.5, "rng": 270}, "skills": [{"n": "Đạn Lưu Huỳnh · Brimstone Shot", "t": "Mỗi phát thứ 3 gây gấp đôi sát thương và làm bỏng 10 sát thương/giây trong 3 giây."}], "persona": "Quỷ cao gầy, súng hỏa mai nòng sừng, túi thuốc lưu huỳnh. Màu phe: khăn cổ, nơ mũ, dây đeo.", "read": "Bộ animation biped_musket, dựng theo musketeer của Hạ Giới."}, {"id": "nightmare_dragoon", "w": 320, "h": 256, "name": "Nightmare Dragoon", "vi": "Kỵ Binh Ngựa Ác Mộng", "role": "Đột kích tốc độ", "size": "Vừa · 160×128", "cost": 600, "s": {"hp": 880, "dmg": 92, "def": 32, "spd": 104, "aps": 0.9, "rng": 120}, "skills": [{"n": "Đạn Ghém · Scattershot", "t": "Mỗi phát thứ 2 nổ lan 60 và hất lùi lính cỡ nhỏ 30."}], "persona": "Quỷ cưỡi ngựa đen bờm lửa, móng lửa, bắn súng ngắn. Màu phe: vải yên, khăn choàng, chùm lông mũ.", "read": "Bộ animation cavalry_gun, dựng theo dragoon của Hạ Giới."}, {"id": "war_drum_demon", "w": 256, "h": 256, "name": "War Drum Demon", "vi": "Quỷ Trống Trận", "role": "Hỗ trợ", "size": "Nhỏ · 128×128", "cost": 500, "s": {"hp": 440, "dmg": 34, "def": 16, "spd": 44, "aps": 0.7, "rng": 140}, "skills": [{"n": "Trống Âm Phủ · Infernal Drums", "t": "Khi xuất hiện và mỗi 6 giây, đồng minh trong bán kính 200 đánh nhanh hơn 30% trong 4 giây."}], "persona": "Quỷ béo đánh trống da trâu khổng lồ đeo trước bụng. Màu phe: dây trống, mặt trống, khăn.", "read": "Bộ animation biped_drum, dựng theo war_drummer của Hạ Giới."}, {"id": "cauldron_ogre", "w": 320, "h": 320, "name": "Cauldron Ogre", "vi": "Quỷ Vác Vạc Dầu", "role": "Đỡ đòn hạng nặng", "size": "Lớn · 160×160", "cost": 950, "s": {"hp": 2550, "dmg": 86, "def": 72, "spd": 30, "aps": 0.6, "rng": 44}, "skills": [{"n": "Hắt Vạc Dầu · Boiling Oil", "t": "Mỗi 7 giây hắt một muôi dầu sôi tới lính địch trong 240 phía trước: 90 sát thương, nổ lan 70."}], "persona": "Quỷ khổng lồ vai u, vác vạc dầu sôi sau lưng, tay cầm muôi sắt to. Màu phe: tạp dề, đai, dải trên vạc.", "read": "Bộ animation biped_swing, dựng theo grenadier của Hạ Giới."}, {"id": "ghost_galleon", "w": 640, "h": 512, "name": "Ghost Galleon", "vi": "Thuyền Ma Hỏa Ngục", "role": "Siêu lính Thời 04", "size": "Siêu lính · 320×256", "cost": 4400, "s": {"hp": 7000, "dmg": 230, "def": 60, "spd": 14, "aps": 0.25, "rng": 330}, "skills": [{"n": "Đạn Nổ Hỏa Ngục · Hellfire Shell", "t": "Mọi phát pháo nổ lan 90."}, {"n": "Pháo Kích Dung Nham · Lava Barrage", "t": "Mỗi 12 giây bắn 4 quả bom dung nham vào lính địch trong 520 phía trước, mỗi quả 120 sát thương, nổ lan 60."}], "persona": "Thuyền buồm rách thân đen nổi trên một mảng dung nham, mũi có đầu lâu, một khẩu đại bác nòng sừng trên boong, hai quỷ thủy thủ. Màu phe: buồm, cờ đuôi nheo, dải mạn.", "read": "Bộ animation bombard, dựng theo great_bombard của Hạ Giới.", "super": true, "note": "Hồi 60 giây · tối đa 1 trên sân"}],
+      kit: [["Pháo Đài Hỏa Ngục", "Nhà. Pháo đài đá đen hình sao, lỗ châu mai đỏ lửa, cổng sắt đầu lâu, cờ màu phe, thùng thuốc súng. Tầng thêm: sàn pháo có lan can sắt. Máu 4.096.", "base_ground"], ["Súng Loạt Hỏa Ngục", "700 vàng · 46 · 0,5 giây · tầm 560. Giàn nhiều nòng sừng trên giá đá, bắn nhanh.", "turret_hellfire_volley_gun"], ["Đại Bác Quỷ", "1.050 vàng · 190 · 3 giây · tầm 700 · xuyên 3. Đại bác đúc hình mặt quỷ há miệng, đạn xuyên 3.", "turret_demon_cannon"], ["Cối Lưu Huỳnh", "1.350 vàng · 250 · 5,5 giây · tầm 840 · nổ lan 130. Cối ngắn nòng như cái vạc, bắn bom dung nham bay cao.", "turret_brimstone_mortar"], ["Pháo Kích Thuyền Ma", "Kỹ năng thời đại. Hạm đội thuyền ma ngoài biển lửa bắn 10 quả bom dung nham thành dải 640 từ lính địch đầu hàng lùi về sau; mỗi quả 250, nổ lan 70, hất lùi 30. Hồi 90 giây · tốn 1.800 KN.", null]],
+      walkNote: 'Bước đi và nhịp đánh dùng lại bộ animation của lính Hạ Giới cùng vai trò.',
+      superAnims: [],
+      frames: [["Nhỏ", "128×128", "Pitchfork Devil, Brimstone Musketeer, War Drum Demon"], ["Vừa", "160×128", "Nightmare Dragoon"], ["Lớn", "160×160", "Cauldron Ogre"], ["Siêu lính", "320×256", "Ghost Galleon"]]
+    },
+    {
+      id: 'era05', num: '05', name: "Lò Luyện Ngục", en: "Soul Foundry", ready: true, art: 'art/era05/',
+      lead: "Âm Phủ thành xưởng luyện hồn: ống khói nhả khói tím, lò cao đỏ rực, bánh răng xương, xích kéo hồn vào lò. Quỷ đội mũ bảo hộ, mặc yếm da, xúc than, bắn súng hơi.",
+      silhouette: "Mỗi binh chủng giữ dáng của lính Hạ Giới cùng vai trò trong thời này, khoác chất liệu Âm Phủ: sừng, xương, lửa và hồn ma.",
+      max: {"hp": 4900, "dmg": 200, "def": 140, "spd": 130, "rng": 350, "aps": 1.2},
+      palette: [["Sắt đen, gang", "#4E4A52", "#323036"], ["Đồng thau, ống hơi", "#C9912C", "#8E6420"], ["Da thuộc yếm", "#7A5A44", "#54402E"], ["Da quỷ (nâu tro)", "#7A6A62", "#564A44"], ["Than hồng, lò", "#FF8A2B", "#E2401E"], ["Hơi hồn", "#E9E2FF", "#B9A8E8"], ["Xương", "#F2E7CF", "#CDBB96"]],
+      units: [{"id": "coal_shoveler", "w": 256, "h": 256, "name": "Coal Shoveler", "vi": "Quỷ Xúc Than", "role": "Cận chiến tiền tuyến", "size": "Nhỏ · 128×128", "cost": 560, "s": {"hp": 1240, "dmg": 138, "def": 58, "spd": 46, "aps": 1.0, "rng": 42}, "skills": [{"n": "Đào Hầm · Dig In", "t": "Đứng yên 1,5 giây thì nhận ít hơn 25% sát thương."}], "persona": "Quỷ thấp đậm, mũ bảo hộ có đèn, yếm da, xẻng than đỏ. Màu phe: khăn cổ, băng tay, dải mũ.", "read": "Bộ animation biped_swing, dựng theo sapper của Hạ Giới."}, {"id": "steam_gunner", "w": 256, "h": 256, "name": "Steam Gunner", "vi": "Quỷ Súng Hơi", "role": "Đánh xa", "size": "Nhỏ · 128×128", "cost": 720, "s": {"hp": 640, "dmg": 172, "def": 20, "spd": 46, "aps": 0.55, "rng": 300}, "skills": [{"n": "Đạn Xuyên Hơi · Steam Bore", "t": "Mỗi phát thứ 3 xuyên thêm 2 mục tiêu phía sau."}], "persona": "Quỷ gầy đeo kính bảo hộ, súng trường có bình hơi đồng. Màu phe: khăn, dây đeo, vạt áo.", "read": "Bộ animation biped_musket, dựng theo rifleman của Hạ Giới."}, {"id": "iron_horse_rider", "w": 320, "h": 256, "name": "Iron Horse Rider", "vi": "Kỵ Sĩ Ngựa Sắt", "role": "Đột kích tốc độ", "size": "Vừa · 160×128", "cost": 980, "s": {"hp": 1460, "dmg": 150, "def": 52, "spd": 108, "aps": 0.9, "rng": 46}, "skills": [{"n": "Xung Hơi Lò · Furnace Ram", "t": "Đòn đầu tiên gấp đôi sát thương, hất lùi lính tới cỡ vừa 50 và làm bỏng 12 sát thương/giây trong 3 giây. Nạp lại sau 3 giây không đánh."}], "persona": "Quỷ cưỡi ngựa sắt có lò than trong ngực, ống khói sau lưng. Màu phe: vải yên, khăn, cờ nhỏ.", "read": "Bộ animation cavalry, dựng theo steam_rider của Hạ Giới."}, {"id": "furnace_tinker", "w": 256, "h": 256, "name": "Furnace Tinker", "vi": "Quỷ Thợ Lò", "role": "Hỗ trợ", "size": "Nhỏ · 128×128", "cost": 820, "s": {"hp": 720, "dmg": 56, "def": 26, "spd": 44, "aps": 0.7, "rng": 150}, "skills": [{"n": "Vá Lò · Patch Up", "t": "Khi xuất hiện và mỗi 5 giây, đồng minh yếu nhất trong bán kính 220 hồi 35 máu mỗi giây trong 4 giây."}], "persona": "Quỷ đeo kính hàn, túi đồ nghề, súng hơi ngắn, cờ lê to. Màu phe: băng tay, khăn, túi.", "read": "Bộ animation biped_musket, dựng theo field_medic của Hạ Giới."}, {"id": "boiler_brute", "w": 320, "h": 320, "name": "Boiler Brute", "vi": "Quỷ Giáp Nồi Hơi", "role": "Đỡ đòn hạng nặng", "size": "Lớn · 160×160", "cost": 1580, "s": {"hp": 4200, "dmg": 140, "def": 118, "spd": 30, "aps": 0.6, "rng": 46}, "skills": [{"n": "Giáp Tán Đinh · Riveted Boiler", "t": "Mỗi đòn trúng mất 30 sát thương, còn ít nhất 1."}], "persona": "Quỷ khổng lồ trong bộ giáp nồi hơi tán đinh, mũ có ống khói, búa piston. Màu phe: dải ngang trên giáp, đai.", "read": "Bộ animation biped_thrust, dựng theo steam_armor của Hạ Giới."}, {"id": "walking_furnace", "w": 640, "h": 512, "name": "Walking Furnace", "vi": "Lò Luyện Biết Đi", "role": "Siêu lính Thời 05", "size": "Siêu lính · 320×256", "cost": 7200, "s": {"hp": 11500, "dmg": 340, "def": 96, "spd": 16, "aps": 0.3, "rng": 300}, "skills": [{"n": "Vỏ Gang · Cast Hull", "t": "Mỗi đòn trúng mất 45 sát thương, còn ít nhất 1."}, {"n": "Xả Lò · Furnace Vent", "t": "Mỗi 6 giây, khi có địch trong 170 phía trước, phun hơi lò: 90 sát thương và bỏng 20 sát thương/giây trong 3 giây."}], "persona": "Lò luyện khổng lồ trên bánh xích, cửa lò đỏ rực, ống khói nhả khói tím, một nòng pháo, quỷ thợ lò đứng trên. Màu phe: cờ, dải trên thân.", "read": "Bộ animation ironclad, dựng theo land_ironclad của Hạ Giới.", "super": true, "note": "Hồi 65 giây · tối đa 1 trên sân"}],
+      kit: [["Lò Luyện Hồn", "Nhà. Xưởng gạch đen mái răng cưa, ống khói cao nhả khói tím, cửa lò đỏ, bánh răng xương trên tường, cờ màu phe. Tầng thêm: sàn thép có lan can và đường ống. Máu 6.554.", "base_ground"], ["Súng Quay Xích", "1.150 vàng · 44 · 0,25 giây · tầm 600. Súng quay tay nhiều nòng, băng đạn xích.", "turret_chain_gatling"], ["Vòi Phun Lửa Lò", "1.500 vàng · 150/giây, nóng dần +25%/giây, tối đa +100% · tầm 420. Bình lửa đồng có vòi phun lửa cam.", "turret_furnace_flamer"], ["Lựu Pháo Lò", "1.900 vàng · 360 · 5 giây · tầm 920 · nổ lan 140. Lựu pháo nòng dài, khói tím.", "turret_furnace_howitzer"], ["Bẫy Xích Hồn", "Kỹ năng thời đại. 8 bẫy xích rơi thành dải 600 từ lính địch đầu hàng; lính địch giẫm lên thì bẫy sập: 520 sát thương, nổ lan 80, hất lùi 40. Bẫy không ai giẫm tắt sau 45 giây. Hồi 95 giây · tốn 3.000 KN.", null]],
+      walkNote: 'Bước đi và nhịp đánh dùng lại bộ animation của lính Hạ Giới cùng vai trò.',
+      superAnims: [],
+      frames: [["Nhỏ", "128×128", "Coal Shoveler, Steam Gunner, Furnace Tinker"], ["Vừa", "160×128", "Iron Horse Rider"], ["Lớn", "160×160", "Boiler Brute"], ["Siêu lính", "320×256", "Walking Furnace"]]
+    },
+    {
+      id: 'era06', num: '06', name: "Ngục Thép", en: "Iron Prison", ready: true, art: 'art/era06/',
+      lead: "Âm Phủ thành nhà ngục thép khổng lồ: tháp canh, đèn pha, dây thép gai, khói lưu huỳnh. Quỷ mặc quân phục, đội mũ sắt có lỗ cho sừng, lái xe và xe tăng gắn sừng, trực thăng cánh dơi.",
+      silhouette: "Mỗi binh chủng giữ dáng của lính Hạ Giới cùng vai trò trong thời này, khoác chất liệu Âm Phủ: sừng, xương, lửa và hồn ma.",
+      max: {"hp": 8000, "dmg": 350, "def": 220, "spd": 130, "rng": 340, "aps": 2.4},
+      palette: [["Thép quân dụng (ô liu tro)", "#5E5E50", "#40403A"], ["Thép đen", "#45424A", "#2C2A30"], ["Da quỷ (tím xám)", "#76687C", "#54485A"], ["Vải quân phục", "#6A6458", "#4A463E"], ["Sừng, xương", "#F2E7CF", "#CDBB96"], ["Đèn, lửa nòng", "#FF8A2B", "#E2401E"], ["Hồn ma", "#E9E2FF", "#B9A8E8"]],
+      units: [{"id": "riot_demon", "w": 256, "h": 256, "name": "Riot Demon", "vi": "Quỷ Khiên Chống Bạo", "role": "Cận chiến tiền tuyến", "size": "Nhỏ · 128×128", "cost": 920, "s": {"hp": 2050, "dmg": 228, "def": 96, "spd": 46, "aps": 1.0, "rng": 44}, "skills": [{"n": "Lựu Đạn Lưu Huỳnh · Brimstone Flash", "t": "Mỗi đòn thứ 4 ném lựu đạn nổ lan 70, làm choáng 1 giây."}], "persona": "Quỷ đội mũ sắt có lỗ sừng, khiên chống bạo trong suốt màu khói, dùi cui sắt. Màu phe: băng tay, dải trên khiên, khăn.", "read": "Bộ animation biped_shield, dựng theo shield_trooper của Hạ Giới."}, {"id": "hellfire_gunner", "w": 256, "h": 256, "name": "Hellfire Gunner", "vi": "Quỷ Súng Máy", "role": "Đánh xa", "size": "Nhỏ · 128×128", "cost": 1180, "s": {"hp": 1060, "dmg": 74, "def": 33, "spd": 44, "aps": 2.0, "rng": 290}, "skills": [{"n": "Hỏa Lực Áp Chế · Suppressive Fire", "t": "Mỗi phát làm mục tiêu đánh chậm 25% trong 1,5 giây."}], "persona": "Quỷ to vai, súng máy nòng xoắn có băng đạn. Màu phe: khăn, đai, mũ.", "read": "Bộ animation biped_musket, dựng theo machine_gunner của Hạ Giới."}, {"id": "horned_buggy", "w": 320, "h": 256, "name": "Horned Buggy", "vi": "Xe Sừng", "role": "Đột kích tốc độ", "size": "Vừa · 160×128", "cost": 1620, "s": {"hp": 2400, "dmg": 150, "def": 86, "spd": 112, "aps": 1.4, "rng": 130}, "skills": [{"n": "Lướt Bắn · Strafing Run", "t": "Phát đầu tiên gấp đôi sát thương và xuyên thêm 2 mục tiêu. Nạp lại sau 3 giây không bắn."}], "persona": "Xe việt dã thân đen, cản trước là cặp sừng trâu, quỷ lái và quỷ bắn súng máy trên nóc. Màu phe: cờ, dải trên thân.", "read": "Bộ animation jeep, dựng theo scout_jeep của Hạ Giới."}, {"id": "signal_imp", "w": 256, "h": 256, "name": "Signal Imp", "vi": "Quỷ Liên Lạc", "role": "Hỗ trợ", "size": "Nhỏ · 128×128", "cost": 1350, "s": {"hp": 1190, "dmg": 92, "def": 43, "spd": 44, "aps": 0.7, "rng": 220}, "skills": [{"n": "Gọi Pháo · Call Hellfire", "t": "Mỗi 9 giây đánh dấu nhóm địch đông nhất trong 560 phía trước và gọi 3 quả pháo, mỗi quả 120 sát thương, nổ lan 70."}], "persona": "Quỷ nhỏ đeo máy bộ đàm có ăng-ten sừng, súng ngắn. Màu phe: khăn, băng tay, dải trên máy.", "read": "Bộ animation biped_musket, dựng theo radio_operator của Hạ Giới."}, {"id": "horned_tank", "w": 320, "h": 320, "name": "Horned Tank", "vi": "Xe Tăng Sừng", "role": "Đỡ đòn hạng nặng", "size": "Lớn · 160×160", "cost": 2620, "s": {"hp": 6900, "dmg": 300, "def": 190, "spd": 30, "aps": 0.45, "rng": 150}, "skills": [{"n": "Khói Lưu Huỳnh · Sulfur Smoke", "t": "Máu dưới 70% thì phóng khói: nó và đồng minh trong 180 nhận ít hơn 40% sát thương từ đạn trong 5 giây. Hồi 15 giây."}], "persona": "Xe tăng thép đen, tháp pháo có hai sừng cong, mắt đèn đỏ cam. Màu phe: dải trên tháp, cờ.", "read": "Bộ animation tank, dựng theo battle_tank của Hạ Giới."}, {"id": "bat_gunship", "w": 640, "h": 512, "name": "Bat Gunship", "vi": "Trực Thăng Cánh Dơi", "role": "Siêu lính Thời 06", "size": "Siêu lính · 320×256", "cost": 11800, "s": {"hp": 18800, "dmg": 260, "def": 150, "spd": 34, "aps": 0.6, "rng": 330}, "skills": [{"n": "Bay Lượn · Hover", "t": "Bay trên đầu trận: mọi đòn không phải đạn bay mất 50% sát thương, không bị hất lùi."}, {"n": "Loạt Rốc-két · Rocket Salvo", "t": "Mỗi 7 giây bắn 4 rốc-két vào lính địch trong 380 phía trước, mỗi phát 170 sát thương, nổ lan 50."}], "persona": "Trực thăng thân đen, cánh quạt như cánh dơi, mũi có mặt quỷ, giàn rốc-két. Màu phe: dải trên đuôi, cờ nhỏ.", "read": "Bộ animation gunship, dựng theo gunship của Hạ Giới.", "super": true, "note": "Hồi 70 giây · tối đa 1 trên sân"}],
+      kit: [["Ngục Thép Sừng", "Nhà. Khối bê tông thép đen, cổng ngục song sắt, tháp canh có đèn pha, dây thép gai, cặp sừng thép trên nóc, cờ màu phe. Tầng thêm: sàn bê tông có bao cát. Máu 10.486.", "base_ground"], ["Pháo Tự Động Sừng", "1.900 vàng · 80 · 0,3 giây · tầm 650. Pháo tự động nòng đôi, xuyên 2.", "turret_horned_autocannon"], ["Giàn Rốc-két Lưu Huỳnh", "2.500 vàng · 4 × 150 · 4,5 giây · tầm 820 · nổ lan 55. Giàn 4 rốc-két đầu sừng.", "turret_sulfur_rocket_rack"], ["Tên Lửa Đoạt Hồn", "3.100 vàng · 640 · 6 giây · tầm 1.000. Bệ phóng tên lửa có mắt quỷ dẫn đường, xuyên giáp.", "turret_soul_seeker"], ["Đổ Bộ Quỷ Dơi", "Kỹ năng thời đại. Một máy bay vận tải thả 6 Quỷ Súng Máy bằng dù sau tuyến đầu quân mình. Hồi 100 giây · tốn 4.800 KN.", null]],
+      walkNote: 'Bước đi và nhịp đánh dùng lại bộ animation của lính Hạ Giới cùng vai trò.',
+      superAnims: [],
+      frames: [["Nhỏ", "128×128", "Riot Demon, Hellfire Gunner, Signal Imp"], ["Vừa", "160×128", "Horned Buggy"], ["Lớn", "160×160", "Horned Tank"], ["Siêu lính", "320×256", "Bat Gunship"]]
+    },
+    {
+      id: 'era07', num: '07', name: "Vực Hư Không", en: "Void Abyss", ready: true, art: 'art/era07/',
+      lead: "Âm Phủ chạm tới hư không: tháp đá đen lơ lửng quanh một hố đen, đường vân năng lượng tím đen, mảnh vỡ trôi ngược lên trời. Quỷ khoác giáp năng lượng đen bóng có vân tím, mắt trắng lạnh.",
+      silhouette: "Mỗi binh chủng giữ dáng của lính Hạ Giới cùng vai trò trong thời này, khoác chất liệu Âm Phủ: sừng, xương, lửa và hồn ma.",
+      max: {"hp": 13000, "dmg": 550, "def": 350, "spd": 150, "rng": 370, "aps": 1.4},
+      palette: [["Giáp hư không (đen tím)", "#3A3046", "#241E2C"], ["Kim loại xám lạnh", "#7E7A88", "#56525E"], ["Vân năng lượng hư không", "#9A6CF0", "#5E3CB0"], ["Lõi sáng", "#F2ECFF", "#C9B8F5"], ["Sừng, xương", "#F2E7CF", "#CDBB96"], ["Lửa", "#FF8A2B", "#E2401E"]],
+      units: [{"id": "void_fiend", "w": 256, "h": 256, "name": "Void Fiend", "vi": "Quỷ Hư Không", "role": "Cận chiến tiền tuyến", "size": "Nhỏ · 128×128", "cost": 1480, "s": {"hp": 3300, "dmg": 365, "def": 150, "spd": 50, "aps": 1.0, "rng": 46}, "skills": [{"n": "Màn Hư Không · Void Veil", "t": "Khiên 400 máu, đầy ngay khi xuất hiện; không bị trúng đòn 3 giây thì nạp lại đầy."}], "persona": "Quỷ giáp đen bóng vân tím, sừng phát sáng, lưỡi kiếm năng lượng tím. Màu phe: dải trên vai, đai, vạch trên sừng.", "read": "Bộ animation biped_swing, dựng theo plasma_droid của Hạ Giới."}, {"id": "void_gunner", "w": 256, "h": 256, "name": "Void Gunner", "vi": "Quỷ Súng Hư Không", "role": "Đánh xa", "size": "Nhỏ · 128×128", "cost": 1880, "s": {"hp": 1700, "dmg": 200, "def": 52, "spd": 46, "aps": 1.2, "rng": 320}, "skills": [{"n": "Khóa Hồn · Soul Lock", "t": "Mỗi phát thứ 3 khóa mục tiêu: nó nhận thêm 20% sát thương từ mọi nguồn trong 4 giây."}], "persona": "Quỷ cao giáp nhẹ, súng dài có lõi tím, mắt kính một tròng. Màu phe: khăn, đai, ống tay.", "read": "Bộ animation biped_musket, dựng theo laser_trooper của Hạ Giới."}, {"id": "flame_wing_bike", "w": 320, "h": 256, "name": "Flame-Wing Bike", "vi": "Mô Tô Cánh Lửa", "role": "Đột kích tốc độ", "size": "Vừa · 160×128", "cost": 2600, "s": {"hp": 3850, "dmg": 250, "def": 140, "spd": 125, "aps": 1.1, "rng": 50}, "skills": [{"n": "Xung Hư Không · Void Pulse", "t": "Đòn đầu tiên gây 180% sát thương và làm kỹ năng của mục tiêu ngừng 3 giây. Nạp lại sau 3 giây không đánh."}], "persona": "Mô tô bay thân đen, hai cánh lửa tím hai bên, quỷ lái cúi rạp. Màu phe: dải trên thân, khăn bay.", "read": "Bộ animation hoverbike, dựng theo hover_bike của Hạ Giới."}, {"id": "eye_drone", "w": 256, "h": 256, "name": "Eye Drone", "vi": "Drone Mắt Quỷ", "role": "Hỗ trợ", "size": "Nhỏ · 128×128", "cost": 2150, "s": {"hp": 1900, "dmg": 90, "def": 70, "spd": 48, "aps": 0.8, "rng": 240}, "skills": [{"n": "Ánh Mắt Hồi Sinh · Mending Gaze", "t": "Khi xuất hiện và mỗi 6 giây, đồng minh bị thương trong bán kính 200 hồi 30 máu mỗi giây trong 3 giây."}], "persona": "Quả cầu kim loại có một con mắt quỷ lớn, bốn cánh dơi kim loại, tia sửa chữa tím. Màu phe: vòng quanh mắt, dải trên cánh.", "read": "Bộ animation drone, dựng theo repair_drone của Hạ Giới."}, {"id": "horned_mech", "w": 320, "h": 320, "name": "Horned Mech", "vi": "Mech Sừng", "role": "Đỡ đòn hạng nặng", "size": "Lớn · 160×160", "cost": 4200, "s": {"hp": 11000, "dmg": 470, "def": 300, "spd": 30, "aps": 0.45, "rng": 160}, "skills": [{"n": "Giáp Phản Hồn · Soul Deflector", "t": "Đạn của lính trúng nó dội lại 30% cho kẻ bắn, bỏ qua phòng thủ."}], "persona": "Robot hai chân khổng lồ, buồng lái là đầu quỷ sừng cong, pháo plasma trên vai. Màu phe: dải trên giáp vai, cờ.", "read": "Bộ animation mech, dựng theo mech_walker của Hạ Giới."}, {"id": "void_titan", "w": 640, "h": 512, "name": "Void Titan", "vi": "Ma Thần Hư Không", "role": "Siêu lính Thời 07", "size": "Siêu lính · 320×256", "cost": 18800, "s": {"hp": 30000, "dmg": 420, "def": 240, "spd": 20, "aps": 0.5, "rng": 340}, "skills": [{"n": "Khiên Hư Không · Void Shield", "t": "Khiên 2.400 máu, đầy ngay khi xuất hiện; không bị trúng đòn 5 giây thì nạp lại đầy."}, {"n": "Tia Hủy Diệt · Annihilation Ray", "t": "Mỗi 8 giây, khi có địch trong 520 phía trước, bắn tia gây 380 sát thương cho mọi lính địch trên đường."}], "persona": "Quỷ thần khổng lồ giáp đen, vầng hố đen sau lưng, hai sừng như lưỡi liềm, lõi tím giữa ngực. Màu phe: dải đai, khăn choàng.", "read": "Bộ animation titan, dựng theo quantum_titan của Hạ Giới.", "super": true, "note": "Hồi 75 giây · tối đa 1 trên sân"}],
+      kit: [["Tháp Hư Không", "Nhà. Tháp đá đen nhọn có vân tím, lõi tím lơ lửng trên đỉnh, mảnh đá trôi quanh, cổng hình con mắt, cờ màu phe. Tầng thêm: sàn kim loại đen có vân tím. Máu 16.777.", "base_ground"], ["Tia Hư Không", "3.000 vàng · 260/giây, nóng dần +30%/giây, tối đa +120% · tầm 560. Tháp có thấu kính tím bắn tia nóng dần.", "turret_void_ray"], ["Cuộn Hư Không", "4.000 vàng · 320 · 2,5 giây · tầm 640. Cột sừng xoắn phóng sét tím nhảy 3 lần.", "turret_void_coil"], ["Súng Ray Hư Không", "5.000 vàng · 900 · 6 giây · tầm 1.100. Súng ray dài nòng đôi, xuyên 5, bỏ qua giáp.", "turret_void_rail"], ["Hố Đen Vực Thẳm", "Kỹ năng thời đại. Một hố đen mở ra trên lính địch đi đầu rồi trôi về phía nhà địch dài 640 trong 5,5 giây, nghiền mọi lính địch trong bán kính 90 (2.400 sát thương/giây). Hồi 110 giây · tốn 7.600 KN.", null]],
+      walkNote: 'Bước đi và nhịp đánh dùng lại bộ animation của lính Hạ Giới cùng vai trò.',
+      superAnims: [],
+      frames: [["Nhỏ", "128×128", "Void Fiend, Void Gunner, Eye Drone"], ["Vừa", "160×128", "Flame-Wing Bike"], ["Lớn", "160×160", "Horned Mech"], ["Siêu lính", "320×256", "Void Titan"]]
+    }
+  ];
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var GROUND = 544, LEFT = 90, GAP = 20;
+  var side = 'player';
+  var slots = [];
+  var cache = {};
+  var renderToken = 0;
+  var nf = function (v) { return v.toLocaleString('vi-VN'); };
+  var LABELS = [
+    ['hp', 'Máu', function (v) { return nf(v); }],
+    ['dmg', 'Sát thương', function (v) { return nf(v); }],
+    ['def', 'Phòng thủ', function (v) { return nf(v); }],
+    ['spd', 'Tốc chạy', function (v) { return nf(v) + ' px/s'; }],
+    ['aps', 'Tốc đánh', function (v) { return nf(v) + ' đòn/s'; }],
+    ['rng', 'Tầm đánh', function (v) { return nf(v) + ' px'; }]
+  ];
+  function $(id) { return document.getElementById(id); }
+  function mk(tag, attrs, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text) e.textContent = text;
+    return e;
+  }
+  function getSvg(path) {
+    if (!cache[path]) {
+      cache[path] = fetch(path).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      }).then(function (t) {
+        var root = new DOMParser().parseFromString(t, 'image/svg+xml').documentElement;
+        if (!root || root.nodeName.toLowerCase() !== 'svg') throw new Error('Not an SVG');
+        return root;
+      });
+    }
+    return cache[path];
+  }
+
+  function renderTabs(current) {
+    var nav = $('era-tabs');
+    nav.innerHTML = '';
+    ERAS.forEach(function (e) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'era-tab';
+      b.innerHTML = '<span class="n">THỜI ' + e.num + '</span><span class="t">' + e.name + '</span>' + (e.ready ? '' : '<span class="soon">Chưa thiết kế</span>');
+      if (!e.ready) b.disabled = true;
+      b.setAttribute('aria-current', String(e.id === current.id));
+      b.addEventListener('click', function () { location.hash = e.id; });
+      nav.appendChild(b);
+    });
+  }
+
+  function renderLineup(era, token) {
+    var svg = $('lineup');
+    var width = LEFT + era.units.reduce(function (a, u) { return a + u.w + GAP; }, 0);
+    svg.setAttribute('viewBox', '0 0 ' + width + ' 600');
+    svg.innerHTML = '';
+    svg.appendChild(mk('rect', { x: 0, y: GROUND, width: width, height: 56, fill: 'var(--ground)' }));
+    svg.appendChild(mk('rect', { x: 0, y: GROUND, width: width, height: 8, fill: 'var(--ground-top)' }));
+    [64, 128, 192, 256].forEach(function (h) {
+      var y = GROUND - h * 2;
+      svg.appendChild(mk('line', { x1: 70, x2: width, y1: y, y2: y, 'class': 'ruler-line' }));
+      svg.appendChild(mk('text', { x: 8, y: y + 8, 'class': 'ruler-label' }, h + ' px'));
+    });
+    slots = [];
+    var x = LEFT;
+    era.units.forEach(function (u) {
+      var y = 560 - u.h;
+      var g = mk('g', { transform: 'translate(' + x + ',' + y + ')' });
+      var img = mk('image', { width: u.w, height: u.h, href: era.art + u.id + '.svg' });
+      g.appendChild(img);
+      svg.appendChild(g);
+      svg.appendChild(mk('text', { x: x + u.w / 2, y: 584, 'text-anchor': 'middle', 'class': 'lineup-name' }, u.name));
+      var slot = { u: u, g: g, x: x, y: y };
+      slots.push(slot);
+      getSvg(era.art + u.id + '.svg').then(function (root) {
+        if (token !== renderToken) return;
+        var inner = document.importNode(root, true);
+        inner.setAttribute('width', u.w); inner.setAttribute('height', u.h);
+        g.replaceChild(inner, img);
+      }).catch(function () {});
+      x += u.w + GAP;
+    });
+  }
+
+  function renderPlates(era, token) {
+    var plates = $('plates');
+    plates.innerHTML = '';
+    era.units.forEach(function (u) {
+      var el = document.createElement('article');
+      el.className = 'plate' + (u.super ? ' super' : '');
+      var stats = LABELS.map(function (l) {
+        var v = u.s[l[0]], cap = era.max[l[0]], pct = Math.min(v / cap, 1) * 100, over = v > cap;
+        return '<dt>' + l[1] + '</dt><dd class="bar-cell"><div class="bar' + (over ? ' over' : '') + '"><span style="width:' + pct + '%"></span></div></dd><dd>' + l[2](v) + '</dd>';
+      }).join('');
+      var skills = u.skills.map(function (s) {
+        return '<div class="skill"><span class="k">' + (u.super ? 'Kỹ năng siêu lính' : 'Kỹ năng đặc trưng') + '</span><strong>' + s.n + '</strong><p>' + s.t + '</p></div>';
+      }).join('');
+      el.innerHTML =
+        '<div class="art-box"><img src="' + era.art + u.id + '.svg" alt="Concept ' + u.name + '"></div>' +
+        '<div class="plate-body"><div class="col">' +
+          '<div class="title-row"><span class="name">' + u.name + '</span><span class="vi">' + u.vi + '</span></div>' +
+          '<div class="tags"><span class="tag">' + u.role + '</span><span class="tag">' + u.size + '</span>' +
+            '<span class="tag cost">' + nf(u.cost) + ' Battle Gold</span>' + (u.note ? '<span class="tag">' + u.note + '</span>' : '') + '</div>' +
+          '<dl class="stats">' + stats + '</dl></div>' +
+          '<div class="col">' + skills +
+          '<div class="notes"><div><b>Tính cách</b><p>' + u.persona + '</p></div><div><b>Nhận diện silhouette</b><p>' + u.read + '</p></div></div></div>' +
+        '</div>';
+      plates.appendChild(el);
+      var box = el.querySelector('.art-box');
+      getSvg(era.art + u.id + '.svg').then(function (root) {
+        if (token !== renderToken) return;
+        var card = document.importNode(root, true);
+        card.removeAttribute('width'); card.removeAttribute('height');
+        card.setAttribute('role', 'img'); card.setAttribute('aria-label', 'Concept ' + u.name);
+        box.replaceChild(card, box.firstElementChild);
+      }).catch(function () {});
+    });
+  }
+
+  function renderEra(era) {
+    renderToken += 1;
+    var token = renderToken;
+    renderTabs(era);
+    $('era-eyebrow').textContent = 'Thời ' + era.num + ' / 07';
+    $('era-title').innerHTML = era.name + '<small>' + era.en + '</small>';
+    $('era-lead').textContent = era.lead;
+    $('era-silhouette').textContent = era.silhouette;
+    $('palette').innerHTML = era.palette.concat(TEAM_SWATCHES).map(function (p) {
+      return '<div class="swatch"><div class="chip"><span style="background:' + p[1] + '"></span><span style="background:' + p[2] + '"></span></div>' +
+        '<span>' + p[0] + '</span><code>' + p[1] + ' · ' + p[2] + '</code></div>';
+    }).join('');
+    $('kit').innerHTML = era.kit.map(function (k) {
+      var art = k[2] ? '<div class="kit-art"><img src="' + era.art + k[2] + '.svg" alt="Concept ' + k[0] + '"></div>' : '';
+      return '<div class="rule kit-card">' + art + '<h3>' + k[0] + '</h3><p>' + k[1] + '</p></div>';
+    }).join('');
+    var rows = BASE_ANIMS.map(function (a) { return a[4] ? a : [a[0], a[1], a[2], a[3], era.walkNote]; });
+    $('anim-rows').innerHTML = rows.map(function (a) {
+      return '<tr><td>' + a[0] + '</td><td class="num">' + a[1] + '</td><td class="num">' + a[2] + '</td><td>' + a[3] + '</td><td>' + a[4] + '</td></tr>';
+    }).join('') + era.superAnims.map(function (a) {
+      return '<tr class="super-row"><td>' + a[0] + '</td><td class="num">' + a[1] + '</td><td class="num">' + a[2] + '</td><td>' + a[3] + '</td><td>' + a[4] + '</td></tr>';
+    }).join('');
+    $('frame-rows').innerHTML = era.frames.map(function (f) {
+      return '<tr><td>' + f[0] + '</td><td class="num">' + f[1] + '</td><td>' + f[2] + '</td></tr>';
+    }).join('');
+    renderLineup(era, token);
+    renderPlates(era, token);
+    applySide();
+  }
+
+  function applySide() {
+    var c = SIDES[side];
+    document.documentElement.style.setProperty('--team', c.team);
+    document.documentElement.style.setProperty('--team-dark', c.dark);
+    document.body.classList.toggle('side-enemy', side === 'enemy');
+    $('side-player').setAttribute('aria-pressed', String(side === 'player'));
+    $('side-enemy').setAttribute('aria-pressed', String(side === 'enemy'));
+    slots.forEach(function (s) {
+      s.g.setAttribute('transform', side === 'enemy'
+        ? 'translate(' + (s.x + s.u.w) + ',' + s.y + ') scale(-1,1)'
+        : 'translate(' + s.x + ',' + s.y + ')');
+    });
+  }
+
+  function eraFromHash() {
+    var id = (location.hash || '').replace('#', '');
+    var found = ERAS.filter(function (e) { return e.id === id && e.ready; })[0];
+    return found || ERAS[0];
+  }
+
+  $('side-player').addEventListener('click', function () { side = 'player'; applySide(); });
+  $('side-enemy').addEventListener('click', function () { side = 'enemy'; applySide(); });
+  window.addEventListener('hashchange', function () { renderEra(eraFromHash()); });
+  renderEra(eraFromHash());
+})();
+</script>

@@ -57,6 +57,10 @@ class SkillSystem {
   /// when an artillery call picks its spot.
   static const double _groupReach = 1.5;
 
+  /// A soul drain shows a wisp flying back to the attacker only when it
+  /// heals at least this much, so small heals do not fill the screen.
+  static const int _drainMoteMin = 3;
+
   /// Counts the attack [unit] starts now and returns what its strike skills
   /// add to it. Blows at a base are plain (they neither count towards an
   /// every-Nth skill nor spend an opening strike), except for a siege
@@ -75,9 +79,10 @@ class SkillSystem {
   }
 
   /// A strike hit [victim] for [taken] HP: stun, burn, suppression, target
-  /// lock, EMP and knockback for a unit still standing, then thorns hitting
-  /// a melee attacker back, or a deflector sending part of a shot back to
-  /// its shooter.
+  /// lock, EMP and knockback for a unit still standing; soul drain healing
+  /// the attacker by a share of [taken]; then thorns hitting a melee
+  /// attacker back, or a deflector sending part of a shot back to its
+  /// shooter.
   void applyHit(Strike strike, UnitComponent victim, int taken) {
     if (strike.hasEffects && victim.isAlive) {
       victim.status
@@ -93,6 +98,13 @@ class SkillSystem {
     }
     final attacker = strike.attacker;
     if (taken <= 0 || attacker == null || !attacker.isAlive) return;
+    final drain = math.max(strike.lifesteal, attacker.status.drainShare);
+    if (drain > 0) {
+      final healed = attacker.heal((taken * drain).round());
+      if (healed >= _drainMoteMin) {
+        spawn(SoulDrainEffect(from: Vector2(victim.x, victim.aimY), to: Vector2(attacker.x, attacker.aimY)));
+      }
+    }
     final reflect = strike.ranged
         ? (victim.status.jammed ? 0.0 : victim.skills.rangedReflect)
         : victim.skills.thornsReflect;
@@ -206,6 +218,7 @@ class SkillSystem {
       case SkillKind.plating:
       case SkillKind.airborne:
       case SkillKind.deflect:
+      case SkillKind.reassemble:
         break;
     }
   }
@@ -218,6 +231,7 @@ class SkillSystem {
       PulseEffect.damageBuff => GamePalette.amber,
       PulseEffect.rally => GamePalette.ember,
       PulseEffect.regen => GamePalette.heal,
+      PulseEffect.drain => GamePalette.soul,
     };
     switch (skill.target) {
       case PulseTarget.all:
@@ -261,6 +275,9 @@ class SkillSystem {
         // Nothing to mend on a unit at full HP.
         if (ally.hp >= ally.stats.maxHp) return false;
         ally.status.regen(skill.amount, skill.duration);
+        return true;
+      case PulseEffect.drain:
+        ally.status.drain(skill.amount, skill.duration);
         return true;
     }
   }

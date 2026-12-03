@@ -441,11 +441,14 @@ class _RealmPanel extends StatelessWidget {
     final scale = context.uiScale;
     final open = catalog.canPlay(realm);
     final eras = catalog.erasOf(realm);
+    final ready = eras.takeWhile((era) => era.designed).length;
     final status = !open
         ? AppStrings.comingSoon
-        : mode == StageMode.match
-        ? AppStrings.matchSpan(eras.first.order, eras.last.order)
-        : AppStrings.trialCount(catalog.trialsOf(realm).length);
+        : mode == StageMode.trial
+        ? AppStrings.trialCount(catalog.trialsOf(realm).length)
+        : ready < eras.length
+        ? AppStrings.matchPartial(ready, eras.length)
+        : AppStrings.matchSpan(eras.first.order, eras.last.order);
     return GamePanel(
       child: Column(
         mainAxisSize: MainAxisSize.min,

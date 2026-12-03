@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="166 84">
+  <title>Skull Spitter (Đầu Lâu Phun Lửa) – turret – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (basalt pillar) + arm (horned skull that recoils when it spits). Muzzle = the open jaw (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- basalt pillar on a rubble foot -->
+      <path d="M62 156 Q58 140 74 136 L80 98 L120 98 L126 136 Q142 140 138 156 Z" fill="#4B4248"/>
+      <path d="M104 100 L120 100 L126 138 Q140 142 137 154 L110 154 Q114 128 104 100 Z" fill="#2F282D" stroke="none"/>
+      <path d="M62 156 Q58 140 74 136 L80 98 L120 98 L126 136 Q142 140 138 156 Z" fill="none"/>
+      <path d="M88 112 L96 126 L90 140" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <!-- team cloth tied round the pillar -->
+      <path d="M78 116 L122 116 L123 128 L77 128 Z" class="pe-team"/>
+      <path d="M78 128 L70 146 L82 140 L84 128 Z" class="pe-team-d" stroke-width="3"/>
+    </g>
+    <g data-part="arm" data-pivot="100 98" data-parent="mount">
+      <!-- curled horns -->
+      <path d="M86 62 Q66 52 62 30 Q76 40 92 48 Z" fill="#CDBB96"/>
+      <path d="M116 56 Q124 34 144 26 Q140 46 126 62 Z" fill="#F2E7CF"/>
+      <!-- fire glow in the mouth -->
+      <circle cx="160" cy="86" r="22" fill="#FF8A2B" opacity="0.35" stroke="none"/>
+      <!-- skull -->
+      <path d="M78 82 Q76 52 108 48 Q140 48 146 72 L160 74 Q164 84 152 92 Q144 100 124 100 L98 100 Q80 98 78 82 Z" fill="#F2E7CF"/>
+      <path d="M80 88 Q92 100 124 100 Q144 100 152 92 Q130 94 110 92 Q92 92 80 88 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M78 82 Q76 52 108 48 Q140 48 146 72 L160 74 Q164 84 152 92 Q144 100 124 100 L98 100 Q80 98 78 82 Z" fill="none"/>
+      <!-- burning eye socket and nose hole -->
+      <path d="M116 66 Q128 60 138 68 Q130 78 118 74 Z" fill="#2A1B12"/>
+      <circle cx="128" cy="69" r="4.5" fill="#FF8A2B" stroke="none"/>
+      <path d="M146 78 L150 86 L142 84 Z" fill="#2A1B12" stroke-width="2"/>
+      <!-- open jaw with fire -->
+      <path d="M118 96 Q140 110 168 98 L170 88 Q150 92 128 90 Z" fill="#CDBB96"/>
+      <path d="M130 92 Q150 98 166 90 Q160 84 148 84 Q138 86 130 92 Z" fill="#FF8A2B" stroke-width="2.5"/>
+      <path d="M136 92 L138 98 L141 92 M150 94 L152 100 L155 93" fill="#F2E7CF" stroke-width="1.5"/>
+      <!-- team paint stripe on the horn -->
+      <path d="M124 44 L136 36 L139 42 L127 50 Z" class="pe-team" stroke-width="2.5"/>
+      <!-- pivot peg -->
+      <circle cx="100" cy="98" r="5" fill="#6A5E66" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

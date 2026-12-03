@@ -1,0 +1,161 @@
+{
+ "name": "pit_imp",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    112,
+    14
+   ],
+   "offset": [
+    72,
+    233
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    100,
+    170
+   ],
+   "rect": [
+    116,
+    2,
+    49,
+    79
+   ],
+   "offset": [
+    57,
+    98
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    102,
+    126
+   ],
+   "rect": [
+    167,
+    2,
+    33,
+    69
+   ],
+   "offset": [
+    78,
+    117
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    112,
+    182
+   ],
+   "rect": [
+    202,
+    2,
+    39,
+    68
+   ],
+   "offset": [
+    84,
+    172
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    140,
+    182
+   ],
+   "rect": [
+    243,
+    2,
+    48,
+    68
+   ],
+   "offset": [
+    130,
+    172
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    178
+   ],
+   "rect": [
+    293,
+    2,
+    76,
+    98
+   ],
+   "offset": [
+    92,
+    104
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    128,
+    112
+   ],
+   "rect": [
+    371,
+    2,
+    99,
+    99
+   ],
+   "offset": [
+    74,
+    18
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    152,
+    122
+   ],
+   "rect": [
+    472,
+    2,
+    71,
+    92
+   ],
+   "offset": [
+    143,
+    82
+   ]
+  }
+ ]
+}

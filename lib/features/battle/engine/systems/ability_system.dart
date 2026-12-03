@@ -11,6 +11,7 @@ import '../animation/rig_animator.dart';
 import '../effects/skill_effects.dart';
 import '../entities/charge_rider.dart';
 import '../entities/combat_target.dart';
+import '../entities/tide_wave.dart';
 import '../game/battle_colors.dart';
 import '../game/battlefield_layout.dart';
 import 'battle_side_state.dart';
@@ -141,7 +142,7 @@ class AbilitySystem {
     switch (ability.kind) {
       case AbilityKind.meteorShower:
         _meteorShower(state.side, ability);
-      case AbilityKind.charge:
+      case AbilityKind.charge || AbilityKind.tide:
         for (var i = 0; i < ability.count; i++) {
           _queuedRiders.add((delay: ability.duration * i / ability.count, side: state.side, ability: ability));
         }
@@ -153,8 +154,10 @@ class AbilitySystem {
         _minefield(state.side, ability);
       case AbilityKind.airdrop:
         _airdrop(state.side, ability);
-      case AbilityKind.orbitalBeam:
+      case AbilityKind.orbitalBeam || AbilityKind.singularity:
         _orbitalBeam(state.side, ability);
+      case AbilityKind.eruption:
+        _eruption(state.side, ability);
     }
     return AbilityBlock.none;
   }
@@ -242,7 +245,7 @@ class AbilitySystem {
         target: target,
         damage: _damage(side, ability),
         windup: delay,
-        projectile: ProjectileStyle.falcon,
+        projectile: ability.projectile ?? ProjectileStyle.falcon,
         bonus: _diveBonus.triggered ? _diveBonus : null,
       );
     }
@@ -270,7 +273,45 @@ class AbilitySystem {
         target: GroundPoint(side: side.opponent, frontX: x, aimY: BattlefieldLayout.groundY - 6),
         damage: _damage(side, ability),
         windup: ability.duration * share,
-        projectile: ProjectileStyle.cannonball,
+        projectile: ability.projectile ?? ProjectileStyle.cannonball,
+        mode: TurretMode.splash,
+        splashRadius: ability.radius,
+        bonus: _diveBonus.triggered ? _diveBonus : null,
+      );
+    }
+  }
+
+  /// The ground splits and spouts columns of lava one after another in a
+  /// line that starts at the enemy's front unit (or mid-field) and runs back
+  /// towards the enemy base. Each column blasts the units around it, may
+  /// knock them back, and sets them burning.
+  void _eruption(BattleSide side, AbilityConfig ability) {
+    final enemies = _registry.aliveOf(side.opponent);
+    final direction = side == BattleSide.player ? 1.0 : -1.0;
+    final start = enemies.isEmpty ? _layout.worldWidth / 2 : enemies.first.frontX;
+    _diveBonus.reset();
+    if (ability.knockback > 0) {
+      _diveBonus
+        ..knockback = ability.knockback
+        ..triggered = true;
+    }
+    if (ability.burnDps > 0) {
+      _diveBonus
+        ..burnDps = ability.burnDps
+        ..burnSeconds = ability.burnSeconds
+        ..triggered = true;
+    }
+    for (var i = 0; i < ability.count; i++) {
+      final share = ability.count <= 1 ? 0.0 : i / (ability.count - 1);
+      final x = (start + direction * ability.length * share).clamp(0.0, _layout.worldWidth);
+      final delay = ability.duration * share;
+      spawn(GeyserEffect(at: Vector2(x, BattlefieldLayout.groundY), delay: delay, radius: ability.radius));
+      _strikes.schedule(
+        side: side,
+        origin: FixedOrigin(Vector2(x, BattlefieldLayout.groundY - 4)),
+        target: GroundPoint(side: side.opponent, frontX: x, aimY: BattlefieldLayout.groundY - 8),
+        damage: _damage(side, ability),
+        windup: delay + GeyserEffect.riseSeconds,
         mode: TurretMode.splash,
         splashRadius: ability.radius,
         bonus: _diveBonus.triggered ? _diveBonus : null,
@@ -289,7 +330,11 @@ class AbilitySystem {
       final share = ability.count <= 1 ? 0.0 : i / (ability.count - 1);
       final x = (start + direction * ability.length * share).clamp(0.0, _layout.worldWidth);
       final drop = _mineDropGap * i;
-      final effect = MineEffect(at: Vector2(x, BattlefieldLayout.groundY), delay: drop);
+      final effect = MineEffect(
+        at: Vector2(x, BattlefieldLayout.groundY),
+        delay: drop,
+        snare: ability.projectile == ProjectileStyle.chain,
+      );
       spawn(effect);
       _mines.add(
         _Mine(
@@ -351,7 +396,11 @@ class AbilitySystem {
     final start = enemies.isEmpty ? _layout.worldWidth / 2 : enemies.first.frontX;
     final end = (start + direction * ability.length).clamp(0.0, _layout.worldWidth);
     _sweeps.add(_Sweep(side: side, ability: ability, fromX: start, toX: end));
-    spawn(OrbitalBeamEffect(fromX: start, toX: end, seconds: ability.duration, radius: ability.radius));
+    spawn(
+      ability.kind == AbilityKind.singularity
+          ? SingularityEffect(fromX: start, toX: end, seconds: ability.duration, radius: ability.radius)
+          : OrbitalBeamEffect(fromX: start, toX: end, seconds: ability.duration, radius: ability.radius),
+    );
   }
 
   void _updateSweeps(double dt) {
@@ -431,9 +480,23 @@ class AbilitySystem {
     mine.effect.detonate();
   }
 
+  /// A charge rider, or a wave for a tide, from [side]'s base to the far
+  /// edge.
   void _launchRider(BattleSide side, AbilityConfig ability) {
     final start = _layout.spawnX(side);
     final end = _layout.spawnX(side.opponent);
+    if (ability.kind == AbilityKind.tide) {
+      spawn(
+        TideWave(
+          side: side,
+          speed: ability.speed,
+          startX: start,
+          endX: end,
+          onSweep: (wave, fromX, toX) => _sweep(side, wave.struck, ability, fromX, toX),
+        ),
+      );
+      return;
+    }
     spawn(
       ChargeRider(
         side: side,
@@ -441,26 +504,30 @@ class AbilitySystem {
         startX: start,
         endX: end,
         animator: riderAnimator(side, ability),
-        onSweep: (rider, fromX, toX) => _sweep(rider, ability, fromX, toX),
+        onSweep: (rider, fromX, toX) => _sweep(side, rider.struck, ability, fromX, toX),
       ),
     );
   }
 
-  void _sweep(ChargeRider rider, AbilityConfig ability, double fromX, double toX) {
+  /// Hits every enemy unit of [side] between [fromX] and [toX] that this
+  /// rider or wave has not hit yet ([struck]): damage, a push back towards
+  /// its own gate and the ability's stun.
+  void _sweep(BattleSide side, Set<Object> struck, AbilityConfig ability, double fromX, double toX) {
     final low = math.min(fromX, toX);
     final high = math.max(fromX, toX);
-    final victims = _registry.aliveOf(rider.side.opponent);
-    final gate = _layout.spawnX(rider.side.opponent);
+    final victims = _registry.aliveOf(side.opponent);
+    final gate = _layout.spawnX(side.opponent);
     // Walk backwards: a kill removes that unit from this very list.
     for (var i = victims.length - 1; i >= 0; i--) {
       final unit = victims[i];
-      if (rider.struck.contains(unit)) continue;
+      if (struck.contains(unit)) continue;
       if (unit.x + unit.halfBody < low || unit.x - unit.halfBody > high) continue;
-      rider.struck.add(unit);
-      _strikes.hitNow(rider.side, unit, _damage(rider.side, ability));
+      struck.add(unit);
+      _strikes.hitNow(side, unit, _damage(side, ability));
       if (unit.isAlive) {
         final direction = unit.side == BattleSide.player ? 1 : -1;
         unit.knockBack(ability.knockback, gate - direction * unit.halfBody);
+        unit.status.stun(ability.stunSeconds);
       }
     }
   }

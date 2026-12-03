@@ -1,6 +1,6 @@
 """Build game art (atlases + rigs) from the concept SVGs.
 
-Concept SVGs live in docs/design/<realm>/art/<era>/. Each one is split into
+Concept SVGs live in docs/design/<realm>/art/<era>/ (mortal_realm, infernal_realm, ...). Each one is split into
 the parts marked with `<g data-part="name" data-pivot="x y" data-parent="p">`
 (an SVG with no parts becomes a single part). Headless Chrome renders every
 part on its own, crops it to its visible pixels and packs all parts into one
@@ -20,10 +20,14 @@ map) has no parts and no team colour: each SVG becomes one whole picture at
 its viewBox size, not cropped, so pictures drawn on the same frame line up:
 assets/images/world/<name>.png.
 
-Run from the repository root; name folders (era07, world, ...) to build only
-those:
+Run from the repository root; name eras (mortal_era07, infernal_era01, ...),
+era folders (era07: that folder in every realm), single files of an era
+(infernal_era02:bone_spearman) or world to build only those:
 
-    python tools/build_art.py [folder ...]
+    python tools/build_art.py [name ...]
+
+Each run uses its own Chrome profile, so several builds of different files
+can run at the same time.
 """
 
 from __future__ import annotations
@@ -39,16 +43,24 @@ from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ART = ROOT / "docs/design/mortal_realm/art"
+DESIGN = ROOT / "docs/design"
 WORLD = ROOT / "docs/design/world/art"
+# (realm folder, era folder) -> era id, which is also the asset folder.
 ERAS = {
-    "era01": "mortal_era01",
-    "era02": "mortal_era02",
-    "era03": "mortal_era03",
-    "era04": "mortal_era04",
-    "era05": "mortal_era05",
-    "era06": "mortal_era06",
-    "era07": "mortal_era07",
+    ("mortal_realm", "era01"): "mortal_era01",
+    ("mortal_realm", "era02"): "mortal_era02",
+    ("mortal_realm", "era03"): "mortal_era03",
+    ("mortal_realm", "era04"): "mortal_era04",
+    ("mortal_realm", "era05"): "mortal_era05",
+    ("mortal_realm", "era06"): "mortal_era06",
+    ("mortal_realm", "era07"): "mortal_era07",
+    ("infernal_realm", "era01"): "infernal_era01",
+    ("infernal_realm", "era02"): "infernal_era02",
+    ("infernal_realm", "era03"): "infernal_era03",
+    ("infernal_realm", "era04"): "infernal_era04",
+    ("infernal_realm", "era05"): "infernal_era05",
+    ("infernal_realm", "era06"): "infernal_era06",
+    ("infernal_realm", "era07"): "infernal_era07",
 }
 SIDES = {
     "player": ("#2FB5A8", "#1D7F77"),
@@ -206,13 +218,18 @@ def find_chrome() -> str:
 
 def collect_jobs(only: set[str]) -> list[dict]:
     """Every SVG under the era folders, routed to its asset folder by name,
-    then the world art. `only` limits the build to those folder names."""
+    then the world art. `only` limits the build to those eras (by era id or
+    era folder), single files (era id:file stem) and/or the world art."""
     jobs = []
-    for era_folder, era_id in ERAS.items():
-        if only and era_folder not in only:
+    files = {tuple(name.split(":", 1)) for name in only if ":" in name}
+    for (realm, era_folder), era_id in ERAS.items():
+        whole_era = not only or era_folder in only or era_id in only
+        if not whole_era and not any(era in (era_id, era_folder) for era, _ in files):
             continue
-        for svg in sorted((ART / era_folder).glob("*.svg")):
+        for svg in sorted((DESIGN / realm / "art" / era_folder).glob("*.svg")):
             stem = svg.stem
+            if not whole_era and (era_id, stem) not in files and (era_folder, stem) not in files:
+                continue
             if stem.startswith("turret_"):
                 out, name, portrait = ROOT / "assets/images/turrets" / era_id, stem.removeprefix("turret_"), True
             elif stem.startswith("base_"):
@@ -257,7 +274,15 @@ def main() -> None:
             encoding="utf-8",
         )
         dom = subprocess.run(
-            [chrome, "--headless=new", "--disable-gpu", "--virtual-time-budget=600000", "--dump-dom", page.as_uri()],
+            [
+                chrome,
+                "--headless=new",
+                "--disable-gpu",
+                f"--user-data-dir={Path(tmp) / 'profile'}",
+                "--virtual-time-budget=600000",
+                "--dump-dom",
+                page.as_uri(),
+            ],
             check=True,
             capture_output=True,
             text=True,

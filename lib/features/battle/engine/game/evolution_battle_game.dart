@@ -514,7 +514,9 @@ class EvolutionBattleGame extends FlameGame with DragCallbacks implements BaseBu
             strike.projectile == ProjectileStyle.cannonball ||
             strike.projectile == ProjectileStyle.bomb ||
             strike.projectile == ProjectileStyle.shell ||
-            strike.projectile == ProjectileStyle.missile,
+            strike.projectile == ProjectileStyle.missile ||
+            strike.projectile == ProjectileStyle.fireball ||
+            strike.projectile == ProjectileStyle.lavaBomb,
       ),
     );
   }

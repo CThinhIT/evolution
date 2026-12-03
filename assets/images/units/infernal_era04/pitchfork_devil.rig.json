@@ -1,0 +1,161 @@
+{
+ "name": "pitchfork_devil",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    130,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    124,
+    16
+   ],
+   "offset": [
+    68,
+    232
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    114,
+    176
+   ],
+   "rect": [
+    128,
+    2,
+    34,
+    75
+   ],
+   "offset": [
+    91,
+    165
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    138,
+    176
+   ],
+   "rect": [
+    164,
+    2,
+    41,
+    75
+   ],
+   "offset": [
+    127,
+    165
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    172
+   ],
+   "rect": [
+    207,
+    2,
+    102,
+    113
+   ],
+   "offset": [
+    58,
+    91
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    96
+   ],
+   "rect": [
+    311,
+    2,
+    87,
+    85
+   ],
+   "offset": [
+    86,
+    16
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    148,
+    112
+   ],
+   "rect": [
+    400,
+    2,
+    52,
+    35
+   ],
+   "offset": [
+    139,
+    103
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    130,
+    147
+   ],
+   "rect": [
+    454,
+    2,
+    169,
+    76
+   ],
+   "offset": [
+    82,
+    95
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    116,
+    108
+   ],
+   "rect": [
+    625,
+    2,
+    39,
+    59
+   ],
+   "offset": [
+    104,
+    98
+   ]
+  }
+ ]
+}

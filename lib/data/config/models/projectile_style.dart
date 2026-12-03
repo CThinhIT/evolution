@@ -37,6 +37,21 @@ enum ProjectileStyle {
 
   /// A railgun slug: a white-hot streak.
   rail,
+
+  /// A ball of fire with a flickering tail (Địa Ngục).
+  fireball,
+
+  /// A lump of black rock cracked with lava, lobbed high (Địa Ngục).
+  lavaBomb,
+
+  /// A small cold ghost flame, pale lavender (Địa Ngục).
+  soulfire,
+
+  /// A skull burning with ghost fire, lobbed high (Địa Ngục).
+  skull,
+
+  /// A falling length of iron chain with a shackle at its end (Địa Ngục).
+  chain,
 }
 
 /// Shots fired with gunpowder (or a rocket motor) leave a puff of smoke at
@@ -48,6 +63,11 @@ bool isGunpowder(ProjectileStyle style) =>
     style == ProjectileStyle.shell ||
     style == ProjectileStyle.missile;
 
-/// Energy weapons glow violet where they hit instead of smoking.
+/// Energy weapons (and ghost fire) glow violet where they hit instead of
+/// smoking.
 bool isEnergy(ProjectileStyle? style) =>
-    style == ProjectileStyle.laser || style == ProjectileStyle.plasma || style == ProjectileStyle.rail;
+    style == ProjectileStyle.laser ||
+    style == ProjectileStyle.plasma ||
+    style == ProjectileStyle.rail ||
+    style == ProjectileStyle.soulfire ||
+    style == ProjectileStyle.skull;

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Steam Gunner (Quỷ Súng Hơi) – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_musket (same parts as Rifleman): shadow, legBack, legFront, body (iron greatcoat, team coat tails,
+       team cartridge strap, team scarf), head (goggles, iron hard hat), armBack, weapon (steam rifle with a brass
+       tank and gauge, team sling), flash (hidden at rest, data-rest-alpha="0"), armFront. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs braced for the shot: soot-grey trousers, black-iron boots with brass buckles -->
+    <g data-part="legBack" data-pivot="114 172">
+      <path d="M114 172 L98 228" fill="none" stroke-width="20"/>
+      <path d="M114 172 L98 228" fill="none" stroke="#323036" stroke-width="13"/>
+      <path d="M92 208 L106 212 L100 230 L88 228 Z" fill="#28232C"/>
+      <path d="M82 238 Q82 228 94 228 L108 230 Q112 236 110 238 Z" fill="#28232C"/>
+      <path d="M92 216 L103 219" fill="none" stroke="#8E6420" stroke-width="3"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 172">
+      <path d="M136 172 L154 228" fill="none" stroke-width="20"/>
+      <path d="M136 172 L154 228" fill="none" stroke="#4E4A52" stroke-width="13"/>
+      <path d="M146 208 L160 204 L166 226 L152 230 Z" fill="#3E3842"/>
+      <path d="M146 238 Q146 228 158 228 L172 230 Q178 236 174 238 Z" fill="#3E3842"/>
+      <path d="M149 215 L162 211" fill="none" stroke="#C9912C" stroke-width="3"/>
+    </g>
+    <g data-part="body" data-pivot="126 170">
+      <!-- team scarf tail fluttering behind -->
+      <path d="M112 96 L90 104 L96 112 L114 104 Z" class="pe-team-d"/>
+      <!-- long black-iron greatcoat with brass buttons -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="#4E4A52"/>
+      <path d="M136 96 Q148 98 148 110 L148 172 L136 172 Z" fill="#323036" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 172 L104 172 Z" fill="none"/>
+      <circle cx="141" cy="112" r="2.6" fill="#C9912C" stroke-width="2"/>
+      <circle cx="141" cy="126" r="2.6" fill="#C9912C" stroke-width="2"/>
+      <circle cx="141" cy="140" r="2.6" fill="#C9912C" stroke-width="2"/>
+      <!-- team coat tails -->
+      <path d="M102 168 L150 168 L156 198 L98 198 Z" class="pe-team"/>
+      <path d="M126 168 L150 168 L156 198 L126 198 Z" class="pe-team-d" stroke="none"/>
+      <path d="M102 168 L150 168 L156 198 L98 198 Z" fill="none"/>
+      <path d="M126 170 L126 198" fill="none" stroke-width="3"/>
+      <!-- broad team strap with brass steam cartridges -->
+      <path d="M104 100 L116 95 L150 150 L139 153 Z" class="pe-team"/>
+      <rect x="115" y="106" width="8" height="12" rx="3" fill="#C9912C" stroke-width="2.5" transform="rotate(-32 119 112)"/>
+      <rect x="124" y="120" width="8" height="12" rx="3" fill="#C9912C" stroke-width="2.5" transform="rotate(-32 128 126)"/>
+      <rect x="133" y="134" width="8" height="12" rx="3" fill="#C9912C" stroke-width="2.5" transform="rotate(-32 137 140)"/>
+      <!-- leather belt and pouches -->
+      <path d="M102 150 L150 150 L150 162 L102 162 Z" fill="#54402E"/>
+      <path d="M108 146 L122 146 L122 164 L108 164 Z M134 146 L148 146 L148 164 L134 164 Z" fill="#7A5A44" stroke-width="3"/>
+      <circle cx="115" cy="152" r="1.8" fill="#C9912C" stroke="none"/>
+      <circle cx="141" cy="152" r="1.8" fill="#C9912C" stroke="none"/>
+      <!-- team scarf wrapped round the neck -->
+      <path d="M108 92 Q128 99 150 91 L149 102 Q128 109 109 103 Z" class="pe-team"/>
+      <circle cx="112" cy="98" r="6" class="pe-team-d"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M118 74 Q104 69 95 61 Q99 79 116 87 Z" fill="#564A44"/>
+      <!-- narrow ash-brown face sighting down the barrel -->
+      <path d="M114 72 Q112 50 135 48 Q156 48 159 64 Q163 80 152 88 Q142 95 130 93 Q116 89 114 72 Z" fill="#7A6A62"/>
+      <path d="M116 82 Q126 93 140 94 Q154 92 161 76 Q157 88 142 89 Q126 89 116 82 Z" fill="#564A44" stroke="none"/>
+      <path d="M114 72 Q112 50 135 48 Q156 48 159 64 Q163 80 152 88 Q142 95 130 93 Q116 89 114 72 Z" fill="none"/>
+      <path d="M158 70 Q169 75 159 83" fill="#7A6A62"/>
+      <path d="M142 86 L155 84" fill="none" stroke-width="3"/>
+      <path d="M148 85 L150 91 L153 84.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- brass goggles over the eye, leather strap -->
+      <path d="M114 68 L140 70" fill="none" stroke-width="9"/>
+      <path d="M114 68 L140 70" fill="none" stroke="#54402E" stroke-width="5"/>
+      <circle cx="148" cy="72" r="9" fill="#C9912C"/>
+      <circle cx="148.5" cy="72" r="5.5" fill="#FFD27A" stroke="#FF8A2B" stroke-width="2.5"/>
+      <path d="M146 69 L148 68" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M137 61 Q148 56 158 63" fill="none" stroke-width="4.5"/>
+      <!-- black-iron hard hat, brass rim, rivets -->
+      <path d="M112 58 Q114 30 135 28 Q156 30 158 58 Z" fill="#4E4A52"/>
+      <path d="M146 31 Q157 36 158 58 L148 58 Q150 42 146 31 Z" fill="#323036" stroke="none"/>
+      <path d="M112 58 Q114 30 135 28 Q156 30 158 58 Z" fill="none"/>
+      <!-- small bone horns through the hat -->
+      <path d="M115 42 Q102 35 107 21 Q111 31 126 34 Z" fill="#CDBB96"/>
+      <path d="M144 31 Q155 26 158 13 Q169 28 154 38 Z" fill="#F2E7CF"/>
+      <path d="M152 26 Q157 28 162 25" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <path d="M113 52 Q135 45 157 52" fill="none" stroke="#C9912C" stroke-width="4"/>
+      <circle cx="124" cy="44" r="1.8" fill="#C9912C" stroke="none"/>
+      <circle cx="146" cy="44" r="1.8" fill="#C9912C" stroke="none"/>
+      <path d="M104 58 Q133 52 166 58 Q166 64 158 64 L112 64 Q104 64 104 58 Z" fill="#323036"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <!-- far arm supports the barrel -->
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke-width="17"/>
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke="#323036" stroke-width="10"/>
+      <circle cx="186" cy="105" r="7" fill="#564A44"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 110" data-parent="armFront">
+      <!-- steam rifle: dark wood stock, iron barrel, brass pipe, brass steam tank with a bone-dial gauge -->
+      <path d="M102 108 L150 100 L152 110 L110 124 Z" fill="#54402E"/>
+      <path d="M108 116 L148 106" fill="none" stroke="#7A5A44" stroke-width="3"/>
+      <path d="M148 102 L232 96" fill="none" stroke-width="9"/>
+      <path d="M148 102 L232 96" fill="none" stroke="#4E4A52" stroke-width="4.5"/>
+      <path d="M152 109 L216 104" fill="none" stroke-width="8"/>
+      <path d="M152 109 L216 104" fill="none" stroke="#C9912C" stroke-width="4"/>
+      <path d="M204 99 L204 109 M216 98 L216 108" fill="none" stroke-width="3"/>
+      <rect x="150" y="106" width="30" height="16" rx="8" fill="#C9912C"/>
+      <path d="M152 116 Q165 121 178 116 Q178 121 172 122 L158 122 Q152 121 152 116 Z" fill="#8E6420" stroke="none"/>
+      <rect x="150" y="106" width="30" height="16" rx="8" fill="none"/>
+      <path d="M160 107 L160 121 M171 107 L171 121" fill="none" stroke="#8E6420" stroke-width="3"/>
+      <circle cx="158" cy="94" r="6" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M158 94 L161 91" fill="none" stroke-width="2"/>
+      <path d="M224 96.5 L232 96" fill="none" stroke-width="12"/>
+      <path d="M224 96.5 L232 96" fill="none" stroke="#C9912C" stroke-width="7"/>
+      <!-- team sling -->
+      <path d="M118 121 Q160 140 198 112" fill="none" stroke-width="8"/>
+      <path d="M118 121 Q160 140 198 112" fill="none" class="pe-team-s" stroke-width="4.5"/>
+      <!-- soul-steam puff venting from the tank -->
+      <circle cx="187" cy="125" r="5" fill="#E9E2FF" stroke-width="3"/>
+      <circle cx="195" cy="130" r="3.5" fill="#E9E2FF" stroke-width="2.5"/>
+    </g>
+    <g data-part="flash" data-pivot="236 96" data-parent="weapon" data-rest-alpha="0">
+      <circle cx="246" cy="106" r="6" fill="#E9E2FF" stroke="#B9A8E8" stroke-width="2.5"/>
+      <path d="M234 96 L244 84 L248 92 L260 86 L252 96 L262 104 L248 101 L244 110 L240 100 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="243" cy="96" r="5" fill="#FFF6E0" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <!-- near arm on the trigger -->
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke-width="18"/>
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke="#4E4A52" stroke-width="11"/>
+      <circle cx="138" cy="114" r="7.5" fill="#7A6A62"/>
+    </g>
+  </g>
+</svg>

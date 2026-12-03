@@ -2,7 +2,38 @@ import '../json_reader.dart';
 
 /// Scenery behind the battle in an era: what stands on the horizon and the
 /// colours of sky and hills. plains is the neutral default.
-enum BackdropStyle { plains, volcano, sunTemple, castle, harbor, foundry, city, future }
+/// The scenery behind a battle. The Địa Ngục styles after [netherRiver] reuse
+/// the shapes of a Hạ Giới style with their own colours (see
+/// [BackdropStyleShape.shape]).
+enum BackdropStyle {
+  plains,
+  volcano,
+  sunTemple,
+  castle,
+  harbor,
+  foundry,
+  city,
+  future,
+  brimstone,
+  netherRiver,
+  judgmentHalls,
+  fireSea,
+  soulFoundry,
+  steelPrison,
+  voidAbyss,
+}
+
+extension BackdropStyleShape on BackdropStyle {
+  /// The style whose landmarks this one draws.
+  BackdropStyle get shape => switch (this) {
+    BackdropStyle.judgmentHalls => BackdropStyle.castle,
+    BackdropStyle.fireSea => BackdropStyle.harbor,
+    BackdropStyle.soulFoundry => BackdropStyle.foundry,
+    BackdropStyle.steelPrison => BackdropStyle.city,
+    BackdropStyle.voidAbyss => BackdropStyle.future,
+    _ => this,
+  };
+}
 
 /// One age inside a realm: its units, its base and the XP needed to leave it.
 class EraConfig {

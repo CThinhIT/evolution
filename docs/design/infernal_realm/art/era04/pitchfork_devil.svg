@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Pitchfork Devil (Quỷ Chĩa Ba) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_thrust (same parts as Bayonet Infantry): shadow, legBack, legFront, body (arrow tail inside),
+       head, armBack, weapon (brass pitchfork), armFront. Team: diagonal sash + hip knot, hat cockade, cuffs. -->
+  <g data-part="shadow" data-pivot="130 240" data-parent="none">
+    <ellipse cx="130" cy="240" rx="62" ry="8" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ash-violet devil legs on cloven hooves -->
+    <g data-part="legBack" data-pivot="114 176">
+      <path d="M114 176 L108 226" fill="none" stroke-width="22"/>
+      <path d="M114 176 L108 226" fill="none" stroke="#5A4258" stroke-width="14"/>
+      <path d="M93 238 Q93 225 106 224 L114 224 Q123 227 122 238 Z" fill="#28232C"/>
+      <path d="M115 230 L117 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 176">
+      <path d="M138 176 L148 226" fill="none" stroke-width="22"/>
+      <path d="M138 176 L148 226" fill="none" stroke="#7C5E7A" stroke-width="14"/>
+      <path d="M135 238 Q135 225 148 224 L156 224 Q166 227 166 238 Z" fill="#3E3842"/>
+      <path d="M158 230 L160 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="126 172">
+      <!-- arrow-tipped tail swinging out from under the coat -->
+      <path d="M106 184 Q74 194 66 172 Q60 152 74 140" fill="none" stroke-width="12"/>
+      <path d="M106 184 Q74 194 66 172 Q60 152 74 140" fill="none" stroke="#5A4258" stroke-width="6"/>
+      <path d="M86.1 129.6 L81.5 144.1 L78.6 136.1 L71.1 131.9 Z" fill="#5A4258" stroke-width="3.5"/>
+      <!-- long black coat tails behind, brimstone piping -->
+      <path d="M102 150 L92 202 L114 196 L120 158 Z" fill="#28232C"/>
+      <path d="M98 182 L106 198" fill="none" stroke="#E8D25A" stroke-width="4"/>
+      <!-- black coat open over a round ash-violet belly -->
+      <path d="M100 110 Q100 94 116 94 L138 94 Q152 96 152 112 L150 160 L102 160 Z" fill="#3E3842"/>
+      <path d="M142 97 Q152 99 152 112 L150 160 L142 160 Z" fill="#28232C" stroke="none"/>
+      <path d="M100 110 Q100 94 116 94 L138 94 Q152 96 152 112 L150 160 L102 160 Z" fill="none"/>
+      <path d="M118 97 L137 97 Q148 124 140 157 L120 157 Q111 126 118 97 Z" fill="#7C5E7A"/>
+      <path d="M113 138 Q126 148 143 136 Q143 148 140 157 L120 157 Q115 148 113 138 Z" fill="#5A4258" stroke="none"/>
+      <path d="M118 97 L137 97 Q148 124 140 157 L120 157 Q111 126 118 97 Z" fill="none"/>
+      <path d="M124 124 Q130 128 137 124" fill="none" stroke="#5A4258" stroke-width="3"/>
+      <circle cx="146" cy="122" r="2.8" fill="#C9912C" stroke-width="2"/>
+      <circle cx="146" cy="136" r="2.8" fill="#C9912C" stroke-width="2"/>
+      <!-- broad team sash from the near shoulder to the far hip -->
+      <path d="M141.8 93.2 L152.3 100.8 L109.3 159.8 L98.8 152.2 Z" class="pe-team"/>
+      <path d="M152.3 100.8 L109.3 159.8 L105.8 157.3 L148.8 98.3 Z" class="pe-team-d" stroke="none"/>
+      <path d="M141.8 93.2 L152.3 100.8 L109.3 159.8 L98.8 152.2 Z" fill="none"/>
+      <!-- coat skirt with brimstone turnbacks -->
+      <path d="M100 156 L152 156 L158 192 L98 192 Z" fill="#3E3842"/>
+      <path d="M101 162 L111 190 L98 192 Z M151 162 L146 190 L158 192 Z" fill="#E8D25A"/>
+      <!-- burnt leather belt, brass buckle -->
+      <rect x="98" y="150" width="56" height="9" rx="3" fill="#5A4038"/>
+      <rect x="118" y="147" width="13" height="14" rx="2.5" fill="#C9912C" stroke-width="3"/>
+      <!-- sash knot at the hip -->
+      <path d="M101 157 L94 182 L104 178 Z" class="pe-team-d"/>
+      <path d="M106 157 L112 182 L117 172 Z" class="pe-team-d"/>
+      <circle cx="104" cy="155" r="7" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="130 96" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M114 74 Q98 66 88 58 Q94 78 112 86 Z" fill="#5A4258"/>
+      <!-- small horns poking out through the hat crown -->
+      <path d="M112 46 Q96 38 97 20 Q106 32 122 38 Z" fill="#CDBB96"/>
+      <path d="M144 38 Q162 34 170 18 Q172 38 154 46 Z" fill="#F2E7CF"/>
+      <!-- round chubby face -->
+      <path d="M108 74 Q106 50 132 48 Q158 48 162 68 Q166 88 150 96 Q134 102 120 94 Q108 88 108 74 Z" fill="#7C5E7A"/>
+      <path d="M110 84 Q122 97 138 98 Q156 96 163 80 Q160 92 140 93 Q122 93 110 84 Z" fill="#5A4258" stroke="none"/>
+      <path d="M108 74 Q106 50 132 48 Q158 48 162 68 Q166 88 150 96 Q134 102 120 94 Q108 88 108 74 Z" fill="none"/>
+      <!-- angry brow, glowing ember eye, snout, fanged grin -->
+      <path d="M137 66 Q148 59 158 66" fill="none" stroke-width="4.5"/>
+      <ellipse cx="149" cy="74" rx="6.5" ry="5.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M150 70 L150 78" fill="none" stroke-width="2.5"/>
+      <path d="M160 72 Q171 78 161 86" fill="#7C5E7A"/>
+      <path d="M137 87 Q149 93 160 86" fill="none" stroke-width="3"/>
+      <path d="M147 89.5 L150 97 L153 89 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- black tricorne, brass trim, big team cockade -->
+      <path d="M108 60 Q110 32 134 30 Q158 32 158 58 Z" fill="#3E3842"/>
+      <path d="M92 60 Q130 38 170 58 L162 68 Q130 54 100 70 Z" fill="#3E3842"/>
+      <path d="M95 62 Q130 42 167 60" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <circle cx="148" cy="52" r="9.5" class="pe-team"/>
+      <circle cx="148" cy="52" r="5" class="pe-team-d" stroke-width="2.5"/>
+      <circle cx="148" cy="52" r="2.2" fill="#E8D25A" stroke="none"/>
+    </g>
+    <g data-part="armBack" data-pivot="148 112" data-parent="body">
+      <!-- far arm steadies the shaft -->
+      <path d="M148 112 Q162 130 180 128" fill="none" stroke-width="18"/>
+      <path d="M148 112 Q162 130 180 128" fill="none" stroke="#3E3842" stroke-width="11"/>
+      <path d="M169 119.5 L178.8 120.6 L177 136.5 L167.1 135.4 Z" class="pe-team-d" stroke-width="3"/>
+      <circle cx="182" cy="128" r="7" fill="#5A4258"/>
+    </g>
+    <g data-part="weapon" data-pivot="130 147" data-parent="armFront">
+      <!-- burnt-wood shaft, brass pitchfork with arrow-barbed prongs -->
+      <path d="M86.8 165.7 L205.2 122.6" fill="none" stroke-width="9"/>
+      <path d="M86.8 165.7 L205.2 122.6" fill="none" stroke="#5A4038" stroke-width="5"/>
+      <path d="M87 165.6 L93 163.4" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <path d="M229.3 101.1 L204.8 110 Q195.7 126.1 213 132.6 L237.5 123.7" fill="none" stroke-width="9"/>
+      <path d="M229.3 101.1 L204.8 110 Q195.7 126.1 213 132.6 L237.5 123.7" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <path d="M204 122.9 L240.9 109.6" fill="none" stroke-width="9"/>
+      <path d="M204 122.9 L240.9 109.6" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <path d="M197 125.6 L205 122.7" fill="none" stroke-width="13"/>
+      <path d="M197 125.6 L205 122.7" fill="none" stroke="#8E6420" stroke-width="8"/>
+      <path d="M239.2 104.9 L249.4 106.5 L242.6 114.3 Z" fill="#C9912C" stroke-width="3"/>
+      <path d="M227.6 96.4 L237.8 98 L231 105.8 Z" fill="#C9912C" stroke-width="3"/>
+      <path d="M235.8 119 L246 120.6 L239.2 128.4 Z" fill="#C9912C" stroke-width="3"/>
+    </g>
+    <g data-part="armFront" data-pivot="116 108" data-parent="body">
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke-width="20"/>
+      <path d="M116 108 Q110 132 128 146" fill="none" stroke="#3E3842" stroke-width="13"/>
+      <path d="M110.2 139.7 L124.6 128.9 L131.2 137.7 L116.8 148.5 Z" class="pe-team"/>
+      <circle cx="130" cy="147" r="8" fill="#7C5E7A"/>
+      <path d="M134 141 L138 138.5 M136.5 147 L141 146" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

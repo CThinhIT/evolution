@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Eye Drone (Drone Mắt Quỷ) – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = drone (same parts as Repair Drone): shadow, antenna (spade-tipped tail, team tip), ring (violet void halo),
+       body (grey-metal orb, one big demon eye, four metal bat wings inside), arm (bone-clawed mending emitter),
+       flash (violet zap, hidden at rest). It hovers about 35 world units up; only the shadow touches the ground.
+       Team: ring round the eye, the inner panel of each wing, the tail tip. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="44" ry="6" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="antenna" data-pivot="104 120" data-parent="body">
+      <!-- whippy metal tail with a team spade tip -->
+      <path d="M104 120 Q84 142 60 140" fill="none" stroke-width="7"/>
+      <path d="M104 120 Q84 142 60 140" fill="none" stroke="#56525E" stroke-width="3"/>
+      <path d="M40 139 L61 132 L56.5 140.5 L60 150 Z" class="pe-team" stroke-width="3"/>
+      <path d="M47 139.5 L54 140" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+    </g>
+    <g data-part="ring" data-pivot="126 172" data-parent="body">
+      <!-- void halo under the orb -->
+      <ellipse cx="126" cy="172" rx="40" ry="10" fill="none" stroke="#5E3CB0" stroke-width="10"/>
+      <ellipse cx="126" cy="172" rx="40" ry="10" fill="none" stroke="#9A6CF0" stroke-width="5"/>
+      <ellipse cx="126" cy="172" rx="22" ry="5" fill="#F2ECFF" stroke="none" opacity="0.8"/>
+    </g>
+    <g data-part="body" data-pivot="126 146">
+      <!-- far upper wing -->
+      <path d="M122.0 112.0 Q131.7 88.4 128.1 66.6 L94.9 59.8 Q97.0 75.6 82.6 81.2 Q97.6 87.7 95.9 102.4 Q111.8 102.8 118.5 115.8 Z" fill="#241E2C"/>
+      <path d="M122.0 112.0 Q131.7 88.4 128.1 66.6 L95.9 102.4 Q111.8 102.8 118.5 115.8 Z" class="pe-team-d" stroke-width="3"/>
+      <path d="M111.4 72.4 L94.6 78.1" fill="none" stroke="#5E3CB0" stroke-width="3"/>
+      <path d="M128.1 66.6 L94.9 59.8 M128.1 66.6 L82.6 81.2 M128.1 66.6 L95.9 102.4" fill="none" stroke-width="6"/>
+      <path d="M128.1 66.6 L94.9 59.8 M128.1 66.6 L82.6 81.2 M128.1 66.6 L95.9 102.4" fill="none" stroke="#56525E" stroke-width="2.5"/>
+      <path d="M122.0 112.0 Q131.7 88.4 128.1 66.6" fill="none" stroke-width="9"/>
+      <path d="M122.0 112.0 Q131.7 88.4 128.1 66.6" fill="none" stroke="#56525E" stroke-width="5"/>
+      <path d="M128.1 66.6 L132.5 56.6 L134.9 66.9 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- far lower wing -->
+      <path d="M118.0 164.0 Q127.9 182.3 126.8 200.2 L100.5 208.5 Q100.8 195.6 88.8 192.3 Q100.3 185.7 97.7 174.0 Q110.5 172.3 114.9 161.2 Z" fill="#241E2C"/>
+      <path d="M118.0 164.0 Q127.9 182.3 126.8 200.2 L97.7 174.0 Q110.5 172.3 114.9 161.2 Z" class="pe-team-d" stroke-width="3"/>
+      <path d="M112.8 197.0 L98.7 193.8" fill="none" stroke="#5E3CB0" stroke-width="3"/>
+      <path d="M126.8 200.2 L100.5 208.5 M126.8 200.2 L88.8 192.3 M126.8 200.2 L97.7 174.0" fill="none" stroke-width="6"/>
+      <path d="M126.8 200.2 L100.5 208.5 M126.8 200.2 L88.8 192.3 M126.8 200.2 L97.7 174.0" fill="none" stroke="#56525E" stroke-width="2.5"/>
+      <path d="M118.0 164.0 Q127.9 182.3 126.8 200.2" fill="none" stroke-width="9"/>
+      <path d="M118.0 164.0 Q127.9 182.3 126.8 200.2" fill="none" stroke="#56525E" stroke-width="5"/>
+      <path d="M126.8 200.2 L131.2 207.9 L132.2 199.4 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- near upper wing -->
+      <path d="M104.0 126.0 Q99.0 96.7 82.1 77.5 L45.1 91.3 Q56.8 105.5 46.2 119.9 Q65.0 117.1 72.4 132.6 Q88.2 123.2 103.0 131.9 Z" fill="#3A3046"/>
+      <path d="M104.0 126.0 Q99.0 96.7 82.1 77.5 L72.4 132.6 Q88.2 123.2 103.0 131.9 Z" class="pe-team" stroke-width="3"/>
+      <path d="M69.1 93.4 L56.1 109.4" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M82.1 77.5 L45.1 91.3 M82.1 77.5 L46.2 119.9 M82.1 77.5 L72.4 132.6" fill="none" stroke-width="6"/>
+      <path d="M82.1 77.5 L45.1 91.3 M82.1 77.5 L46.2 119.9 M82.1 77.5 L72.4 132.6" fill="none" stroke="#7E7A88" stroke-width="2.5"/>
+      <path d="M104.0 126.0 Q99.0 96.7 82.1 77.5" fill="none" stroke-width="9"/>
+      <path d="M104.0 126.0 Q99.0 96.7 82.1 77.5" fill="none" stroke="#7E7A88" stroke-width="5"/>
+      <path d="M82.1 77.5 L80.2 64.9 L88.9 73.6 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- near lower wing -->
+      <path d="M104.0 154.0 Q100.1 176.9 86.9 191.9 L58.1 181.1 Q67.2 170.0 58.9 158.8 Q73.5 161.0 79.3 148.8 Q91.7 156.2 103.2 149.4 Z" fill="#3A3046"/>
+      <path d="M104.0 154.0 Q100.1 176.9 86.9 191.9 L79.3 148.8 Q91.7 156.2 103.2 149.4 Z" class="pe-team" stroke-width="3"/>
+      <path d="M76.8 179.4 L66.7 166.9" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M86.9 191.9 L58.1 181.1 M86.9 191.9 L58.9 158.8 M86.9 191.9 L79.3 148.8" fill="none" stroke-width="6"/>
+      <path d="M86.9 191.9 L58.1 181.1 M86.9 191.9 L58.9 158.8 M86.9 191.9 L79.3 148.8" fill="none" stroke="#7E7A88" stroke-width="2.5"/>
+      <path d="M104.0 154.0 Q100.1 176.9 86.9 191.9" fill="none" stroke-width="9"/>
+      <path d="M104.0 154.0 Q100.1 176.9 86.9 191.9" fill="none" stroke="#7E7A88" stroke-width="5"/>
+      <path d="M86.9 191.9 L85.5 201.6 L92.2 194.9 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- little bone horns on top -->
+      <path d="M102 116 Q98 100 88 92 Q104 94 114 110 Z" fill="#CDBB96"/>
+      <path d="M128 108 Q130 94 142 86 Q142 100 140 110 Z" fill="#F2E7CF"/>
+      <!-- grey-metal orb, black-violet cap with void seams -->
+      <circle cx="124" cy="138" r="34" fill="#7E7A88"/>
+      <path d="M92 150 Q100 170 124 172 Q148 170 156 150 Q148 162 124 163 Q100 162 92 150 Z" fill="#56525E" stroke="none"/>
+      <circle cx="124" cy="138" r="34" fill="none"/>
+      <path d="M92 126.4 A34 34 0 0 1 155.9 126.4 Q124 116 92 126.4 Z" fill="#3A3046"/>
+      <path d="M100 116 Q110 109 122 108" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M96 140 Q96 150 101 157" fill="none" stroke="#A8A4B2" stroke-width="4"/>
+      <path d="M100 162 Q112 168 124 168" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <circle cx="102" cy="132" r="2.5" fill="#56525E" stroke="none"/>
+      <circle cx="108" cy="146" r="2.5" fill="#56525E" stroke="none"/>
+      <!-- one big demon eye in a broad team ring, heavy metal lid -->
+      <circle cx="140" cy="134" r="23" class="pe-team"/>
+      <path d="M119.1 141 A22 22 0 0 0 160.9 141 L156.2 139 A17 17 0 0 1 123.8 139 Z" class="pe-team-d" stroke="none"/>
+      <circle cx="140" cy="134" r="15" fill="#F2ECFF"/>
+      <circle cx="144" cy="136" r="8.5" fill="#9A6CF0" stroke-width="3"/>
+      <ellipse cx="145" cy="136" rx="2.6" ry="6.5" fill="#1A1522" stroke="none"/>
+      <circle cx="149" cy="140" r="2" fill="#F2ECFF" stroke="none"/>
+      <path d="M127 126.5 A15 15 0 0 1 154.5 130.1 L127 126.5 Z" fill="#56525E"/>
+    </g>
+    <g data-part="arm" data-pivot="150 156" data-parent="body">
+      <!-- jointed metal arm, mending emitter with bone claws and a void crystal -->
+      <path d="M150 156 L172 170" fill="none" stroke-width="11"/><path d="M150 156 L172 170" fill="none" stroke="#56525E" stroke-width="6"/>
+      <path d="M170 164 L192 165 L192 177 L170 178 Z" fill="#7E7A88"/>
+      <path d="M190 166 Q200 162 206 167 M190 176 Q200 180 206 175" fill="none" stroke-width="7"/>
+      <path d="M190 166 Q200 162 206 167 M190 176 Q200 180 206 175" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+      <path d="M181 166 L186 171 L181 176 L176 171 Z" fill="#9A6CF0" stroke-width="2.5"/>
+    </g>
+    <g data-part="flash" data-pivot="206 171" data-parent="arm" data-rest-alpha="0">
+      <path d="M204.4 171.0 L212.4 161.4 L215.6 167.8 L225.2 163.0 L218.8 171.0 L226.8 177.4 L215.6 175.0 L212.4 182.2 L209.2 174.2 Z" fill="#F2ECFF" stroke="#5E3CB0" stroke-width="3"/>
+      <circle cx="213.2" cy="171" r="4.0" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+</svg>

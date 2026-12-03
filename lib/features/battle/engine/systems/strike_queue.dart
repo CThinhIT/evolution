@@ -31,6 +31,9 @@ class Strike {
   double exposeSeconds = 0;
   double jamSeconds = 0;
 
+  /// Share of the HP taken that heals the attacker.
+  double lifesteal = 0;
+
   /// The hit ignores defense (armor-piercing blows).
   bool trueDamage = false;
 
@@ -130,6 +133,7 @@ class StrikeQueue {
       ..expose = bonus?.expose ?? 0
       ..exposeSeconds = bonus?.exposeSeconds ?? 0
       ..jamSeconds = bonus?.jamSeconds ?? 0
+      ..lifesteal = bonus?.lifesteal ?? 0
       ..trueDamage = bonus?.armorPierce ?? false
       ..releaseIn = windup
       ..impactIn = 0

@@ -12,15 +12,18 @@ import '../../engine/systems/ability_system.dart';
 /// of a match, shows a dark curtain while cooling down, and wears a tag with
 /// the XP one use costs (red while the XP bar holds less than that).
 class AbilityButton extends StatelessWidget {
-  const AbilityButton({super.key, required this.status, required this.onPressed});
+  const AbilityButton({super.key, required this.status, required this.onPressed, this.size = 52});
 
   final ValueListenable<AbilityStatus> status;
   final VoidCallback onPressed;
 
+  /// Diameter before UI scaling.
+  final double size;
+
   @override
   Widget build(BuildContext context) {
     final scale = context.uiScale;
-    final diameter = 52 * scale;
+    final diameter = size * scale;
     return ValueListenableBuilder<AbilityStatus>(
       valueListenable: status,
       builder: (context, ability, _) {
@@ -80,7 +83,7 @@ class AbilityButton extends StatelessWidget {
       child: Stack(
         alignment: Alignment.center,
         children: [
-          Icon(Icons.local_fire_department_rounded, size: 28 * scale, color: GamePalette.ink),
+          Icon(Icons.local_fire_department_rounded, size: diameter * 0.54, color: GamePalette.ink),
           if (ability.cooldown > 0)
             Positioned.fill(
               child: Align(

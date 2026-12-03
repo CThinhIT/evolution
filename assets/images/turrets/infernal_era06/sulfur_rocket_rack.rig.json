@@ -1,0 +1,52 @@
+{
+ "name": "sulfur_rocket_rack",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   161,
+   26
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    180,
+    65
+   ],
+   "offset": [
+    10,
+    94
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    104
+   ],
+   "rect": [
+    184,
+    2,
+    154,
+    120
+   ],
+   "offset": [
+    25,
+    14
+   ]
+  }
+ ]
+}

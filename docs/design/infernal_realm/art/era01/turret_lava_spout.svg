@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="112 36">
+  <title>Lava Spout (Miệng Phun Dung Nham) – turret – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (squat volcano cone) + arm (the crater crown, which bucks when it spits a lava bomb). Muzzle = crater mouth. -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- volcano cone -->
+      <path d="M28 156 Q34 138 54 128 L78 72 L130 72 L150 126 Q170 136 174 156 Z" fill="#4B4248"/>
+      <path d="M108 74 L130 72 L150 126 Q168 136 172 154 L128 154 Q140 112 108 74 Z" fill="#2F282D" stroke="none"/>
+      <path d="M28 156 Q34 138 54 128 L78 72 L130 72 L150 126 Q170 136 174 156 Z" fill="none"/>
+      <!-- lava streaks down the slope -->
+      <path d="M92 76 L86 104 L94 126 L88 148 M118 76 L124 100 L118 120" fill="none" stroke="#E2401E" stroke-width="10" opacity="0.45"/>
+      <path d="M92 76 L86 104 L94 126 L88 148 M118 76 L124 100 L118 120" fill="none" stroke="#FF8A2B" stroke-width="4.5"/>
+      <!-- team banner planted on the slope -->
+      <path d="M46 134 L40 90" fill="none" stroke-width="7"/>
+      <path d="M46 134 L40 90" fill="none" stroke="#CDBB96" stroke-width="3"/>
+      <path d="M41 92 L16 90 L24 101 L14 112 L43 108 Z" class="pe-team"/>
+    </g>
+    <g data-part="arm" data-pivot="104 76" data-parent="mount">
+      <!-- crater crown with molten lava -->
+      <path d="M74 80 L80 52 L128 52 L134 80 Z" fill="#33292F"/>
+      <path d="M108 52 L128 52 L134 80 L114 80 Z" fill="#2A2228" stroke="none"/>
+      <path d="M74 80 L80 52 L128 52 L134 80 Z" fill="none"/>
+      <circle cx="104" cy="44" r="22" fill="#FF8A2B" opacity="0.3" stroke="none"/>
+      <ellipse cx="104" cy="52" rx="26" ry="8" fill="#FF8A2B"/>
+      <ellipse cx="104" cy="51" rx="15" ry="4" fill="#FFD27A" stroke="none"/>
+      <!-- a lava bomb welling up -->
+      <path d="M96 48 Q94 32 106 28 Q118 30 116 44 Q110 50 96 48 Z" fill="#33292F" stroke-width="3"/>
+      <path d="M100 40 L106 36 L110 42" fill="none" stroke="#FF8A2B" stroke-width="2.5"/>
+      <!-- jagged crater teeth -->
+      <path d="M78 56 L84 44 L90 54 Z M118 54 L124 42 L130 56 Z" fill="#4B4248" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

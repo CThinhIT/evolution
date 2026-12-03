@@ -26,6 +26,8 @@ abstract final class AppStrings {
   static const resume = 'Tiếp tục';
   static const leaveBattle = 'Thoát trận';
   static const dragHint = 'Kéo ngang để xem toàn chiến trường';
+  static const collapseHud = 'Thu gọn thanh quân';
+  static const expandHud = 'Mở rộng thanh quân';
   static const battleUnavailable = 'Không mở được trận đấu';
   static const gold = 'Vàng';
   static String summonTooltip(String unitName, int cost) => 'Triệu hồi $unitName · $cost vàng';
@@ -72,6 +74,7 @@ abstract final class AppStrings {
   static const comingSoon = 'Sắp ra mắt';
   static String matchSpan(int first, int last) =>
       'Thời ${first.toString().padLeft(2, '0')} → Thời ${last.toString().padLeft(2, '0')} trong một trận';
+  static String matchPartial(int open, int total) => 'Đã mở $open/$total thời, các thời sau sắp ra mắt';
   static String trialCount(int count) => '$count thời để chọn';
   static const enterBattle = 'Vào trận';
 

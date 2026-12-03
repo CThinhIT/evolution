@@ -267,10 +267,18 @@ class GameCatalogValidator {
       }
       if (ability.kind == AbilityKind.airdrop) _checkAirdrop(catalog, ability, where, errors);
       switch (ability.kind) {
+        case AbilityKind.singularity when ability.radius <= 0 || ability.length <= 0 || ability.duration <= 0:
+          errors.add('$where is a singularity and needs a positive radius, length and duration');
         case AbilityKind.meteorShower when ability.radius <= 0:
           errors.add('$where is a meteor shower and needs a positive radius');
         case AbilityKind.charge when ability.speed <= 0 || ability.knockback < 0:
           errors.add('$where is a charge and needs a positive speed and a knockback of at least 0');
+        case AbilityKind.tide
+            when ability.speed <= 0 || ability.count < 1 || ability.knockback < 0 || ability.stunSeconds < 0:
+          errors.add(
+            '$where is a tide and needs a positive speed, at least one wave, and a knockback and stunSeconds '
+            'of at least 0',
+          );
         case AbilityKind.broadside when ability.radius <= 0 || ability.length <= 0 || ability.knockback < 0:
           errors.add('$where is a broadside and needs a positive radius and length, and a knockback of at least 0');
         case AbilityKind.minefield
@@ -282,6 +290,17 @@ class GameCatalogValidator {
           errors.add('$where is an orbital beam and needs a positive radius, length and duration');
         case AbilityKind.falconDive when ability.stunSeconds < 0:
           errors.add('$where is a falcon dive and must not have a negative stunSeconds');
+        case AbilityKind.eruption
+            when ability.radius <= 0 ||
+                ability.length <= 0 ||
+                ability.knockback < 0 ||
+                ability.burnDps < 0 ||
+                ability.burnSeconds < 0 ||
+                (ability.burnDps > 0) != (ability.burnSeconds > 0):
+          errors.add(
+            '$where is an eruption and needs a positive radius and length, a knockback of at least 0, '
+            'and burnDps and burnSeconds both positive or both 0',
+          );
         default:
           break;
       }
@@ -371,9 +390,14 @@ class GameCatalogValidator {
           need(
             (skill.effect != PulseEffect.damageBuff &&
                     skill.effect != PulseEffect.rally &&
-                    skill.effect != PulseEffect.regen) ||
+                    skill.effect != PulseEffect.regen &&
+                    skill.effect != PulseEffect.drain) ||
                 skill.duration > 0,
             'is a timed buff and needs a positive duration',
+          );
+          need(
+            skill.effect != PulseEffect.drain || skill.amount <= 1,
+            'is a soul drain and needs an amount of at most 1',
           );
         case SkillKind.lastStand:
           need(
@@ -456,7 +480,13 @@ class GameCatalogValidator {
           need(skill.amount > 0 && skill.delay > 0, 'is a barrier and needs a positive amount and delay');
         case SkillKind.deflect:
           need(fraction(skill.reflect), 'is a deflector and needs a reflect in (0, 1]');
+        case SkillKind.reassemble:
+          need(
+            skill.delay > 0 && fraction(skill.amount),
+            'is a reassemble and needs a positive delay and an amount in (0, 1]',
+          );
       }
+      need(skill.lifesteal >= 0 && skill.lifesteal <= 1, 'needs a lifesteal in [0, 1]');
     }
   }
 

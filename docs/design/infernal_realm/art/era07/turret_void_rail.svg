@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="196 74">
+  <title>Void Rail (Súng Ray Hư Không) – turret – concept (Project Evolution, Infernal Realm, Era 07)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (obsidian plinth with a violet vein, cold-grey turntable with a team band, obsidian yoke) +
+       arm (obsidian housing with a cold-grey top plate, team plate, violet vents and a bone horn with a team band;
+       twin cold-grey rails hooked at the tips like mandibles, violet void core between them, obsidian clamps; recoils).
+       Muzzle = between the rail tips (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="#3A3046"/>
+      <path d="M124 138 L151.2 138 L146.5 154 L124 154 Z" fill="#241E2C" stroke="none"/>
+      <path d="M46 136 L154 136 L148 156 L52 156 Z" fill="none"/>
+      <path d="M58 146 L74 142 L90 148 L106 143 L122 148 L140 144" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="#7E7A88"/>
+      <path d="M120 124 L136.7 124 L141 134 L120 134 Z" fill="#56525E" stroke="none"/>
+      <path d="M62 122 L138 122 L144 136 L56 136 Z" fill="none"/>
+      <path d="M64 129 L104 129" fill="none" class="pe-team-s" stroke-width="6"/>
+      <path d="M84 122 L88 100 L112 100 L116 122 Z" fill="#241E2C"/>
+    </g>
+    <g data-part="arm" data-pivot="100 100" data-parent="mount">
+      <!-- bone horn sweeping back off the housing, team band -->
+      <path d="M62 84 Q54 64 36 56 Q62 54 80 80 Z" fill="#F2E7CF"/>
+      <path d="M64 80 Q57 66 42 58 Q60 60 72 78 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M62 84 Q54 64 36 56 Q62 54 80 80 Z" fill="none"/>
+      <path d="M57.5 70.5 L51 60 L61 58 L67 66.5 Z" class="pe-team" stroke-width="3"/>
+      <!-- twin rails with the void core between them -->
+      <path d="M120 74 L190 74" fill="none" stroke-width="11"/>
+      <path d="M120 74 L190 74" fill="none" stroke="#9A6CF0" stroke-width="7"/>
+      <path d="M124 74 L186 74" fill="none" stroke="#F2ECFF" stroke-width="2.5"/>
+      <path d="M114 59 L186 57 L198 66 L186 68 L114 70 Z" fill="#7E7A88"/>
+      <path d="M116 65.5 L186 63.5 L192 66.5 L186 68 L116 70 Z" fill="#56525E" stroke="none"/>
+      <path d="M114 59 L186 57 L198 66 L186 68 L114 70 Z" fill="none"/>
+      <path d="M114 80 L186 80 L198 82 L186 91 L114 90 Z" fill="#7E7A88"/>
+      <path d="M116 86 L188 86 L186 89 L116 88.5 Z" fill="#56525E" stroke="none"/>
+      <path d="M114 80 L186 80 L198 82 L186 91 L114 90 Z" fill="none"/>
+      <rect x="138" y="53" width="9" height="42" rx="2" fill="#3A3046" stroke-width="3.5"/>
+      <rect x="160" y="52" width="9" height="43" rx="2" fill="#3A3046" stroke-width="3.5"/>
+      <circle cx="142.5" cy="74" r="2.6" fill="#F2ECFF" stroke="none"/>
+      <circle cx="164.5" cy="74" r="2.6" fill="#F2ECFF" stroke="none"/>
+      <!-- obsidian housing -->
+      <path d="M48 80 L120 74 L122 108 L54 112 Z" fill="#3A3046"/>
+      <path d="M53 100 L121.4 97 L122 108 L54 112 Z" fill="#241E2C" stroke="none"/>
+      <path d="M48 80 L120 74 L122 108 L54 112 Z" fill="none"/>
+      <path d="M46 78 L120 72 L121 82 L48 88 Z" fill="#7E7A88"/>
+      <path d="M84 82.5 L120.2 79.5 L120.6 81 L84 84 Z" fill="#56525E" stroke="none"/>
+      <path d="M46 78 L120 72 L121 82 L48 88 Z" fill="none"/>
+      <path d="M62 92 L92 90 L92.6 104 L62.6 106 Z" class="pe-team" stroke-width="3"/>
+      <path d="M62.4 100 L92.4 98 L92.6 104 L62.6 106 Z" class="pe-team-d" stroke="none"/>
+      <path d="M62 92 L92 90 L92.6 104 L62.6 106 Z" fill="none" stroke-width="3"/>
+      <path d="M102 88 L102 102 M110 87 L110 101" fill="none" stroke="#9A6CF0" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

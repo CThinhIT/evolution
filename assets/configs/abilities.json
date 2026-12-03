@@ -28,6 +28,21 @@
     {
       "id": "orbital_lance", "eraId": "mortal_era07", "name": "Orbital Lance", "localName": "Pháo Quỹ Đạo",
       "kind": "orbitalBeam", "cooldown": 110, "xpCost": 7600, "damage": 2400, "count": 1, "duration": 5.5, "radius": 90, "length": 640
-    }
+    },
+    {
+      "id": "magma_eruption", "eraId": "infernal_era01", "name": "Magma Eruption", "localName": "Mạch Dung Nham Phun Trào",
+      "kind": "eruption", "cooldown": 75, "xpCost": 200, "damage": 65, "count": 8, "duration": 2.5,
+      "radius": 65, "length": 520, "knockback": 20, "burnDps": 6, "burnSeconds": 3
+    },
+    {
+      "id": "vong_xuyen_tide", "eraId": "infernal_era02", "name": "Tide of Oblivion", "localName": "Sóng Vong Xuyên",
+      "kind": "tide", "cooldown": 80, "xpCost": 500, "damage": 260, "count": 2, "duration": 4,
+      "knockback": 50, "stunSeconds": 0.8, "speed": 900
+    },
+    {"id": "judgment_chains", "eraId": "infernal_era03", "name": "Chains of Judgment", "localName": "Xích Phán Quyết", "kind": "falconDive", "cooldown": 85, "xpCost": 1000, "damage": 340, "count": 12, "duration": 2.0, "stunSeconds": 1.0, "projectile": "chain"},
+    {"id": "ghost_fleet_barrage", "eraId": "infernal_era04", "name": "Ghost Fleet Barrage", "localName": "Pháo Kích Thuyền Ma", "kind": "broadside", "cooldown": 90, "xpCost": 1800, "damage": 250, "count": 10, "duration": 2.5, "radius": 70, "knockback": 30, "length": 640, "projectile": "lavaBomb"},
+    {"id": "soul_snare_traps", "eraId": "infernal_era05", "name": "Soul Snare Traps", "localName": "Bẫy Xích Hồn", "kind": "minefield", "cooldown": 95, "xpCost": 3000, "damage": 520, "count": 8, "duration": 45, "radius": 80, "knockback": 40, "length": 600, "projectile": "chain"},
+    {"id": "bat_drop", "eraId": "infernal_era06", "name": "Bat Drop", "localName": "Đổ Bộ Quỷ Dơi", "kind": "airdrop", "cooldown": 100, "xpCost": 4800, "damage": 0, "count": 6, "duration": 0, "unitId": "hellfire_gunner", "speed": 620},
+    {"id": "abyssal_singularity", "eraId": "infernal_era07", "name": "Abyssal Singularity", "localName": "Hố Đen Vực Thẳm", "kind": "singularity", "cooldown": 110, "xpCost": 7600, "damage": 2400, "count": 1, "duration": 5.5, "radius": 90, "length": 640}
   ]
 }

@@ -1,0 +1,161 @@
+{
+ "name": "hellhound",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    168,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    220,
+    16
+   ],
+   "offset": [
+    58,
+    232
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    84,
+    140
+   ],
+   "rect": [
+    224,
+    2,
+    58,
+    84
+   ],
+   "offset": [
+    36,
+    70
+   ]
+  },
+  {
+   "name": "legFarRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    104,
+    186
+   ],
+   "rect": [
+    284,
+    2,
+    36,
+    74
+   ],
+   "offset": [
+    82,
+    172
+   ]
+  },
+  {
+   "name": "legFarFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    206,
+    186
+   ],
+   "rect": [
+    322,
+    2,
+    34,
+    74
+   ],
+   "offset": [
+    192,
+    172
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    160
+   ],
+   "rect": [
+    358,
+    2,
+    181,
+    128
+   ],
+   "offset": [
+    75,
+    72
+   ]
+  },
+  {
+   "name": "legNearRear",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    128,
+    186
+   ],
+   "rect": [
+    541,
+    2,
+    40,
+    74
+   ],
+   "offset": [
+    105,
+    172
+   ]
+  },
+  {
+   "name": "legNearFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    226,
+    184
+   ],
+   "rect": [
+    583,
+    2,
+    45,
+    76
+   ],
+   "offset": [
+    212,
+    170
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    226,
+    140
+   ],
+   "rect": [
+    630,
+    2,
+    98,
+    92
+   ],
+   "offset": [
+    207,
+    80
+   ]
+  }
+ ]
+}

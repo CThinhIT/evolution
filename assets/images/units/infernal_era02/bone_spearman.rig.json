@@ -1,0 +1,161 @@
+{
+ "name": "bone_spearman",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    130,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    120,
+    16
+   ],
+   "offset": [
+    70,
+    232
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    112,
+    176
+   ],
+   "rect": [
+    124,
+    2,
+    35,
+    72
+   ],
+   "offset": [
+    87,
+    168
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    136,
+    176
+   ],
+   "rect": [
+    161,
+    2,
+    42,
+    72
+   ],
+   "offset": [
+    128,
+    168
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    124,
+    172
+   ],
+   "rect": [
+    205,
+    2,
+    68,
+    102
+   ],
+   "offset": [
+    90,
+    96
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    130,
+    96
+   ],
+   "rect": [
+    275,
+    2,
+    70,
+    101
+   ],
+   "offset": [
+    98,
+    8
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    150,
+    112
+   ],
+   "rect": [
+    347,
+    2,
+    94,
+    94
+   ],
+   "offset": [
+    113,
+    91
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    130,
+    147
+   ],
+   "rect": [
+    443,
+    2,
+    222,
+    68
+   ],
+   "offset": [
+    32,
+    108
+   ]
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    116,
+    108
+   ],
+   "rect": [
+    667,
+    2,
+    40,
+    64
+   ],
+   "offset": [
+    100,
+    93
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Lava Behemoth (Cự Thú Dung Nham, super unit) – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Rig = mammoth. bodyBack: volcano cones and the imp rider with the team banner. bellyFur: rock spikes
+       under the belly. trunk: the lower jaw, hinged at (480 254); at rest it hangs a little open, the
+       attack clip snaps it shut then throws it wide. tuskFar / tuskNear: the two horns. headTop: eye, cracks. -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="250" ry="14" fill="#000" opacity="0.22"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="280 300" data-parent="body">
+      <!-- three small volcano cones on the back -->
+      <path d="M128 214 L162 118 L190 118 L214 206 Z" fill="#3B3238"/>
+      <path d="M176 118 L190 118 L212 202 L196 204 Z" fill="#2A2228" stroke="none"/>
+      <ellipse cx="176" cy="118" rx="16" ry="6" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M204 190 L244 70 L276 70 L308 178 Z" fill="#3B3238"/>
+      <path d="M262 70 L276 70 L306 176 L288 178 Z" fill="#2A2228" stroke="none"/>
+      <ellipse cx="260" cy="70" rx="18" ry="7" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M250 74 L246 96 M268 74 L272 92" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+      <!-- smoke puffs -->
+      <circle cx="252" cy="44" r="13" fill="#5E5258" stroke-width="3"/>
+      <circle cx="270" cy="28" r="16" fill="#5E5258" stroke-width="3"/>
+      <circle cx="168" cy="96" r="10" fill="#5E5258" stroke-width="3"/>
+      <!-- imp rider holding the team banner -->
+      <path d="M368 52 L374 176" fill="none" stroke-width="10"/>
+      <path d="M368 52 L374 176" fill="none" stroke="#CDBB96" stroke-width="5"/>
+      <path d="M370 56 L424 60 L408 80 L426 102 L372 98 Z" class="pe-team"/>
+      <path d="M380 70 L396 86 M396 70 L380 86" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <path d="M332 160 Q330 132 350 128 Q370 126 372 150 L370 176 L334 176 Z" fill="#8C6A86"/>
+      <path d="M336 118 Q326 100 332 90 Q340 102 344 112 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M356 114 Q362 98 374 92 Q372 106 366 116 Z" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="352" cy="126" r="18" fill="#8C6A86"/>
+      <ellipse cx="362" cy="124" rx="5" ry="4" fill="#FFD27A" stroke-width="2"/>
+      <path d="M352 142 L370 140" fill="none" stroke-width="3"/>
+      <path d="M366 150 Q378 140 372 128" fill="none" stroke-width="10"/>
+      <path d="M366 150 Q378 140 372 128" fill="none" stroke="#8C6A86" stroke-width="5"/>
+    </g>
+    <!-- far legs -->
+    <g data-part="legFarRear" data-pivot="178 372" data-parent="body">
+      <path d="M154 370 L152 484 Q176 492 202 484 L204 370 Z" fill="#2A2228"/>
+    </g>
+    <g data-part="legFarFront" data-pivot="420 362" data-parent="body">
+      <path d="M396 360 L396 484 Q420 492 446 484 L446 360 Z" fill="#2A2228"/>
+    </g>
+    <g data-part="tail" data-pivot="104 300" data-parent="body">
+      <!-- stubby spiked tail -->
+      <path d="M106 296 Q70 304 58 336 Q86 330 104 322 Z" fill="#3B3238"/>
+      <path d="M78 300 L70 284 L88 296 Z M66 318 L50 314 L64 326 Z" fill="#F2E7CF" stroke-width="3"/>
+    </g>
+    <g data-part="body" data-pivot="280 300">
+      <!-- humped basalt hide -->
+      <path d="M100 300 Q86 214 160 182 Q240 148 330 152 Q410 156 446 208 L460 320 Q450 384 384 396 L170 398 Q108 388 100 300 Z" fill="#4B4248"/>
+      <path d="M104 320 Q140 380 220 386 L380 384 Q440 376 456 330 L458 360 Q448 388 384 396 L170 398 Q112 390 104 320 Z" fill="#2F282D" stroke="none"/>
+      <path d="M148 196 Q240 154 338 160 Q300 176 222 192 Q180 202 148 196 Z" fill="#6A5E66" stroke="none"/>
+      <path d="M100 300 Q86 214 160 182 Q240 148 330 152 Q410 156 446 208 L460 320 Q450 384 384 396 L170 398 Q108 388 100 300 Z" fill="none"/>
+      <!-- lava seams -->
+      <path d="M134 250 L156 278 L144 304 L166 330 M394 230 L414 262 L402 288 M300 330 L326 352" fill="none" stroke="#E2401E" stroke-width="14" opacity="0.45"/>
+      <path d="M134 250 L156 278 L144 304 L166 330 M394 230 L414 262 L402 288 M300 330 L326 352" fill="none" stroke="#FF8A2B" stroke-width="6"/>
+      <path d="M134 250 L156 278 L144 304 M394 230 L414 262" fill="none" stroke="#FFD27A" stroke-width="2"/>
+      <!-- team blanket over the back -->
+      <path d="M206 170 Q276 150 346 166 L338 250 Q276 266 214 250 Z" class="pe-team"/>
+      <path d="M214 250 L224 270 L238 254 L252 274 L266 256 L280 276 L294 256 L308 274 L322 254 L338 250" class="pe-team-d"/>
+      <path d="M226 186 Q276 172 330 184" fill="none" class="pe-team-ds" stroke-width="6"/>
+      <circle cx="276" cy="214" r="14" fill="#F2E7CF"/>
+      <path d="M268 206 L284 222 M284 206 L268 222" fill="none" stroke-width="3"/>
+    </g>
+    <!-- near legs -->
+    <g data-part="legNearRear" data-pivot="208 354" data-parent="body">
+      <path d="M180 352 L178 488 Q206 498 238 488 L238 352 Z" fill="#4B4248"/>
+      <path d="M196 392 L208 410 L200 428" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+      <path d="M184 486 L178 496 L194 492 Z M204 488 L202 498 L214 492 Z M224 486 L230 496 L234 488 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="legNearFront" data-pivot="452 346" data-parent="body">
+      <path d="M424 344 L424 488 Q452 498 482 488 L480 344 Z" fill="#4B4248"/>
+      <path d="M444 380 L456 398 L448 416" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+      <path d="M430 486 L424 496 L440 492 Z M450 488 L450 498 L462 492 Z M472 486 L480 496 L482 486 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="bellyFur" data-pivot="280 300" data-parent="body">
+      <!-- rock spikes hanging under the belly, tips glowing -->
+      <path d="M126 362 L142 404 L160 374 L182 416 L204 380 L226 420 L248 384 L270 422 L292 386 L314 422 L336 386 L358 418 L380 380 L400 404 L412 362 Q300 394 126 362 Z" fill="#2F282D"/>
+      <path d="M178 410 L182 416 L186 410 M222 414 L226 420 L230 414 M266 416 L270 422 L274 416 M310 416 L314 422 L318 416" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+    </g>
+    <g data-part="tuskFar" data-pivot="440 200" data-parent="head">
+      <!-- far horn -->
+      <path d="M462 130 Q424 76 438 30 Q462 62 492 114 Z" fill="#CDBB96"/>
+    </g>
+    <g data-part="head" data-pivot="440 200" data-parent="body">
+      <!-- brutish horned head; glowing throat behind the jaw -->
+      <path d="M420 178 Q428 116 488 104 Q556 98 584 150 Q602 196 588 236 Q578 258 552 262 L486 262 Q436 252 420 222 Z" fill="#4B4248"/>
+      <path d="M424 214 Q446 252 486 258 L552 258 Q578 252 588 232 Q562 248 520 246 Q460 244 424 214 Z" fill="#2F282D" stroke="none"/>
+      <path d="M420 178 Q428 116 488 104 Q556 98 584 150 Q602 196 588 236 Q578 258 552 262 L486 262 Q436 252 420 222 Z" fill="none"/>
+      <path d="M486 250 Q536 266 592 252 Q588 284 556 290 Q506 292 486 250 Z" fill="#FF8A2B"/>
+      <path d="M506 258 Q540 270 576 262 Q568 278 548 280 Q520 280 506 258 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M548 258 L556 272 L562 258 Z M572 254 L578 268 L584 252 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="trunk" data-pivot="480 254" data-parent="head">
+      <!-- lower jaw with upturned fangs -->
+      <path d="M478 252 Q520 296 586 300 Q604 296 600 280 Q556 286 500 252 Z" fill="#3B3238"/>
+      <path d="M500 268 L504 248 L514 272 Z M534 284 L540 262 L548 286 Z M566 292 L574 268 L580 292 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="tuskNear" data-pivot="440 200" data-parent="head">
+      <!-- near horn, team-painted band -->
+      <path d="M504 116 Q512 44 586 28 Q562 58 550 118 Z" fill="#F2E7CF"/>
+      <path d="M548 64 L566 50 L572 60 L552 76 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="headTop" data-pivot="440 200" data-parent="head">
+      <!-- lava cracks across the skull -->
+      <path d="M470 150 L490 170 L482 192 M540 128 L530 150 L548 168" fill="none" stroke="#E2401E" stroke-width="12" opacity="0.45"/>
+      <path d="M470 150 L490 170 L482 192 M540 128 L530 150 L548 168" fill="none" stroke="#FF8A2B" stroke-width="5"/>
+      <!-- heavy brow and burning eye -->
+      <path d="M510 174 Q540 156 572 172" fill="none" stroke-width="12"/>
+      <path d="M522 188 Q542 176 562 188 Q548 200 530 198 Z" fill="#FFD27A" stroke-width="3"/>
+      <path d="M542 180 L542 198" fill="none" stroke="#E2401E" stroke-width="3.5"/>
+      <!-- nostril smoke -->
+      <circle cx="600" cy="208" r="9" fill="#5E5258" stroke-width="3"/>
+      <circle cx="614" cy="194" r="7" fill="#5E5258" stroke-width="3"/>
+      <path d="M584 206 Q592 210 590 218" fill="none" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

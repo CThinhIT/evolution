@@ -24,29 +24,39 @@ void main() {
   late GameCatalog catalog;
   setUpAll(() async => catalog = await loadBundledCatalog());
 
-  const stages = {
-    1: 'mortal_stage01',
-    2: 'mortal_stage_era02_trial',
-    3: 'mortal_stage_era03_trial',
-    4: 'mortal_stage_era04_trial',
-    5: 'mortal_stage_era05_trial',
-    6: 'mortal_stage_era06_trial',
-    7: 'mortal_stage_era07_trial',
-  };
-  for (final entry in stages.entries) {
+  // One trial per era: the player starts in that era.
+  const stages = [
+    'mortal_stage01',
+    'mortal_stage_era02_trial',
+    'mortal_stage_era03_trial',
+    'mortal_stage_era04_trial',
+    'mortal_stage_era05_trial',
+    'mortal_stage_era06_trial',
+    'mortal_stage_era07_trial',
+    'infernal_stage01',
+    'infernal_stage_era02_trial',
+    'infernal_stage_era03_trial',
+    'infernal_stage_era04_trial',
+    'infernal_stage_era05_trial',
+    'infernal_stage_era06_trial',
+    'infernal_stage_era07_trial',
+  ];
+  for (final stageId in stages) {
     for (final ahead in [0, 1]) {
-      if (entry.key + ahead > 7) continue;
       testWithGame(
-        'era ${entry.key} ability vs era ${entry.key + ahead} line',
+        '$stageId ability vs a line ${ahead == 0 ? 'of the same era' : 'one era ahead'}',
         () => EvolutionBattleGame(
-          setup: PrepareBattle(catalog)(stageId: entry.value, difficultyId: 'normal'),
+          setup: PrepareBattle(catalog)(stageId: stageId, difficultyId: 'normal'),
           loadArt: false,
           enemyAiEnabled: false,
           random: math.Random(4),
         ),
         (g) async {
           final era = g.playerState.era;
-          final enemyEra = catalog.erasOf(catalog.findRealm('mortal_realm')!)[era.order - 1 + ahead];
+          final realmEras = catalog.erasOf(catalog.findRealm(era.realmId)!);
+          final index = era.order - 1 + ahead;
+          if (index >= realmEras.length || !realmEras[index].designed) return;
+          final enemyEra = realmEras[index];
           final roster = catalog.rosterOf(enemyEra);
           UnitConfig role(String name) => roster.firstWhere((u) => u.role.name == name);
           final line = [role('melee'), role('melee'), role('striker'), role('ranged'), role('ranged'), role('tank')];

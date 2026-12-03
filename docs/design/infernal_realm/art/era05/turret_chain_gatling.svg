@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="194 84">
+  <title>Chain Gatling (Súng Quay Xích) – turret – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black-iron carriage, ammunition chest banded in the team colour, iron wheels) +
+       arm (hand-cranked black-iron barrel cluster fed by a chain belt of brass rounds from the chest,
+       horned breech with ember vents, bone-knobbed crank; recoils around the pin).
+       Muzzle = middle barrel (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- carriage bed and trail -->
+      <path d="M44 128 L14 112" fill="none" stroke-width="11"/>
+      <path d="M44 128 L14 112" fill="none" stroke="#4E4A52" stroke-width="5.5"/>
+      <path d="M8 114 L16 104 L20 116 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M44 124 L156 124 L152 136 L48 136 Z" fill="#4E4A52"/>
+      <path d="M46.5 130.5 L153.8 130.5 L152.3 134 L48.4 134 Z" fill="#323036" stroke="none"/>
+      <path d="M44 124 L156 124 L152 136 L48 136 Z" fill="none"/>
+      <!-- ammunition chest: black iron, brass corners, team band -->
+      <path d="M24 94 L60 94 L60 124 L24 124 Z" fill="#4E4A52"/>
+      <path d="M26.5 117 L57.5 117 L57.5 121.5 L26.5 121.5 Z" fill="#323036" stroke="none"/>
+      <path d="M24 102 L60 102 L60 116 L24 116 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M26 111.5 L58 111.5 L58 114 L26 114 Z" class="pe-team-d" stroke="none"/>
+      <path d="M24 102 L60 102 L60 116 L24 116 Z" fill="none" stroke-width="3.5"/>
+      <path d="M24 94 L60 94 L60 124 L24 124 Z" fill="none"/>
+      <path d="M22 92 L30 92 L30 98 L22 98 Z M54 92 L62 92 L62 98 L54 98 Z M22 120 L30 120 L30 126 L22 126 Z M54 120 L62 120 L62 126 L54 126 Z" fill="#C9912C" stroke-width="2.5"/>
+      <!-- upright -->
+      <path d="M100 124 L100 98" fill="none" stroke-width="16"/>
+      <path d="M100 124 L100 98" fill="none" stroke="#4E4A52" stroke-width="9"/>
+      <path d="M103 122 L103 100" fill="none" stroke="#323036" stroke-width="3" stroke-linecap="butt"/>
+      <!-- black-iron wheels, brass hubs -->
+      <circle cx="74" cy="142" r="14" fill="#323036"/>
+      <circle cx="74" cy="142" r="9" fill="none" stroke="#4E4A52" stroke-width="3.5"/>
+      <circle cx="74" cy="142" r="5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="134" cy="142" r="14" fill="#323036"/>
+      <circle cx="134" cy="142" r="9" fill="none" stroke="#4E4A52" stroke-width="3.5"/>
+      <circle cx="134" cy="142" r="5" fill="#C9912C" stroke-width="2.5"/>
+    </g>
+    <g data-part="arm" data-pivot="100 92" data-parent="mount">
+      <!-- chain belt of brass rounds from the chest up into the breech -->
+      <path d="M42 96 Q40 70 66 82" fill="none" stroke-width="14"/>
+      <path d="M42 96 Q40 70 66 82" fill="none" stroke="#323036" stroke-width="9"/>
+      <path d="M42 96 Q40 70 66 82" fill="none" stroke="#C9912C" stroke-width="9" stroke-dasharray="4 3.5" stroke-linecap="butt"/>
+      <path d="M42 96 Q40 70 66 82" fill="none" stroke="#2A1B12" stroke-width="1.5"/>
+      <!-- bone horns on the breech -->
+      <path d="M76 74 Q60 72 58 54 Q66 64 82 67 Z" fill="#CDBB96" stroke-width="3.5"/>
+      <path d="M92 73 Q88 60 96 50 Q96 62 102 70 Z" fill="#F2E7CF" stroke-width="3.5"/>
+      <!-- breech housing with a team stripe and ember vents -->
+      <path d="M64 74 L108 72 L110 108 L66 110 Z" fill="#4E4A52"/>
+      <path d="M66.6 101 L109.5 99.5 L109.8 105.6 L66.8 107.5 Z" fill="#323036" stroke="none"/>
+      <path d="M68 73.8 L80 73.3 L81.5 109.5 L69.5 109.8 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M76.5 74.5 L79.5 74.5 L80.8 108.5 L77.8 108.6 Z" class="pe-team-d" stroke="none"/>
+      <path d="M68 73.8 L80 73.3 L81.5 109.5 L69.5 109.8 Z" fill="none" stroke-width="3.5"/>
+      <path d="M64 74 L108 72 L110 108 L66 110 Z" fill="none"/>
+      <path d="M88 80 L103 79.4" fill="none" stroke-width="7"/>
+      <path d="M88 80 L103 79.4" fill="none" stroke="#FF8A2B" stroke-width="3"/>
+      <!-- six barrels (three in view) with brass collars -->
+      <path d="M106 78 L190 76 M106 86 L192 84 M106 94 L190 94" fill="none" stroke-width="9"/>
+      <path d="M106 78 L190 76 M106 86 L192 84 M106 94 L190 94" fill="none" stroke="#4E4A52" stroke-width="4.5"/>
+      <path d="M124 72 L125 100 M178 71 L179 99" fill="none" stroke-width="10"/>
+      <path d="M124 72 L125 100 M178 71 L179 99" fill="none" stroke="#C9912C" stroke-width="5"/>
+      <!-- crank: brass disc on the pin, handle with a bone knob -->
+      <circle cx="100" cy="92" r="7" fill="#C9912C" stroke-width="3"/>
+      <path d="M100 92 L88 104 L82 102" fill="none" stroke-width="5"/>
+      <circle cx="81" cy="102" r="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <circle cx="100" cy="92" r="2.4" fill="#2A1B12" stroke="none"/>
+    </g>
+  </g>
+</svg>

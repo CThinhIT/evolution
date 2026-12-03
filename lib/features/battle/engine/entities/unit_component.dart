@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 import 'package:flame/components.dart';
 
 import '../../../../core/theme/game_palette.dart';
+import '../../../../data/config/models/skill_config.dart';
 import '../../../../data/config/models/unit_config.dart';
 import '../../domain/entities/battle_side.dart';
 import '../../domain/entities/combat_stats.dart';
@@ -99,6 +100,11 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
   double _foldTimer = 0;
 
   int _hp;
+
+  /// Seconds left lying in pieces before a reassemble skill stands the unit
+  /// back up with [_riseHp].
+  double _rising = 0;
+  int _riseHp = 0;
   double _hurtTimer = 0;
   double _fadeTimer = -1;
   double _blockTimer = 0;
@@ -139,6 +145,9 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
   late ui.Rect _hpBarFill;
 
   int get hp => _hp;
+
+  /// Fallen apart, pulling itself back together: it takes no damage.
+  bool get reassembling => _rising > 0;
 
   /// Still floating down under a parachute: it cannot move or attack yet.
   bool get landing => _dropLeft > 0;
@@ -201,7 +210,7 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
 
   @override
   int receiveDamage(int amount, {bool ranged = false}) {
-    if (!isAlive || amount <= 0) return 0;
+    if (!isAlive || amount <= 0 || _rising > 0) return 0;
     final through = status.mitigate(amount, ranged: ranged);
     if (through < 0) {
       _blockTimer = _blockFlashSeconds;
@@ -209,6 +218,11 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
     }
     if (through == 0) return 0;
     final taken = math.min(through, _hp);
+    if (taken == _hp) {
+      // A skeleton falls apart instead of dying, the first time.
+      final rise = skills.takeReassemble();
+      if (rise != null) return _collapse(rise);
+    }
     _hp -= taken;
     _hurtTimer = _hurtFlashSeconds;
     if (isLoaded) _updateHpBar();
@@ -227,11 +241,47 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
     return taken;
   }
 
+  /// Falls to pieces at 1 HP for [skill]'s delay, then [_rise]s with its
+  /// share of max HP. Burns and stuns are washed off. Returns the HP the
+  /// blow took.
+  int _collapse(SkillConfig skill) {
+    final taken = _hp - 1;
+    _hp = 1;
+    _riseHp = math.max(1, (stats.maxHp * skill.amount).round());
+    _rising = skill.delay;
+    status
+      ..cleanse()
+      ..collapse(skill.delay);
+    _attacking = false;
+    _hurtTimer = _hurtFlashSeconds;
+    if (isLoaded) _updateHpBar();
+    animator?.play('death', restart: true, blend: 0.1);
+    return taken;
+  }
+
+  /// The bones are back together: up again with the HP the skill gives.
+  void _rise() {
+    _rising = 0;
+    _hp = math.max(_hp, _riseHp);
+    if (isLoaded) {
+      _updateHpBar();
+      add(
+        ImpactEffect(
+          at: Vector2(width / 2, height - unitFootMargin),
+          radius: halfBody + 20,
+          fiery: false,
+          energy: true,
+        ),
+      );
+    }
+    animator?.play('idle', speed: _tempo, blend: 0.3);
+  }
+
   void moveForward(double distance) => x += _direction * distance;
 
   /// Restores up to [amount] HP; returns how much was healed.
   int heal(int amount) {
-    if (!isAlive || amount <= 0 || _hp >= stats.maxHp) return 0;
+    if (!isAlive || _rising > 0 || amount <= 0 || _hp >= stats.maxHp) return 0;
     final healed = math.min(amount, stats.maxHp - _hp);
     _hp += healed;
     if (isLoaded) _updateHpBar();
@@ -297,6 +347,12 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
         _fadeTimer -= dt;
         if (_fadeTimer <= 0) removeFromParent();
       }
+      animator?.update(dt, travel: travel);
+      return;
+    }
+    if (_rising > 0) {
+      _rising -= dt;
+      if (_rising <= 0) _rise();
       animator?.update(dt, travel: travel);
       return;
     }
@@ -428,7 +484,8 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
   }
 
   /// Glow under the feet: faster attacks (ember), damage buff (amber),
-  /// haste or regeneration (green) or formation bonus (bronze).
+  /// haste or regeneration (green), soul drain (lavender) or formation
+  /// bonus (bronze).
   void _renderUnderlay(ui.Canvas canvas) {
     final ui.Color? glow = status.attackSpeedMultiplier > 1
         ? GamePalette.ember
@@ -436,6 +493,8 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
         ? GamePalette.amber
         : status.hasted || status.regenerating
         ? GamePalette.heal
+        : status.draining
+        ? GamePalette.soul
         : status.formationDefense > 0
         ? GamePalette.bronze
         : null;
@@ -522,7 +581,7 @@ class UnitComponent extends PositionComponent implements CombatTarget, ShotOrigi
       canvas.drawPath(spark, _effectStroke);
       _effectStroke.strokeWidth = 3;
     }
-    if (status.stunned) {
+    if (status.stunned && !status.collapsed) {
       _effectFill
         ..style = ui.PaintingStyle.fill
         ..color = GamePalette.amberLight;

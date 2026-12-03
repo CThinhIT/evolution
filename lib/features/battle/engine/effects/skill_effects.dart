@@ -164,7 +164,11 @@ class SteamBlastEffect extends PositionComponent {
 /// A mine laid by the Minefield ability: it drops onto the ground, blinks
 /// while it waits, and fades away if nobody steps on it in time.
 class MineEffect extends PositionComponent {
-  MineEffect({required Vector2 at, required this.delay}) : super(position: at, priority: 2);
+  MineEffect({required Vector2 at, required this.delay, this.snare = false}) : super(position: at, priority: 2);
+
+  /// Drawn as an iron chain snare with a ghost-light glow (Địa Ngục)
+  /// instead of a landmine.
+  final bool snare;
 
   static const double _dropSeconds = 0.25;
   static const double _fadeSeconds = 0.5;
@@ -207,6 +211,11 @@ class MineEffect extends PositionComponent {
     canvas
       ..save()
       ..translate(0, -60 * (1 - drop * drop));
+    if (snare) {
+      _renderSnare(canvas, fade, drop >= 1);
+      canvas.restore();
+      return;
+    }
     _fill.color = const ui.Color(0xFF3A3533).withValues(alpha: fade);
     final body = ui.Rect.fromCenter(center: const ui.Offset(0, -4), width: 26, height: 12);
     canvas
@@ -219,6 +228,34 @@ class MineEffect extends PositionComponent {
     canvas
       ..drawCircle(const ui.Offset(0, -10), 2.6, _fill)
       ..restore();
+  }
+}
+
+extension on MineEffect {
+  /// Open iron jaws with teeth on a ring of chain, breathing a ghost glow
+  /// once armed.
+  void _renderSnare(ui.Canvas canvas, double fade, bool armed) {
+    final glow = armed ? 0.35 + 0.25 * math.sin(_clock * 5) : 0.0;
+    _fill.color = GamePalette.soul.withValues(alpha: glow * fade);
+    canvas.drawOval(ui.Rect.fromCenter(center: const ui.Offset(0, -3), width: 40, height: 12), _fill);
+    _fill.color = const ui.Color(0xFF4E4A52).withValues(alpha: fade);
+    final ring = ui.Rect.fromCenter(center: const ui.Offset(0, -3), width: 28, height: 9);
+    canvas
+      ..drawOval(ring, _fill)
+      ..drawOval(ring, _ink);
+    _fill.color = const ui.Color(0xFF8E8A94).withValues(alpha: fade);
+    for (final side in const [-1.0, 1.0]) {
+      final jaw = ui.Path()
+        ..moveTo(side * 14, -3)
+        ..quadraticBezierTo(side * 15, -16, side * 4, -18)
+        ..lineTo(side * 7, -12)
+        ..lineTo(side * 3, -10)
+        ..lineTo(side * 6, -6)
+        ..close();
+      canvas
+        ..drawPath(jaw, _fill)
+        ..drawPath(jaw, _ink);
+    }
   }
 }
 
@@ -585,5 +622,181 @@ class OrbitalBeamEffect extends PositionComponent {
     canvas.drawOval(ui.Rect.fromCenter(center: const ui.Offset(0, ground), width: radius * 2.6, height: 22), _fill);
     _fill.color = const ui.Color(0xFFF2ECFF).withValues(alpha: 0.8 * fade);
     canvas.drawOval(ui.Rect.fromCenter(center: const ui.Offset(0, ground), width: radius * 1.2, height: 10), _fill);
+  }
+}
+
+/// A column of lava bursting out of the ground (era ability "eruption"):
+/// after [delay] the ground glows and cracks, then a fountain of lava
+/// shoots up, hangs a moment and falls back in drops.
+class GeyserEffect extends PositionComponent {
+  GeyserEffect({required Vector2 at, required this.delay, required this.radius}) : super(position: at, priority: 3);
+
+  /// From the first glow to the burst, when the blast lands.
+  static const double riseSeconds = 0.35;
+  static const double _spraySeconds = 0.9;
+
+  final double delay;
+  final double radius;
+  double _clock = 0;
+
+  final ui.Paint _fill = ui.Paint();
+  final ui.Paint _ink = ui.Paint()
+    ..color = GamePalette.ink
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 2.5;
+
+  @override
+  void update(double dt) {
+    super.update(dt);
+    _clock += dt;
+    if (_clock > delay + riseSeconds + _spraySeconds) removeFromParent();
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final t = _clock - delay;
+    if (t < 0) return;
+    if (t < riseSeconds) {
+      // The ground glows and cracks open.
+      final k = t / riseSeconds;
+      _fill.color = const ui.Color(0xFFFF8A2B).withValues(alpha: 0.25 + 0.5 * k);
+      canvas.drawOval(ui.Rect.fromCenter(center: ui.Offset.zero, width: radius * 1.6 * k + 10, height: 10), _fill);
+      _fill.color = const ui.Color(0xFFFFD27A).withValues(alpha: k);
+      canvas.drawOval(ui.Rect.fromCenter(center: ui.Offset.zero, width: radius * 0.6 * k + 4, height: 4), _fill);
+      return;
+    }
+    final k = ((t - riseSeconds) / _spraySeconds).clamp(0.0, 1.0);
+    final fade = 1 - k;
+    // The column: tall at once, then sinking back.
+    final height = radius * 2.6 * math.sin(math.min(1.0, k * 2.2) * math.pi / 2) * (1 - k * 0.7);
+    final half = radius * 0.32;
+    final column = ui.Path()
+      ..moveTo(-half, 0)
+      ..quadraticBezierTo(-half * 0.5, -height * 0.6, -half * 0.8, -height)
+      ..quadraticBezierTo(0, -height - half * 1.4, half * 0.8, -height)
+      ..quadraticBezierTo(half * 0.5, -height * 0.6, half, 0)
+      ..close();
+    _fill.color = const ui.Color(0xFFFF8A2B).withValues(alpha: 0.35 * fade);
+    canvas.drawCircle(ui.Offset(0, -height * 0.5), radius * 0.9, _fill);
+    _fill.color = const ui.Color(0xFFE2401E).withValues(alpha: fade);
+    canvas.drawPath(column, _fill);
+    _fill.color = const ui.Color(0xFFFFD27A).withValues(alpha: fade);
+    canvas.drawOval(
+      ui.Rect.fromCenter(center: ui.Offset(0, -height * 0.55), width: half * 0.9, height: height * 0.8),
+      _fill,
+    );
+    _ink.color = GamePalette.ink.withValues(alpha: fade);
+    canvas.drawPath(column, _ink);
+    // Drops flung out to the sides.
+    for (var i = 0; i < 6; i++) {
+      final side = i.isEven ? 1.0 : -1.0;
+      final spread = radius * (0.35 + 0.12 * i) * k * side;
+      final rise = height * (0.9 - 0.08 * i) - radius * 3.2 * k * k;
+      _fill.color = const ui.Color(0xFFFF8A2B).withValues(alpha: fade);
+      canvas.drawCircle(ui.Offset(spread, -math.max(0.0, rise)), 4 + (i % 3).toDouble(), _fill);
+    }
+    // Scorched ground, still glowing.
+    _fill.color = const ui.Color(0xFF2A1B12).withValues(alpha: 0.5 * fade);
+    canvas.drawOval(ui.Rect.fromCenter(center: ui.Offset.zero, width: radius * 1.5, height: 10), _fill);
+  }
+}
+
+/// A pale soul wisp flying from the unit a blow drained back into the
+/// attacker (soul drain healing).
+class SoulDrainEffect extends Component {
+  SoulDrainEffect({required this.from, required this.to}) : super(priority: 24);
+
+  static const double _seconds = 0.4;
+
+  final Vector2 from;
+  final Vector2 to;
+  double _clock = 0;
+  final ui.Paint _fill = ui.Paint();
+
+  @override
+  void update(double dt) {
+    super.update(dt);
+    _clock += dt;
+    if (_clock >= _seconds) removeFromParent();
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final k = (_clock / _seconds).clamp(0.0, 1.0);
+    // Rises in an arc on the way back.
+    for (var i = 0; i < 4; i++) {
+      final t = math.max(0.0, k - i * 0.07);
+      final x = from.x + (to.x - from.x) * t;
+      final y = from.y + (to.y - from.y) * t - math.sin(t * math.pi) * 26;
+      _fill.color = (i == 0 ? GamePalette.soulLight : GamePalette.soul).withValues(
+        alpha: (1 - k * 0.6) * (1 - i * 0.22),
+      );
+      canvas.drawCircle(ui.Offset(x, y), 5.5 - i, _fill);
+    }
+  }
+}
+
+/// The Abyssal Singularity: a black hole that tears open over [fromX], drifts
+/// to [toX] over [seconds] and collapses, with violet light spiralling in.
+class SingularityEffect extends PositionComponent {
+  SingularityEffect({required this.fromX, required this.toX, required this.seconds, required this.radius})
+    : super(position: Vector2(fromX, 470), priority: 28);
+
+  static const double _openSeconds = 0.3;
+  static const double _fadeSeconds = 0.35;
+
+  final double fromX;
+  final double toX;
+  final double seconds;
+  final double radius;
+  double _clock = 0;
+  final ui.Paint _fill = ui.Paint();
+  final ui.Paint _ring = ui.Paint()
+    ..style = ui.PaintingStyle.stroke
+    ..strokeWidth = 4;
+
+  @override
+  void update(double dt) {
+    super.update(dt);
+    _clock += dt;
+    x = fromX + (toX - fromX) * math.min(1.0, _clock / seconds);
+    if (_clock >= seconds + _fadeSeconds) removeFromParent();
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final open = math.min(1.0, _clock / _openSeconds);
+    final fade = _clock <= seconds ? 1.0 : (1 - (_clock - seconds) / _fadeSeconds).clamp(0.0, 1.0);
+    final size = radius * 1.1 * open * (0.6 + 0.4 * fade);
+    // Outer glow, the swirling disc, then the black heart.
+    _fill.color = const ui.Color(0xFF5E3CB0).withValues(alpha: 0.35 * fade);
+    canvas.drawCircle(ui.Offset.zero, size * 1.7, _fill);
+    for (var i = 0; i < 3; i++) {
+      final spin = _clock * (3 + i) + i * 2.1;
+      _ring
+        ..color = const ui.Color(0xFF9A6CF0).withValues(alpha: (0.8 - 0.2 * i) * fade)
+        ..strokeWidth = 5.0 - i;
+      canvas.drawArc(
+        ui.Rect.fromCircle(center: ui.Offset.zero, radius: size * (1.25 - 0.18 * i)),
+        spin,
+        math.pi * 1.2,
+        false,
+        _ring,
+      );
+    }
+    _fill.color = const ui.Color(0xFF0E0A14).withValues(alpha: fade);
+    canvas.drawCircle(ui.Offset.zero, size * 0.8, _fill);
+    _ring
+      ..color = const ui.Color(0xFFF2ECFF).withValues(alpha: 0.9 * fade)
+      ..strokeWidth = 2.5;
+    canvas.drawCircle(ui.Offset.zero, size * 0.8, _ring);
+    // Motes spiralling into it.
+    for (var i = 0; i < 8; i++) {
+      final t = (_clock * 0.9 + i / 8) % 1.0;
+      final angle = i * 0.785 + t * 5;
+      final reach = size * (2.4 - 1.6 * t);
+      _fill.color = const ui.Color(0xFFC9B8F5).withValues(alpha: fade * t);
+      canvas.drawCircle(ui.Offset(math.cos(angle) * reach, math.sin(angle) * reach * 0.7), 3, _fill);
+    }
   }
 }

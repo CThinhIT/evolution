@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Cauldron Ogre (Quỷ Vác Vạc Dầu) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       Rig = biped_swing: armBack (far hand holding the cauldron rope), legs with iron ankle bands and clawed feet,
+       body (hunched torso, iron cauldron of boiling oil on the back with a team band, team apron and belt),
+       head (tusked underbite, bone horns), weapon (big iron ladle full of burning oil), armFront. -->
+  <g data-part="shadow" data-pivot="164 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="108" ry="9" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="124 140" data-parent="body">
+      <!-- rope up to the cauldron (its top end hides behind the pot) -->
+      <path d="M86 200 Q76 172 74 136" fill="none" stroke-width="10"/>
+      <path d="M86 200 Q76 172 74 136" fill="none" stroke="#5A4038" stroke-width="5.5"/>
+      <path d="M72 176 L82 172 M74 160 L82 157" fill="none" stroke="#3C2A24" stroke-width="2"/>
+      <!-- far arm hanging back -->
+      <path d="M124 140 Q98 156 92 192" fill="none" stroke-width="30"/>
+      <path d="M124 140 Q98 156 92 192" fill="none" stroke="#5A4258" stroke-width="22"/>
+      <path d="M80 182 L105 185" fill="none" stroke-width="12"/>
+      <path d="M80 182 L105 185" fill="none" stroke="#45404C" stroke-width="7"/>
+      <circle cx="90" cy="200" r="14" fill="#5A4258"/>
+      <path d="M82 196 L94 194 M82 204 L95 202" fill="none" stroke-width="2.5"/>
+    </g>
+    <!-- thick ash-violet legs, iron ankle bands, clawed feet -->
+    <g data-part="legBack" data-pivot="126 236">
+      <path d="M126 236 L118 282" fill="none" stroke-width="46"/>
+      <path d="M126 236 L118 282" fill="none" stroke="#5A4258" stroke-width="38"/>
+      <path d="M96 266 L140 270 L139 282 L95 278 Z" fill="#45404C"/>
+      <path d="M88 302 Q86 284 104 282 L132 284 Q146 290 140 302 Z" fill="#5A4258"/>
+      <path d="M138 290 L150 294 L140 300 Z" fill="#CDBB96" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="176 236">
+      <path d="M176 236 L188 282" fill="none" stroke-width="46"/>
+      <path d="M176 236 L188 282" fill="none" stroke="#7C5E7A" stroke-width="38"/>
+      <path d="M164 268 L210 262 L212 274 L166 280 Z" fill="#6A6470"/>
+      <circle cx="176" cy="273" r="3" fill="#45404C" stroke="none"/>
+      <circle cx="200" cy="270" r="3" fill="#45404C" stroke="none"/>
+      <path d="M166 302 Q164 284 186 282 L210 284 Q226 290 220 302 Z" fill="#7C5E7A"/>
+      <path d="M218 288 L231 291 L220 296 Z M218 296 L231 300 L218 302 Z" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="160 236">
+      <!-- flames licking up out of the boiling oil -->
+      <path d="M58 76 Q50 60 58 46 Q62 58 70 58 Q66 42 78 30 Q82 46 88 48 Q92 36 102 30 Q100 46 106 54 Q110 50 114 44 Q120 62 110 76 Z" fill="#FF8A2B"/>
+      <path d="M66 76 Q62 66 66 58 Q70 64 76 62 Q76 50 82 42 Q84 54 90 56 Q94 48 100 44 Q98 56 104 62 Q106 70 100 76 Z" fill="#FFD27A" stroke="none"/>
+      <!-- black iron cauldron strapped to the back -->
+      <path d="M34 78 Q30 150 84 160 Q138 150 134 78 Z" fill="#45404C"/>
+      <path d="M36 114 Q46 154 84 158 Q124 154 132 114 Q120 144 84 146 Q50 144 36 114 Z" fill="#2F2B35" stroke="none"/>
+      <path d="M34 78 Q30 150 84 160 Q138 150 134 78 Z" fill="none"/>
+      <!-- wide team band round the pot belly -->
+      <path d="M35 96 Q84 112 133 96 L132 120 Q84 136 37 120 Z" class="pe-team"/>
+      <path d="M38 118 Q84 134 132 118 L132 120 Q84 136 37 120 Z" class="pe-team-d" stroke="none"/>
+      <path d="M35 96 Q84 112 133 96 L132 120 Q84 136 37 120 Z" fill="none"/>
+      <circle cx="52" cy="111" r="3.5" fill="#C9912C" stroke-width="2"/>
+      <circle cx="84" cy="120" r="3.5" fill="#C9912C" stroke-width="2"/>
+      <circle cx="116" cy="111" r="3.5" fill="#C9912C" stroke-width="2"/>
+      <!-- ring lug -->
+      <circle cx="33" cy="92" r="8" fill="none" stroke-width="8"/>
+      <circle cx="33" cy="92" r="8" fill="none" stroke="#6A6470" stroke-width="3.5"/>
+      <!-- thick rim and the glowing oil -->
+      <ellipse cx="84" cy="78" rx="54" ry="13" fill="#6A6470"/>
+      <ellipse cx="84" cy="78" rx="43" ry="8" fill="#FF8A2B" stroke-width="3"/>
+      <ellipse cx="92" cy="79" rx="24" ry="4" fill="#FFD27A" stroke="none"/>
+      <circle cx="62" cy="77" r="4" fill="#FFD27A" stroke-width="2.5"/>
+      <circle cx="110" cy="76" r="3" fill="#FFD27A" stroke-width="2"/>
+      <!-- hunched ash-violet torso -->
+      <path d="M98 172 Q88 120 120 100 Q154 82 190 98 Q222 114 222 156 L216 244 Q160 258 104 244 Z" fill="#7C5E7A"/>
+      <path d="M106 204 Q160 218 219 204 L216 244 Q160 258 104 244 Z" fill="#5A4258" stroke="none"/>
+      <path d="M100 176 Q96 140 112 116 Q104 150 112 196 Z" fill="#5A4258" stroke="none"/>
+      <path d="M98 172 Q88 120 120 100 Q154 82 190 98 Q222 114 222 156 L216 244 Q160 258 104 244 Z" fill="none"/>
+      <path d="M186 118 Q202 126 208 142" fill="none" stroke="#5A4258" stroke-width="3.5"/>
+      <!-- burnt-leather strap over the shoulder, brass buckle -->
+      <path d="M124 96 Q152 100 174 150" fill="none" stroke-width="15"/>
+      <path d="M124 96 Q152 100 174 150" fill="none" stroke="#5A4038" stroke-width="9"/>
+      <rect x="146" y="106" width="14" height="14" rx="3" fill="#C9912C" stroke-width="3" transform="rotate(38 153 113)"/>
+      <!-- big team apron: bib with neck straps and a bone skull patch -->
+      <path d="M146 150 L156 118 M200 146 L196 116" fill="none" stroke-width="9"/>
+      <path d="M146 150 L156 118 M200 146 L196 116" fill="none" class="pe-team-ds" stroke-width="4.5"/>
+      <path d="M138 150 L206 144 L212 228 L132 230 Z" class="pe-team"/>
+      <path d="M192 145 L206 144 L212 228 L196 229 Z" class="pe-team-d" stroke="none"/>
+      <path d="M138 150 L206 144 L212 228 L132 230 Z" fill="none"/>
+      <path d="M160 184 Q160 170 172 170 Q184 170 184 184 Q184 192 179 194 L179 201 L165 201 L165 194 Q160 192 160 184 Z" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="167" cy="183" r="3.2" fill="#2A1B12" stroke="none"/>
+      <circle cx="177" cy="183" r="3.2" fill="#2A1B12" stroke="none"/>
+      <path d="M169 196 L169 201 M175 196 L175 201" fill="none" stroke-width="2"/>
+      <!-- apron skirt -->
+      <path d="M110 238 L222 238 L226 268 Q168 280 106 268 Z" class="pe-team"/>
+      <path d="M200 238 L222 238 L226 268 Q214 271 202 273 Z" class="pe-team-d" stroke="none"/>
+      <path d="M110 238 L222 238 L226 268 Q168 280 106 268 Z" fill="none"/>
+      <path d="M112 260 Q168 272 222 260" fill="none" class="pe-team-ds" stroke-width="3.5"/>
+      <!-- wide team belt with a brass buckle -->
+      <rect x="100" y="224" width="126" height="18" rx="7" class="pe-team-d"/>
+      <rect x="152" y="221" width="22" height="24" rx="4" fill="#C9912C" stroke-width="3"/>
+      <rect x="159" y="228" width="8" height="10" rx="2" fill="#8E6420" stroke="none"/>
+    </g>
+    <g data-part="head" data-pivot="160 130" data-parent="body">
+      <!-- far horn -->
+      <path d="M164 82 Q148 68 152 46 Q160 62 176 74 Z" fill="#CDBB96"/>
+      <!-- pointed ear -->
+      <path d="M156 102 L130 90 L152 120 Z" fill="#7C5E7A"/>
+      <path d="M150 104 L139 97 L149 113 Z" fill="#5A4258" stroke="none"/>
+      <!-- big low head, heavy jaw -->
+      <path d="M148 104 Q146 74 180 70 Q212 70 220 98 Q226 124 206 138 Q182 146 162 138 Q146 128 148 104 Z" fill="#7C5E7A"/>
+      <path d="M158 126 Q182 142 216 126 Q208 140 184 143 Q166 140 158 126 Z" fill="#5A4258" stroke="none"/>
+      <path d="M148 104 Q146 74 180 70 Q212 70 220 98 Q226 124 206 138 Q182 146 162 138 Q146 128 148 104 Z" fill="none"/>
+      <!-- lumpy nose -->
+      <path d="M214 92 Q232 94 230 108 Q226 116 212 112 Z" fill="#7C5E7A"/>
+      <path d="M222 108 L226 108" fill="none" stroke-width="3"/>
+      <!-- heavy brow, burning eye -->
+      <path d="M189 92 Q199 89 209 92 L207 99 Q199 101 191 99 Z" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M180 84 Q198 78 216 88 L213 92 Q198 85 183 90 Z" fill="#5A4258"/>
+      <!-- underbite grin with two tusks -->
+      <path d="M176 122 Q196 130 218 118" fill="none" stroke-width="3.5"/>
+      <path d="M186 126 L189 110 L196 124 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M204 124 L209 108 L214 120 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- near horn -->
+      <path d="M176 74 Q176 52 196 40 Q190 56 192 72 Z" fill="#F2E7CF"/>
+      <path d="M184 60 Q188 62 192 62" fill="none" stroke="#CDBB96" stroke-width="3"/>
+    </g>
+    <g data-part="weapon" data-pivot="210 206" data-parent="armFront">
+      <!-- big iron ladle -->
+      <path d="M204 232 L240 100" fill="none" stroke-width="13"/>
+      <path d="M204 232 L240 100" fill="none" stroke="#6A6470" stroke-width="7"/>
+      <circle cx="204" cy="234" r="5" fill="#45404C" stroke-width="3"/>
+      <!-- bowl, full of burning oil, one drip -->
+      <path d="M234 88 Q236 124 262 122 Q290 118 290 84 Z" fill="#45404C"/>
+      <path d="M270 118 Q286 112 288 92 L290 84 Q290 118 262 122 Z" fill="#2F2B35" stroke="none"/>
+      <path d="M234 88 Q236 124 262 122 Q290 118 290 84 Z" fill="none"/>
+      <path d="M242 98 Q246 112 258 114" fill="none" stroke="#6A6470" stroke-width="3"/>
+      <ellipse cx="262" cy="86" rx="29" ry="8" fill="#6A6470"/>
+      <ellipse cx="262" cy="86" rx="21" ry="5" fill="#FF8A2B" stroke-width="2.5"/>
+      <ellipse cx="266" cy="85.5" rx="10" ry="2" fill="#FFD27A" stroke="none"/>
+      <path d="M276 122 Q284 132 279 138 Q272 134 276 122 Z" fill="#FF8A2B" stroke-width="2.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="196 150" data-parent="body">
+      <path d="M196 150 Q222 174 210 206" fill="none" stroke-width="32"/>
+      <path d="M196 150 Q222 174 210 206" fill="none" stroke="#7C5E7A" stroke-width="24"/>
+      <path d="M198 187 L223 191" fill="none" stroke-width="13"/>
+      <path d="M198 187 L223 191" fill="none" stroke="#45404C" stroke-width="8"/>
+      <circle cx="210" cy="208" r="14" fill="#7C5E7A"/>
+      <path d="M212 200 L222 204 M212 208 L223 211" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

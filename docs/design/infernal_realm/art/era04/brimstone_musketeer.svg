@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Brimstone Musketeer (Quỷ Súng Hỏa Mai) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_musket (same parts as Musketeer): shadow, legBack, legFront, body (arrow tail inside),
+       head, armBack, weapon (horn-barrel musket), flash, armFront.
+       The muzzle flash part is hidden at rest (data-rest-alpha="0"); the attack clip shows it.
+       Team: neck scarf (knot and tails at the back), hat bow, bandolier strap, cuffs. -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="58" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs braced for the shot, cloven hooves -->
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L96 226" fill="none" stroke-width="20"/>
+      <path d="M114 170 L96 226" fill="none" stroke="#5A4258" stroke-width="13"/>
+      <path d="M80 238 Q80 225 93 224 L101 224 Q110 227 109 238 Z" fill="#28232C"/>
+      <path d="M102 230 L104 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="136 170">
+      <path d="M136 170 L154 226" fill="none" stroke-width="20"/>
+      <path d="M136 170 L154 226" fill="none" stroke="#7C5E7A" stroke-width="13"/>
+      <path d="M143 238 Q143 225 156 224 L164 224 Q174 227 173 238 Z" fill="#3E3842"/>
+      <path d="M166 230 L168 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="126 168">
+      <!-- arrow-tipped tail swinging out from under the coat -->
+      <path d="M104 190 Q72 206 64 184 Q58 164 70 152" fill="none" stroke-width="12"/>
+      <path d="M104 190 Q72 206 64 184 Q58 164 70 152" fill="none" stroke="#5A4258" stroke-width="6"/>
+      <path d="M81.3 140.7 L77.8 155.6 L74.2 147.8 L66.4 144.2 Z" fill="#5A4258" stroke-width="3.5"/>
+      <!-- long black coat: back flap, body, brimstone waistcoat -->
+      <path d="M106 102 Q94 140 94 200 L114 194 L118 110 Z" fill="#28232C"/>
+      <path d="M97 184 L103 198" fill="none" stroke="#E8D25A" stroke-width="4"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L146 166 L106 166 Z" fill="#3E3842"/>
+      <path d="M106 146 Q126 152 147 146 L146 166 L106 166 Z" fill="#28232C" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L146 166 L106 166 Z" fill="none"/>
+      <path d="M134 98 L147 100 L146 160 L136 160 Z" fill="#E8D25A"/>
+      <path d="M135.6 146 L146.3 146 L146 160 L136 160 Z" fill="#B49A2E" stroke="none"/>
+      <path d="M134 98 L147 100 L146 160 L136 160 Z" fill="none"/>
+      <circle cx="141" cy="128" r="2.2" fill="#3C2A24" stroke="none"/>
+      <circle cx="141" cy="140" r="2.2" fill="#3C2A24" stroke="none"/>
+      <!-- team bandolier with brimstone powder flasks -->
+      <path d="M108 98 L144 150" fill="none" stroke-width="15"/>
+      <path d="M108 98 L144 150" fill="none" class="pe-team-s" stroke-width="9"/>
+      <rect x="116" y="112" width="8" height="13" rx="3.5" fill="#E8D25A" stroke-width="2.5"/>
+      <rect x="126" y="125" width="8" height="13" rx="3.5" fill="#E8D25A" stroke-width="2.5"/>
+      <rect x="136" y="138" width="8" height="13" rx="3.5" fill="#E8D25A" stroke-width="2.5"/>
+      <!-- long coat skirt with brimstone turnbacks -->
+      <path d="M104 164 L148 164 L154 198 L98 198 Z" fill="#3E3842"/>
+      <path d="M105 170 L112 196 L98 198 Z M147 170 L143 196 L154 198 Z" fill="#E8D25A"/>
+      <!-- burnt leather belt, brass buckle, brimstone pouch -->
+      <path d="M104 156 Q126 162 148 156 L148 166 Q126 172 104 166 Z" fill="#5A4038"/>
+      <rect x="114" y="157" width="11" height="13" rx="2.5" fill="#C9912C" stroke-width="3"/>
+      <path d="M132 168 L150 168 L151 184 Q141 190 131 184 Z" fill="#5A4038"/>
+      <path d="M130 165 L152 165 L152 173 Q141 179 130 173 Z" fill="#3C2A24"/>
+      <circle cx="141" cy="173" r="3.2" fill="#E8D25A" stroke-width="2"/>
+      <!-- team neck scarf, knotted at the back, tails flying -->
+      <path d="M104 100 Q92 104 82 116 L95 120 Q100 110 108 105 Z" class="pe-team"/>
+      <path d="M106 104 Q100 118 100 132 L111 127 Q108 115 111 106 Z" class="pe-team-d"/>
+      <path d="M110 89 Q130 99 150 91 L151 103 Q130 112 108 102 Z" class="pe-team"/>
+      <circle cx="108" cy="98" r="7" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="132 94" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M118 72 Q100 64 92 56 Q98 78 114 86 Z" fill="#5A4258"/>
+      <!-- small horns poking out through the hat crown -->
+      <path d="M116 46 Q99 40 100 22 Q109 34 124 40 Z" fill="#CDBB96"/>
+      <path d="M146 40 Q164 36 172 20 Q174 40 156 48 Z" fill="#F2E7CF"/>
+      <!-- lean face sighting down the barrel -->
+      <path d="M114 70 Q112 48 136 46 Q158 46 160 66 Q163 84 152 92 Q140 98 128 94 Q116 88 114 70 Z" fill="#7C5E7A"/>
+      <path d="M116 82 Q126 94 140 95 Q155 93 161 80 Q156 89 142 89 Q126 89 116 82 Z" fill="#5A4258" stroke="none"/>
+      <path d="M114 70 Q112 48 136 46 Q158 46 160 66 Q163 84 152 92 Q140 98 128 94 Q116 88 114 70 Z" fill="none"/>
+      <!-- heavy brow, narrowed ember eye, snout, curled moustache, fang -->
+      <path d="M139 68 Q150 62 162 69" fill="none" stroke-width="4.5"/>
+      <ellipse cx="150" cy="75" rx="6.5" ry="3.4" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M160 71 Q170 77 161 84" fill="#7C5E7A"/>
+      <path d="M152 88 L154.5 94 L157 87.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <path d="M144 86 Q152 80 160 85 Q164 89 169 83" fill="none" stroke-width="3.5"/>
+      <!-- black tricorne, brass trim, big team bow -->
+      <path d="M112 58 Q112 32 136 30 Q158 32 158 56 Z" fill="#3E3842"/>
+      <path d="M94 60 Q134 38 174 56 L166 66 Q134 52 102 70 Z" fill="#3E3842"/>
+      <path d="M97 62 Q134 42 171 58" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <path d="M152 50 Q140 38 137 49 Q139 61 152 50 Z" class="pe-team"/>
+      <path d="M152 50 Q164 38 167 49 Q165 61 152 50 Z" class="pe-team"/>
+      <circle cx="152" cy="50" r="4.5" class="pe-team-d" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="144 108" data-parent="body">
+      <!-- far arm supports the long barrel -->
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke-width="17"/>
+      <path d="M144 108 Q166 112 184 106" fill="none" stroke="#3E3842" stroke-width="10"/>
+      <path d="M170.5 101.1 L179.3 99.2 L182.7 114.9 L173.9 116.8 Z" class="pe-team-d" stroke-width="3"/>
+      <circle cx="186" cy="105" r="7" fill="#5A4258"/>
+    </g>
+    <g data-part="weapon" data-pivot="128 110" data-parent="armFront">
+      <!-- burnt-wood stock, long horn barrel with brass bands and a flared horn muzzle -->
+      <path d="M104 106 L150 98 L152 108 L112 122 Z" fill="#5A4038"/>
+      <path d="M110 114 L148 104" fill="none" stroke="#3C2A24" stroke-width="3"/>
+      <path d="M148 97 L228 90.5 L240 85 Q245 94 240 103 L228 98.5 L148 106 Z" fill="#F2E7CF"/>
+      <path d="M148 102.6 L228 95.6 L243.6 97.5 Q242.6 100.6 240 103 L228 98.5 L148 106 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M148 97 L228 90.5 L240 85 Q245 94 240 103 L228 98.5 L148 106 Z" fill="none"/>
+      <path d="M174 95.6 L174.5 103.8 M187 94.5 L187.5 102.7 M213 92.4 L213.5 100.6" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <path d="M160 96 L160.6 105 M200 92.8 L200.6 101.6 M228 90.5 L228.6 98.5" fill="none" stroke-width="8"/>
+      <path d="M160 96 L160.6 105 M200 92.8 L200.6 101.6 M228 90.5 L228.6 98.5" fill="none" stroke="#C9912C" stroke-width="4"/>
+      <ellipse cx="241.5" cy="94" rx="2.4" ry="6.5" fill="#3C2A24" stroke-width="2.5"/>
+      <path d="M140 108 Q136 116 142 118" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <circle cx="146" cy="96" r="3.4" fill="#FF8A2B" stroke-width="2"/>
+      <circle cx="146" cy="96" r="1.4" fill="#FFD27A" stroke="none"/>
+    </g>
+    <g data-part="flash" data-pivot="240 94" data-parent="weapon" data-rest-alpha="0">
+      <path d="M240 94 L250 82 L254 90 L266 84 L258 94 L268 102 L254 99 L250 108 L246 98 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="248" cy="94" r="5" fill="#FFF4D8" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="120 106" data-parent="body">
+      <!-- near arm on the trigger -->
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke-width="18"/>
+      <path d="M120 106 Q114 122 136 116" fill="none" stroke="#3E3842" stroke-width="11"/>
+      <path d="M122 109.5 L131 109.5 L131 125.5 L122 125.5 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="138" cy="114" r="7.5" fill="#7C5E7A"/>
+    </g>
+  </g>
+</svg>

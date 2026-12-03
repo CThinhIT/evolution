@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" data-muzzle="198 66">
+  <title>Judgment Spear (Thương Phán Quyết) – turret – concept (Project Evolution, Infernal Realm, Era 03)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (100x80). Mount bottom-centre (100,156) stands on the ledge anchor. Faces right.
+       Parts: mount (black-timber trestle on a grey stone footing, team cloth wrapped on it) +
+       arm (great ballista: black-timber bow arms with gold caps, lacquer torsion frame, black stock with gold caps,
+       iron chain drum; loaded with a lacquered spear with a barbed iron head and a team tassel, its butt chained back
+       to the drum; recoils around the pin). Muzzle = spear tip (rest pose). -->
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="mount" data-pivot="100 156">
+      <!-- black-timber trestle -->
+      <path d="M100 96 L74 140 M100 96 L126 140" fill="none" stroke-width="16"/>
+      <path d="M100 96 L74 140 M100 96 L126 140" fill="none" stroke="#4A4550" stroke-width="9"/>
+      <path d="M84 124 L116 124" fill="none" stroke-width="11"/>
+      <path d="M84 124 L116 124" fill="none" stroke="#2E2A33" stroke-width="5"/>
+      <!-- team cloth wrapped on the trestle -->
+      <path d="M86 106 L114 106 L117 121 L83 121 Z" class="pe-team"/>
+      <path d="M83 121 L89 135 L95 124 L100 136 L105 124 L111 135 L117 121 Z" class="pe-team-d"/>
+      <path d="M88 111 L112 111" fill="none" class="pe-team-ds" stroke-width="3"/>
+      <!-- grey stone footing with a gold band -->
+      <path d="M58 156 L64 138 L136 138 L142 156 Z" fill="#8E8A94"/>
+      <path d="M61 149 L139 149 L140.5 154 L59.5 154 Z" fill="#5E5A66" stroke="none"/>
+      <path d="M58 156 L64 138 L136 138 L142 156 Z" fill="none"/>
+      <path d="M82 144 L82 149 M100 144 L100 149 M118 144 L118 149" fill="none" stroke="#5E5A66" stroke-width="2.5"/>
+      <rect x="62" y="136" width="76" height="7" rx="2" fill="#D9A441"/>
+      <circle cx="72" cy="139.5" r="1.8" fill="#9E7226" stroke="none"/>
+      <circle cx="128" cy="139.5" r="1.8" fill="#9E7226" stroke="none"/>
+    </g>
+    <g data-part="arm" data-pivot="100 92" data-parent="mount">
+      <!-- black-timber bow arms with gold caps -->
+      <path d="M140 82 Q154 52 128 30 M140 100 Q154 128 128 148" fill="none" stroke-width="13"/>
+      <path d="M140 82 Q154 52 128 30 M140 100 Q154 128 128 148" fill="none" stroke="#4A4550" stroke-width="7"/>
+      <path d="M147.5 68 Q149 56 140 46 M147.5 114 Q149 126 140 136" fill="none" stroke="#2E2A33" stroke-width="2.5"/>
+      <circle cx="128" cy="30" r="6" fill="#D9A441" stroke-width="3"/>
+      <circle cx="128" cy="148" r="6" fill="#D9A441" stroke-width="3"/>
+      <!-- lacquer torsion frame with bone skeins -->
+      <rect x="132" y="70" width="18" height="40" rx="3" fill="#8A3A2E"/>
+      <path d="M136 76 L146 76 M136 84 L146 84 M136 92 L146 92 M136 100 L146 100" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <!-- string -->
+      <path d="M128 30 L62 89 M128 148 L62 93" fill="none" stroke-width="5.5"/>
+      <path d="M128 30 L62 89 M128 148 L62 93" fill="none" stroke="#CDBB96" stroke-width="2"/>
+      <!-- slack chain hanging from the drum (runs up behind the stock to the spear butt) -->
+      <path d="M64.3 122.1 L67.9 114.3" fill="none" stroke-width="6"/>
+      <path d="M64.3 122.1 L67.9 114.3" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <ellipse cx="70.0" cy="108.2" rx="4.5" ry="2.8" transform="rotate(-71 70.0 108.2)" fill="none" stroke-width="6"/>
+      <ellipse cx="70.0" cy="108.2" rx="4.5" ry="2.8" transform="rotate(-71 70.0 108.2)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <ellipse cx="62.3" cy="125.2" rx="4.5" ry="2.8" transform="rotate(-55 62.3 125.2)" fill="none" stroke-width="6"/>
+      <ellipse cx="62.3" cy="125.2" rx="4.5" ry="2.8" transform="rotate(-55 62.3 125.2)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <path d="M54.9 131.2 L62.1 126.8" fill="none" stroke-width="6"/>
+      <path d="M54.9 131.2 L62.1 126.8" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <ellipse cx="54.8" cy="129.7" rx="4.5" ry="2.8" transform="rotate(13 54.8 129.7)" fill="none" stroke-width="6"/>
+      <ellipse cx="54.8" cy="129.7" rx="4.5" ry="2.8" transform="rotate(13 54.8 129.7)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <path d="M48.4 124.2 L54.1 130.5" fill="none" stroke-width="6"/>
+      <path d="M48.4 124.2 L54.1 130.5" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <ellipse cx="47.7" cy="121.9" rx="4.5" ry="2.8" transform="rotate(64 47.7 121.9)" fill="none" stroke-width="6"/>
+      <ellipse cx="47.7" cy="121.9" rx="4.5" ry="2.8" transform="rotate(64 47.7 121.9)" fill="none" stroke="#8E8A94" stroke-width="2.5"/>
+      <!-- long black stock with gold caps -->
+      <path d="M18 97 L172 83 L174 98 L20 112 Z" fill="#4A4550"/>
+      <path d="M24 106 L168 93" fill="none" stroke="#2E2A33" stroke-width="4"/>
+      <path d="M18 97 L34 95.5 L35.5 110.5 L20 112 Z M154 84.6 L172 83 L174 98 L156 99.6 Z" fill="#D9A441"/>
+      <!-- iron chain drum -->
+      <circle cx="40" cy="110" r="11" fill="#8E8A94"/>
+      <path d="M40 101 L40 119 M31 110 L49 110" fill="none" stroke="#5E5A66" stroke-width="3"/>
+      <circle cx="40" cy="110" r="3.5" fill="#D9A441" stroke-width="2.5"/>
+      <!-- lacquered spear with a gold collar -->
+      <path d="M54 91.6 L168 71.3" fill="none" stroke-width="10"/>
+      <path d="M54 91.6 L168 71.3" fill="none" stroke="#8A3A2E" stroke-width="5"/>
+      <path d="M58 90.2 L160 72" fill="none" stroke="#5E261E" stroke-width="1.8"/>
+      <circle cx="51" cy="92.2" r="5.5" fill="none" stroke-width="6.5"/>
+      <circle cx="51" cy="92.2" r="5.5" fill="none" stroke="#8E8A94" stroke-width="3"/>
+      <path d="M156 73.4 L166 71.6" fill="none" stroke-width="13" stroke-linecap="butt"/>
+      <path d="M156 73.4 L166 71.6" fill="none" stroke="#D9A441" stroke-width="8" stroke-linecap="butt"/>
+      <!-- barbed iron head -->
+      <path d="M198 66 L178.5 59.4 L160.3 59.6 L169.8 67 L171.2 74.9 L164.9 85.2 L182.1 79 Z" fill="#8E8A94"/>
+      <path d="M198 66 L170.5 71 L171.2 74.9 L164.9 85.2 L182.1 79 Z" fill="#5E5A66" stroke="none"/>
+      <path d="M198 66 L178.5 59.4 L160.3 59.6 L169.8 67 L171.2 74.9 L164.9 85.2 L182.1 79 Z" fill="none" stroke-width="3.5"/>
+      <path d="M180 63.4 L191 65.6" fill="none" stroke="#B3AEB8" stroke-width="2"/>
+      <!-- team tassel tied at the collar -->
+      <path d="M160 73 L160 78" fill="none" stroke-width="6"/>
+      <path d="M160 73 L160 78" fill="none" class="pe-team-s" stroke-width="2.5"/>
+      <path d="M152.5 95 L155.5 80 L164.5 80 L167.5 95 L163.8 91.5 L160 96 L156.2 91.5 Z" class="pe-team" stroke-width="3"/>
+      <path d="M160 84 L160 92" fill="none" class="pe-team-ds" stroke-width="2.5"/>
+      <circle cx="160" cy="79" r="4.5" class="pe-team-d" stroke-width="3"/>
+      <!-- pin -->
+      <circle cx="100" cy="92" r="6" fill="#D9A441" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -21,6 +21,8 @@ import 'unit_config.dart';
 /// airborne: hovers over the fight; blows that are not shots hurt less.
 /// barrier: an energy shield that refills after a spell without being hit.
 /// deflect: sends part of the shot damage taken back to the shooter.
+/// reassemble: the first time the unit falls it pulls itself back together
+/// with part of its HP.
 enum SkillKind {
   strike,
   pulse,
@@ -41,6 +43,7 @@ enum SkillKind {
   airborne,
   barrier,
   deflect,
+  reassemble,
 }
 
 /// When a strike skill fires: on every Nth attack, or on the first one.
@@ -48,8 +51,9 @@ enum StrikeTrigger { every, opening }
 
 /// heal restores HP, shield adds an absorb layer, damageBuff raises damage,
 /// rally raises attack speed, regen heals [SkillConfig.amount] HP per second
-/// for [SkillConfig.duration].
-enum PulseEffect { heal, shield, damageBuff, rally, regen }
+/// for [SkillConfig.duration], drain lets allies heal by [SkillConfig.amount]
+/// of the damage their blows deal, for [SkillConfig.duration].
+enum PulseEffect { heal, shield, damageBuff, rally, regen, drain }
 
 /// Which allies a pulse reaches: everyone in range, or the one with the
 /// lowest share of HP.
@@ -106,6 +110,7 @@ class SkillConfig {
     this.expose = 0,
     this.exposeSeconds = 0,
     this.jamSeconds = 0,
+    this.lifesteal = 0,
   });
 
   factory SkillConfig.fromJson(JsonReader json) => SkillConfig(
@@ -156,6 +161,7 @@ class SkillConfig {
     expose: json.numberOr('expose', 0),
     exposeSeconds: json.numberOr('exposeSeconds', 0),
     jamSeconds: json.numberOr('jamSeconds', 0),
+    lifesteal: json.numberOr('lifesteal', 0),
   );
 
   final String id;
@@ -219,6 +225,10 @@ class SkillConfig {
   /// Seconds the target's skills stop working (an EMP).
   final double jamSeconds;
 
+  /// Share of the HP this blow takes from a unit that heals the attacker
+  /// (soul drain).
+  final double lifesteal;
+
   // thorns / deflect ---------------------------------------------------------
   /// Share of the melee damage (thorns) or shot damage (deflect) taken that
   /// hits the attacker back.
@@ -250,7 +260,9 @@ class SkillConfig {
 
   /// HP healed (per second for regen), HP of shield (a pulse or a barrier),
   /// damage bonus fraction, the flat damage a plating skill removes from
-  /// each hit, or the share of shot damage a smoke screen stops.
+  /// each hit, the share of shot damage a smoke screen stops, the lifesteal
+  /// share a drain pulse grants, or the share of max HP a reassembled unit
+  /// gets back.
   final double amount;
 
   /// Seconds a buff, a last stand or a smoke screen lasts.
@@ -285,6 +297,7 @@ class SkillConfig {
   // entrench / artillery / barrier --------------------------------------------
   /// Seconds a unit must stand still before it digs in; for artillery, the
   /// seconds between marking the spot and the first shell landing; for a
-  /// barrier, the seconds without being hit before it refills.
+  /// barrier, the seconds without being hit before it refills; for
+  /// reassemble, the seconds the fallen bones take to pull back together.
   final double delay;
 }

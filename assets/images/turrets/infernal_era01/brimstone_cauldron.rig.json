@@ -1,0 +1,52 @@
+{
+ "name": "brimstone_cauldron",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   150,
+   54
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    120,
+    70
+   ],
+   "offset": [
+    40,
+    90
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    96
+   ],
+   "rect": [
+    124,
+    2,
+    102,
+    92
+   ],
+   "offset": [
+    49,
+    12
+   ]
+  }
+ ]
+}

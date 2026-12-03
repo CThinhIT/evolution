@@ -1,0 +1,294 @@
+{
+ "name": "bone_chariot",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    176,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    268,
+    16
+   ],
+   "offset": [
+    42,
+    232
+   ]
+  },
+  {
+   "name": "legFarRear",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    198,
+    168
+   ],
+   "rect": [
+    272,
+    2,
+    33,
+    85
+   ],
+   "offset": [
+    176,
+    157
+   ]
+  },
+  {
+   "name": "legFarFront",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    262,
+    166
+   ],
+   "rect": [
+    307,
+    2,
+    47,
+    86
+   ],
+   "offset": [
+    251,
+    155
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    182,
+    146
+   ],
+   "rect": [
+    356,
+    2,
+    51,
+    74
+   ],
+   "offset": [
+    143,
+    76
+   ]
+  },
+  {
+   "name": "pole",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    140,
+    188
+   ],
+   "rect": [
+    409,
+    2,
+    120,
+    60
+   ],
+   "offset": [
+    134,
+    134
+   ]
+  },
+  {
+   "name": "horse",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    232,
+    150
+   ],
+   "rect": [
+    531,
+    2,
+    109,
+    75
+   ],
+   "offset": [
+    177,
+    109
+   ]
+  },
+  {
+   "name": "legNearRear",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    210,
+    172
+   ],
+   "rect": [
+    642,
+    2,
+    34,
+    83
+   ],
+   "offset": [
+    193,
+    160
+   ]
+  },
+  {
+   "name": "legNearFront",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    268,
+    170
+   ],
+   "rect": [
+    678,
+    2,
+    43,
+    85
+   ],
+   "offset": [
+    254,
+    158
+   ]
+  },
+  {
+   "name": "horseHead",
+   "parent": "horse",
+   "detached": false,
+   "pivot": [
+    262,
+    124
+   ],
+   "rect": [
+    723,
+    2,
+    86,
+    94
+   ],
+   "offset": [
+    234,
+    54
+   ]
+  },
+  {
+   "name": "driverArmBack",
+   "parent": "driver",
+   "detached": false,
+   "pivot": [
+    88,
+    108
+   ],
+   "rect": [
+    811,
+    2,
+    89,
+    112
+   ],
+   "offset": [
+    63,
+    3
+   ]
+  },
+  {
+   "name": "driver",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    150
+   ],
+   "rect": [
+    902,
+    2,
+    85,
+    131
+   ],
+   "offset": [
+    50,
+    23
+   ]
+  },
+  {
+   "name": "cart",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    196
+   ],
+   "rect": [
+    2,
+    135,
+    156,
+    177
+   ],
+   "offset": [
+    2,
+    25
+   ]
+  },
+  {
+   "name": "driverArmFront",
+   "parent": "driver",
+   "detached": false,
+   "pivot": [
+    112,
+    106
+   ],
+   "rect": [
+    160,
+    135,
+    35,
+    34
+   ],
+   "offset": [
+    106,
+    100
+   ]
+  },
+  {
+   "name": "reins",
+   "parent": "driver",
+   "detached": false,
+   "pivot": [
+    134,
+    124
+   ],
+   "rect": [
+    197,
+    135,
+    142,
+    9
+   ],
+   "offset": [
+    132,
+    117
+   ]
+  },
+  {
+   "name": "wheel",
+   "parent": "cart",
+   "detached": false,
+   "pivot": [
+    100,
+    200
+   ],
+   "rect": [
+    341,
+    135,
+    92,
+    88
+   ],
+   "offset": [
+    52,
+    156
+   ]
+  }
+ ]
+}

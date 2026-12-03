@@ -30,10 +30,18 @@
       "id": "infernal_realm",
       "name": "Địa Ngục",
       "order": 3,
-      "playable": false,
+      "playable": true,
       "theme": "infernal",
-      "description": "Cõi dưới lòng đất, sông dung nham và những ngọn tháp đen. Đang được thiết kế.",
-      "eraIds": []
+      "description": "Âm Phủ, cái bóng của loài người: mỗi thời ở Hạ Giới in một cái bóng xuống đây, với quỷ, xương và lửa. Bảy thời từ hầm lưu huỳnh hồng hoang tới vực hư không.",
+      "eraIds": [
+        "infernal_era01",
+        "infernal_era02",
+        "infernal_era03",
+        "infernal_era04",
+        "infernal_era05",
+        "infernal_era06",
+        "infernal_era07"
+      ]
     }
   ]
 }

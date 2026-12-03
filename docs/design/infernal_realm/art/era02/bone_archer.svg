@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Bone Archer (Cung Thủ Xương) – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_bow (same parts as Bronze Archer): shadow, bodyBack (spine quiver), legBack, legFront,
+       body (team loincloth), armBack, body_2 (ribcage), head, bow, arrow, bowHand, armFront. -->
+  <g data-part="shadow" data-pivot="132 240" data-parent="none">
+    <ellipse cx="132" cy="240" rx="56" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="bodyBack" data-pivot="130 152" data-parent="body">
+      <!-- quiver made of a spine: stacked vertebrae with side spurs, ghost-feather arrows -->
+      <path d="M100 98 L96 74 M107 95 L106 70" fill="none" stroke-width="5"/>
+      <path d="M96 74 L89 64 L96 66 L101 62 Z M106 70 L101 58 L107 61 L113 57 Z" fill="#B9A8E8" stroke-width="3"/>
+      <path d="M99 105 L89 103 L98 111 Z M102 119 L92 118 L101 125 Z M106 133 L96 133 L104 139 Z M109 147 L99 148 L107 153 Z" fill="#CDBB96" stroke-width="3"/>
+      <path d="M96 98 L114 92 L130 160 L112 166 Z" fill="#CDBB96"/>
+      <path d="M99 112 L118 108 M103 126 L121 122 M106 140 L124 136 M109 154 L128 150" fill="none" stroke-width="3"/>
+      <path d="M96 98 L114 92 L117 96 L99 102 Z" fill="#F2E7CF" stroke-width="3"/>
+    </g>
+    <!-- bone legs -->
+    <g data-part="legBack" data-pivot="118 160">
+      <path d="M118 160 L104 228" fill="none" stroke-width="16"/>
+      <path d="M118 160 L104 228" fill="none" stroke="#CDBB96" stroke-width="8"/>
+      <circle cx="111" cy="194" r="6.5" fill="#CDBB96"/>
+      <path d="M88 238 Q86 228 98 228 L110 229 Q118 232 118 238 Z" fill="#CDBB96"/>
+      <path d="M106 231 L106 238 M112 231 L112 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 160">
+      <path d="M138 160 L156 228" fill="none" stroke-width="16"/>
+      <path d="M138 160 L156 228" fill="none" stroke="#F2E7CF" stroke-width="8"/>
+      <circle cx="147" cy="194" r="7" fill="#F2E7CF"/>
+      <path d="M146 238 Q144 228 156 228 L168 229 Q178 232 178 238 Z" fill="#F2E7CF"/>
+      <path d="M165 231 L165 238 M171 231 L171 238" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="body" data-pivot="130 152">
+      <!-- team loincloth with a torn hem -->
+      <path d="M107 148 L152 148 L158 186 L150 182 L142 190 L132 183 L122 190 L113 182 L102 187 Z" class="pe-team"/>
+      <path d="M117 154 L116 180 M129 154 L129 182 M141 154 L143 184" fill="none" class="pe-team-ds" stroke-width="3"/>
+    </g>
+    <g data-part="armBack" data-pivot="142 104" data-parent="body">
+      <!-- far arm (holds the bow) -->
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke-width="14"/>
+      <path d="M142 104 Q166 106 186 108" fill="none" stroke="#CDBB96" stroke-width="7"/>
+      <circle cx="164" cy="106" r="5.5" fill="#CDBB96"/>
+    </g>
+    <g data-part="body_2" data-pivot="130 152" data-parent="body">
+      <!-- spine at the waist, round ribcage, shroud belt, quiver strap -->
+      <path d="M129 130 L128 152" fill="none" stroke-width="13"/>
+      <path d="M129 130 L128 152" fill="none" stroke="#CDBB96" stroke-width="6"/>
+      <path d="M110 104 Q110 94 122 94 L138 94 Q150 96 150 108 Q150 126 141 134 Q130 140 119 134 Q110 126 110 104 Z" fill="#F2E7CF"/>
+      <path d="M111 116 Q113 130 120 135 Q130 140 141 134 Q149 128 150 116 Q142 128 130 129 Q118 128 111 116 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M110 104 Q110 94 122 94 L138 94 Q150 96 150 108 Q150 126 141 134 Q130 140 119 134 Q110 126 110 104 Z" fill="none"/>
+      <path d="M137 107 Q142 111 147 107 M137 117 Q142 121 146 117 M137 127 Q140 129 143 127" fill="none" stroke-width="3.5"/>
+      <rect x="129" y="98" width="7" height="32" rx="3.5" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M114 97 L146 140" fill="none" stroke-width="9"/>
+      <path d="M114 97 L146 140" fill="none" stroke="#6B4A32" stroke-width="4"/>
+      <rect x="107" y="143" width="46" height="9" rx="4" fill="#AFA290"/>
+    </g>
+    <g data-part="head" data-pivot="136 92" data-parent="body">
+      <!-- flying team tails of the shroud headwrap -->
+      <path d="M116 56 Q100 48 80 52 Q88 58 82 66 Q100 62 116 66 Z" class="pe-team"/>
+      <path d="M116 64 Q104 66 88 78 Q96 79 96 86 Q106 74 118 72 Z" class="pe-team-d"/>
+      <!-- neck bones and lower jaw -->
+      <path d="M132 82 L131 96" fill="none" stroke-width="12"/>
+      <path d="M132 82 L131 96" fill="none" stroke="#CDBB96" stroke-width="6"/>
+      <path d="M137 80 Q136 95 148 98 Q158 98 161 87 L160 80 Z" fill="#F2E7CF"/>
+      <path d="M138 90 Q142 97 149 98 Q158 98 161 87 Q156 93 148 93 Q141 93 138 90 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M137 80 Q136 95 148 98 Q158 98 161 87 L160 80 Z" fill="none"/>
+      <path d="M145 85 L145 91 M151 85 L151 92 M156 84 L156 90" fill="none" stroke-width="2.5"/>
+      <!-- skull -->
+      <path d="M116 64 Q114 42 136 40 Q158 40 162 60 Q165 74 159 83 Q150 88 139 86 Q122 84 118 74 Q116 70 116 64 Z" fill="#F2E7CF"/>
+      <path d="M118 72 Q124 84 139 86 Q150 88 159 83 Q162 78 163 71 Q154 80 140 80 Q126 80 118 72 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M116 64 Q114 42 136 40 Q158 40 162 60 Q165 74 159 83 Q150 88 139 86 Q122 84 118 74 Q116 70 116 64 Z" fill="none"/>
+      <path d="M146 85 L146 81 M152 86 L152 81 M157 84 L157 80" fill="none" stroke-width="2.5"/>
+      <!-- hollow eye with ghost light, nose hole -->
+      <ellipse cx="149" cy="67" rx="8" ry="8.5" fill="#2E2A4A"/>
+      <circle cx="150" cy="68" r="4.5" fill="#E9E2FF" stroke="#B9A8E8" stroke-width="2.5"/>
+      <path d="M159 72 L164 76 L158 79 Z" fill="#2E2A4A" stroke-width="2.5"/>
+      <!-- shroud headwrap with team band -->
+      <path d="M112 64 Q110 36 136 34 Q162 34 163 56 Q148 50 134 52 Q120 54 118 70 Z" fill="#D9CFC0"/>
+      <path d="M120 40 Q134 36 152 40 M114 50 Q126 42 142 42" fill="none" stroke="#AFA290" stroke-width="3"/>
+      <path d="M112 57 Q136 45 163 52 L163 59 Q136 51 114 64 Z" class="pe-team"/>
+      <circle cx="115" cy="61" r="6" class="pe-team-d" stroke-width="3"/>
+    </g>
+    <g data-part="bow" data-pivot="188 108" data-parent="armBack">
+      <!-- bow of two long bones joined at the grip, team grip wrap -->
+      <path d="M176 48 Q170 46 172 54 Q198 64 194 108 Q198 152 172 162 Q170 170 176 168" fill="none" stroke-width="11"/>
+      <path d="M176 48 Q170 46 172 54 Q198 64 194 108 Q198 152 172 162 Q170 170 176 168" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <circle cx="174" cy="50" r="5.5" fill="#F2E7CF" stroke-width="3"/>
+      <circle cx="174" cy="166" r="5.5" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M186 72 L192 68 M193 88 L199 86 M193 130 L199 132 M185 146 L191 150" fill="none" stroke-width="2.5"/>
+      <path d="M189 96 L200 96 L200 120 L189 120 Z" class="pe-team" stroke-width="3"/>
+      <path d="M189 104 L200 104 M189 112 L200 112" fill="none" class="pe-team-ds" stroke-width="2"/>
+      <path d="M173 52 L132 99 L173 164" fill="none" stroke="#2A1B12" stroke-width="1.6"/>
+    </g>
+    <g data-part="arrow" data-pivot="132 99" data-parent="armFront">
+      <!-- arrow -->
+      <path d="M126 100 L214 102" fill="none" stroke-width="6"/>
+      <path d="M126 100 L214 102" fill="none" stroke="#6B4A32" stroke-width="2.5"/>
+      <path d="M226 102 L212 96 L212 108 Z" fill="#B08A4E" stroke-width="2.5"/>
+      <path d="M126 100 L118 94 L132 97 Z M126 100 L118 106 L132 103 Z" class="pe-team" stroke-width="2"/>
+    </g>
+    <g data-part="bowHand" data-pivot="188 108" data-parent="armBack">
+      <circle cx="188" cy="108" r="7" fill="#CDBB96"/>
+      <path d="M185 102 L185 114" fill="none" stroke-width="2.5"/>
+    </g>
+    <g data-part="armFront" data-pivot="122 106" data-parent="body">
+      <!-- near arm drawing the string -->
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke-width="14"/>
+      <path d="M122 106 L100 102 L130 98" fill="none" stroke="#F2E7CF" stroke-width="7"/>
+      <circle cx="101" cy="102" r="6" fill="#F2E7CF"/>
+      <path d="M112 96 L113 106" fill="none" stroke="#AFA290" stroke-width="5"/>
+      <circle cx="132" cy="99" r="7" fill="#F2E7CF"/>
+      <path d="M131 93 L131 105" fill="none" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

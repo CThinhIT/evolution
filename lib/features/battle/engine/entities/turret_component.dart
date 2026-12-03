@@ -60,6 +60,10 @@ class TurretComponent extends PositionComponent implements ShotOrigin {
     ..strokeWidth = 5
     ..strokeCap = ui.StrokeCap.round;
   final ui.Paint _flamePaint = ui.Paint();
+  final ui.Paint _soulCore = ui.Paint()
+    ..color = GamePalette.soulLight
+    ..strokeWidth = 4
+    ..strokeCap = ui.StrokeCap.round;
   final ui.Paint _laserGlow = ui.Paint()
     ..color = const ui.Color(0x998E5CF0)
     ..strokeWidth = 14
@@ -150,6 +154,8 @@ class TurretComponent extends PositionComponent implements ShotOrigin {
       final end = ui.Offset(target.frontX - (position.x - width / 2), target.aimY - (position.y - height));
       if (config.projectile == ProjectileStyle.flame) {
         _renderFlame(canvas, muzzle, end);
+      } else if (config.projectile == ProjectileStyle.soulfire) {
+        _renderSoulLight(canvas, muzzle, end);
       } else if (isEnergy(config.projectile)) {
         // A humming violet laser: its glow pulses as it heats.
         _laserGlow.strokeWidth = 12 + 4 * math.sin(_clock * 30) + math.min(10, beamSeconds * 3);
@@ -163,6 +169,32 @@ class TurretComponent extends PositionComponent implements ShotOrigin {
           ..drawLine(muzzle, end, _beamCore);
       }
     }
+  }
+
+  /// A cone of pale ghost light that wavers and widens towards the target,
+  /// with souls drifting along it.
+  void _renderSoulLight(ui.Canvas canvas, ui.Offset from, ui.Offset to) {
+    final along = to - from;
+    final length = along.distance;
+    if (length <= 0) return;
+    final normal = ui.Offset(-along.dy / length, along.dx / length);
+    final spread = 10 + 8 * math.sin(_clock * 7) + math.min(12, beamSeconds * 4);
+    final cone = ui.Path()
+      ..moveTo(from.dx + normal.dx * 4, from.dy + normal.dy * 4)
+      ..lineTo(to.dx + normal.dx * spread, to.dy + normal.dy * spread)
+      ..lineTo(to.dx - normal.dx * spread, to.dy - normal.dy * spread)
+      ..lineTo(from.dx - normal.dx * 4, from.dy - normal.dy * 4)
+      ..close();
+    _flamePaint.color = GamePalette.soul.withValues(alpha: 0.45);
+    canvas.drawPath(cone, _flamePaint);
+    _flamePaint.color = GamePalette.soulLight.withValues(alpha: 0.85);
+    canvas.drawLine(from, to, _soulCore);
+    for (var i = 0; i < 3; i++) {
+      final t = (_clock * 1.6 + i / 3) % 1.0;
+      final point = ui.Offset.lerp(from, to, t)! + normal * (math.sin(_clock * 9 + i * 2) * spread * 0.5);
+      canvas.drawCircle(point, 3 + 3 * t, _flamePaint);
+    }
+    canvas.drawCircle(to, spread * 0.7, _flamePaint);
   }
 
   /// A roaring, flickering stream of fire that widens towards the target.

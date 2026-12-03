@@ -3,9 +3,9 @@
 | Folder | Content | Status |
 |---|---|---|
 | `configs/` | Game data: realms, eras, units, difficulties, stages, battle rules | In use |
-| `images/units/<eraId>/` | Unit atlases `<unit>_player.png` / `<unit>_enemy.png`, rig `<unit>.rig.json`, HUD portrait `<unit>_portrait.png` | In use (Era 01–07) |
-| `images/turrets/<eraId>/` | Same layout for turrets | In use (Era 01–07) |
-| `images/bases/<eraId>/` | `base_ground_*` and `base_floor_*` with stacking data in the rig's `meta` | In use (Era 01–07) |
+| `images/units/<eraId>/` | Unit atlases `<unit>_player.png` / `<unit>_enemy.png`, rig `<unit>.rig.json`, HUD portrait `<unit>_portrait.png` | In use (Hạ Giới and Địa Ngục, era 01–07 each) |
+| `images/turrets/<eraId>/` | Same layout for turrets | In use (Hạ Giới and Địa Ngục, era 01–07 each) |
+| `images/bases/<eraId>/` | `base_ground_*` and `base_floor_*` with stacking data in the rig's `meta` | In use (Hạ Giới and Địa Ngục, era 01–07 each) |
 | `images/world/` | Whole pictures for menus: the realm map's floating islands `island_<theme>.png` (1000x800 frame) | In use |
 | `images/{backgrounds,realms,icons,ui}/` | Static art | Empty, placeholders drawn in code |
 | `animations/{units,bosses,effects}/` | Sprite sheets | Empty |

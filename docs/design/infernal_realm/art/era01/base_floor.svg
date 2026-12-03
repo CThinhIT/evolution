@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" data-stack-top="20" data-stack-x="-50" data-turret-anchor="240 176">
+  <title>Primordial Demon Den (Hang Quỷ Hồng Hoang) – base floor module, spiked rock tier – concept (Project Evolution, Infernal Realm, Era 01)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game scale (240x100). Bottom edge y=200 sits on the level below. Faces right.
+       Roof deck y=20: next floor's bottom goes here, its left edge (x=0) at x=-50 (each storey steps back).
+       Front ledge deck y=176, turret bottom-centre anchor (240,176). -->
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- rock bracket under the ledge overhang -->
+    <path d="M200 196 L240 186 L210 160 Z" fill="#2F282D"/>
+    <!-- rock tier -->
+    <path d="M8 204 L10 40 L204 40 L206 204 Z" fill="#4B4248"/>
+    <path d="M120 42 L204 42 L206 202 L150 202 Q160 120 120 42 Z" fill="#2F282D" stroke="none"/>
+    <path d="M8 204 L10 40 L204 40 L206 204 Z" fill="none"/>
+    <path d="M40 80 L60 92 M150 70 L172 84 M30 150 L52 160" fill="none" stroke="#2F282D" stroke-width="4"/>
+    <!-- glowing slit window and lava seam -->
+    <path d="M70 110 Q102 92 134 110 Q102 126 70 110 Z" fill="#FF8A2B"/>
+    <path d="M82 110 Q102 102 122 110" fill="none" stroke="#FFD27A" stroke-width="3"/>
+    <path d="M170 60 L160 92 L174 120 L164 150" fill="none" stroke="#E2401E" stroke-width="11" opacity="0.45"/>
+    <path d="M170 60 L160 92 L174 120 L164 150" fill="none" stroke="#FF8A2B" stroke-width="4.5"/>
+    <!-- hanging team pennant -->
+    <path d="M24 46 L60 46 L60 120 L42 106 L24 120 Z" class="pe-team"/>
+    <path d="M34 62 L50 80 M50 62 L34 80" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+    <!-- brazier on the tier -->
+    <path d="M96 174 L104 150 L128 150 L136 174 Z" fill="#33292F"/>
+    <path d="M100 152 Q98 132 108 124 Q110 136 116 134 Q114 120 124 112 Q130 132 132 150 Z" fill="#FF8A2B"/>
+    <path d="M108 150 Q108 140 114 136 Q118 144 124 144 Q126 148 124 150 Z" fill="#FFD27A" stroke="none"/>
+    <!-- bottom sill -->
+    <path d="M6 184 L206 184 L208 204 L4 204 Z" fill="#33292F"/>
+    <!-- front ledge, deck y=176 -->
+    <path d="M178 176 L298 176 L292 190 L182 190 Z" fill="#6A5E66"/>
+    <path d="M190 183 L286 183" fill="none" stroke="#4B4248" stroke-width="4"/>
+    <path d="M292 178 L304 166 L300 184 Z" fill="#F2E7CF" stroke-width="3"/>
+    <!-- roof deck rim, top y=20, with bone spikes -->
+    <path d="M18 22 L26 4 L34 22 M70 22 L78 6 L86 22 M124 22 L132 4 L140 22 M176 22 L184 6 L192 22" fill="#F2E7CF"/>
+    <path d="M6 20 L206 20 L204 42 L8 42 Z" fill="#6A5E66"/>
+    <path d="M14 31 L196 31" fill="none" stroke="#4B4248" stroke-width="5"/>
+  </g>
+</svg>

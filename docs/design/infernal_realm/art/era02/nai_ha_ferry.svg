@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Nai Ha Ferry (Đò Nại Hà, super unit) – concept (Project Evolution, Infernal Realm, Era 02)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Rig = siege. wheelBack / wheelFront: two ghost-water whirlpools, round and centred on their pivots so they
+       spin in place. archers: the dark cabin interior and three souls, drawn under the hull and canopy so they
+       bob between the rib posts. body: hull, rib-bone canopy, skeleton ferryman with his pole, eave lanterns.
+       banner: lantern mast with the team streamer. ram: the dragon-skull figurehead, hinged at the top of the
+       bow stem (504 272); the attack clip pulls it back and down, then snaps it forward and up. -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="326" cy="496" rx="262" ry="12" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="wheelBack" data-pivot="222 452" data-parent="body">
+      <g transform="translate(222 452)">
+        <circle r="42" fill="#B9A8E8"/>
+        <path d="M5 0 L6 2 L5 4 L5 6 L3 8 L0 9 L-3 9 L-6 9 L-9 7 L-11 5 L-13 1 L-14 -3 L-13 -7 L-10 -11 L-7 -15 L-2 -17 L3 -18 L9 -17 L14 -14 L18 -9 L21 -4 L22 3 L21 10 L17 16 L12 21 L5 25 L-2 26 L-10 25 L-18 21 L-24 15 L-28 8 L-30 -1 L-29 -11 L-25 -19 L-19 -27 L-10 -32 L-0 -34" fill="none" stroke="#E9E2FF" stroke-width="7"/>
+        <circle r="6" fill="#E9E2FF" stroke="none"/>
+        <path d="M-14 -42 Q0 -55 10 -49 Q15 -42 6 -39 Q-3 -40 -14 -42 Z" fill="#E9E2FF" stroke-width="3"/>
+        <path d="M-14 -42 Q0 -55 10 -49 Q15 -42 6 -39 Q-3 -40 -14 -42 Z" fill="#E9E2FF" stroke-width="3" transform="rotate(120)"/>
+        <path d="M-14 -42 Q0 -55 10 -49 Q15 -42 6 -39 Q-3 -40 -14 -42 Z" fill="#E9E2FF" stroke-width="3" transform="rotate(240)"/>
+      </g>
+    </g>
+    <g data-part="archers" data-pivot="296 310" data-parent="body">
+      <!-- dark cabin interior (edges hide behind the posts, valance and hull) and three seated souls -->
+      <path d="M168 262 L432 262 L432 356 L168 356 Z" fill="#2F282D" stroke="none"/>
+      <ellipse cx="296" cy="322" rx="124" ry="38" fill="#B9A8E8" opacity="0.3" stroke="none"/>
+      <!-- soul 1 -->
+      <path d="M222 290 Q226 274 238 272 Q232 280 234 290 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M207 360 L207 308 Q207 288 228 288 Q249 288 249 308 L249 360 Z" fill="#E9E2FF"/>
+      <path d="M207 360 L207 308 Q207 292 218 290 Q214 310 217 360 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M207 360 L207 308 Q207 288 228 288 Q249 288 249 308 L249 360 Z" fill="none"/>
+      <ellipse cx="231" cy="308" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <ellipse cx="242" cy="308" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <circle cx="237" cy="320" r="2.5" fill="#2A1B12" stroke="none"/>
+      <!-- soul 2 (tallest) -->
+      <path d="M290 284 Q294 266 308 264 Q300 274 302 284 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M273 360 L273 304 Q273 282 296 282 Q319 282 319 304 L319 360 Z" fill="#E9E2FF"/>
+      <path d="M273 360 L273 304 Q273 286 285 284 Q281 306 284 360 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M273 360 L273 304 Q273 282 296 282 Q319 282 319 304 L319 360 Z" fill="none"/>
+      <ellipse cx="300" cy="302" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <ellipse cx="312" cy="302" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <circle cx="306" cy="315" r="2.5" fill="#2A1B12" stroke="none"/>
+      <!-- soul 3 -->
+      <path d="M356 292 Q360 276 372 274 Q366 282 368 292 Z" fill="#E9E2FF" stroke-width="3"/>
+      <path d="M341 360 L341 310 Q341 290 362 290 Q383 290 383 310 L383 360 Z" fill="#E9E2FF"/>
+      <path d="M341 360 L341 310 Q341 294 352 292 Q348 312 351 360 Z" fill="#B9A8E8" stroke="none"/>
+      <path d="M341 360 L341 310 Q341 290 362 290 Q383 290 383 310 L383 360 Z" fill="none"/>
+      <ellipse cx="365" cy="310" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <ellipse cx="376" cy="310" rx="3.5" ry="5" fill="#2A1B12" stroke="none"/>
+      <circle cx="371" cy="322" r="2.5" fill="#2A1B12" stroke="none"/>
+    </g>
+    <g data-part="body" data-pivot="320 450">
+      <!-- bone posts at both ends of the cabin -->
+      <rect x="164" y="250" width="16" height="104" rx="6" fill="#F2E7CF"/>
+      <rect x="420" y="250" width="16" height="104" rx="6" fill="#F2E7CF"/>
+      <!-- canopy: dark woven roof over a rib cage -->
+      <path d="M156 266 Q154 216 204 204 Q300 184 396 204 Q446 216 444 266 Z" fill="#4B4248"/>
+      <path d="M156 266 L444 266 L444 240 Q300 228 157 240 Z" fill="#2F282D" stroke="none"/>
+      <path d="M156 266 Q154 216 204 204 Q300 184 396 204 Q446 216 444 266 Z" fill="none"/>
+      <path d="M206 201 L212 184 L222 200 Z M246 193 L252 176 L262 192 Z M344 194 L352 177 L360 194 Z M384 202 L392 185 L400 201 Z" fill="#F2E7CF" stroke-width="3.5"/>
+      <path d="M190 258 Q178 230 192 205 M245 258 Q233 226 247 193 M300 258 Q288 224 302 189 M355 258 Q343 226 357 193 M410 258 Q398 230 412 205" fill="none" stroke-width="15"/>
+      <path d="M190 258 Q178 230 192 205 M245 258 Q233 226 247 193 M300 258 Q288 224 302 189 M355 258 Q343 226 357 193 M410 258 Q398 230 412 205" fill="none" stroke="#F2E7CF" stroke-width="7.5"/>
+      <path d="M176 210 Q300 168 424 210" fill="none" stroke-width="17"/>
+      <path d="M176 210 Q300 168 424 210" fill="none" stroke="#F2E7CF" stroke-width="9"/>
+      <path d="M176 210 Q300 168 424 210" fill="none" stroke="#CDBB96" stroke-width="9" stroke-dasharray="3 22"/>
+      <!-- team valance and cloth strips under the eave -->
+      <path d="M186 274 L202 274 L202 302 L194 295 L186 302 Z M254 274 L270 274 L270 300 L262 293 L254 300 Z M320 274 L336 274 L336 302 L328 295 L320 302 Z M392 274 L408 274 L408 300 L400 293 L392 300 Z" class="pe-team"/>
+      <path d="M150 252 L450 252 L448 278 L152 278 Z" class="pe-team"/>
+      <path d="M152 270 L448 270 L448 278 L152 278 Z" class="pe-team-d" stroke="none"/>
+      <path d="M150 252 L450 252 L448 278 L152 278 Z" fill="none"/>
+      <path d="M152 252 L448 252" fill="none" stroke="#B08A4E" stroke-width="6"/>
+      <!-- skeleton ferryman at the stern (lower half hidden by the hull) -->
+      <path d="M88 274 L62 288 L68 298 L92 282 Z" class="pe-team-d"/>
+      <path d="M80 270 Q100 258 122 270 L128 352 L72 352 Z" fill="#D9CFC0"/>
+      <path d="M80 270 L72 352 L88 352 L90 276 Z" fill="#AFA290" stroke="none"/>
+      <path d="M80 270 Q100 258 122 270 L128 352 L72 352 Z" fill="none"/>
+      <circle cx="104" cy="244" r="17" fill="#F2E7CF"/>
+      <path d="M95 254 L118 254 Q120 266 107 267 Q95 266 95 254 Z" fill="#CDBB96"/>
+      <path d="M101 260 L116 260" fill="none" stroke-width="2.5"/>
+      <ellipse cx="111" cy="245" rx="5" ry="6" fill="#2A1B12" stroke="none"/>
+      <circle cx="112" cy="244" r="2" fill="#E9E2FF" stroke="none"/>
+      <path d="M118 250 L121 255 L116 255 Z" fill="#2A1B12" stroke="none"/>
+      <path d="M84 266 Q102 276 122 266 L123 278 Q102 288 82 278 Z" class="pe-team"/>
+      <!-- conical leaf hat -->
+      <path d="M44 238 L104 190 L164 238 Q104 252 44 238 Z" fill="#CDBB96"/>
+      <path d="M44 238 Q104 252 164 238 Q104 244 44 238 Z" fill="#AFA290" stroke-width="3"/>
+      <path d="M70 218 Q104 226 138 218 M88 204 Q104 208 120 204" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <!-- black-wood hull, bow sweeping up into the dragon's neck -->
+      <path d="M46 262 Q52 250 64 254 Q74 314 108 338 Q128 348 160 348 L452 348 Q484 346 488 316 L490 274 Q504 260 520 272 Q534 322 512 372 Q486 418 410 430 L220 434 Q128 432 96 388 Q56 336 46 262 Z" fill="#4B4248"/>
+      <path d="M512 372 Q486 418 410 430 L220 434 Q128 432 96 388 Q300 420 512 372 Z" fill="#2F282D" stroke="none"/>
+      <path d="M46 262 Q52 250 64 254 Q74 314 108 338 Q128 348 160 348 L452 348 Q484 346 488 316 L490 274 Q504 260 520 272 Q534 322 512 372 Q486 418 410 430 L220 434 Q128 432 96 388 Q56 336 46 262 Z" fill="none"/>
+      <!-- bone ribs on the hull -->
+      <path d="M170 354 Q175 388 167 420 M236 354 Q241 390 233 424 M302 354 Q307 390 299 424 M368 354 Q373 390 365 422 M434 354 Q439 386 431 414" fill="none" stroke-width="13"/>
+      <path d="M170 354 Q175 388 167 420 M236 354 Q241 390 233 424 M302 354 Q307 390 299 424 M368 354 Q373 390 365 422 M434 354 Q439 386 431 414" fill="none" stroke="#F2E7CF" stroke-width="6.5"/>
+      <!-- bronze soul plaque -->
+      <circle cx="269" cy="390" r="18" fill="#B08A4E"/>
+      <circle cx="269" cy="390" r="11" class="pe-team" stroke-width="3"/>
+      <path d="M269 380 Q262 390 263 395 Q264 400 269 400 Q274 400 275 395 Q276 390 269 380 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- vertebra bands on the neck stem -->
+      <path d="M490 302 Q508 306 525 300 M490 328 Q507 332 523 326" fill="none" stroke-width="11"/>
+      <path d="M490 302 Q508 306 525 300 M490 328 Q507 332 523 326" fill="none" stroke="#F2E7CF" stroke-width="5"/>
+      <!-- bone gunwale rail -->
+      <path d="M104 336 Q128 348 160 348 L452 348 Q484 346 488 316" fill="none" stroke-width="14"/>
+      <path d="M104 336 Q128 348 160 348 L452 348 Q484 346 488 316" fill="none" stroke="#CDBB96" stroke-width="7"/>
+      <!-- stern scroll -->
+      <path d="M48 262 Q40 240 56 238 Q70 240 66 252 Q62 260 55 256 Q51 250 57 247" fill="none" stroke-width="12"/>
+      <path d="M48 262 Q40 240 56 238 Q70 240 66 252 Q62 260 55 256 Q51 250 57 247" fill="none" stroke="#F2E7CF" stroke-width="6"/>
+      <!-- ferryman's pole dipping into ghost water behind the stern -->
+      <ellipse cx="38" cy="484" rx="22" ry="7" fill="#B9A8E8" stroke-width="3.5"/>
+      <path d="M176 166 L38 482" fill="none" stroke-width="12"/>
+      <path d="M176 166 L38 482" fill="none" stroke="#B08A4E" stroke-width="6"/>
+      <path d="M24 486 Q38 492 52 486" fill="none" stroke="#E9E2FF" stroke-width="3"/>
+      <!-- arms and bony hands on the pole -->
+      <path d="M112 280 L132 264 M94 286 Q102 302 116 300" fill="none" stroke-width="15"/>
+      <path d="M112 280 L132 264 M94 286 Q102 302 116 300" fill="none" stroke="#D9CFC0" stroke-width="9"/>
+      <circle cx="134" cy="262" r="6.5" fill="#F2E7CF" stroke-width="3.5"/>
+      <circle cx="118" cy="298" r="6.5" fill="#F2E7CF" stroke-width="3.5"/>
+      <!-- paper lantern on the front eave -->
+      <circle cx="461" cy="284" r="26" fill="#FFD27A" opacity="0.28" stroke="none"/>
+      <path d="M440 250 L461 250 L461 262" fill="none" stroke-width="9"/>
+      <path d="M440 250 L461 250 L461 262" fill="none" stroke="#CDBB96" stroke-width="4"/>
+      <rect x="453" y="262" width="16" height="6" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <ellipse cx="461" cy="284" rx="14" ry="16" fill="#FF8A2B" stroke-width="4"/>
+      <ellipse cx="461" cy="284" rx="7" ry="10" fill="#FFD27A" stroke="none"/>
+      <rect x="455" y="299" width="12" height="5" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <path d="M457 304 L465 304 L464 320 L458 320 Z" class="pe-team" stroke-width="3"/>
+      <!-- paper lantern on the stern scroll -->
+      <circle cx="30" cy="294" r="26" fill="#FFD27A" opacity="0.28" stroke="none"/>
+      <path d="M50 252 Q34 250 30 262 L30 272" fill="none" stroke-width="9"/>
+      <path d="M50 252 Q34 250 30 262 L30 272" fill="none" stroke="#CDBB96" stroke-width="4"/>
+      <rect x="22" y="272" width="16" height="6" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <ellipse cx="30" cy="294" rx="14" ry="16" fill="#FF8A2B" stroke-width="4"/>
+      <ellipse cx="30" cy="294" rx="7" ry="10" fill="#FFD27A" stroke="none"/>
+      <rect x="24" y="309" width="12" height="5" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <path d="M26 314 L34 314 L33 330 L27 330 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="banner" data-pivot="304 192" data-parent="body">
+      <!-- bronze lantern mast with a hanging team streamer -->
+      <path d="M304 194 L304 28 M226 42 L340 42" fill="none" stroke-width="11"/>
+      <path d="M304 194 L304 28 M226 42 L340 42" fill="none" stroke="#7E5E30" stroke-width="5"/>
+      <circle cx="304" cy="24" r="7" fill="#B08A4E" stroke-width="3.5"/>
+      <path d="M232 46 L294 46 L294 166 L263 150 L232 166 Z" class="pe-team"/>
+      <path d="M232 138 L294 138 L294 166 L263 150 L232 166 Z" class="pe-team-d" stroke="none"/>
+      <path d="M232 46 L294 46 L294 166 L263 150 L232 166 Z" fill="none"/>
+      <path d="M229 46 L297 46 L297 56 L229 56 Z" fill="#B08A4E" stroke-width="3.5"/>
+      <path d="M263 70 Q258 84 252 96 Q246 114 263 120 Q280 114 274 96 Q270 88 263 70 Z" fill="#F2E7CF" stroke-width="3.5"/>
+      <ellipse cx="263" cy="106" rx="5" ry="7" fill="#B9A8E8" stroke="none"/>
+      <!-- mast lantern -->
+      <circle cx="334" cy="72" r="24" fill="#FFD27A" opacity="0.28" stroke="none"/>
+      <path d="M334 42 L334 52" fill="none" stroke-width="3"/>
+      <rect x="326" y="51" width="16" height="6" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <ellipse cx="334" cy="72" rx="13" ry="15" fill="#FF8A2B" stroke-width="4"/>
+      <ellipse cx="334" cy="72" rx="6.5" ry="9" fill="#FFD27A" stroke="none"/>
+      <rect x="328" y="86" width="12" height="5" rx="2" fill="#7E5E30" stroke-width="3"/>
+      <path d="M330 91 L338 91 L337 106 L331 106 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="ram" data-pivot="504 272" data-parent="body">
+      <!-- upper neck with a team collar and tail -->
+      <path d="M522 280 L546 308 L534 314 L512 288 Z" class="pe-team-d"/>
+      <path d="M486 304 L488 266 Q494 248 514 246 L534 252 Q530 282 528 304 Z" fill="#4B4248"/>
+      <path d="M487 272 L531 268 L529 290 L486 294 Z" class="pe-team"/>
+      <!-- far horn -->
+      <path d="M528 216 Q506 190 464 194 Q490 206 512 228 Z" fill="#CDBB96"/>
+      <!-- mouth, lower jaw and teeth -->
+      <path d="M532 260 L622 250 L620 278 L534 282 Z" fill="#2F282D"/>
+      <path d="M566 280 L571 266 L577 280 Z M590 279 L595 266 L601 279 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M530 270 L610 272 Q622 274 616 284 Q582 298 542 294 Q524 288 530 270 Z" fill="#CDBB96"/>
+      <!-- dragon skull -->
+      <path d="M508 254 Q498 222 526 208 Q552 196 574 212 L618 230 Q634 238 626 252 L586 260 L540 264 Q518 266 508 254 Z" fill="#F2E7CF"/>
+      <path d="M510 256 Q530 262 548 258 L628 246 L626 252 L586 260 L540 264 Q518 266 510 256 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M508 254 Q498 222 526 208 Q552 196 574 212 L618 230 Q634 238 626 252 L586 260 L540 264 Q518 266 508 254 Z" fill="none"/>
+      <path d="M548 262 L553 277 L559 261 Z M600 257 L604 270 L609 255 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M576 242 Q588 236 598 242 Q588 248 576 242 Z" fill="#2F282D" stroke-width="2.5"/>
+      <ellipse cx="614" cy="238" rx="4" ry="3" fill="#2A1B12" stroke="none"/>
+      <!-- burning eye socket under a heavy brow -->
+      <circle cx="551" cy="230" r="18" fill="#FF8A2B" opacity="0.3" stroke="none"/>
+      <ellipse cx="550" cy="231" rx="12" ry="11" fill="#2A1B12" stroke-width="3"/>
+      <circle cx="552" cy="232" r="6" fill="#FF8A2B" stroke="none"/>
+      <circle cx="553" cy="231" r="3" fill="#FFD27A" stroke="none"/>
+      <path d="M534 218 Q552 206 574 216" fill="none" stroke-width="6"/>
+      <!-- near horn with a team band -->
+      <path d="M540 208 Q528 166 484 156 Q502 188 518 220 Z" fill="#F2E7CF"/>
+      <path d="M525 180 L517 171 L500 185 L505 194 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="wheelFront" data-pivot="414 452" data-parent="body">
+      <g transform="translate(414 452)">
+        <circle r="46" fill="#B9A8E8"/>
+        <path d="M5 0 L6 2 L6 4 L5 6 L3 8 L0 10 L-3 10 L-6 10 L-9 8 L-12 5 L-14 1 L-15 -3 L-14 -8 L-11 -12 L-8 -16 L-2 -19 L3 -19 L10 -18 L15 -15 L20 -10 L23 -4 L24 3 L23 11 L19 18 L14 23 L6 27 L-3 29 L-11 27 L-20 23 L-27 17 L-31 8 L-33 -1 L-32 -12 L-28 -21 L-21 -30 L-11 -35 L-0 -38" fill="none" stroke="#E9E2FF" stroke-width="7"/>
+        <circle r="6" fill="#E9E2FF" stroke="none"/>
+        <path d="M-14 -46 Q0 -59 10 -53 Q15 -46 6 -43 Q-3 -44 -14 -46 Z" fill="#E9E2FF" stroke-width="3"/>
+        <path d="M-14 -46 Q0 -59 10 -53 Q15 -46 6 -43 Q-3 -44 -14 -46 Z" fill="#E9E2FF" stroke-width="3" transform="rotate(120)"/>
+        <path d="M-14 -46 Q0 -59 10 -53 Q15 -46 6 -43 Q-3 -44 -14 -46 Z" fill="#E9E2FF" stroke-width="3" transform="rotate(240)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Bat Gunship (Trực Thăng Cánh Dơi, super unit) – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       It hovers: the skids sit at y=330, about 83 world units over the ground; only the shadow touches it.
+       gunship rig: body (black fuselage with a demon face on the nose, horns, canopy, stub wing, rocket pod
+       with horned warheads, skids with a bone talon, team tail band, devil-spade fin, pennant, rotor blur),
+       tailRotor (two small bat-wing blades centred on 64 196, spins), rotor (the main blades: two bat wings
+       with bone fingers around a little bat-head hub; their length flickers about the shaft 352 156),
+       gun (chin turret, recoils), flash (hidden at rest). Muzzle (594,312). -->
+  <g data-part="shadow" data-pivot="330 496" data-parent="none">
+    <ellipse cx="330" cy="496" rx="190" ry="13" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="body" data-pivot="340 250">
+      <!-- the dusky blur of the spinning bat-wing rotor -->
+      <ellipse cx="352" cy="160" rx="250" ry="14" fill="#B9A8E8" opacity="0.22" stroke="none"/>
+      <!-- skids with a bone talon at the front -->
+      <path d="M302 292 L292 330 M440 292 L452 330" fill="none" stroke-width="9"/>
+      <path d="M302 292 L292 330 M440 292 L452 330" fill="none" stroke="#5E5E50" stroke-width="4"/>
+      <path d="M262 330 L486 330 Q500 330 504 318" fill="none" stroke-width="11"/>
+      <path d="M262 330 L486 330 Q500 330 504 318" fill="none" stroke="#2C2A30" stroke-width="6"/>
+      <path d="M500 323 Q516 318 516 302 Q506 308 499 315 Z" fill="#F2E7CF" stroke-width="3"/>
+      <!-- team pennant on a short mast -->
+      <path d="M126 226 L126 180" fill="none" stroke-width="7"/>
+      <path d="M126 226 L126 180" fill="none" stroke="#5E5E50" stroke-width="3"/>
+      <path d="M126 181 Q112 178 96 186 L104 193 L96 200 Q112 196 126 205 Z" class="pe-team" stroke-width="3"/>
+      <path d="M126 197 Q112 192 101 197 L96 200 Q112 196 126 205 Z" class="pe-team-d" stroke="none"/>
+      <path d="M126 181 Q112 178 96 186 L104 193 L96 200 Q112 196 126 205 Z" fill="none" stroke-width="3"/>
+      <circle cx="126" cy="177" r="4" fill="#F2E7CF" stroke-width="2.5"/>
+      <!-- tail boom with a wide team band and bone spines -->
+      <path d="M208 224 L216 210 L222 223 Z M230 223 L238 209 L244 222 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M260 222 L96 226 L96 244 L250 262 Z" fill="#45424A"/>
+      <path d="M250 246 L96 238 L96 244 L250 262 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M150 224.6 L198 223.5 L198 256.2 L150 250.3 Z" class="pe-team" stroke-width="3"/>
+      <path d="M150 245 L198 250 L198 256.2 L150 250.3 Z" class="pe-team-d" stroke="none"/>
+      <path d="M260 222 L96 226 L96 244 L250 262 Z" fill="none"/>
+      <!-- fin ending in a devil-tail spade painted in the team colour -->
+      <path d="M104 228 L80 172 L90 170 Q74 152 64 130 Q56 152 42 172 L56 172 L66 232 L74 272 L98 272 L104 246 Z" fill="#45424A"/>
+      <path d="M66 232 L74 272 L98 272 L104 246 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M80 172 L90 170 Q74 152 64 130 Q56 152 42 172 L56 172 Q68 167 80 172 Z" class="pe-team"/>
+      <path d="M64 130 Q56 152 42 172 L56 172 Q58 150 64 130 Z" class="pe-team-d" stroke="none"/>
+      <path d="M104 228 L80 172 L90 170 Q74 152 64 130 Q56 152 42 172 L56 172 L66 232 L74 272 L98 272 L104 246 Z" fill="none"/>
+      <!-- engine housing with glowing sulfur vents, exhaust, rotor mast -->
+      <path d="M262 226 L284 190 L410 182 L440 200 L440 226 Z" fill="#45424A"/>
+      <path d="M292 196 L404 190" fill="none" stroke="#5E5E50" stroke-width="4"/>
+      <path d="M262 226 L284 190 L410 182 L440 200 L440 226 Z" fill="none"/>
+      <path d="M300 200 L330 200 L330 214 L300 214 Z M342 198 L372 198 L372 212 L342 212 Z" fill="#2C2A30" stroke-width="3"/>
+      <path d="M306 207 L324 207 M348 205 L366 205" fill="none" stroke="#FF8A2B" stroke-width="3.5"/>
+      <path d="M266 206 L250 210" fill="none" stroke-width="12"/>
+      <path d="M266 206 L250 210" fill="none" stroke="#2C2A30" stroke-width="6"/>
+      <circle cx="247" cy="210" r="5" fill="#FF8A2B" stroke-width="2.5"/>
+      <circle cx="247" cy="210" r="2" fill="#FFD27A" stroke="none"/>
+      <path d="M342 184 L344 160 L360 160 L362 184 Z" fill="#5E5E50"/>
+      <ellipse cx="352" cy="158" rx="20" ry="7" fill="#2C2A30"/>
+      <!-- far horn peeking over the cockpit, then the cockpit frame -->
+      <path d="M468 202 Q474 188 494 184 Q506 182 512 186 Q500 188 492 194 Q484 198 482 206 Z" fill="#CDBB96" stroke-width="4"/>
+      <path d="M436 222 L450 190 L490 190 L504 206 L522 208 L548 252 L470 236 Z" fill="#45424A"/>
+      <!-- chunky black fuselage -->
+      <path d="M250 220 L440 214 L478 226 Q536 238 554 262 Q564 290 530 300 L300 300 Q262 298 250 262 Z" fill="#45424A"/>
+      <path d="M252 274 Q268 298 300 300 L530 300 Q556 293 553 285 Q536 291 516 292 L300 292 Q272 290 260 268 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M250 220 L440 214 L478 226 Q536 238 554 262 Q564 290 530 300 L300 300 Q262 298 250 262 Z" fill="none"/>
+      <path d="M284 260 L320 260 L320 288 L284 288 Z" fill="none" stroke-width="3"/>
+      <circle cx="312" cy="266" r="2.5" fill="#5E5E50" stroke="none"/>
+      <!-- smoked glass with demon crew: helmets with horn holes and team visors -->
+      <path d="M446 216 L455 196 L486 196 L494 228 L472 226 Z" fill="#7D7192"/>
+      <path d="M500 230 L505 212 L520 213 L536 240 Z" fill="#7D7192"/>
+      <path d="M458 204 L472 204 M510 219 L518 219" fill="none" stroke="#CFC6E0" stroke-width="3.5"/>
+      <path d="M462 218 Q463 206 472 206 Q481 206 482 218 Z" fill="#5E5E50" stroke-width="3"/>
+      <path d="M466 208 L463 198 L471 205 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M470 212 L482 212" fill="none" class="pe-team-s" stroke-width="3.5"/>
+      <path d="M509 234 Q510 224 517 224 Q524 224 525 234 Z" fill="#5E5E50" stroke-width="3"/>
+      <path d="M512 226 L510 218 L516 223 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M516 229 L525 229" fill="none" class="pe-team-s" stroke-width="3.5"/>
+      <path d="M446 216 L455 196 L486 196 L494 228 L472 226 Z M500 230 L505 212 L520 213 L536 240 Z" fill="none" stroke-width="4"/>
+      <!-- near horn on the cockpit roof, with a team paint ring -->
+      <path d="M486 198 Q498 176 534 176 Q548 176 556 184 Q540 184 524 188 Q508 194 502 206 Z" fill="#F2E7CF"/>
+      <path d="M502 206 Q508 194 524 188 Q540 184 556 184 Q540 181 522 183 Q504 188 497 203 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M497 184 L509 197" fill="none" class="pe-team-s" stroke-width="7" stroke-linecap="butt"/>
+      <path d="M486 198 Q498 176 534 176 Q548 176 556 184 Q540 184 524 188 Q508 194 502 206 Z" fill="none" stroke-width="4"/>
+      <!-- wide team stripe along the side, ending in a point -->
+      <path d="M262 234 L478 232 L496 241 L478 250 L266 254 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M265 248 L484 247 L478 250 L266 254 Z" class="pe-team-d" stroke="none"/>
+      <path d="M262 234 L478 232 L496 241 L478 250 L266 254 Z" fill="none" stroke-width="3.5"/>
+      <!-- demon face cast on the nose: glowing slanted eye and a fanged, fire-lit grin -->
+      <path d="M522 252 L548 260 Q546 268 537 268 Q526 266 522 252 Z" fill="#FF8A2B" stroke-width="4"/>
+      <ellipse cx="538" cy="262.5" rx="6" ry="3.2" fill="#FFD27A" stroke="none"/>
+      <path d="M539 258.5 L539 266" fill="none" stroke-width="2.5"/>
+      <path d="M488 276 Q522 280 555 270 L551 287 Q520 292 494 282 Z" fill="#FF8A2B" stroke-width="4"/>
+      <path d="M498 280 Q522 284 548 276 L547 284 Q520 288 502 283 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M498 277.5 L505 287 L511 277.2 Z M516 276.8 L522 287 L528 276.2 Z M533 275 L539 284 L545 272.7 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M509 288 L514 280 L519 287.6 Z M527 288.6 L532 280 L537 288.3 Z" fill="#F2E7CF" stroke-width="2.5"/>
+      <path d="M488 276 Q481 278 481 271" fill="none" stroke-width="4"/>
+      <!-- stub wing with a rocket pod: team nose cap, horned warheads -->
+      <path d="M330 252 L436 250 L436 262 L330 264 Z" fill="#40403A"/>
+      <path d="M340 264 L436 262 L436 290 L340 292 Q330 278 340 264 Z" fill="#5E5E50"/>
+      <path d="M335 284 L436 283 L436 290 L340 292 Z" fill="#40403A" stroke="none"/>
+      <path d="M340 264 L436 262 L436 290 L340 292 Q330 278 340 264 Z" fill="none"/>
+      <path d="M356 264 L356 291 M404 263 L404 290" fill="none" stroke="#2C2A30" stroke-width="4"/>
+      <path d="M384 262 L384 266" fill="none" stroke-width="5"/>
+      <path d="M454 266 L468 261 Q467 270 454 272 Z M454 280 L468 275 Q467 284 454 286 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M436 262 Q454 262 456 276 Q454 290 436 290 Z" class="pe-team" stroke-width="3.5"/>
+      <path d="M436 283 L454 283 Q450 290 436 290 Z" class="pe-team-d" stroke="none"/>
+      <path d="M436 262 Q454 262 456 276 Q454 290 436 290 Z" fill="none" stroke-width="3.5"/>
+    </g>
+    <!-- tail rotor: two little bat-wing blades round a hub, spins -->
+    <g data-part="tailRotor" data-pivot="64 196" data-parent="body">
+      <circle cx="64" cy="196" r="30" fill="#B9A8E8" opacity="0.3" stroke="none"/>
+      <g transform="translate(64 196)">
+        <path d="M-3 -4 L-2 -31 Q5 -29 8 -23 Q2 -20 6 -13 Q1 -10 4 -4 Z" fill="#54485A" stroke-width="3"/>
+        <path d="M-1 -4 L-2 -30" fill="none" stroke-width="7"/>
+        <path d="M-1 -4 L-2 -30" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+        <g transform="rotate(180)">
+          <path d="M-3 -4 L-2 -31 Q5 -29 8 -23 Q2 -20 6 -13 Q1 -10 4 -4 Z" fill="#54485A" stroke-width="3"/>
+          <path d="M-1 -4 L-2 -30" fill="none" stroke-width="7"/>
+          <path d="M-1 -4 L-2 -30" fill="none" stroke="#F2E7CF" stroke-width="3"/>
+        </g>
+      </g>
+      <circle cx="64" cy="196" r="6" fill="#5E5E50" stroke-width="3"/>
+    </g>
+    <!-- chin gun turret -->
+    <g data-part="gun" data-pivot="526 306" data-parent="body">
+      <circle cx="526" cy="306" r="13" fill="#5E5E50"/>
+      <path d="M514 310 Q526 322 538 310 Q526 316 514 310 Z" fill="#40403A" stroke="none"/>
+      <path d="M530 309 L588 312" fill="none" stroke-width="10"/>
+      <path d="M530 309 L588 312" fill="none" stroke="#2C2A30" stroke-width="5"/>
+      <path d="M548 304 L548 316" fill="none" stroke="#5E5E50" stroke-width="5"/>
+      <path d="M584 306 L592 306 L592 318 L584 318 Z" fill="#2C2A30" stroke-width="3"/>
+    </g>
+    <g data-part="flash" data-pivot="594 312" data-parent="gun" data-rest-alpha="0">
+      <path d="M592 312 L602 298 L608 308 L622 300 L614 312 L626 322 L608 318 L604 328 L598 316 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="602" cy="312" r="5.5" fill="#FFF4DC" stroke="none"/>
+    </g>
+    <!-- main rotor: two bat wings with bone fingers, a little bat-head hub on the shaft -->
+    <g data-part="rotor" data-pivot="352 156" data-parent="body">
+      <!-- right wing: alternating membrane panels -->
+      <path d="M468 146 L580 152 Q560 158 546 170 Z M468 146 L500 176 Q472 162 446 174 Z" fill="#54485A" stroke="none"/>
+      <path d="M468 146 L546 170 Q524 160 500 176 Z M468 146 L446 174 Q404 158 364 164 L362 150 Z" fill="#41374A" stroke="none"/>
+      <path d="M362 150 L468 146 L580 152 Q560 158 546 170 Q524 160 500 176 Q472 162 446 174 Q404 158 364 164 Z" fill="none" stroke-width="4"/>
+      <path d="M468 147 L546 168 M468 147 L500 174 M468 147 L446 172" fill="none" stroke-width="8"/>
+      <path d="M468 147 L546 168 M468 147 L500 174 M468 147 L446 172" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <path d="M464 146 Q468 134 478 132 Q474 140 474 146 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M362 151 L468 146 L578 152" fill="none" stroke-width="11"/>
+      <path d="M362 151 L468 146 L578 152" fill="none" stroke="#F2E7CF" stroke-width="5.5"/>
+      <path d="M548 150.5 L578 152" fill="none" class="pe-team-s" stroke-width="5.5"/>
+      <!-- left wing, mirrored about the shaft -->
+      <path d="M236 146 L124 152 Q144 158 158 170 Z M236 146 L204 176 Q232 162 258 174 Z" fill="#54485A" stroke="none"/>
+      <path d="M236 146 L158 170 Q180 160 204 176 Z M236 146 L258 174 Q300 158 340 164 L342 150 Z" fill="#41374A" stroke="none"/>
+      <path d="M342 150 L236 146 L124 152 Q144 158 158 170 Q180 160 204 176 Q232 162 258 174 Q300 158 340 164 Z" fill="none" stroke-width="4"/>
+      <path d="M236 147 L158 168 M236 147 L204 174 M236 147 L258 172" fill="none" stroke-width="8"/>
+      <path d="M236 147 L158 168 M236 147 L204 174 M236 147 L258 172" fill="none" stroke="#F2E7CF" stroke-width="3.5"/>
+      <path d="M240 146 Q236 134 226 132 Q230 140 230 146 Z" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M342 151 L236 146 L126 152" fill="none" stroke-width="11"/>
+      <path d="M342 151 L236 146 L126 152" fill="none" stroke="#F2E7CF" stroke-width="5.5"/>
+      <path d="M156 150.5 L126 152" fill="none" class="pe-team-s" stroke-width="5.5"/>
+      <!-- bat-head hub: ears, round head, ember eyes -->
+      <path d="M343 150 L338 136 L349 146 Z M361 150 L366 136 L355 146 Z" fill="#45424A" stroke-width="3"/>
+      <ellipse cx="352" cy="154" rx="16" ry="9" fill="#2C2A30" stroke-width="3"/>
+      <circle cx="347" cy="153" r="2.2" fill="#FF8A2B" stroke="none"/>
+      <circle cx="357" cy="153" r="2.2" fill="#FF8A2B" stroke="none"/>
+    </g>
+  </g>
+</svg>

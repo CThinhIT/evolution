@@ -1,0 +1,181 @@
+{
+ "name": "steam_gunner",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    116,
+    14
+   ],
+   "offset": [
+    70,
+    233
+   ]
+  },
+  {
+   "name": "legBack",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    114,
+    172
+   ],
+   "rect": [
+    120,
+    2,
+    44,
+    78
+   ],
+   "offset": [
+    80,
+    162
+   ]
+  },
+  {
+   "name": "legFront",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    136,
+    172
+   ],
+   "rect": [
+    166,
+    2,
+    52,
+    78
+   ],
+   "offset": [
+    126,
+    162
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    170
+   ],
+   "rect": [
+    220,
+    2,
+    70,
+    111
+   ],
+   "offset": [
+    88,
+    89
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    132,
+    94
+   ],
+   "rect": [
+    292,
+    2,
+    75,
+    85
+   ],
+   "offset": [
+    93,
+    11
+   ]
+  },
+  {
+   "name": "armBack",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    144,
+    108
+   ],
+   "rect": [
+    369,
+    2,
+    60,
+    22
+   ],
+   "offset": [
+    135,
+    96
+   ]
+  },
+  {
+   "name": "weapon",
+   "parent": "armFront",
+   "detached": false,
+   "pivot": [
+    128,
+    110
+   ],
+   "rect": [
+    431,
+    2,
+    138,
+    49
+   ],
+   "offset": [
+    100,
+    86
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "weapon",
+   "detached": false,
+   "pivot": [
+    236,
+    96
+   ],
+   "rect": [
+    571,
+    2,
+    24,
+    32
+   ],
+   "offset": [
+    232,
+    82
+   ],
+   "restAlpha": 0
+  },
+  {
+   "name": "armFront",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    120,
+    106
+   ],
+   "rect": [
+    597,
+    2,
+    39,
+    30
+   ],
+   "offset": [
+    109,
+    97
+   ]
+  }
+ ]
+}

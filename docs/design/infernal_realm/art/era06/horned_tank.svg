@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <title>Horned Tank (Xe Tăng Sừng) – concept (Project Evolution, Infernal Realm, Era 06)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (160x160). Ground y=304, anchor bottom-center. Faces right.
+       tank rig (same parts as Battle Tank): five road wheels (radius 18, spin when it drives) inside the track, hull,
+       turret, barrel (recoils), muzzle flash (hidden at rest), demon commander in the hatch, whip antenna on a spring.
+       Black steel tank; the turret wears two curved bone horns and two ember headlight eyes; sulfur exhaust stack.
+       Team: wide band on the turret, wide stripe on the side skirt, swallowtail flag, commander's neckerchief and helmet band. -->
+  <g data-part="shadow" data-pivot="160 304" data-parent="none">
+    <ellipse cx="160" cy="304" rx="138" ry="9" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="antenna" data-pivot="112 168" data-parent="turret">
+      <path d="M112 168 L90 44" fill="none" stroke-width="5"/>
+      <path d="M112 168 L90 44" fill="none" stroke="#5E5A64" stroke-width="2"/>
+      <path d="M91 47 L128 52 L116 61 L128 71 L94 75 Z" class="pe-team" stroke-width="3"/>
+      <path d="M93 63 L118 63 L128 71 L94 75 Z" class="pe-team-d" stroke="none"/>
+      <path d="M91 47 L128 52 L116 61 L128 71 L94 75 Z" fill="none" stroke-width="3"/>
+      <circle cx="90" cy="42" r="5" fill="#F2E7CF" stroke-width="2.5"/>
+    </g>
+    <!-- road wheels: ash steel with a bone hub bolt -->
+    <g data-part="wheel1" data-pivot="76 272" data-parent="hull">
+      <circle cx="76" cy="272" r="18" fill="#5E5E50"/>
+      <circle cx="76" cy="272" r="9" fill="#45424A" stroke-width="3"/>
+      <path d="M76 256 L76 262 M76 282 L76 288 M60 272 L66 272 M86 272 L92 272" fill="none" stroke="#40403A" stroke-width="4"/>
+      <circle cx="76" cy="272" r="3" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="wheel2" data-pivot="118 272" data-parent="hull">
+      <circle cx="118" cy="272" r="18" fill="#5E5E50"/>
+      <circle cx="118" cy="272" r="9" fill="#45424A" stroke-width="3"/>
+      <path d="M118 256 L118 262 M118 282 L118 288 M102 272 L108 272 M128 272 L134 272" fill="none" stroke="#40403A" stroke-width="4"/>
+      <circle cx="118" cy="272" r="3" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="wheel3" data-pivot="160 272" data-parent="hull">
+      <circle cx="160" cy="272" r="18" fill="#5E5E50"/>
+      <circle cx="160" cy="272" r="9" fill="#45424A" stroke-width="3"/>
+      <path d="M160 256 L160 262 M160 282 L160 288 M144 272 L150 272 M170 272 L176 272" fill="none" stroke="#40403A" stroke-width="4"/>
+      <circle cx="160" cy="272" r="3" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="wheel4" data-pivot="202 272" data-parent="hull">
+      <circle cx="202" cy="272" r="18" fill="#5E5E50"/>
+      <circle cx="202" cy="272" r="9" fill="#45424A" stroke-width="3"/>
+      <path d="M202 256 L202 262 M202 282 L202 288 M186 272 L192 272 M212 272 L218 272" fill="none" stroke="#40403A" stroke-width="4"/>
+      <circle cx="202" cy="272" r="3" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="wheel5" data-pivot="244 272" data-parent="hull">
+      <circle cx="244" cy="272" r="18" fill="#5E5E50"/>
+      <circle cx="244" cy="272" r="9" fill="#45424A" stroke-width="3"/>
+      <path d="M244 256 L244 262 M244 282 L244 288 M228 272 L234 272 M254 272 L260 272" fill="none" stroke="#40403A" stroke-width="4"/>
+      <circle cx="244" cy="272" r="3" fill="#F2E7CF" stroke-width="2"/>
+    </g>
+    <g data-part="hull" data-pivot="160 270">
+      <!-- sulfur exhaust stack at the back -->
+      <path d="M56 214 L50 186" fill="none" stroke-width="12"/>
+      <path d="M56 214 L50 186" fill="none" stroke="#2C2A30" stroke-width="6"/>
+      <ellipse cx="50" cy="185" rx="6" ry="3" fill="#FF8A2B" stroke-width="2.5"/>
+      <!-- track belt around the wheels, sprocket and idler at the ends -->
+      <path d="M58 238 L262 238 Q296 238 296 270 Q296 302 262 302 L58 302 Q24 302 24 270 Q24 238 58 238 Z M58 250 Q36 250 36 270 Q36 291 58 291 L262 291 Q284 291 284 270 Q284 250 262 250 Z" fill="#2C2A30" fill-rule="evenodd"/>
+      <path d="M40 300 L48 302 M72 302 L72 302 M96 302 L96 302 M120 302 L120 302 M144 302 L144 302 M168 302 L168 302 M192 302 L192 302 M216 302 L216 302 M240 302 L240 302 M266 300 L274 298" fill="none" stroke="#2A1B12" stroke-width="6"/>
+      <circle cx="46" cy="268" r="14" fill="#45424A"/>
+      <path d="M46 254 L46 282 M32 268 L60 268" fill="none" stroke="#2C2A30" stroke-width="4"/>
+      <circle cx="274" cy="268" r="12" fill="#45424A"/>
+      <circle cx="274" cy="268" r="4" fill="#2C2A30" stroke="none"/>
+      <!-- sloped black-steel hull -->
+      <path d="M30 236 L46 206 L236 200 L300 226 L298 240 L28 244 Z" fill="#45424A"/>
+      <path d="M236 200 L300 226 L298 240 L250 240 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M30 236 L46 206 L236 200 L300 226 L298 240 L28 244 Z" fill="none"/>
+      <path d="M50 212 L230 206" fill="none" stroke="#5E5A64" stroke-width="4"/>
+      <circle cx="74" cy="221" r="2.5" fill="#2C2A30" stroke="none"/>
+      <circle cx="114" cy="220" r="2.5" fill="#2C2A30" stroke="none"/>
+      <circle cx="154" cy="219" r="2.5" fill="#2C2A30" stroke="none"/>
+      <circle cx="194" cy="218" r="2.5" fill="#2C2A30" stroke="none"/>
+      <!-- side skirt over the top run of the track, with a wide team stripe -->
+      <path d="M40 232 L290 230 L286 256 L44 258 Z" fill="#45424A"/>
+      <path d="M44 250 L287 248 L286 256 L44 258 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M90 232 L90 256 M140 231 L140 257 M190 231 L190 257 M240 230 L240 256" fill="none" stroke="#2C2A30" stroke-width="3"/>
+      <path d="M40.8 237 L289.2 235 L287.7 245.5 L42.3 247.5 Z" class="pe-team" stroke="none"/>
+      <path d="M41 237 L289 235 M42 247.5 L288 245.5" fill="none" stroke-width="3"/>
+      <path d="M40 232 L290 230 L286 256 L44 258 Z" fill="none"/>
+      <!-- ember headlamp and tow hook on the nose -->
+      <path d="M284 222 L294 226 L292 234 L282 232 Z" fill="#FF8A2B" stroke-width="2.5"/>
+      <path d="M286 227 L290 228.5" fill="none" stroke="#FFD27A" stroke-width="2.5"/>
+      <path d="M300 234 Q310 236 306 244" fill="none" stroke-width="4"/>
+    </g>
+    <!-- demon commander out of the hatch: padded black helmet with horn holes, headset, team neckerchief -->
+    <g data-part="crew" data-pivot="148 164" data-parent="turret">
+      <path d="M140 104 Q128 98 125 84 Q138 90 149 99 Z" fill="#CDBB96"/>
+      <path d="M140 122 Q126 120 116 112 Q121 132 140 134 Z" fill="#54485A"/>
+      <path d="M130 164 Q132 146 148 144 Q164 146 166 164 Z" fill="#6A6458"/>
+      <path d="M134 148 Q148 155 163 148 L164 157 Q148 164 133 157 Z" class="pe-team"/>
+      <path d="M136 126 Q136 110 150 108 Q164 108 166 122 Q168 136 158 142 Q142 142 136 126 Z" fill="#76687C"/>
+      <path d="M138 132 Q146 142 158 142 Q166 138 167 128 Q162 137 152 137 Q143 137 138 132 Z" fill="#54485A" stroke="none"/>
+      <path d="M136 126 Q136 110 150 108 Q164 108 166 122 Q168 136 158 142 Q142 142 136 126 Z" fill="none"/>
+      <ellipse cx="157" cy="128" rx="4.5" ry="4" fill="#FFD27A" stroke-width="2.2"/>
+      <path d="M157.5 125 L157.5 131" fill="none" stroke-width="2.2"/>
+      <path d="M164 126 Q171 130 165 136" fill="#76687C" stroke-width="3"/>
+      <path d="M148 138 Q156 140 163 135" fill="none" stroke-width="2.5"/>
+      <path d="M154 138.8 L155.5 143 L157 138.6 Z" fill="#F2E7CF" stroke-width="1.5"/>
+      <path d="M132 120 Q132 98 150 96 Q168 96 170 116 L170 120 L132 124 Z" fill="#45424A"/>
+      <path d="M141 99 L139 121 M151 97 L151 122 M161 99 L163 119" fill="none" stroke="#2C2A30" stroke-width="3"/>
+      <path d="M134 112 Q150 106 168 108" fill="none" stroke-width="10"/>
+      <path d="M134 112 Q150 106 168 108" fill="none" class="pe-team-s" stroke-width="5"/>
+      <circle cx="140" cy="124" r="6" fill="#2C2A30" stroke-width="2.5"/>
+      <path d="M140 130 Q143 137 149 139" fill="none" stroke="#2C2A30" stroke-width="2.5"/>
+      <ellipse cx="160" cy="100" rx="6" ry="2.5" fill="#2C2A30" stroke-width="2.5"/>
+      <path d="M155 101 Q161 85 180 82 Q171 92 166 102 Z" fill="#F2E7CF"/>
+    </g>
+    <g data-part="turret" data-pivot="170 200" data-parent="hull">
+      <!-- far horn, rooted behind the turret roof -->
+      <path d="M176 162 C172 126 196 106 250 106 C214 112 198 126 196 158 Z" fill="#CDBB96"/>
+      <!-- flat, angled black-steel turret; hatch ring -->
+      <path d="M96 202 L106 170 Q112 160 130 158 L224 154 Q244 156 252 172 L254 200 Z" fill="#45424A"/>
+      <path d="M226 155 Q244 157 252 172 L254 200 L228 201 Z" fill="#2C2A30" stroke="none"/>
+      <path d="M112 168 Q120 162 140 162" fill="none" stroke="#5E5A64" stroke-width="4"/>
+      <ellipse cx="148" cy="162" rx="22" ry="5" fill="#2C2A30"/>
+      <!-- wide team band around the turret (darker where it turns onto the front face) -->
+      <path d="M102.9 179 L227 175.5 L227.4 187.5 L99.1 191.5 Z" class="pe-team" stroke="none"/>
+      <path d="M227 175.5 L252.4 175 L253.1 187 L227.4 187.5 Z" class="pe-team-d" stroke="none"/>
+      <path d="M103 179 L252.4 175 M99 191.5 L253 187" fill="none" stroke-width="3"/>
+      <path d="M96 202 L106 170 Q112 160 130 158 L224 154 Q244 156 252 172 L254 200 Z" fill="none"/>
+      <path d="M108 197 L250 193" fill="none" stroke="#2C2A30" stroke-width="3"/>
+      <!-- ember headlight eyes under heavy brows -->
+      <path d="M204 160 L226 166 L225 173 L206 171 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M210 167 L220 168.5" fill="none" stroke="#FFD27A" stroke-width="2.5"/>
+      <path d="M231 160 L247 164 L246 171 L232 170 Z" fill="#FF8A2B" stroke-width="3"/>
+      <path d="M235 165 L243 166.5" fill="none" stroke="#FFD27A" stroke-width="2.5"/>
+      <path d="M201 157 L228 164 M229 157 L250 162" fill="none" stroke-width="4.5"/>
+      <!-- near horn in a riveted socket, hooking forward like an ox horn; team paint ring -->
+      <path d="M178 170 Q191 176 204 168 L202 158 Q191 164 180 160 Z" fill="#2C2A30"/>
+      <path d="M182 166 C178 130 202 112 258 116 C222 122 206 136 204 164 Z" fill="#F2E7CF"/>
+      <path d="M206.5 141 C211 127 226 119 251 116.5" fill="none" stroke="#CDBB96" stroke-width="5"/>
+      <path d="M182 151 L184.3 142.5 L208.2 145.5 L205.8 152.3 Z" class="pe-team" stroke="none"/>
+      <path d="M182 166 C178 130 202 112 258 116 C222 122 206 136 204 164 Z" fill="none"/>
+      <circle cx="184" cy="167" r="2" fill="#F2E7CF" stroke="none"/>
+      <circle cx="200" cy="166" r="2" fill="#F2E7CF" stroke="none"/>
+    </g>
+    <g data-part="barrel" data-pivot="244 178" data-parent="turret">
+      <!-- long black gun with an ash-steel fume extractor, bone ring and a muzzle brake -->
+      <path d="M236 178 L304 174" fill="none" stroke-width="15"/>
+      <path d="M236 178 L304 174" fill="none" stroke="#45424A" stroke-width="9"/>
+      <path d="M240 173 L300 170" fill="none" stroke="#5E5A64" stroke-width="2.5"/>
+      <path d="M262 177 L284 176" fill="none" stroke-width="21"/>
+      <path d="M262 177 L284 176" fill="none" stroke="#5E5E50" stroke-width="15"/>
+      <path d="M292 175.5 L296 175.3" fill="none" stroke-width="17"/>
+      <path d="M292 175.5 L296 175.3" fill="none" stroke="#F2E7CF" stroke-width="11"/>
+      <path d="M300 166 L312 165 L312 183 L300 184 Z" fill="#2C2A30" stroke-width="3"/>
+      <path d="M306 166 L306 183" fill="none" stroke="#2A1B12" stroke-width="2.5"/>
+    </g>
+    <g data-part="flash" data-pivot="314 174" data-parent="barrel" data-rest-alpha="0">
+      <path d="M312 174 L320 158 L326 170 L340 162 L332 174 L342 186 L326 180 L320 192 L316 180 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="322" cy="174" r="6" fill="#FFF4D8" stroke="none"/>
+    </g>
+  </g>
+</svg>

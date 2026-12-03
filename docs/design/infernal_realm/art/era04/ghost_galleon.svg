@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512">
+  <title>Ghost Galleon (Thuyền Ma Hỏa Ngục, super unit) – concept (Project Evolution, Infernal Realm, Era 04)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (320x256). Ground y=496, anchor bottom-center. Faces right.
+       Rig = bombard (same parts as the Mortal great_bombard). wheelBack / wheelFront: two round lava swells under
+       the stern and the bow, centred on their pivots so they spin in place. crewBack: deckhand on the quarterdeck
+       hugging a lava shot, behind the taffrail. carriage: lava slab, black hull, mast, torn sails, gun truck,
+       skull figurehead. barrel: horn cannon on the foredeck (recoils on its trunnion). flash: hidden at rest.
+       crewFront: gunner in a tricorn with a linstock. banner: team pennant on the masthead finial.
+       Muzzle = the horn's bell mouth (632,300). -->
+  <g data-part="shadow" data-pivot="340 496" data-parent="none">
+    <ellipse cx="340" cy="496" rx="276" ry="12" fill="#000" opacity="0.18"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="wheelBack" data-pivot="144 452" data-parent="carriage">
+      <g transform="translate(144 452)">
+        <circle r="40" fill="#FF8A2B"/>
+        <path d="M0 0 A4 4 0 0 1 8 0 A8 8 0 0 1 -8 0 A12 12 0 0 1 16 0 A16 16 0 0 1 -16 0 A20 20 0 0 1 24 0 A24 24 0 0 1 -24 0" fill="none" stroke="#FFD27A" stroke-width="6"/>
+        <circle r="5" fill="#FFD27A" stroke="none"/>
+        <path d="M-20 -33 Q0 -52 20 -33 L14 -25 Q0 -34 -14 -25 Z" fill="#3C2A24" stroke-width="3"/>
+        <path d="M-20 -33 Q0 -52 20 -33 L14 -25 Q0 -34 -14 -25 Z" fill="#3C2A24" stroke-width="3" transform="rotate(120)"/>
+        <path d="M-20 -33 Q0 -52 20 -33 L14 -25 Q0 -34 -14 -25 Z" fill="#3C2A24" stroke-width="3" transform="rotate(240)"/>
+      </g>
+    </g>
+    <g data-part="crewBack" data-pivot="122 288" data-parent="carriage">
+      <!-- arrow-tipped tail -->
+      <path d="M104 262 Q82 258 80 238 Q78 222 88 214" fill="none" stroke-width="11"/>
+      <path d="M104 262 Q82 258 80 238 Q78 222 88 214" fill="none" stroke="#5A4258" stroke-width="5"/>
+      <path d="M86 198 L99 213 L87 222 L76 210 Z" fill="#5A4258"/>
+      <!-- legs (mostly behind the taffrail) -->
+      <path d="M114 288 L114 262 M132 288 L132 262" fill="none" stroke-width="18"/>
+      <path d="M114 288 L114 262 M132 288 L132 262" fill="none" stroke="#3E3842" stroke-width="11"/>
+      <!-- striped sailor shirt with team stripes, charred belt -->
+      <path d="M100 230 Q100 212 118 212 L128 212 Q146 214 146 230 L144 266 L102 266 Z" fill="#F2E7CF"/>
+      <path d="M101 221 L145 221 L145 231 L101 231 Z M101 240 L145 240 L145 250 L101 250 Z" class="pe-team" stroke="none"/>
+      <path d="M100 230 Q100 212 118 212 L128 212 Q146 214 146 230 L144 266 L102 266 Z" fill="none"/>
+      <path d="M102 256 L144 256 L144 266 L102 266 Z" fill="#5A4038" stroke-width="4"/>
+      <!-- bandana tails, back ear -->
+      <path d="M106 178 L86 168 L90 188 Z" class="pe-team-d" stroke-width="3.5"/>
+      <path d="M106 188 Q92 182 86 174 Q96 192 106 198 Z" fill="#5A4258"/>
+      <!-- head -->
+      <path d="M104 192 Q102 168 124 166 Q146 166 148 186 Q150 204 138 210 Q126 214 116 210 Q104 204 104 192 Z" fill="#7C5E7A"/>
+      <path d="M106 200 Q120 212 138 208 Q148 202 149 192 Q140 204 124 204 Q112 204 106 200 Z" fill="#5A4258" stroke="none"/>
+      <path d="M104 192 Q102 168 124 166 Q146 166 148 186 Q150 204 138 210 Q126 214 116 210 Q104 204 104 192 Z" fill="none"/>
+      <!-- team bandana, horns poking through -->
+      <path d="M102 186 Q102 162 126 160 Q150 162 150 184 Q128 176 102 186 Z" class="pe-team-d"/>
+      <path d="M112 170 Q102 154 106 140 Q118 150 122 166 Z" fill="#CDBB96"/>
+      <path d="M132 166 Q140 150 154 142 Q152 158 142 172 Z" fill="#F2E7CF"/>
+      <!-- glowing eye, brow, snout, grin, fang -->
+      <path d="M130 182 Q139 177 147 182" fill="none" stroke-width="4"/>
+      <ellipse cx="139" cy="190" rx="6" ry="5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M139 186 L139 194" fill="none" stroke-width="2.5"/>
+      <path d="M146 191 Q155 195 147 202" fill="#7C5E7A" stroke-width="3.5"/>
+      <path d="M128 202 Q139 207 148 200" fill="none" stroke-width="3"/>
+      <path d="M137 204 L140 210 L143 203 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- far arm, lava shot, near arm -->
+      <path d="M142 220 Q156 216 162 228" fill="none" stroke-width="15"/>
+      <path d="M142 220 Q156 216 162 228" fill="none" stroke="#5A4258" stroke-width="9"/>
+      <circle cx="164" cy="230" r="6.5" fill="#5A4258"/>
+      <circle cx="152" cy="240" r="24" fill="#FF8A2B" opacity="0.25" stroke="none"/>
+      <circle cx="152" cy="240" r="17" fill="#3C2A24"/>
+      <path d="M141 234 L150 240 L147 251 M155 227 L158 237 L167 241" fill="none" stroke="#FF8A2B" stroke-width="4"/>
+      <path d="M141 234 L150 240 M155 227 L158 237" fill="none" stroke="#FFD27A" stroke-width="1.8"/>
+      <path d="M108 226 Q110 250 134 254" fill="none" stroke-width="16"/>
+      <path d="M108 226 Q110 250 134 254" fill="none" stroke="#7C5E7A" stroke-width="10"/>
+      <circle cx="139" cy="253" r="7.5" fill="#7C5E7A"/>
+    </g>
+    <g data-part="carriage" data-pivot="380 470">
+      <!-- forestay -->
+      <path d="M352 72 L546 334" fill="none" stroke-width="4"/>
+      <!-- mast, masthead cap, yards -->
+      <path d="M350 404 L350 64" fill="none" stroke-width="22"/>
+      <path d="M350 404 L350 64" fill="none" stroke="#5A4038" stroke-width="13"/>
+      <rect x="340" y="56" width="20" height="12" rx="3" fill="#C9912C" stroke-width="4"/>
+      <path d="M278 88 L422 88 M226 162 L474 162" fill="none" stroke-width="15"/>
+      <path d="M278 88 L422 88 M226 162 L474 162" fill="none" stroke="#5A4038" stroke-width="7"/>
+      <!-- torn topsail with a horned-skull mark -->
+      <path d="M290 92 L410 92 Q420 118 414 142 L402 136 L392 148 L376 138 L360 150 L344 138 L328 148 L314 138 L300 146 L288 140 Q280 118 290 92 Z" fill="#D8CBAE"/>
+      <path d="M290 92 L303 92 Q296 118 300 146 L288 140 Q280 118 290 92 Z" fill="#B3A385" stroke="none"/>
+      <path d="M290 92 L410 92 Q420 118 414 142 L402 136 L392 148 L376 138 L360 150 L344 138 L328 148 L314 138 L300 146 L288 140 Q280 118 290 92 Z" fill="none"/>
+      <path d="M340 104 Q328 98 322 102 Q330 104 336 112 Z M360 104 Q372 98 378 102 Q370 104 364 112 Z" fill="#3E3842" stroke="none"/>
+      <path d="M338 116 Q338 102 350 102 Q362 102 362 116 Q362 124 356 126 L356 132 L344 132 L344 126 Q338 124 338 116 Z" fill="#3E3842" stroke="none"/>
+      <circle cx="345" cy="115" r="3.5" fill="#FF8A2B" stroke="none"/>
+      <circle cx="355" cy="115" r="3.5" fill="#FF8A2B" stroke="none"/>
+      <!-- torn main sail: two burnt holes with ember rims, broad team stripe -->
+      <path fill-rule="evenodd" d="M240 166 L460 166 Q474 230 462 284 L452 278 L446 300 L432 284 L414 290 L404 276 L388 296 L372 280 L352 294 L338 280 L320 300 L306 282 L288 290 L276 278 L262 296 L252 280 L238 286 Q226 228 240 166 Z M412 180 L428 178 L432 190 L424 198 L412 196 L408 188 Z M290 256 L306 252 L312 262 L304 272 L290 270 L286 262 Z" fill="#D8CBAE"/>
+      <path d="M240 166 L256 166 Q244 228 254 282 L238 286 Q226 228 240 166 Z" fill="#B3A385" stroke="none"/>
+      <path fill-rule="evenodd" d="M408 176 L432 173 L437 191 L426 204 L408 201 L403 188 Z M412 180 L428 178 L432 190 L424 198 L412 196 L408 188 Z M286 254 L308 248 L317 262 L306 276 L286 273 L280 262 Z M290 256 L306 252 L312 262 L304 272 L290 270 L286 262 Z" fill="#FF8A2B" stroke="none"/>
+      <path d="M234 210 L466 210 L466 244 L234 244 Z" class="pe-team" stroke="none"/>
+      <path d="M234 235 L466 235 L466 244 L234 244 Z" class="pe-team-d" stroke="none"/>
+      <path d="M234 210 L466 210 M234 244 L466 244" fill="none" stroke-width="4"/>
+      <path d="M240 166 L460 166 Q474 230 462 284 L452 278 L446 300 L432 284 L414 290 L404 276 L388 296 L372 280 L352 294 L338 280 L320 300 L306 282 L288 290 L276 278 L262 296 L252 280 L238 286 Q226 228 240 166 Z M412 180 L428 178 L432 190 L424 198 L412 196 L408 188 Z M290 256 L306 252 L312 262 L304 272 L290 270 L286 262 Z" fill="none"/>
+      <!-- lava slab the ship rides on -->
+      <path d="M186 438 Q240 428 318 436 Q396 444 474 432 L472 486 Q318 494 172 486 A44 44 0 0 0 186 438 Z" fill="#FF8A2B"/>
+      <path d="M196 470 Q234 462 270 470 M352 474 Q392 466 430 472" fill="none" stroke="#FFD27A" stroke-width="6"/>
+      <path d="M190 478 L226 470 L238 482 L198 488 Z M286 480 L336 476 L346 490 L282 491 Z M392 474 L432 468 L446 480 L404 486 Z" fill="#3C2A24" stroke-width="3.5"/>
+      <!-- gun truck on the foredeck (wheels sink behind the gunwale) -->
+      <circle cx="376" cy="360" r="10" fill="#3C2A24"/>
+      <circle cx="428" cy="360" r="10" fill="#3C2A24"/>
+      <path d="M368 344 L434 338 L440 362 L362 362 Z" fill="#5A4038"/>
+      <path d="M386 330 L414 328 L416 346 L384 348 Z" fill="#C9912C"/>
+      <!-- taffrail on the quarterdeck (in front of the deckhand) -->
+      <path d="M48 253 L48 284 M70 255 L70 286 M92 257 L92 288 M114 259 L114 290 M136 261 L136 292 M158 263 L158 293" fill="none" stroke-width="11"/>
+      <path d="M48 253 L48 284 M70 255 L70 286 M92 257 L92 288 M114 259 L114 290 M136 261 L136 292 M158 263 L158 293" fill="none" stroke="#5A4038" stroke-width="5"/>
+      <path d="M38 252 L178 264 L180 292" fill="none" stroke-width="14"/>
+      <path d="M38 252 L178 264 L180 292" fill="none" stroke="#5A4038" stroke-width="7"/>
+      <circle cx="178" cy="264" r="6.5" fill="#C9912C" stroke-width="3"/>
+      <!-- stern lantern -->
+      <circle cx="40" cy="208" r="26" fill="#FFD27A" opacity="0.28" stroke="none"/>
+      <path d="M40 256 L40 226" fill="none" stroke-width="10"/>
+      <path d="M40 256 L40 226" fill="none" stroke="#5A4038" stroke-width="4"/>
+      <rect x="31" y="186" width="18" height="7" rx="2" fill="#8E6420" stroke-width="3"/>
+      <ellipse cx="40" cy="207" rx="13" ry="15" fill="#FF8A2B" stroke-width="4"/>
+      <ellipse cx="40" cy="207" rx="6.5" ry="9" fill="#FFD27A" stroke="none"/>
+      <rect x="32" y="221" width="16" height="7" rx="2" fill="#8E6420" stroke-width="3"/>
+      <!-- black hull: stern castle, waist, forecastle, stem -->
+      <path d="M36 280 L178 292 L184 362 L470 362 Q490 338 520 336 L560 334 Q586 344 590 378 Q590 410 560 432 Q520 452 440 452 L250 452 Q150 452 70 404 Z" fill="#3E3842"/>
+      <path d="M92 416 L577 416 Q570 426 560 432 Q520 452 440 452 L250 452 Q170 452 92 416 Z" fill="#28232C" stroke="none"/>
+      <path d="M58 354 L182 354" fill="none" stroke="#28232C" stroke-width="4"/>
+      <path d="M60 374 L589 374 L587 396 L66 396 Z" class="pe-team" stroke="none"/>
+      <path d="M65 389 L588 389 L587 396 L66 396 Z" class="pe-team-d" stroke="none"/>
+      <path d="M60 374 L589 374 M66 396 L587 396" fill="none" stroke-width="4"/>
+      <!-- glowing stern windows and gunports -->
+      <path d="M76 344 L76 322 Q76 310 88 310 Q100 310 100 322 L100 344 Z M118 344 L118 322 Q118 310 130 310 Q142 310 142 322 L142 344 Z" fill="#FF8A2B"/>
+      <path d="M82 342 L82 326 Q82 317 88 317 Q94 317 94 326 L94 342 Z M124 342 L124 326 Q124 317 130 317 Q136 317 136 326 L136 342 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M88 312 L88 344 M130 312 L130 344" fill="none" stroke-width="3"/>
+      <rect x="203" y="402" width="22" height="20" rx="4" fill="#FF8A2B"/>
+      <rect x="271" y="402" width="22" height="20" rx="4" fill="#FF8A2B"/>
+      <rect x="339" y="402" width="22" height="20" rx="4" fill="#FF8A2B"/>
+      <path d="M209 407 L219 407 L219 417 L209 417 Z M277 407 L287 407 L287 417 L277 417 Z M345 407 L355 407 L355 417 L345 417 Z" fill="#FFD27A" stroke="none"/>
+      <path d="M36 280 L178 292 L184 362 L470 362 Q490 338 520 336 L560 334 Q586 344 590 378 Q590 410 560 432 Q520 452 440 452 L250 452 Q150 452 70 404 Z" fill="none"/>
+      <!-- brass studs on the team band -->
+      <circle cx="96" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="160" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="224" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="288" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="352" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="416" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="480" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <circle cx="544" cy="382" r="4.5" fill="#C9912C" stroke-width="2.5"/>
+      <!-- charred gunwale rail -->
+      <path d="M36 280 L178 292 M184 362 L470 362 Q490 338 520 336 L560 334" fill="none" stroke-width="14"/>
+      <path d="M36 280 L178 292 M184 362 L470 362 Q490 338 520 336 L560 334" fill="none" stroke="#5A4038" stroke-width="7"/>
+      <!-- lava lapping at the waterline -->
+      <path d="M190 452 Q198 436 214 442 Q222 432 232 444 Q250 430 268 444 Q286 430 304 444 Q322 430 340 444 Q358 430 376 444 Q394 430 412 444 Q430 430 448 444 Q462 436 472 448 L472 464 L188 464 Z" fill="#FF8A2B" stroke="none"/>
+      <path d="M190 452 Q198 436 214 442 Q222 432 232 444 Q250 430 268 444 Q286 430 304 444 Q322 430 340 444 Q358 430 376 444 Q394 430 412 444 Q430 430 448 444 Q462 436 472 448" fill="none"/>
+      <path d="M206 442 Q214 437 222 442 M278 442 Q286 437 294 442 M350 442 Q358 437 366 442 M422 442 Q430 437 438 442" fill="none" stroke="#FFD27A" stroke-width="4"/>
+      <!-- horned skull figurehead at the prow -->
+      <path d="M596 354 Q580 334 558 332 Q574 342 582 360 Z" fill="#CDBB96"/>
+      <path d="M574 376 Q572 350 600 348 Q628 350 630 376 Q632 392 624 402 L582 404 Q572 394 574 376 Z" fill="#F2E7CF"/>
+      <path d="M574 376 Q576 396 582 404 L598 404 Q586 394 585 376 Q585 360 598 349 Q574 354 574 376 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M574 376 Q572 350 600 348 Q628 350 630 376 Q632 392 624 402 L582 404 Q572 394 574 376 Z" fill="none"/>
+      <path d="M584 412 L630 408 Q632 420 620 426 L592 428 Q582 424 584 412 Z" fill="#CDBB96"/>
+      <path d="M584 404 L628 400 L629 411 L585 415 Z" fill="#F2E7CF"/>
+      <path d="M596 403 L596 414 M607 402 L607 413 M618 401 L618 412" fill="none" stroke-width="2.5"/>
+      <path d="M588 366 Q604 358 618 366" fill="none" stroke-width="5"/>
+      <ellipse cx="602" cy="381" rx="10" ry="11" fill="#2A1B12" stroke-width="3"/>
+      <ellipse cx="603" cy="382" rx="6" ry="6.5" fill="#FF8A2B" stroke="none"/>
+      <circle cx="604" cy="382" r="3" fill="#FFD27A" stroke="none"/>
+      <ellipse cx="623" cy="379" rx="5" ry="9" fill="#2A1B12" stroke-width="2.5"/>
+      <ellipse cx="623" cy="380" rx="2.5" ry="5" fill="#FF8A2B" stroke="none"/>
+      <path d="M616 395 L620 387 L624 395 Z" fill="#2A1B12" stroke="none"/>
+      <path d="M586 358 Q560 330 528 340 Q556 346 572 372 Z" fill="#F2E7CF"/>
+      <path d="M565 339 L555 336 L552 353 L560 359 Z" class="pe-team" stroke-width="3"/>
+    </g>
+    <g data-part="barrel" data-pivot="400 336" data-parent="carriage">
+      <!-- great horn barrel: curled tip at the breech, brass bands, team collar, flared bell mouth -->
+      <path d="M304 326 Q284 320 280 336 Q278 354 294 355 Q308 354 305 342 Q302 334 293 339" fill="none" stroke-width="17"/>
+      <path d="M304 326 Q284 320 280 336 Q278 354 294 355 Q308 354 305 342 Q302 334 293 339" fill="none" stroke="#F2E7CF" stroke-width="9"/>
+      <path d="M316 311 Q452 290 588 281 Q606 279 616 268 L618 333 Q606 324 588 325 Q452 330 316 338 Z" fill="#F2E7CF"/>
+      <path d="M318 330 Q452 323 588 317 Q604 318 617 331 Q606 324 588 325 Q452 330 318 337 Z" fill="#CDBB96" stroke="none"/>
+      <path d="M362 306 Q358 320 363 335 M380 304 Q376 319 381 334 M515 289 Q511 308 516 327 M535 287 Q531 307 536 326" fill="none" stroke="#CDBB96" stroke-width="4"/>
+      <path d="M316 311 Q452 290 588 281 Q606 279 616 268 L618 333 Q606 324 588 325 Q452 330 316 338 Z" fill="none"/>
+      <path d="M302 314 Q316 306 324 311 L324 339 Q312 345 302 340 Z" fill="#C9912C"/>
+      <circle cx="314" cy="312" r="3.5" fill="#2A1B12" stroke="none"/>
+      <path d="M430 293 L432 336 M560 279 L562 330" fill="none" stroke-width="15"/>
+      <path d="M430 293 L432 336 M560 279 L562 330" fill="none" stroke="#C9912C" stroke-width="8"/>
+      <path d="M468 288 L500 285 L501 333 L469 335 Z" class="pe-team"/>
+      <path d="M469 326 L501 324 L501 333 L469 335 Z" class="pe-team-d" stroke="none"/>
+      <path d="M468 288 L500 285 L501 333 L469 335 Z" fill="none"/>
+      <circle cx="400" cy="320" r="8" fill="#C9912C" stroke-width="3.5"/>
+      <circle cx="400" cy="320" r="2.5" fill="#8E6420" stroke="none"/>
+      <!-- little horns on the bell -->
+      <path d="M594 284 Q590 264 574 256 Q584 270 584 286 Z" fill="#CDBB96" stroke-width="3.5"/>
+      <path d="M608 278 Q608 256 594 244 Q600 262 598 282 Z" fill="#F2E7CF" stroke-width="3.5"/>
+      <!-- bell rim and the glowing bore -->
+      <ellipse cx="622" cy="300" rx="9" ry="33" fill="#C9912C"/>
+      <ellipse cx="626" cy="300" rx="5" ry="22" fill="#2A1B12" stroke="none"/>
+      <ellipse cx="627" cy="300" rx="2.5" ry="12" fill="#FF8A2B" stroke="none"/>
+    </g>
+    <g data-part="flash" data-pivot="632 300" data-parent="barrel" data-rest-alpha="0">
+      <path d="M682 300 L648 306 L658 324 L640 314 L634 334 L628 314 L610 324 L620 306 L602 300 L620 294 L610 276 L628 286 L634 266 L640 286 L658 276 L648 294 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="4"/>
+      <circle cx="636" cy="300" r="11" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <g data-part="crewFront" data-pivot="236 364" data-parent="carriage">
+      <!-- arrow-tipped tail -->
+      <path d="M218 330 Q194 328 190 306 Q188 290 198 282" fill="none" stroke-width="11"/>
+      <path d="M218 330 Q194 328 190 306 Q188 290 198 282" fill="none" stroke="#5A4258" stroke-width="5"/>
+      <path d="M196 266 L209 281 L197 290 L186 278 Z" fill="#5A4258"/>
+      <!-- linstock with a smouldering match -->
+      <path d="M212 358 L302 288" fill="none" stroke-width="9"/>
+      <path d="M212 358 L302 288" fill="none" stroke="#5A4038" stroke-width="4"/>
+      <path d="M298 291 L292 280 M304 290 L312 282" fill="none" stroke="#3C2A24" stroke-width="4"/>
+      <circle cx="291" cy="277" r="4.5" fill="#FF8A2B" stroke="none"/>
+      <circle cx="313" cy="279" r="4.5" fill="#FF8A2B" stroke="none"/>
+      <circle cx="291" cy="277" r="2" fill="#FFD27A" stroke="none"/>
+      <circle cx="313" cy="279" r="2" fill="#FFD27A" stroke="none"/>
+      <!-- goat legs and hooves -->
+      <path d="M228 362 L230 332 M248 362 L250 332" fill="none" stroke-width="20"/>
+      <path d="M228 362 L230 332 M248 362 L250 332" fill="none" stroke="#7C5E7A" stroke-width="13"/>
+      <path d="M220 364 L236 364 M242 364 L258 364" fill="none" stroke="#28232C" stroke-width="10"/>
+      <!-- long black coat with a team sash and brass buttons -->
+      <path d="M212 288 Q212 268 232 268 L254 268 Q272 270 270 290 L268 342 Q254 350 242 340 Q230 350 216 342 Z" fill="#3E3842"/>
+      <path d="M212 288 Q212 268 232 268 L230 340 Q224 346 216 342 Z" fill="#28232C" stroke="none"/>
+      <path d="M216 276 L228 270 L270 326 L262 336 Z" class="pe-team" stroke-width="4"/>
+      <path d="M212 288 Q212 268 232 268 L254 268 Q272 270 270 290 L268 342 Q254 350 242 340 Q230 350 216 342 Z" fill="none"/>
+      <circle cx="257" cy="289" r="3.5" fill="#C9912C" stroke-width="2"/>
+      <circle cx="260" cy="304" r="3.5" fill="#C9912C" stroke-width="2"/>
+      <!-- back ear, horns -->
+      <path d="M222 238 Q208 232 202 224 Q212 242 222 248 Z" fill="#5A4258"/>
+      <path d="M216 214 Q202 200 204 182 Q214 194 224 208 Z" fill="#CDBB96"/>
+      <path d="M262 206 Q272 190 290 184 Q286 200 274 212 Z" fill="#F2E7CF"/>
+      <!-- head -->
+      <path d="M220 242 Q218 218 242 216 Q266 216 268 238 Q270 258 256 264 Q242 268 232 262 Q220 256 220 242 Z" fill="#7C5E7A"/>
+      <path d="M222 250 Q238 266 256 262 Q268 256 269 244 Q260 256 242 256 Q230 256 222 250 Z" fill="#5A4258" stroke="none"/>
+      <path d="M220 242 Q218 218 242 216 Q266 216 268 238 Q270 258 256 264 Q242 268 232 262 Q220 256 220 242 Z" fill="none"/>
+      <path d="M246 231 Q256 225 266 231" fill="none" stroke-width="4.5"/>
+      <ellipse cx="256" cy="239" rx="6.5" ry="5.5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M256 235 L256 243" fill="none" stroke-width="2.5"/>
+      <path d="M266 240 Q276 246 267 252" fill="#7C5E7A" stroke-width="3.5"/>
+      <path d="M246 254 Q258 260 268 251" fill="none" stroke-width="3"/>
+      <path d="M255 256 L258 263 L261 255 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- tricorn with brass trim and a team cockade -->
+      <path d="M204 226 Q210 200 242 198 Q274 200 282 222 Q262 214 242 218 Q222 214 204 226 Z" fill="#3E3842"/>
+      <path d="M210 220 Q226 211 242 214 Q260 211 276 217" fill="none" stroke="#C9912C" stroke-width="3.5"/>
+      <circle cx="264" cy="208" r="7.5" class="pe-team" stroke-width="3"/>
+      <!-- arm on the linstock, team cuff -->
+      <path d="M252 280 Q262 296 264 310" fill="none" stroke-width="17"/>
+      <path d="M252 280 Q262 296 264 310" fill="none" stroke="#3E3842" stroke-width="11"/>
+      <path d="M255 304 L271 300 L273 310 L257 314 Z" class="pe-team" stroke-width="3"/>
+      <circle cx="266" cy="317" r="8" fill="#7C5E7A"/>
+    </g>
+    <g data-part="banner" data-pivot="350 64" data-parent="carriage">
+      <!-- masthead finial with the team pennant streaming back -->
+      <path d="M350 64 L350 14" fill="none" stroke-width="9"/>
+      <path d="M350 64 L350 14" fill="none" stroke="#8E6420" stroke-width="4"/>
+      <path d="M347 18 Q306 10 268 22 Q236 32 196 22 L222 40 L196 58 Q240 52 270 54 Q308 58 347 52 Z" class="pe-team"/>
+      <path d="M347 44 Q308 50 270 47 Q236 45 206 52 L196 58 Q240 52 270 54 Q308 58 347 52 Z" class="pe-team-d" stroke="none"/>
+      <path d="M347 18 Q306 10 268 22 Q236 32 196 22 L222 40 L196 58 Q240 52 270 54 Q308 58 347 52 Z" fill="none"/>
+      <path d="M300 22 Q290 32 292 38 Q294 44 300 44 Q307 44 308 38 Q309 31 300 22 Z" fill="#FFD27A" stroke-width="3"/>
+      <circle cx="350" cy="11" r="6.5" fill="#C9912C" stroke-width="3"/>
+    </g>
+    <g data-part="wheelFront" data-pivot="468 452" data-parent="carriage">
+      <g transform="translate(468 452)">
+        <circle r="42" fill="#FF8A2B"/>
+        <path d="M0 0 A4 4 0 0 1 8 0 A8 8 0 0 1 -8 0 A12 12 0 0 1 16 0 A16 16 0 0 1 -16 0 A20 20 0 0 1 24 0 A24 24 0 0 1 -24 0" fill="none" stroke="#FFD27A" stroke-width="6"/>
+        <circle r="5" fill="#FFD27A" stroke="none"/>
+        <path d="M-21 -35 Q0 -55 21 -35 L15 -26 Q0 -36 -15 -26 Z" fill="#3C2A24" stroke-width="3"/>
+        <path d="M-21 -35 Q0 -55 21 -35 L15 -26 Q0 -36 -15 -26 Z" fill="#3C2A24" stroke-width="3" transform="rotate(120)"/>
+        <path d="M-21 -35 Q0 -55 21 -35 L15 -26 Q0 -36 -15 -26 Z" fill="#3C2A24" stroke-width="3" transform="rotate(240)"/>
+      </g>
+    </g>
+  </g>
+</svg>

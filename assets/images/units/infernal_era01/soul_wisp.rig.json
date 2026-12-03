@@ -1,0 +1,124 @@
+{
+ "name": "soul_wisp",
+ "width": 256,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    128,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    80,
+    12
+   ],
+   "offset": [
+    88,
+    234
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    110,
+    158
+   ],
+   "rect": [
+    84,
+    2,
+    52,
+    46
+   ],
+   "offset": [
+    70,
+    154
+   ]
+  },
+  {
+   "name": "ring",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    126,
+    182
+   ],
+   "rect": [
+    138,
+    2,
+    82,
+    34
+   ],
+   "offset": [
+    85,
+    162
+   ]
+  },
+  {
+   "name": "body",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    126,
+    150
+   ],
+   "rect": [
+    222,
+    2,
+    79,
+    112
+   ],
+   "offset": [
+    84,
+    64
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "body",
+   "detached": false,
+   "pivot": [
+    150,
+    148
+   ],
+   "rect": [
+    303,
+    2,
+    63,
+    50
+   ],
+   "offset": [
+    144,
+    138
+   ]
+  },
+  {
+   "name": "flash",
+   "parent": "arm",
+   "detached": false,
+   "pivot": [
+    206,
+    168
+   ],
+   "rect": [
+    368,
+    2,
+    26,
+    25
+   ],
+   "offset": [
+    202,
+    156
+   ],
+   "restAlpha": 0
+  }
+ ]
+}

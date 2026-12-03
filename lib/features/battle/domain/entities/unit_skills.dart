@@ -43,6 +43,7 @@ class StrikeBonus {
   double expose = 0;
   double exposeSeconds = 0;
   double jamSeconds = 0;
+  double lifesteal = 0;
   ProjectileStyle? projectile;
 
   /// The hit ignores the target's defense.
@@ -65,6 +66,7 @@ class StrikeBonus {
     expose = 0;
     exposeSeconds = 0;
     jamSeconds = 0;
+    lifesteal = 0;
     projectile = null;
     armorPierce = false;
     triggered = false;
@@ -87,6 +89,7 @@ class StrikeBonus {
     expose = math.max(expose, skill.expose);
     exposeSeconds = math.max(exposeSeconds, skill.exposeSeconds);
     jamSeconds = math.max(jamSeconds, skill.jamSeconds);
+    lifesteal = math.max(lifesteal, skill.lifesteal);
     projectile = skill.projectile ?? projectile;
     armorPierce = armorPierce || skill.armorPierce;
   }
@@ -183,6 +186,17 @@ class UnitSkills {
       if (state.config.kind == SkillKind.siege) factor *= state.config.baseDamageMultiplier;
     }
     return factor;
+  }
+
+  /// A reassemble skill not used yet, now used up; null when the unit has
+  /// none left, so this fall is its last.
+  SkillConfig? takeReassemble() {
+    for (final state in states) {
+      if (state.config.kind != SkillKind.reassemble || state.spent) continue;
+      state.spent = true;
+      return state.config;
+    }
+    return null;
   }
 
   /// The speed boost a kill grants, if any skill gives one.

@@ -1,0 +1,123 @@
+{
+ "name": "flame_wing_bike",
+ "width": 320,
+ "height": 256,
+ "scale": 0.5,
+ "meta": {},
+ "parts": [
+  {
+   "name": "shadow",
+   "parent": null,
+   "detached": true,
+   "pivot": [
+    160,
+    240
+   ],
+   "rect": [
+    2,
+    2,
+    220,
+    18
+   ],
+   "offset": [
+    50,
+    231
+   ]
+  },
+  {
+   "name": "jet",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    96,
+    204
+   ],
+   "rect": [
+    224,
+    2,
+    230,
+    167
+   ],
+   "offset": [
+    18,
+    48
+   ]
+  },
+  {
+   "name": "rider",
+   "parent": "hull",
+   "detached": false,
+   "pivot": [
+    150,
+    168
+   ],
+   "rect": [
+    456,
+    2,
+    91,
+    132
+   ],
+   "offset": [
+    116,
+    40
+   ]
+  },
+  {
+   "name": "scarf",
+   "parent": "rider",
+   "detached": false,
+   "pivot": [
+    152,
+    116
+   ],
+   "rect": [
+    549,
+    2,
+    108,
+    37
+   ],
+   "offset": [
+    68,
+    100
+   ]
+  },
+  {
+   "name": "hull",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    160,
+    190
+   ],
+   "rect": [
+    659,
+    2,
+    276,
+    76
+   ],
+   "offset": [
+    34,
+    134
+   ]
+  },
+  {
+   "name": "lanceArm",
+   "parent": "rider",
+   "detached": false,
+   "pivot": [
+    168,
+    128
+   ],
+   "rect": [
+    2,
+    171,
+    160,
+    35
+   ],
+   "offset": [
+    160,
+    116
+   ]
+  }
+ ]
+}

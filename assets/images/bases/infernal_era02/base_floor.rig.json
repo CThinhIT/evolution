@@ -1,0 +1,35 @@
+{
+ "name": "base_floor",
+ "width": 480,
+ "height": 200,
+ "scale": 0.5,
+ "meta": {
+  "stackTop": 20,
+  "stackX": -50,
+  "turretAnchor": [
+   240,
+   176
+  ]
+ },
+ "parts": [
+  {
+   "name": "all",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    240,
+    200
+   ],
+   "rect": [
+    2,
+    2,
+    305,
+    200
+   ],
+   "offset": [
+    1,
+    0
+   ]
+  }
+ ]
+}

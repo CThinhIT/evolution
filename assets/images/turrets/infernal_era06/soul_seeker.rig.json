@@ -1,0 +1,52 @@
+{
+ "name": "soul_seeker",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   195,
+   71
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    92,
+    64
+   ],
+   "offset": [
+    54,
+    94
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    94
+   ],
+   "rect": [
+    96,
+    2,
+    181,
+    84
+   ],
+   "offset": [
+    16,
+    39
+   ]
+  }
+ ]
+}

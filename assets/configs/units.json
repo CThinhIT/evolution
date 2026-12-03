@@ -335,6 +335,132 @@
       "summonCost": 18800, "summonCooldown": 75.0, "maxOnField": 1,
       "stats": { "hp": 30000, "damage": 420, "defense": 240, "moveSpeed": 20, "attackSpeed": 0.5, "attackRange": 340 },
       "skillIds": ["quantum_shield", "plasma_lance"]
-    }
+    },
+    {
+      "id": "pit_imp", "eraId": "infernal_era01", "name": "Pit Imp", "localName": "Tiểu Quỷ Hầm Lửa",
+      "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 50, "summonCooldown": 1.5,
+      "stats": { "hp": 140, "damage": 17, "defense": 7, "moveSpeed": 54, "attackSpeed": 1.1, "attackRange": 28 },
+      "skillIds": ["searing_club"]
+    },
+    {
+      "id": "ember_flinger", "eraId": "infernal_era01", "name": "Ember Flinger", "localName": "Quỷ Ném Lửa",
+      "animationSet": "biped_throw", "attackWindup": 0.3, "projectile": "fireball",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 70, "summonCooldown": 2.0,
+      "stats": { "hp": 80, "damage": 13, "defense": 3, "moveSpeed": 50, "attackSpeed": 0.8, "attackRange": 175 },
+      "skillIds": ["bursting_fireball"]
+    },
+    {
+      "id": "hellhound", "eraId": "infernal_era01", "name": "Hellhound", "localName": "Chó Ngục",
+      "animationSet": "quadruped", "attackWindup": 0.2, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 90, "summonCooldown": 2.5,
+      "stats": { "hp": 125, "damage": 24, "defense": 5, "moveSpeed": 96, "attackSpeed": 1.4, "attackRange": 26 },
+      "skillIds": ["fire_fang"]
+    },
+    {
+      "id": "soul_wisp", "eraId": "infernal_era01", "name": "Soul Wisp", "localName": "Ma Trơi",
+      "animationSet": "drone", "attackWindup": 0.3, "projectile": "soulfire",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 110, "summonCooldown": 3.0,
+      "stats": { "hp": 90, "damage": 10, "defense": 4, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 150 },
+      "skillIds": ["ghost_light"]
+    },
+    {
+      "id": "magma_golem", "eraId": "infernal_era01", "name": "Magma Golem", "localName": "Quỷ Đá Dung Nham",
+      "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 180, "summonCooldown": 4.0,
+      "stats": { "hp": 540, "damage": 21, "defense": 22, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 34 },
+      "skillIds": ["magma_hide"]
+    },
+    {
+      "id": "lava_behemoth", "eraId": "infernal_era01", "name": "Lava Behemoth", "localName": "Cự Thú Dung Nham",
+      "animationSet": "mammoth", "attackWindup": 0.45, "projectile": null,
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 800, "summonCooldown": 45.0, "maxOnField": 1,
+      "stats": { "hp": 1450, "damage": 58, "defense": 20, "moveSpeed": 22, "attackSpeed": 0.4, "attackRange": 60 },
+      "skillIds": ["volcanic_stomp", "brimstone_breath"]
+    },
+    {
+      "id": "bone_spearman", "eraId": "infernal_era02", "name": "Bone Spearman", "localName": "Xương Binh Giáo Đồng",
+      "animationSet": "biped_thrust", "attackWindup": 0.2, "projectile": null,
+      "role": "melee", "sizeClass": "small", "isSuper": false,
+      "summonCost": 120, "summonCooldown": 1.5,
+      "stats": { "hp": 220, "damage": 30, "defense": 13, "moveSpeed": 48, "attackSpeed": 1.0, "attackRange": 40 },
+      "skillIds": ["reassemble"]
+    },
+    {
+      "id": "bone_archer", "eraId": "infernal_era02", "name": "Bone Archer", "localName": "Cung Thủ Xương",
+      "animationSet": "biped_bow", "attackWindup": 0.35, "projectile": "arrow",
+      "role": "ranged", "sizeClass": "small", "isSuper": false,
+      "summonCost": 160, "summonCooldown": 2.0,
+      "stats": { "hp": 140, "damage": 24, "defense": 5, "moveSpeed": 50, "attackSpeed": 0.9, "attackRange": 190 },
+      "skillIds": ["soulmark_arrow"]
+    },
+    {
+      "id": "bone_chariot", "eraId": "infernal_era02", "name": "Bone Chariot", "localName": "Xe Xương Chó Kéo",
+      "animationSet": "chariot", "attackWindup": 0.2, "projectile": null,
+      "role": "striker", "sizeClass": "medium", "isSuper": false,
+      "summonCost": 220, "summonCooldown": 2.5,
+      "stats": { "hp": 290, "damage": 38, "defense": 12, "moveSpeed": 108, "attackSpeed": 1.0, "attackRange": 30 },
+      "skillIds": ["soul_charge"]
+    },
+    {
+      "id": "soul_medium", "eraId": "infernal_era02", "name": "Soul Medium", "localName": "Đồng Cốt Gọi Hồn",
+      "animationSet": "biped_cast", "attackWindup": 0.3, "projectile": "soulfire",
+      "role": "support", "sizeClass": "small", "isSuper": false,
+      "summonCost": 240, "summonCooldown": 3.0,
+      "stats": { "hp": 160, "damage": 16, "defense": 6, "moveSpeed": 42, "attackSpeed": 0.7, "attackRange": 150 },
+      "skillIds": ["soul_call"]
+    },
+    {
+      "id": "ox_head_warden", "eraId": "infernal_era02", "name": "Ox-Head Warden", "localName": "Ngưu Đầu Canh Ngục",
+      "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null,
+      "role": "tank", "sizeClass": "large", "isSuper": false,
+      "summonCost": 380, "summonCooldown": 4.0,
+      "stats": { "hp": 880, "damage": 34, "defense": 34, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 42 },
+      "skillIds": ["devour_soul"]
+    },
+    {
+      "id": "nai_ha_ferry", "eraId": "infernal_era02", "name": "Nai Ha Ferry", "localName": "Đò Nại Hà",
+      "animationSet": "siege", "attackWindup": 0.45, "projectile": null,
+      "role": "superUnit", "sizeClass": "huge", "isSuper": true,
+      "summonCost": 1600, "summonCooldown": 50.0, "maxOnField": 1,
+      "stats": { "hp": 2600, "damage": 95, "defense": 32, "moveSpeed": 18, "attackSpeed": 0.35, "attackRange": 70 },
+      "skillIds": ["dragon_prow", "guiding_lanterns"]
+    },
+    {"id": "chain_bailiff", "eraId": "infernal_era03", "name": "Chain Bailiff", "localName": "Quỷ Sứ Xích Sắt", "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null, "role": "melee", "sizeClass": "small", "isSuper": false, "summonCost": 200, "summonCooldown": 1.5, "stats": {"hp": 440, "damage": 50, "defense": 24, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 34}, "skillIds": ["shackle_blow"]},
+    {"id": "horse_face_archer", "eraId": "infernal_era03", "name": "Horse-Face Archer", "localName": "Mã Diện Cung Thủ", "animationSet": "biped_bow", "attackWindup": 0.38, "projectile": "arrow", "role": "ranged", "sizeClass": "small", "isSuper": false, "summonCost": 260, "summonCooldown": 2.0, "stats": {"hp": 230, "damage": 38, "defense": 8, "moveSpeed": 50, "attackSpeed": 0.8, "attackRange": 240}, "skillIds": ["ghostfire_volley"]},
+    {"id": "bone_steed_knight", "eraId": "infernal_era03", "name": "Bone Steed Knight", "localName": "Kỵ Sĩ Ngựa Xương", "animationSet": "cavalry", "attackWindup": 0.25, "projectile": null, "role": "striker", "sizeClass": "medium", "isSuper": false, "summonCost": 360, "summonCooldown": 2.5, "stats": {"hp": 520, "damage": 60, "defense": 22, "moveSpeed": 100, "attackSpeed": 0.9, "attackRange": 44}, "skillIds": ["soul_hook_lance"]},
+    {"id": "judge_scribe", "eraId": "infernal_era03", "name": "Judge Scribe", "localName": "Phán Quan", "animationSet": "biped_cast", "attackWindup": 0.3, "projectile": "soulfire", "role": "support", "sizeClass": "small", "isSuper": false, "summonCost": 300, "summonCooldown": 3.0, "stats": {"hp": 260, "damage": 22, "defense": 10, "moveSpeed": 42, "attackSpeed": 0.7, "attackRange": 150}, "skillIds": ["book_of_life"]},
+    {"id": "stone_dharmapala", "eraId": "infernal_era03", "name": "Stone Dharmapala", "localName": "Hộ Pháp Đá", "animationSet": "biped_shield", "attackWindup": 0.3, "projectile": null, "role": "tank", "sizeClass": "large", "isSuper": false, "summonCost": 560, "summonCooldown": 4.0, "stats": {"hp": 1500, "damage": 52, "defense": 50, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 44}, "skillIds": ["spiked_stone"]},
+    {"id": "yama_king", "eraId": "infernal_era03", "name": "Yama King", "localName": "Diêm Vương Hiện Thân", "animationSet": "colossus", "attackWindup": 0.5, "projectile": null, "role": "superUnit", "sizeClass": "huge", "isSuper": true, "summonCost": 2600, "summonCooldown": 55.0, "maxOnField": 1, "stats": {"hp": 4200, "damage": 150, "defense": 46, "moveSpeed": 16, "attackSpeed": 0.3, "attackRange": 70}, "skillIds": ["seal_of_judgment", "fire_writ"]},
+    {"id": "pitchfork_devil", "eraId": "infernal_era04", "name": "Pitchfork Devil", "localName": "Quỷ Chĩa Ba", "animationSet": "biped_thrust", "attackWindup": 0.22, "projectile": null, "role": "melee", "sizeClass": "small", "isSuper": false, "summonCost": 340, "summonCooldown": 1.5, "stats": {"hp": 750, "damage": 84, "defense": 36, "moveSpeed": 48, "attackSpeed": 1.0, "attackRange": 42}, "skillIds": ["hellish_fury"]},
+    {"id": "brimstone_musketeer", "eraId": "infernal_era04", "name": "Brimstone Musketeer", "localName": "Quỷ Súng Hỏa Mai", "animationSet": "biped_musket", "attackWindup": 0.55, "projectile": "bullet", "role": "ranged", "sizeClass": "small", "isSuper": false, "summonCost": 440, "summonCooldown": 2.0, "stats": {"hp": 390, "damage": 105, "defense": 12, "moveSpeed": 46, "attackSpeed": 0.5, "attackRange": 270}, "skillIds": ["brimstone_shot"]},
+    {"id": "nightmare_dragoon", "eraId": "infernal_era04", "name": "Nightmare Dragoon", "localName": "Kỵ Binh Ngựa Ác Mộng", "animationSet": "cavalry_gun", "attackWindup": 0.3, "projectile": "bullet", "role": "striker", "sizeClass": "medium", "isSuper": false, "summonCost": 600, "summonCooldown": 2.5, "stats": {"hp": 880, "damage": 92, "defense": 32, "moveSpeed": 104, "attackSpeed": 0.9, "attackRange": 120}, "skillIds": ["hell_scattershot"]},
+    {"id": "war_drum_demon", "eraId": "infernal_era04", "name": "War Drum Demon", "localName": "Quỷ Trống Trận", "animationSet": "biped_drum", "attackWindup": 0.3, "projectile": "chime", "role": "support", "sizeClass": "small", "isSuper": false, "summonCost": 500, "summonCooldown": 3.0, "stats": {"hp": 440, "damage": 34, "defense": 16, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 140}, "skillIds": ["infernal_drums"]},
+    {"id": "cauldron_ogre", "eraId": "infernal_era04", "name": "Cauldron Ogre", "localName": "Quỷ Vác Vạc Dầu", "animationSet": "biped_swing", "attackWindup": 0.3, "projectile": null, "role": "tank", "sizeClass": "large", "isSuper": false, "summonCost": 950, "summonCooldown": 4.0, "stats": {"hp": 2550, "damage": 86, "defense": 72, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 44}, "skillIds": ["boiling_oil"]},
+    {"id": "ghost_galleon", "eraId": "infernal_era04", "name": "Ghost Galleon", "localName": "Thuyền Ma Hỏa Ngục", "animationSet": "bombard", "attackWindup": 0.8, "projectile": "cannonball", "role": "superUnit", "sizeClass": "huge", "isSuper": true, "summonCost": 4400, "summonCooldown": 60.0, "maxOnField": 1, "stats": {"hp": 7000, "damage": 230, "defense": 60, "moveSpeed": 14, "attackSpeed": 0.25, "attackRange": 330}, "skillIds": ["hellfire_shell", "lava_barrage"]},
+    {"id": "coal_shoveler", "eraId": "infernal_era05", "name": "Coal Shoveler", "localName": "Quỷ Xúc Than", "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null, "role": "melee", "sizeClass": "small", "isSuper": false, "summonCost": 560, "summonCooldown": 1.5, "stats": {"hp": 1240, "damage": 138, "defense": 58, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 42}, "skillIds": ["dig_in_coal"]},
+    {"id": "steam_gunner", "eraId": "infernal_era05", "name": "Steam Gunner", "localName": "Quỷ Súng Hơi", "animationSet": "biped_musket", "attackWindup": 0.55, "projectile": "bullet", "role": "ranged", "sizeClass": "small", "isSuper": false, "summonCost": 720, "summonCooldown": 2.0, "stats": {"hp": 640, "damage": 172, "defense": 20, "moveSpeed": 46, "attackSpeed": 0.55, "attackRange": 300}, "skillIds": ["steam_bore"]},
+    {"id": "iron_horse_rider", "eraId": "infernal_era05", "name": "Iron Horse Rider", "localName": "Kỵ Sĩ Ngựa Sắt", "animationSet": "cavalry", "attackWindup": 0.25, "projectile": null, "role": "striker", "sizeClass": "medium", "isSuper": false, "summonCost": 980, "summonCooldown": 2.5, "stats": {"hp": 1460, "damage": 150, "defense": 52, "moveSpeed": 108, "attackSpeed": 0.9, "attackRange": 46}, "skillIds": ["furnace_ram"]},
+    {"id": "furnace_tinker", "eraId": "infernal_era05", "name": "Furnace Tinker", "localName": "Quỷ Thợ Lò", "animationSet": "biped_musket", "attackWindup": 0.45, "projectile": "bullet", "role": "support", "sizeClass": "small", "isSuper": false, "summonCost": 820, "summonCooldown": 3.0, "stats": {"hp": 720, "damage": 56, "defense": 26, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 150}, "skillIds": ["patch_up"]},
+    {"id": "boiler_brute", "eraId": "infernal_era05", "name": "Boiler Brute", "localName": "Quỷ Giáp Nồi Hơi", "animationSet": "biped_thrust", "attackWindup": 0.3, "projectile": null, "role": "tank", "sizeClass": "large", "isSuper": false, "summonCost": 1580, "summonCooldown": 4.0, "stats": {"hp": 4200, "damage": 140, "defense": 118, "moveSpeed": 30, "attackSpeed": 0.6, "attackRange": 46}, "skillIds": ["riveted_boiler"]},
+    {"id": "walking_furnace", "eraId": "infernal_era05", "name": "Walking Furnace", "localName": "Lò Luyện Biết Đi", "animationSet": "ironclad", "attackWindup": 0.9, "projectile": "shell", "role": "superUnit", "sizeClass": "huge", "isSuper": true, "summonCost": 7200, "summonCooldown": 65.0, "maxOnField": 1, "stats": {"hp": 11500, "damage": 340, "defense": 96, "moveSpeed": 16, "attackSpeed": 0.3, "attackRange": 300}, "skillIds": ["cast_hull", "furnace_vent"]},
+    {"id": "riot_demon", "eraId": "infernal_era06", "name": "Riot Demon", "localName": "Quỷ Khiên Chống Bạo", "animationSet": "biped_shield", "attackWindup": 0.22, "projectile": null, "role": "melee", "sizeClass": "small", "isSuper": false, "summonCost": 920, "summonCooldown": 1.5, "stats": {"hp": 2050, "damage": 228, "defense": 96, "moveSpeed": 46, "attackSpeed": 1.0, "attackRange": 44}, "skillIds": ["brimstone_flash"]},
+    {"id": "hellfire_gunner", "eraId": "infernal_era06", "name": "Hellfire Gunner", "localName": "Quỷ Súng Máy", "animationSet": "biped_musket", "attackWindup": 0.14, "projectile": "bullet", "role": "ranged", "sizeClass": "small", "isSuper": false, "summonCost": 1180, "summonCooldown": 2.0, "stats": {"hp": 1060, "damage": 74, "defense": 33, "moveSpeed": 44, "attackSpeed": 2.0, "attackRange": 290}, "skillIds": ["hell_suppressive_fire"]},
+    {"id": "horned_buggy", "eraId": "infernal_era06", "name": "Horned Buggy", "localName": "Xe Sừng", "animationSet": "jeep", "attackWindup": 0.16, "projectile": "bullet", "role": "striker", "sizeClass": "medium", "isSuper": false, "summonCost": 1620, "summonCooldown": 2.5, "stats": {"hp": 2400, "damage": 150, "defense": 86, "moveSpeed": 112, "attackSpeed": 1.4, "attackRange": 130}, "skillIds": ["horned_strafing"]},
+    {"id": "signal_imp", "eraId": "infernal_era06", "name": "Signal Imp", "localName": "Quỷ Liên Lạc", "animationSet": "biped_musket", "attackWindup": 0.4, "projectile": "bullet", "role": "support", "sizeClass": "small", "isSuper": false, "summonCost": 1350, "summonCooldown": 3.0, "stats": {"hp": 1190, "damage": 92, "defense": 43, "moveSpeed": 44, "attackSpeed": 0.7, "attackRange": 220}, "skillIds": ["call_hellfire"]},
+    {"id": "horned_tank", "eraId": "infernal_era06", "name": "Horned Tank", "localName": "Xe Tăng Sừng", "animationSet": "tank", "attackWindup": 0.35, "projectile": "shell", "role": "tank", "sizeClass": "large", "isSuper": false, "summonCost": 2620, "summonCooldown": 4.0, "stats": {"hp": 6900, "damage": 300, "defense": 190, "moveSpeed": 30, "attackSpeed": 0.45, "attackRange": 150}, "skillIds": ["sulfur_smoke"]},
+    {"id": "bat_gunship", "eraId": "infernal_era06", "name": "Bat Gunship", "localName": "Trực Thăng Cánh Dơi", "animationSet": "gunship", "attackWindup": 0.25, "projectile": "bullet", "role": "superUnit", "sizeClass": "huge", "isSuper": true, "summonCost": 11800, "summonCooldown": 70.0, "maxOnField": 1, "stats": {"hp": 18800, "damage": 260, "defense": 150, "moveSpeed": 34, "attackSpeed": 0.6, "attackRange": 330}, "skillIds": ["bat_hover", "bat_rocket_salvo"]},
+    {"id": "void_fiend", "eraId": "infernal_era07", "name": "Void Fiend", "localName": "Quỷ Hư Không", "animationSet": "biped_swing", "attackWindup": 0.22, "projectile": null, "role": "melee", "sizeClass": "small", "isSuper": false, "summonCost": 1480, "summonCooldown": 1.5, "stats": {"hp": 3300, "damage": 365, "defense": 150, "moveSpeed": 50, "attackSpeed": 1.0, "attackRange": 46}, "skillIds": ["void_veil"]},
+    {"id": "void_gunner", "eraId": "infernal_era07", "name": "Void Gunner", "localName": "Quỷ Súng Hư Không", "animationSet": "biped_musket", "attackWindup": 0.3, "projectile": "laser", "role": "ranged", "sizeClass": "small", "isSuper": false, "summonCost": 1880, "summonCooldown": 2.0, "stats": {"hp": 1700, "damage": 200, "defense": 52, "moveSpeed": 46, "attackSpeed": 1.2, "attackRange": 320}, "skillIds": ["soul_lock"]},
+    {"id": "flame_wing_bike", "eraId": "infernal_era07", "name": "Flame-Wing Bike", "localName": "Mô Tô Cánh Lửa", "animationSet": "hoverbike", "attackWindup": 0.22, "projectile": null, "role": "striker", "sizeClass": "medium", "isSuper": false, "summonCost": 2600, "summonCooldown": 2.5, "stats": {"hp": 3850, "damage": 250, "defense": 140, "moveSpeed": 125, "attackSpeed": 1.1, "attackRange": 50}, "skillIds": ["void_pulse"]},
+    {"id": "eye_drone", "eraId": "infernal_era07", "name": "Eye Drone", "localName": "Drone Mắt Quỷ", "animationSet": "drone", "attackWindup": 0.3, "projectile": "laser", "role": "support", "sizeClass": "small", "isSuper": false, "summonCost": 2150, "summonCooldown": 3.0, "stats": {"hp": 1900, "damage": 90, "defense": 70, "moveSpeed": 48, "attackSpeed": 0.8, "attackRange": 240}, "skillIds": ["mending_gaze"]},
+    {"id": "horned_mech", "eraId": "infernal_era07", "name": "Horned Mech", "localName": "Mech Sừng", "animationSet": "mech", "attackWindup": 0.4, "projectile": "plasma", "role": "tank", "sizeClass": "large", "isSuper": false, "summonCost": 4200, "summonCooldown": 4.0, "stats": {"hp": 11000, "damage": 470, "defense": 300, "moveSpeed": 30, "attackSpeed": 0.45, "attackRange": 160}, "skillIds": ["soul_deflector"]},
+    {"id": "void_titan", "eraId": "infernal_era07", "name": "Void Titan", "localName": "Ma Thần Hư Không", "animationSet": "titan", "attackWindup": 0.6, "projectile": "plasma", "role": "superUnit", "sizeClass": "huge", "isSuper": true, "summonCost": 18800, "summonCooldown": 75.0, "maxOnField": 1, "stats": {"hp": 30000, "damage": 420, "defense": 240, "moveSpeed": 20, "attackSpeed": 0.5, "attackRange": 340}, "skillIds": ["void_shield", "annihilation_ray"]}
   ]
 }

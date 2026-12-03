@@ -13,14 +13,24 @@ import '../../engine/game/battle_hud_model.dart';
 import '../../engine/game/art_library.dart';
 
 /// One button of the summon bar: portrait, name, cost, and a dark curtain
-/// that drops as the cooldown runs out. Rebuilds only when [status] changes.
+/// that drops as the cooldown runs out. A [compact] card drops the name and
+/// shrinks, so the bar covers less of the field. Rebuilds only when
+/// [status] changes.
 class SummonCard extends StatelessWidget {
-  const SummonCard({super.key, required this.unit, required this.side, required this.status, required this.onTap});
+  const SummonCard({
+    super.key,
+    required this.unit,
+    required this.side,
+    required this.status,
+    required this.onTap,
+    this.compact = false,
+  });
 
   final UnitConfig unit;
   final BattleSide side;
   final ValueListenable<SummonSlotStatus> status;
   final VoidCallback onTap;
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +49,7 @@ class SummonCard extends StatelessWidget {
           child: GestureDetector(
             onTap: onTap,
             child: Container(
-              width: 92 * scale,
+              width: (compact ? 60 : 92) * scale,
               decoration: BoxDecoration(
                 color: unit.isSuper ? GamePalette.amberLight : GamePalette.parchment,
                 borderRadius: radius,
@@ -51,12 +61,17 @@ class SummonCard extends StatelessWidget {
                 child: Stack(
                   children: [
                     Padding(
-                      padding: EdgeInsets.fromLTRB(4 * scale, 4 * scale, 4 * scale, 5 * scale),
+                      padding: EdgeInsets.fromLTRB(
+                        4 * scale,
+                        (compact ? 3 : 4) * scale,
+                        4 * scale,
+                        (compact ? 2 : 5) * scale,
+                      ),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           SizedBox(
-                            height: 46 * scale,
+                            height: (compact ? 30 : 46) * scale,
                             child: Image.asset(
                               ArtPaths.unitPortrait(unit),
                               fit: BoxFit.contain,
@@ -64,16 +79,18 @@ class SummonCard extends StatelessWidget {
                                   Icon(unit.role.icon, size: 30 * scale, color: GamePalette.woodDark),
                             ),
                           ),
-                          Text(
-                            unit.name,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: AppTextStyles.label(scale).copyWith(fontSize: 10 * scale),
-                          ),
+                          if (!compact)
+                            Text(
+                              unit.name,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: AppTextStyles.label(scale).copyWith(fontSize: 10 * scale),
+                            ),
                           Text(
                             '${unit.summonCost}',
                             style: AppTextStyles.label(scale).copyWith(
-                              fontSize: 13 * scale,
+                              fontSize: (compact ? 12 : 13) * scale,
+                              height: compact ? 1.1 : null,
                               color: tooPoor ? GamePalette.enemyTeamDark : GamePalette.amberDark,
                             ),
                           ),

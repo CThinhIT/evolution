@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Furnace Tinker (Quỷ Thợ Lò) – concept (Project Evolution, Infernal Realm, Era 05)</title>
+  <style>.pe-team{fill:var(--team,#2FB5A8)}.pe-team-d{fill:var(--team-dark,#1D7F77)}.pe-team-s{stroke:var(--team,#2FB5A8)}.pe-team-ds{stroke:var(--team-dark,#1D7F77)}[data-rest-alpha="0"]{opacity:0}</style>
+  <!-- Canvas = 2x game frame (128x128). Ground y=240, anchor bottom-center. Faces right.
+       Rig = biped_musket with a short steam pistol (same parts as Field Medic): shadow, armBack (big wrench over the
+       shoulder), bag (tool bag with a team flap, swings on its strap), legBack, legFront, body (leather welding apron,
+       team scarf), head (brass hard hat with welding goggles), weapon (steam pistol), flash (hidden at rest,
+       data-rest-alpha="0"), armFront (team armband). -->
+  <g data-part="shadow" data-pivot="128 240" data-parent="none">
+    <ellipse cx="128" cy="240" rx="56" ry="7" fill="#000" opacity="0.2"/>
+  </g>
+  <g stroke="#2A1B12" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g data-part="armBack" data-pivot="112 110" data-parent="body">
+      <!-- big iron wrench carried over the far shoulder -->
+      <path d="M108 150 L84 106" fill="none" stroke-width="12"/>
+      <path d="M108 150 L84 106" fill="none" stroke="#4E4A52" stroke-width="7"/>
+      <path d="M87 89 L91 101 Q86 110 76 109 L69 98" fill="none" stroke-width="14"/>
+      <path d="M87 89 L91 101 Q86 110 76 109 L69 98" fill="none" stroke="#4E4A52" stroke-width="7"/>
+      <path d="M92 116 L87 107" fill="none" stroke="#6E6A74" stroke-width="2.5"/>
+      <path d="M95 125 L92 119" fill="none" stroke-width="13"/>
+      <path d="M95 125 L92 119" fill="none" stroke="#C9912C" stroke-width="8"/>
+      <!-- far sleeve and hand -->
+      <path d="M112 110 Q100 128 108 148" fill="none" stroke-width="17"/>
+      <path d="M112 110 Q100 128 108 148" fill="none" stroke="#323036" stroke-width="10"/>
+      <circle cx="109" cy="152" r="7.5" fill="#564A44"/>
+    </g>
+    <g data-part="bag" data-pivot="100 126" data-parent="body">
+      <!-- leather tool bag with a big team flap -->
+      <path d="M85 128 L115 126 L117 160 L87 162 Z" fill="#7A5A44"/>
+      <path d="M107 127 L115 126 L117 160 L109 161 Z" fill="#54402E" stroke="none"/>
+      <path d="M85 128 L115 126 L117 160 L87 162 Z" fill="none"/>
+      <path d="M85 128 L115 126 L114 144 L86 146 Z" class="pe-team"/>
+      <path d="M86 140 L114 138 L114 144 L86 146 Z" class="pe-team-d" stroke="none"/>
+      <path d="M85 128 L115 126 L114 144 L86 146 Z" fill="none"/>
+      <rect x="96" y="139" width="8" height="10" rx="2" fill="#C9912C" stroke-width="2.5"/>
+    </g>
+    <!-- soot-grey trousers, leather work boots -->
+    <g data-part="legBack" data-pivot="114 170">
+      <path d="M114 170 L102 228" fill="none" stroke-width="20"/>
+      <path d="M114 170 L102 228" fill="none" stroke="#323036" stroke-width="13"/>
+      <path d="M96 206 L110 209 L104 230 L92 228 Z" fill="#54402E"/>
+      <path d="M86 238 Q86 228 98 228 L112 230 Q116 236 114 238 Z" fill="#3A2C22"/>
+    </g>
+    <g data-part="legFront" data-pivot="138 170">
+      <path d="M138 170 L150 228" fill="none" stroke-width="20"/>
+      <path d="M138 170 L150 228" fill="none" stroke="#4E4A52" stroke-width="13"/>
+      <path d="M142 206 L156 203 L160 226 L146 230 Z" fill="#7A5A44"/>
+      <path d="M145 213 L157 210 M146 220 L158 217" fill="none" stroke="#C9912C" stroke-width="2.5"/>
+      <path d="M142 238 Q142 228 154 228 L168 230 Q174 236 170 238 Z" fill="#54402E"/>
+    </g>
+    <g data-part="body" data-pivot="126 168">
+      <!-- soot-grey work shirt -->
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 170 L104 170 Z" fill="#4E4A52"/>
+      <path d="M136 96 Q148 98 148 110 L148 170 L136 170 Z" fill="#323036" stroke="none"/>
+      <path d="M104 108 Q104 94 118 94 L136 94 Q148 96 148 110 L148 170 L104 170 Z" fill="none"/>
+      <!-- long leather welding apron with a tool pocket -->
+      <path d="M109 102 L143 102 L146 150 L154 192 L98 192 L106 150 Z" fill="#7A5A44"/>
+      <path d="M137 102 L143 102 L146 150 L154 192 L144 192 L139 150 Z" fill="#54402E" stroke="none"/>
+      <path d="M109 102 L143 102 L146 150 L154 192 L98 192 L106 150 Z" fill="none"/>
+      <path d="M126 164 L126 190" fill="none" stroke="#54402E" stroke-width="3"/>
+      <path d="M120 118 L119 108" fill="none" stroke-width="6"/>
+      <path d="M120 118 L119 108" fill="none" stroke="#C9912C" stroke-width="2.5"/>
+      <path d="M129 118 L131 109" fill="none" stroke-width="6"/>
+      <path d="M129 118 L131 109" fill="none" stroke="#6E6A74" stroke-width="2.5"/>
+      <path d="M114 116 L134 116 L134 132 L114 132 Z" fill="#54402E" stroke-width="2.5"/>
+      <circle cx="117" cy="119" r="1.6" fill="#C9912C" stroke="none"/>
+      <circle cx="131" cy="119" r="1.6" fill="#C9912C" stroke="none"/>
+      <!-- bag strap, belt with a brass buckle -->
+      <path d="M142 96 L104 128" fill="none" stroke-width="8"/>
+      <path d="M142 96 L104 128" fill="none" stroke="#54402E" stroke-width="4"/>
+      <path d="M102 150 L150 150 L150 162 L102 162 Z" fill="#54402E"/>
+      <rect x="120" y="149" width="12" height="14" rx="2" fill="#C9912C" stroke-width="2.5"/>
+      <!-- small hammer hanging at the hip -->
+      <path d="M146 160 L150 180" fill="none" stroke-width="7"/>
+      <path d="M146 160 L150 180" fill="none" stroke="#7A5A44" stroke-width="3.5"/>
+      <path d="M142 178 L158 175 L160 183 L144 186 Z" fill="#4E4A52" stroke-width="3"/>
+      <!-- team scarf wrapped at the neck, knot ends on the chest -->
+      <path d="M137 99 L131 120 L141 116 Z" class="pe-team-d"/>
+      <path d="M143 99 L147 119 L153 110 Z" class="pe-team-d"/>
+      <path d="M107 90 Q128 97 151 89 L150 100 Q128 107 108 101 Z" class="pe-team"/>
+      <circle cx="141" cy="100" r="5.5" class="pe-team"/>
+    </g>
+    <g data-part="head" data-pivot="130 92" data-parent="body">
+      <!-- pointed back ear -->
+      <path d="M114 70 Q100 65 91 57 Q95 75 112 83 Z" fill="#564A44"/>
+      <!-- round ash-brown face, friendly tusk grin -->
+      <path d="M110 68 Q108 46 132 44 Q154 44 158 62 Q162 80 148 88 Q134 94 120 88 Q110 82 110 68 Z" fill="#7A6A62"/>
+      <path d="M112 78 Q122 91 138 92 Q154 90 160 74 Q156 86 140 87 Q124 87 112 78 Z" fill="#564A44" stroke="none"/>
+      <path d="M110 68 Q108 46 132 44 Q154 44 158 62 Q162 80 148 88 Q134 94 120 88 Q110 82 110 68 Z" fill="none"/>
+      <circle cx="129" cy="76" r="3.5" fill="#564A44" stroke="none"/>
+      <path d="M138 62 Q146 58 154 62" fill="none" stroke-width="4"/>
+      <ellipse cx="147" cy="70" rx="5.5" ry="5" fill="#FFD27A" stroke-width="2.5"/>
+      <path d="M148 67 L148 73" fill="none" stroke-width="2.5"/>
+      <path d="M157 67 Q168 73 158 80" fill="#7A6A62"/>
+      <path d="M139 81 Q148 87 156 80" fill="none" stroke-width="3"/>
+      <path d="M145.5 84 L147.5 90 L151 83.5 Z" fill="#F2E7CF" stroke-width="2"/>
+      <!-- brass hard hat -->
+      <path d="M106 54 Q108 24 133 22 Q158 24 160 52 Z" fill="#C9912C"/>
+      <path d="M146 26 Q158 30 160 52 L149 52 Q151 36 146 26 Z" fill="#8E6420" stroke="none"/>
+      <path d="M106 54 Q108 24 133 22 Q158 24 160 52 Z" fill="none"/>
+      <!-- small bone horns through the hat -->
+      <path d="M110 36 Q97 29 102 15 Q106 26 121 28 Z" fill="#CDBB96"/>
+      <path d="M144 25 Q155 20 158 8 Q169 22 154 32 Z" fill="#F2E7CF"/>
+      <path d="M152 20 Q157 22 162 19" fill="none" stroke="#CDBB96" stroke-width="2.5"/>
+      <path d="M98 54 Q132 46 168 54 Q168 60 160 60 L106 60 Q98 60 98 54 Z" fill="#8E6420"/>
+      <!-- welding goggles pushed up on the hat -->
+      <path d="M108 44 Q133 37 159 43" fill="none" stroke-width="10"/>
+      <path d="M108 44 Q133 37 159 43" fill="none" stroke="#323036" stroke-width="6"/>
+      <circle cx="140" cy="38" r="7.5" fill="#323036"/>
+      <circle cx="140" cy="38" r="4" fill="#4E4A52" stroke-width="2.5"/>
+      <circle cx="153" cy="41" r="8.5" fill="#323036"/>
+      <circle cx="153" cy="41" r="5" fill="#4E4A52" stroke-width="2.5"/>
+      <path d="M150 39 Q152 37 155 38" fill="none" stroke="#FF8A2B" stroke-width="2"/>
+    </g>
+    <g data-part="weapon" data-pivot="174 104" data-parent="armFront">
+      <!-- short steam pistol: brass frame, iron steam canister, bone-dial gauge -->
+      <path d="M166 106 L176 104 L180 118 L170 120 Z" fill="#54402E"/>
+      <path d="M173 96 L173 86 Q173 82 177 82 L183 82 Q187 82 187 86 L187 96 Z" fill="#4E4A52"/>
+      <path d="M173 89 L187 89" fill="none" stroke="#C9912C" stroke-width="3"/>
+      <path d="M180 82 L180 77" fill="none" stroke-width="3.5"/>
+      <path d="M168 98 L196 96 L196 104 L172 108 Z" fill="#C9912C"/>
+      <circle cx="181" cy="101" r="5" fill="#F2E7CF" stroke-width="3"/>
+      <path d="M181 101 L183.5 98.5" fill="none" stroke-width="2"/>
+      <path d="M192 99 L208 98" fill="none" stroke-width="7"/>
+      <path d="M192 99 L208 98" fill="none" stroke="#4E4A52" stroke-width="3"/>
+      <path d="M206 98.2 L209 98" fill="none" stroke-width="10"/>
+      <path d="M206 98.2 L209 98" fill="none" stroke="#C9912C" stroke-width="5.5"/>
+      <path d="M168 98 L164 92" fill="none" stroke-width="3"/>
+      <!-- wisp of healing soul steam from the canister valve -->
+      <circle cx="184" cy="72" r="4.5" fill="#E9E2FF" stroke-width="2.5"/>
+      <circle cx="190" cy="66" r="3.2" fill="#E9E2FF" stroke-width="2.5"/>
+    </g>
+    <g data-part="flash" data-pivot="212 98" data-parent="weapon" data-rest-alpha="0">
+      <path d="M210 98 L218 88 L221 95 L231 91 L224 98 L232 105 L221 102 L218 110 L215 101 Z" fill="#FFD27A" stroke="#FF8A2B" stroke-width="3"/>
+      <circle cx="217" cy="98" r="4" fill="#FFF6E0" stroke="none"/>
+    </g>
+    <g data-part="armFront" data-pivot="140 106" data-parent="body">
+      <!-- near arm aims the pistol; wide team armband -->
+      <path d="M140 106 Q156 114 172 106" fill="none" stroke-width="18"/>
+      <path d="M140 106 Q156 114 172 106" fill="none" stroke="#4E4A52" stroke-width="11"/>
+      <path d="M150 104 L152 117" fill="none" class="pe-team-s" stroke-width="9"/>
+      <circle cx="174" cy="105" r="7.5" fill="#7A6A62"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+{
+ "name": "void_rail",
+ "width": 200,
+ "height": 160,
+ "scale": 0.5,
+ "meta": {
+  "muzzle": [
+   196,
+   74
+  ]
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "parent": null,
+   "detached": false,
+   "pivot": [
+    100,
+    156
+   ],
+   "rect": [
+    2,
+    2,
+    112,
+    60
+   ],
+   "offset": [
+    44,
+    98
+   ]
+  },
+  {
+   "name": "arm",
+   "parent": "mount",
+   "detached": false,
+   "pivot": [
+    100,
+    100
+   ],
+   "rect": [
+    116,
+    2,
+    166,
+    64
+   ],
+   "offset": [
+    34,
+    50
+   ]
+  }
+ ]
+}
